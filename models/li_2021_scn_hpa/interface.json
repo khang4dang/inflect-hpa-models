@@ -1,0 +1,585 @@
+{
+  "schema_version": "1.0",
+  "model_id": "li_2021_scn_hpa",
+  "sbml_model_id": "li2021_scn_hpa_author",
+  "time": {
+    "source_unit": "hour",
+    "sbml_declared_unit": "hour"
+  },
+  "states": [
+    {
+      "id": "PerCry_mRNA_core",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "PerCry_mRNA_core",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "PER_CRY_core",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "PER_CRY_core",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "nucPER_CRY_core",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "nucPER_CRY_core",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Bmal1_mRNA_core",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "Bmal1_mRNA_core",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "BMAL1_core",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "BMAL1_core",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "nucBMAL1_core",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "nucBMAL1_core",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "CLOCK_BMAL1_core",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "CLOCK_BMAL1_core",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "VIP",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "VIP",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "PerCry_mRNA_shell",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "PerCry_mRNA_shell",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "PER_CRY_shell",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "PER_CRY_shell",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "nucPER_CRY_shell",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "nucPER_CRY_shell",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Bmal1_mRNA_shell",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "Bmal1_mRNA_shell",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "BMAL1_shell",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "BMAL1_shell",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "nucBMAL1_shell",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "nucBMAL1_shell",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "CLOCK_BMAL1_shell",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "CLOCK_BMAL1_shell",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "AVP",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "AVP",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "CRH",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "CRH",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "ACTH",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "ACTH",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "CORT",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "CORT",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "GRmRNA",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "GRmRNA",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "GR",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "GR",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "DR",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "DR",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "DRN",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "DRN",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    }
+  ],
+  "assignment_variables": [],
+  "parameters": [
+    {
+      "id": "v_l",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "v_l",
+        "value": "0.25",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "v_c1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "v_c1",
+        "value": "0.1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "v_c2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "v_c2",
+        "value": "1.0126",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "vcoe",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "vcoe",
+        "value": "0.85",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "cm",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "cm",
+        "value": "1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "ce",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "ce",
+        "value": "3.0919",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "core_scale",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "core_scale",
+        "value": "1.02",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "shell_scale",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "shell_scale",
+        "value": "1.036",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "K_l",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "K_l",
+        "value": "2",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "printed_denominator",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "printed_denominator",
+        "value": "0",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "printed_nuclear_loss",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "printed_nuclear_loss",
+        "value": "0",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "light",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "light",
+        "value": "0.04",
+        "constant": "false"
+      },
+      "event_managed": true
+    },
+    {
+      "id": "light_intensity",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "light_intensity",
+        "value": "0.04",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "period",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "period",
+        "value": "24",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "photoperiod",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "photoperiod",
+        "value": "12",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "next_switch",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "next_switch",
+        "value": "12",
+        "units": "hour",
+        "constant": "false"
+      },
+      "event_managed": true
+    },
+    {
+      "id": "shell_rate_0",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "shell_rate_0",
+        "value": "1.1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "shell_rate_1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "shell_rate_1",
+        "value": "1.1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "shell_rate_2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "shell_rate_2",
+        "value": "1.05",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "shell_rate_3",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "shell_rate_3",
+        "value": "1.1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "shell_rate_4",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "shell_rate_4",
+        "value": "1.1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "shell_rate_5",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "shell_rate_5",
+        "value": "1.1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "shell_rate_6",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "shell_rate_6",
+        "value": "1.1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "system",
+      "sbml_type": "compartment",
+      "attributes": {
+        "id": "system",
+        "spatialDimensions": "3",
+        "size": "1",
+        "units": "dimensionless",
+        "constant": "true"
+      },
+      "event_managed": false
+    }
+  ],
+  "event_targets": [
+    "light",
+    "next_switch"
+  ],
+  "event_count": 1,
+  "units_note": "SBML attributes and initial values are preserved for the exported protocol, using the source model’s numerical scales."
+}

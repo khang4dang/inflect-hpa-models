@@ -1,0 +1,879 @@
+{
+  "schema_version": "1.0",
+  "model_id": "rao_2019_allostatic_hpa",
+  "sbml_model_id": "hpa",
+  "time": {
+    "source_unit": "hour",
+    "sbml_declared_unit": null
+  },
+  "states": [
+    {
+      "id": "CRH",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "CRH",
+        "value": "4.55265011249494",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "ACTH",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "ACTH",
+        "value": "0.850798641069183",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "CORT",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "CORT",
+        "value": "3.80047820836364",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "GRmRNA",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "GRmRNA",
+        "value": "21.0308038409883",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "GR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "GR",
+        "value": "406.130413216994",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "DR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "DR",
+        "value": "7.92945149558431",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "DRN",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "DRN",
+        "value": "8.16749764945107",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "light1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "light1",
+        "value": "0",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "light2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "light2",
+        "value": "0",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "light3",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "light3",
+        "value": "0",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "light4",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "light4",
+        "value": "0",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "light_effect",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "light_effect",
+        "value": "2.03823511970357e-07",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "dark1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "dark1",
+        "value": "1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "dark2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "dark2",
+        "value": "1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "dark3",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "dark3",
+        "value": "1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "dark4",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "dark4",
+        "value": "0.999999999999999",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "dark5",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "dark5",
+        "value": "0.999999999999999",
+        "constant": "false"
+      },
+      "event_managed": false
+    }
+  ],
+  "assignment_variables": [],
+  "parameters": [
+    {
+      "id": "k0",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k0",
+        "value": "0.381925841634067",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k1",
+        "value": "3.06681115512865",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k2",
+        "value": "0.349160115657042",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k3",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k3",
+        "value": "4.3875119800207",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k4",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k4",
+        "value": "0.456119328338128",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k5",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k5",
+        "value": "1.00149445116453",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k6",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k6",
+        "value": "0.848751479345601",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k7",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k7",
+        "value": "0.803316775590302",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k8",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k8",
+        "value": "0.724499581144526",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k9",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k9",
+        "value": "0.180743285128964",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k10",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k10",
+        "value": "2.99890752350971",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h0",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h0",
+        "value": "0.7965",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h1",
+        "value": "1.0577",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h2",
+        "value": "0.5084",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h3",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h3",
+        "value": "1.9627",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h4",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h4",
+        "value": "0.6857",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h5",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h5",
+        "value": "0.5129",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h6",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h6",
+        "value": "0.3069",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h7",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h7",
+        "value": "0.7097",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h8",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h8",
+        "value": "0.3618",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h9",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h9",
+        "value": "0.4695",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h10",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h10",
+        "value": "2.9",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h11",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h11",
+        "value": "26.2",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h12",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h12",
+        "value": "0.112403101",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h13",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h13",
+        "value": "1.19876124",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h14",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h14",
+        "value": "0.49",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h15",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h15",
+        "value": "0.57",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h16",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h16",
+        "value": "0.00329",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h17",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h17",
+        "value": "0.0572",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h18",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h18",
+        "value": "0.63",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h19",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h19",
+        "value": "0.1401",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h20",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h20",
+        "value": "1.0577",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h21",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h21",
+        "value": "20",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h22",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h22",
+        "value": "1.1",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h23",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h23",
+        "value": "6",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h24",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h24",
+        "value": "2",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h25",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h25",
+        "value": "45",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h26",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h26",
+        "value": "4",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h27",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h27",
+        "value": "4",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h28",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h28",
+        "value": "0.1",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h29",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h29",
+        "value": "0.4",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h30",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h30",
+        "value": "4",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h31",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h31",
+        "value": "45",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h32",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h32",
+        "value": "4",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h33",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h33",
+        "value": "4",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h34",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h34",
+        "value": "0.45",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h35",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h35",
+        "value": "4",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h36",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h36",
+        "value": "45",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h37",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h37",
+        "value": "4",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h38",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h38",
+        "value": "4",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h39",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h39",
+        "value": "0.1",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h40",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h40",
+        "value": "1.24",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h41",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h41",
+        "value": "1.2",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h42",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h42",
+        "value": "1.2",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h43",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h43",
+        "value": "0.003",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h44",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h44",
+        "value": "15.787",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h45",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h45",
+        "value": "81.68",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "h46",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "h46",
+        "value": "0.14",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "l0",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "l0",
+        "value": "0.92",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "l1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "l1",
+        "value": "0.92",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "l2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "l2",
+        "value": "1",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "l3",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "l3",
+        "value": "8",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "l4",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "l4",
+        "value": "0.1",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "l5",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "l5",
+        "value": "1",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "l6",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "l6",
+        "value": "0.1",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "f0",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "f0",
+        "value": "6.53671910362268",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "f1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "f1",
+        "value": "1.62794580266537",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "f2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "f2",
+        "value": "0.72812286397091",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "illumination",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "illumination",
+        "value": "0",
+        "constant": "false"
+      },
+      "event_managed": true
+    }
+  ],
+  "event_targets": [
+    "illumination"
+  ],
+  "event_count": 11,
+  "units_note": "SBML attributes and initial values are preserved for the exported protocol, using the source model’s numerical scales."
+}

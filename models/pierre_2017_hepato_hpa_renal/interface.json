@@ -1,0 +1,1641 @@
+{
+  "schema_version": "1.0",
+  "model_id": "pierre_2017_hepato_hpa_renal",
+  "sbml_model_id": "pierre2017_full",
+  "time": {
+    "source_unit": "hour",
+    "sbml_declared_unit": null
+  },
+  "states": [
+    {
+      "id": "CRH",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "CRH",
+        "value": "1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "ACTH",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "ACTH",
+        "value": "1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Fperiphery",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Fperiphery",
+        "value": "0.3",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Fcentral",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Fcentral",
+        "value": "0.3",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "mRNA_Rcentral",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "mRNA_Rcentral",
+        "value": "25.8",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Rcentral",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Rcentral",
+        "value": "540.7",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "FRcentral",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "FRcentral",
+        "value": "1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "FRNcentral",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "FRNcentral",
+        "value": "1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Pcentral",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Pcentral",
+        "value": "1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "MR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "MR",
+        "value": "0.3",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "FMR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "FMR",
+        "value": "0.1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "FMRN",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "FMRN",
+        "value": "0.1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "GR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "GR",
+        "value": "0.3",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "FGR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "FGR",
+        "value": "0.1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "FGRN",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "FGRN",
+        "value": "0.1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "PerCry_mRNA",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "PerCry_mRNA",
+        "value": "1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "PERCRY",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "PERCRY",
+        "value": "1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "PERCRYN",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "PERCRYN",
+        "value": "1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Bmal1_mRNA",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Bmal1_mRNA",
+        "value": "1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "BMAL1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "BMAL1",
+        "value": "1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "BMAL1N",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "BMAL1N",
+        "value": "1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "CLOCKBMAL1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "CLOCKBMAL1",
+        "value": "1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "mRNA_P",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "mRNA_P",
+        "value": "1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "P",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "P",
+        "value": "1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "mRNA_Rp",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "mRNA_Rp",
+        "value": "1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Rp",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Rp",
+        "value": "1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "PR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "PR",
+        "value": "0.1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "HSD1_mRNA",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "HSD1_mRNA",
+        "value": "0.3",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "HSD1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "HSD1",
+        "value": "0.1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "HSD2_mRNA",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "HSD2_mRNA",
+        "value": "1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "HSD2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "HSD2",
+        "value": "10",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "E",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "E",
+        "value": "0.05",
+        "constant": "false"
+      },
+      "event_managed": false
+    }
+  ],
+  "assignment_variables": [
+    {
+      "id": "bmal_loss",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "bmal_loss",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "fbind",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "fbind",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "fcbind",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "fcbind",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "feedback",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "feedback",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "fmr_bulk",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "fmr_bulk",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "fgr_bulk",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "fgr_bulk",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "clock_bulk",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "clock_bulk",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "bmal_bulk",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "bmal_bulk",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "cyt_clock",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "cyt_clock",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "activate",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "activate",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "inactivate",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "inactivate",
+        "constant": "false"
+      },
+      "event_managed": false
+    }
+  ],
+  "parameters": [
+    {
+      "id": "kp1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kp1",
+        "value": "0.7965",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "InCRH",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "InCRH",
+        "value": "1",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Kp1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Kp1",
+        "value": "1.0577",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Vd1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Vd1",
+        "value": "0.5084",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Kd1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Kd1",
+        "value": "1.9627",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kfp1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kfp1",
+        "value": "0.15",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kfp2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kfp2",
+        "value": "0.06",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kp2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kp2",
+        "value": "0.6857",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Kp2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Kp2",
+        "value": "2.3978",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Vd2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Vd2",
+        "value": "0.5129",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Kd2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Kd2",
+        "value": "0.3069",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kp3",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kp3",
+        "value": "1.0302",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Kp3",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Kp3",
+        "value": "1.1299",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Vd3",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Vd3",
+        "value": "0.3444",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Kd3",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Kd3",
+        "value": "0.4695",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "ksynRm",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "ksynRm",
+        "value": "2.9",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "IC50Rm",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "IC50Rm",
+        "value": "26.2",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Rm0",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Rm0",
+        "value": "25.8",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "R0",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "R0",
+        "value": "540.7",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kdgrRm",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kdgrRm",
+        "value": "0.112403100775194",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kdgrR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kdgrR",
+        "value": "0.0572",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "ksynR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "ksynR",
+        "value": "1.19876124031008",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Rf",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Rf",
+        "value": "0.49",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kre",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kre",
+        "value": "0.57",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kon",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kon",
+        "value": "0.00329",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kT",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kT",
+        "value": "0.63",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kFMR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kFMR",
+        "value": "1.1011",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "KFMR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "KFMR",
+        "value": "0.5",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kFGR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kFGR",
+        "value": "15",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "KFGR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "KFGR",
+        "value": "30",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kMR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kMR",
+        "value": "0.34",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "MRT",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "MRT",
+        "value": "1.45",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "KMR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "KMR",
+        "value": "0.21",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kMRdeg",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kMRdeg",
+        "value": "0.7",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "KMRdeg",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "KMRdeg",
+        "value": "1.65",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kbMR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kbMR",
+        "value": "0.00329",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "krMR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "krMR",
+        "value": "0.001",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kbGR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kbGR",
+        "value": "0.00329",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "krGR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "krGR",
+        "value": "0.001",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "konMR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "konMR",
+        "value": "1",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "konGR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "konGR",
+        "value": "1",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kTMR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kTMR",
+        "value": "1",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kTGR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kTGR",
+        "value": "1",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kreMR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kreMR",
+        "value": "1",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kreGR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kreGR",
+        "value": "1",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kGR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kGR",
+        "value": "1.18",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "GRT",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "GRT",
+        "value": "1.81",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "KGR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "KGR",
+        "value": "0.74",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kGRdeg",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kGRdeg",
+        "value": "1.52",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "KGRdeg",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "KGRdeg",
+        "value": "1.05",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kf",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kf",
+        "value": "1.2",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kc",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kc",
+        "value": "0.009",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "v1b",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "v1b",
+        "value": "9",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k1b",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k1b",
+        "value": "1",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k1i",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k1i",
+        "value": "0.56",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "c",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "c",
+        "value": "0.01",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "p",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "p",
+        "value": "8",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k1d",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k1d",
+        "value": "0.12",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k2b",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k2b",
+        "value": "0.3",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "q",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "q",
+        "value": "2",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k2d",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k2d",
+        "value": "0.05",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k2t",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k2t",
+        "value": "0.24",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k3t",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k3t",
+        "value": "0.02",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k3d",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k3d",
+        "value": "0.12",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "v4b",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "v4b",
+        "value": "3.6",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k4b",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k4b",
+        "value": "2.16",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "r",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "r",
+        "value": "3",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k4d",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k4d",
+        "value": "0.75",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k5b",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k5b",
+        "value": "0.24",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k5d",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k5d",
+        "value": "0.06",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k5t",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k5t",
+        "value": "0.45",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k6t",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k6t",
+        "value": "0.06",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k6d",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k6d",
+        "value": "0.12",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k6a",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k6a",
+        "value": "0.09",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k7a",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k7a",
+        "value": "0.003",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k7d",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k7d",
+        "value": "0.09",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kinmP",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kinmP",
+        "value": "7.3",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kfr",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kfr",
+        "value": "1.07",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Kfr",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Kfr",
+        "value": "1",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kpc",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kpc",
+        "value": "0.3",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Kpc",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Kpc",
+        "value": "25",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "koutmP",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "koutmP",
+        "value": "2.89",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kinP",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kinP",
+        "value": "0.29",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "koutP",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "koutP",
+        "value": "1.06",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kinmRp",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kinmRp",
+        "value": "0.61",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kfr2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kfr2",
+        "value": "0.8",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Kfr2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Kfr2",
+        "value": "0.5",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "koutmRp",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "koutmRp",
+        "value": "0.19",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kinRp",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kinRp",
+        "value": "1.11",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kd",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kd",
+        "value": "0.14",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "koutRp",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "koutRp",
+        "value": "0.26",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "koutPR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "koutPR",
+        "value": "1.3",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k8a",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k8a",
+        "value": "0.7132",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k8b",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k8b",
+        "value": "0.1942",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "K8b",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "K8b",
+        "value": "1.14",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k8c",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k8c",
+        "value": "0.0744",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "K8c",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "K8c",
+        "value": "0.4774",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k8p",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k8p",
+        "value": "1.445",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k8d",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k8d",
+        "value": "2.4134",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k9a",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k9a",
+        "value": "1.3382",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k9d",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k9d",
+        "value": "6.2035",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k10a",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k10a",
+        "value": "8.1253",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "K10a",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "K10a",
+        "value": "0.3392",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k10b",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k10b",
+        "value": "0.0337",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k10d",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k10d",
+        "value": "1.3789",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k11a",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k11a",
+        "value": "13.6271",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k11d",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k11d",
+        "value": "0.7775",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kcat1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kcat1",
+        "value": "16.2",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "KmF",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "KmF",
+        "value": "0.8",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kcat2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kcat2",
+        "value": "0.01",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "KmE",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "KmE",
+        "value": "0.055",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k12d",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k12d",
+        "value": "0.2441",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "tau",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "tau",
+        "value": "0.25",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "interface_scale",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "interface_scale",
+        "value": "1",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "signal_scale",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "signal_scale",
+        "value": "1",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "nuclear_loss",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "nuclear_loss",
+        "value": "0",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "nseason",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "nseason",
+        "value": "1",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "light_input",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "light_input",
+        "value": "0",
+        "constant": "false"
+      },
+      "event_managed": true
+    },
+    {
+      "id": "next_light_on",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "next_light_on",
+        "value": "6",
+        "constant": "false"
+      },
+      "event_managed": true
+    },
+    {
+      "id": "next_light_off",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "next_light_off",
+        "value": "18",
+        "constant": "false"
+      },
+      "event_managed": true
+    }
+  ],
+  "event_targets": [
+    "light_input",
+    "next_light_off",
+    "next_light_on"
+  ],
+  "event_count": 2,
+  "units_note": "SBML attributes and initial values are preserved for the exported protocol, using the source model’s numerical scales."
+}

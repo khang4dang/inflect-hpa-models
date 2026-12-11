@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "id": "li_2024_gcn2_hpa",
+  "short_name": "Li2024",
+  "title": "Computational modeling of the synergistic role of GCN2 and the HPA axis in regulating the integrated stress response in the central circadian timing system",
+  "publication_year": 2024,
+  "citation": "Li Y, Lu L, Levy JL, Anthony TG, Androulakis IP. Computational modeling of the synergistic role of GCN2 and the HPA axis in regulating the integrated stress response in the central circadian timing system. Physiological Genomics. 2024;56(8):531–543.",
+  "doi": "10.1152/physiolgenomics.00030.2024",
+  "publication_url": "https://doi.org/10.1152/physiolgenomics.00030.2024",
+  "snapshot_date": "2026-12-11",
+  "scientific_evidence_review_date": "2026-12-10",
+  "model_identity": "Independent final-journal-article reconstruction with literal and inherited-clock interpretations; synthetic neuronal population.",
+  "implementation_scope": "500 eleven-state neurons with integrated-stress-response/circadian dynamics and seven shared HPA/receptor states: 5,507 ODE states.",
+  "canonical_files": {
+    "antimony": "model.ant",
+    "sbml": "model.xml",
+    "interface": "interface.json",
+    "module": "module.json"
+  },
+  "formats": [
+    "Antimony",
+    "SBML"
+  ],
+  "scientific_status": "Full model and main experiment families execute with scoped agreements and substantial quantitative differences. Selected long-horizon numerical problems remain.",
+  "complete_paper_replication": false,
+  "independent_biological_validation": false,
+  "clinical_validation": false,
+  "direct_clinical_outcome_output": false,
+  "archival_numerical_evidence": "Two full 500-cell archived exports passed all 5,507 state trajectories; maximum scaled difference was about 2.30e-9. Together with smaller network/event pilots, 24 representative cases support numerical transport only.",
+  "packaging_validation": "See package validation report; archival numerical checks are not new executions of the packaged snapshot.",
+  "units": {
+    "time": "hour",
+    "physical_mapping": "Time is measured in hours; hormone and receptor variables use the source model’s numerical scales.",
+    "sbml_declared_time_units": null,
+    "annotation_caution": "The canonical XML does not declare timeUnits; numerical source time is hours. A simulator must not assume that the coefficients are in inverse seconds."
+  },
+  "initial_conditions": "The exact author neuronal realization and full initial vector were not recovered. Exports use declared synthetic geometry, heterogeneous parameters and numerical initialization; literal and inherited clock variants retain their own identities.",
+  "inputs": [
+    "Light schedule and neuronal coupling",
+    "GCN2 pool and knockout/stress interventions",
+    "Feedback strength and named clock equation interpretation"
+  ],
+  "outputs": [
+    "Neuronal clock and integrated-stress-response states",
+    "CRH, ACTH, corticosterone and receptor states"
+  ],
+  "limitations": [
+    "The final 2024 journal article and revised supplement define provenance; the early preprint is not silently substituted.",
+    "Literal versus inherited clock denominators and stress-coefficient conventions remain scientific hypotheses, not authenticated corrections.",
+    "Representative SBML checks do not qualify every 2,400-hour scenario; source population, physical units and per-figure observation definitions remain unresolved."
+  ],
+  "license": {
+    "status": "unspecified",
+    "spdx_identifier": "NOASSERTION",
+    "upstream_code_redistribution_granted": false,
+    "note": "Source citations and implementation provenance are recorded per model."
+  },
+  "provenance": [
+    {
+      "archive": "replication_workspace",
+      "path": "models/li_2024_gcn2_hpa/metadata.json",
+      "sha256": "e6e16be788261b9c4544fa20536e94732123b12d7bfb9efddc281ed5b5533811",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/li_2024_gcn2_hpa/MODEL_CARD.md",
+      "sha256": "55de0b5025ee8bd15209c7c59bfb38878aaaed6e5c9e60a46e80c3fbf9032e1e",
+      "included_in_package": false
+    },
+    {
+      "archive": "project_workspace",
+      "path": "presentations/INFLECT_HPA_20261210_Ensemble/paper_reports/Li2024.md",
+      "sha256": "1387c5b71759dd8b3a32d448800dd3a0fdac158c4ef200e49f55c0e791fd6a1e",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/li_2024_gcn2_hpa/NETWORK_SOURCE_AUDIT.md",
+      "sha256": "09c06aa438d5815d0a8791710d94d91885e477eec550d75f9ae16f6fef40f61e",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/li_2024_gcn2_hpa/SBML_500CELL_REPORT.md",
+      "sha256": "1e86f0b2375db25c750122808104e2e732f4ee565d69a571360e0572a1263b23",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/li_2024_gcn2_hpa/NETWORK_HPA_REPORT.md",
+      "sha256": "c4fff4de9cbb7b3fc081ed395326b9a3b1505e10589099b8909a78e089ebd31e",
+      "included_in_package": false
+    }
+  ],
+  "canonical_protocol": {
+    "variant": "full500/inherited_clock_hypothesis_combined",
+    "description": "The canonical inherited-clock file is a 48-hour combined-intervention verification example, not an untreated baseline. It changes GCN2 total/pool fraction at hour 12, applies a stress pulse at 18–21, changes eIF2alpha total/pool fraction at 24, sets ATF4 degradation to zero at 30, uncouples at 36 and recouples at 42, alongside light/stress schedule changes. Events end at hour 48; extension does not continue a periodic experimental schedule. The literal-clock combined protocol remains a separate full-size variant.",
+    "archival_verified_window_hours": 48,
+    "finite_schedule_horizon_hours": 48,
+    "extends_schedule_automatically": false
+  }
+}

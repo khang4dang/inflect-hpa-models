@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "model_id": "li_2024_gcn2_hpa",
+  "name": "Li2024",
+  "files": {
+    "antimony": "model.ant",
+    "sbml": "model.xml",
+    "interface": "interface.json",
+    "model_card": "MODEL_CARD.md",
+    "metadata": "metadata.json"
+  },
+  "sha256": {
+    "model.ant": "4ea106326c571c2702cfac6f65fd6e0b6c03ce4265607b171f79fb355ed72837",
+    "model.xml": "53e0012e2eae1d618a8ffc373071b8bc4b4e5748cecdeab2f494a61fb165affd"
+  },
+  "sbml": {
+    "level": 3,
+    "version": 2,
+    "model_id": "li_network"
+  },
+  "state_count": 5507,
+  "time_unit": "hour",
+  "outputs": [
+    {
+      "id": "CRH",
+      "units": "not_declared",
+      "interpretation": "Model state; see MODEL_CARD.md for its biological meaning and numerical scale."
+    },
+    {
+      "id": "ACTH",
+      "units": "not_declared",
+      "interpretation": "Model state; see MODEL_CARD.md for its biological meaning and numerical scale."
+    },
+    {
+      "id": "CORT",
+      "units": "not_declared",
+      "interpretation": "Model state; see MODEL_CARD.md for its biological meaning and numerical scale."
+    },
+    {
+      "id": "DRN",
+      "units": "not_declared",
+      "interpretation": "Model state; see MODEL_CARD.md for its biological meaning and numerical scale."
+    }
+  ],
+  "initialization": "Use the shipped initial values at time 0. They are protocol-specific.",
+  "schedule": {
+    "type": "finite",
+    "max_supported_time_hours": 48,
+    "note": "The runner checks requested duration against finite event schedules. Simulation test durations are recorded in the verification reports."
+  },
+  "scope": "5507-state, 500-cell inherited-clock combined intervention verification protocol. This canonical example includes interventions, not a generic untreated baseline. Literal interpretation and small protocols are variants.",
+  "units_note": "Time is measured in hours; hormone and receptor variables use the source model’s numerical scales.",
+  "status": {
+    "full_paper_replication": false,
+    "clinical_validation": false,
+    "scientific_status": "Full model and main experiment families execute with scoped agreements and substantial quantitative differences. Selected long-horizon numerical problems remain.",
+    "packaging_validation": "See ../../docs/validation_report.json and model-specific validation.json where present."
+  },
+  "composition": {
+    "independent_module": true,
+    "automatic_physiological_coupling_supported": false,
+    "namespace": "li_2024_gcn2_hpa",
+    "note": "Modules retain original internal identifiers. Use separate simulator instances; explicit unit, hormone-identity and feedback mappings are required before composition."
+  }
+}

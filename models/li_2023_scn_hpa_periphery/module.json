@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "model_id": "li_2023_scn_hpa_periphery",
+  "name": "Li2023",
+  "files": {
+    "antimony": "model.ant",
+    "sbml": "model.xml",
+    "interface": "interface.json",
+    "model_card": "MODEL_CARD.md",
+    "metadata": "metadata.json"
+  },
+  "sha256": {
+    "model.ant": "10d46b5bd152a59b49000210553c4adeadd5100c156afb2a68e04a80a1165a6d",
+    "model.xml": "1bff9f792861d333aa132c027742ab9f14138117678631f449cf8d78ee54a01e"
+  },
+  "sbml": {
+    "level": 3,
+    "version": 2,
+    "model_id": "li2023_adjacent_author_precursor"
+  },
+  "state_count": 13411,
+  "time_unit": "hour",
+  "outputs": [
+    {
+      "id": "hpa_CRH",
+      "units": "dimensionless",
+      "interpretation": "Model state; see MODEL_CARD.md for its biological meaning and numerical scale."
+    },
+    {
+      "id": "hpa_ACTH",
+      "units": "dimensionless",
+      "interpretation": "Model state; see MODEL_CARD.md for its biological meaning and numerical scale."
+    },
+    {
+      "id": "hpa_CORT",
+      "units": "dimensionless",
+      "interpretation": "Model state; see MODEL_CARD.md for its biological meaning and numerical scale."
+    },
+    {
+      "id": "hpa_FGRN",
+      "units": "dimensionless",
+      "interpretation": "Model state; see MODEL_CARD.md for its biological meaning and numerical scale."
+    },
+    {
+      "id": "periphery_F",
+      "units": "dimensionless",
+      "interpretation": "Model state; see MODEL_CARD.md for its biological meaning and numerical scale."
+    }
+  ],
+  "initialization": "Use the shipped initial values at time 0. They are protocol-specific.",
+  "schedule": {
+    "type": "recurring_or_static",
+    "max_supported_time_hours": null,
+    "note": "The runner checks requested duration against finite event schedules. Simulation test durations are recorded in the verification reports."
+  },
+  "scope": "Full 13411-state adjacent author precursor, LD12; exact Li2023 source identity and full-size trajectory verification remain unresolved. Small verified networks are variants.",
+  "units_note": "Time is measured in hours; hormone and receptor variables use the source model’s numerical scales.",
+  "status": {
+    "full_paper_replication": false,
+    "clinical_validation": false,
+    "scientific_status": "The precursor is implemented and numerically studied; exact Li2023 supplements and schedule spreadsheet remain unauthenticated. No whole main figure is marked source-exact complete.",
+    "packaging_validation": "See ../../docs/validation_report.json and model-specific validation.json where present."
+  },
+  "composition": {
+    "independent_module": true,
+    "automatic_physiological_coupling_supported": false,
+    "namespace": "li_2023_scn_hpa_periphery",
+    "note": "Modules retain original internal identifiers. Use separate simulator instances; explicit unit, hormone-identity and feedback mappings are required before composition."
+  }
+}

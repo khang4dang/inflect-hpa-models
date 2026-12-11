@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "id": "li_2023_scn_hpa_periphery",
+  "short_name": "Li2023",
+  "title": "The SCN-HPA-Periphery Circadian Timing System: Mathematical Modeling of Clock Synchronization and the Effects of Photoperiod on Jetlag Adaptation",
+  "publication_year": 2023,
+  "citation": "Li Y, Androulakis IP. The SCN-HPA-Periphery Circadian Timing System: Mathematical Modeling of Clock Synchronization and the Effects of Photoperiod on Jetlag Adaptation. Journal of Biological Rhythms. 2023;38(6):601–616.",
+  "doi": "10.1177/07487304231188541",
+  "publication_url": "https://doi.org/10.1177/07487304231188541",
+  "snapshot_date": "2026-12-11",
+  "scientific_evidence_review_date": "2026-12-10",
+  "model_identity": "Recovered adjacent author precursor; not an authenticated exact Li2023 model.",
+  "implementation_scope": "200 core cells, 600 shell cells, seven shared HPA states, four shared peripheral transport/receptor states and 1,000 seven-state peripheral clocks: 13,411 ODE states.",
+  "canonical_files": {
+    "antimony": "model.ant",
+    "sbml": "model.xml",
+    "interface": "interface.json",
+    "module": "module.json"
+  },
+  "formats": [
+    "Antimony",
+    "SBML"
+  ],
+  "scientific_status": "The precursor is implemented and numerically studied; exact Li2023 supplements and schedule spreadsheet remain unauthenticated. No whole main figure is marked source-exact complete.",
+  "complete_paper_replication": false,
+  "independent_biological_validation": false,
+  "clinical_validation": false,
+  "direct_clinical_outcome_output": false,
+  "archival_numerical_evidence": "A 96-state complete test system passed three protocols and 2,304 scalar derivative checks. The 13,411-state export exists, but its full-size structural/numerical verification did not complete: the producer timed out and dependent audit did not run.",
+  "packaging_validation": "See package validation report; archival numerical checks are not new executions of the packaged snapshot.",
+  "units": {
+    "time": "hour",
+    "physical_mapping": "Time is measured in hours; hormone and receptor variables use the source model’s numerical scales.",
+    "sbml_declared_time_units": "hour"
+  },
+  "initial_conditions": "All source initial states are one. The recovered precursor uses source Sobol ordering and a [0.955,1.015] peripheral sampling interval, which is not centered ±3%. Full-size graph and population realization are fixed in the export.",
+  "inputs": [
+    "Light schedule and static SCN topology",
+    "Source neuronal/peripheral heterogeneity",
+    "Corticosterone–receptor–peripheral coupling"
+  ],
+  "outputs": [
+    "SCN core/shell clock and transmitter states",
+    "HPA/receptor and peripheral transport states",
+    "Individual peripheral molecular clocks"
+  ],
+  "limitations": [
+    "The unavailable target supplement has not established identity between this precursor and the exact 2023 publication model.",
+    "Full-size validation remains incomplete; reduced-size success cannot substitute for full 13,411-state transport verification.",
+    "Nuclear bound receptor multiplies transcriptional activation; it is not interchangeable with adding circulating cortisol directly to clock mRNA."
+  ],
+  "license": {
+    "status": "unspecified",
+    "spdx_identifier": "NOASSERTION",
+    "upstream_code_redistribution_granted": false,
+    "note": "Source citations and implementation provenance are recorded per model."
+  },
+  "provenance": [
+    {
+      "archive": "replication_workspace",
+      "path": "models/li_2023_scn_hpa_periphery/metadata.json",
+      "sha256": "f36ed25185a9d61206624fe50351216ee5c2098245dacac4ac07d7b6af42e100",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/li_2023_scn_hpa_periphery/MODEL_CARD.md",
+      "sha256": "609e91e43883ab1671176151e7f9b7b1565c2d97b1d5f8c90542c58f75a49617",
+      "included_in_package": false
+    },
+    {
+      "archive": "project_workspace",
+      "path": "presentations/INFLECT_HPA_20261210_Ensemble/paper_reports/Li2023.md",
+      "sha256": "586a279523814cacc7240b7e17cc62defe9284184f1a9ad60880467767597508",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/li_2023_scn_hpa_periphery/AUTHOR_PRECURSOR.md",
+      "sha256": "3085811b10bd8f10b75f844c491dd572f9303d242aff28a066237078dc53061d",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/li_2023_scn_hpa_periphery/PRECURSOR_SBML_REPORT_20261203.md",
+      "sha256": "08545607e30e2b27241fe5763ece57bdffffe1c08b6199a02e499bb083aad0c7",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/li_2023_scn_hpa_periphery/FULL_PAPER_AUDIT_20261203.md",
+      "sha256": "43648e832f55d3ad47293479d0c1f71a5260f5be11772e406d44518344709acd",
+      "included_in_package": false
+    }
+  ],
+  "canonical_protocol": {
+    "variant": "full_precursor/LD12",
+    "description": "The canonical file is the full 13,411-state adjacent author precursor with all-one initials and a recurring LD12 light schedule, beginning with dawn at hour 0 and dusk at hour 12. Smaller verified-network variants are separate models with different state counts. Full-size structural and trajectory validation remains incomplete.",
+    "archival_verified_window_hours": null,
+    "finite_schedule_horizon_hours": null,
+    "extends_schedule_automatically": true
+  }
+}

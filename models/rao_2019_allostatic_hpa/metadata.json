@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "id": "rao_2019_allostatic_hpa",
+  "short_name": "Rao2019",
+  "title": "Allostatic adaptation and personalized physiological trade-offs in the circadian regulation of the HPA axis: a mathematical modeling approach",
+  "publication_year": 2019,
+  "citation": "Rao R, Androulakis IP. Allostatic adaptation and personalized physiological trade-offs in the circadian regulation of the HPA axis: A mathematical modeling approach. Scientific Reports. 2019;9:11212.",
+  "doi": "10.1038/s41598-019-47605-7",
+  "publication_url": "https://doi.org/10.1038/s41598-019-47605-7",
+  "snapshot_date": "2026-12-11",
+  "scientific_evidence_review_date": "2026-12-10",
+  "model_identity": "Independent reconstruction informed by a recovered author parameter archive; author and printed nuclear-loss interpretations remain separate.",
+  "implementation_scope": "HPA/receptor model with light-transit, allostatic/stress and entrainment protocols. Light and stress exports preserve their protocol-specific event semantics.",
+  "canonical_files": {
+    "antimony": "model.ant",
+    "sbml": "model.xml",
+    "interface": "interface.json",
+    "module": "module.json"
+  },
+  "formats": [
+    "Antimony",
+    "SBML"
+  ],
+  "scientific_status": "Extensive archived-population and perturbation experiments are complete; source-equation, population, stability and figure disagreements remain.",
+  "complete_paper_replication": false,
+  "independent_biological_validation": false,
+  "clinical_validation": false,
+  "direct_clinical_outcome_output": false,
+  "archival_numerical_evidence": "44/44 representative archived cases passed actual Antimony/SBML/CVODE comparison: 20 light and 24 acute/periodic protocols; maximum errors 9.60e-9 and 1.51e-8 respectively.",
+  "packaging_validation": "See package validation report; archival numerical checks are not new executions of the packaged snapshot.",
+  "units": {
+    "time": "hour",
+    "physical_mapping": "Time is measured in hours; hormone and receptor variables use the source model’s numerical scales.",
+    "sbml_declared_time_units": null,
+    "annotation_caution": "The canonical XML does not declare timeUnits; numerical source time is hours. A simulator must not assume that the coefficients are in inverse seconds."
+  },
+  "initial_conditions": "Each export fixes an archived/declared parameter point and initial vector. Preserve its law, light phase, warmup and event settings together; it does not encode the whole 11,605-vector source population.",
+  "inputs": [
+    "Light timing and period",
+    "Acute or periodic stress protocol",
+    "Archived parameter point and nuclear-loss law"
+  ],
+  "outputs": [
+    "HPA/receptor trajectories",
+    "Protocol-dependent rhythm and recovery features"
+  ],
+  "limitations": [
+    "Nuclear-loss and dark-factor source conflicts, parameter bounds and unrounded values remain documented.",
+    "All 11,605 archived baseline vectors executed, but population and figure agreements remain partial.",
+    "Representative transport does not certify arbitrarily long runs, all population members or Floquet calculations in SBML."
+  ],
+  "license": {
+    "status": "unspecified",
+    "spdx_identifier": "NOASSERTION",
+    "upstream_code_redistribution_granted": false,
+    "note": "Source citations and implementation provenance are recorded per model."
+  },
+  "provenance": [
+    {
+      "archive": "replication_workspace",
+      "path": "models/rao_2019_allostatic_hpa/metadata.json",
+      "sha256": "1d95b2ebe2ec242d995d715603581069fd40193c29b7f0fa26acc852584c89f8",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/rao_2019_allostatic_hpa/MODEL_CARD.md",
+      "sha256": "5b72cb7b716769f8b01f54a53eb69cfbdecafefdf8858f7c54a6fc128fd55dc3",
+      "included_in_package": false
+    },
+    {
+      "archive": "project_workspace",
+      "path": "presentations/INFLECT_HPA_20261210_Ensemble/paper_reports/Rao2019.md",
+      "sha256": "41d525a746b5d1af4f029045fa908cbc1cd86974e9e4322d5e2a0f2b8b8cefc1",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/rao_2019_allostatic_hpa/SBML_LIGHT_VERIFICATION_REPORT.md",
+      "sha256": "f7ee0b45b701e336fdc0398c5654aa056b3a54d817bdc4a559890fb398c4332c",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/rao_2019_allostatic_hpa/SBML_STRESS_VERIFICATION_REPORT.md",
+      "sha256": "6d7fb0b0da883feb7c346f9dd8134ebdc5385284803cf86b334bf1bc0df18568",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/rao_2019_allostatic_hpa/FULL_ARCHIVE_BASELINE_REPORT.md",
+      "sha256": "794d59be63b8781befe37f80dfc4d84145617661e26c4bb4aadfd957d33fd91c",
+      "included_in_package": false
+    }
+  ],
+  "canonical_protocol": {
+    "variant": "light/grid1_author_nominal",
+    "description": "The canonical grid1 author-law model uses the recorded parameter point and initial state. Its finite light schedule has dawn at 7+24k and dusk at 21+24k through hour 117, then a terminal light-off event at hour 120. Running beyond 120 hours does not continue the intended daily schedule. Stress protocols are separate variants.",
+    "archival_verified_window_hours": 120,
+    "finite_schedule_horizon_hours": 120,
+    "extends_schedule_automatically": false
+  }
+}

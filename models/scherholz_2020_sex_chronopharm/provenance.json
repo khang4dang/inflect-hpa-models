@@ -1,0 +1,443 @@
+{
+  "schema_version": "1.0",
+  "model_id": "scherholz_2020_sex_chronopharm",
+  "source_workspace": "INFLECT_Mechanistic_Model_Replication",
+  "copied_without_equation_changes": true,
+  "canonical_variant": "protocols/B3_iv_zero",
+  "canonical_scope": "B3 eligible reference, IV route, zero drug. Corrected precision-preserving SBML only; B3/B4 variants retained, F3 not dynamically qualified.",
+  "verified_protocol_horizon_hours": 48,
+  "variants": [
+    {
+      "id": "protocols/B3_fast_boundary",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/B3_fast_boundary/model.ant",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_fast_boundary.ant",
+          "source_sha256": "c72cfd88be1688b62891a2edf18e9a8fbc7b7d08c2837f02e7326da322195419",
+          "sha256": "c72cfd88be1688b62891a2edf18e9a8fbc7b7d08c2837f02e7326da322195419",
+          "bytes": 2387,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/B3_fast_boundary/model.xml",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_fast_boundary.xml",
+          "source_sha256": "21462e861aacac1ae93f2a75ff293cf49eaeea8b8529441771593eafca5b238e",
+          "sha256": "fead9deb696918b3b50abe4b67709aca5a407328aa58a032e18bc963c15fa024",
+          "bytes": 20063,
+          "serialization_adjustments": [
+            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+          ]
+        }
+      }
+    },
+    {
+      "id": "protocols/B3_fast_daily4",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/B3_fast_daily4/model.ant",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_fast_daily4.ant",
+          "source_sha256": "63dd78e36120afb920a2483eac6e75f22d7a1fc433f86bc05d8721ae2616d265",
+          "sha256": "63dd78e36120afb920a2483eac6e75f22d7a1fc433f86bc05d8721ae2616d265",
+          "bytes": 2312,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/B3_fast_daily4/model.xml",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_fast_daily4.xml",
+          "source_sha256": "02ea45848df37a389a8ffd1005f53f5a94393ad129b9111b4775369531f74d7f",
+          "sha256": "b0b6a4cceb53a0fffc288df39374431d12b19503d075b59d96a5cba808f12b5d",
+          "bytes": 19227,
+          "serialization_adjustments": [
+            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+          ]
+        }
+      }
+    },
+    {
+      "id": "protocols/B3_fast_zero",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/B3_fast_zero/model.ant",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_fast_zero.ant",
+          "source_sha256": "57a27c98b0fbb7677bfd84f6303c69de26b42b24dd225910e33d1e4047adf07f",
+          "sha256": "57a27c98b0fbb7677bfd84f6303c69de26b42b24dd225910e33d1e4047adf07f",
+          "bytes": 2235,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/B3_fast_zero/model.xml",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_fast_zero.xml",
+          "source_sha256": "a69c6ae85c09dca49db991c98b496061518d8c3624d1fa834a55191cd7724134",
+          "sha256": "3f771f894d9359655240bbb336f2c461338b4c5e398f27934971159e247d431d",
+          "bytes": 17566,
+          "serialization_adjustments": [
+            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+          ]
+        }
+      }
+    },
+    {
+      "id": "protocols/B3_iv_boundary",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/B3_iv_boundary/model.ant",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_iv_boundary.ant",
+          "source_sha256": "f96a155da11b13d55538823f600f65bdb7ffe5dcf03b5bb1eac20c8b0afd5a71",
+          "sha256": "f96a155da11b13d55538823f600f65bdb7ffe5dcf03b5bb1eac20c8b0afd5a71",
+          "bytes": 2316,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/B3_iv_boundary/model.xml",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_iv_boundary.xml",
+          "source_sha256": "0f167291768772fc62fffb157a35479bb0ee8b8f4af983624e70d3cc40e670cc",
+          "sha256": "cf1aae1f91b23311ebf065c00f6c71dc3f2be41651e29bd6354100566a0ba6b3",
+          "bytes": 19495,
+          "serialization_adjustments": [
+            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+          ]
+        }
+      }
+    },
+    {
+      "id": "protocols/B3_iv_daily4",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/B3_iv_daily4/model.ant",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_iv_daily4.ant",
+          "source_sha256": "b0d4afd4de9e92d4310ddd58cbecddd9a09bac33aadd9003bf670a8fee35480d",
+          "sha256": "b0d4afd4de9e92d4310ddd58cbecddd9a09bac33aadd9003bf670a8fee35480d",
+          "bytes": 2249,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/B3_iv_daily4/model.xml",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_iv_daily4.xml",
+          "source_sha256": "2cd87e3f95d74f36f8d3e9af73fa419ab27ab300500689177e58ced054f49676",
+          "sha256": "7dfdc86932f0201e04c97c1549ef8c496301d686726c250edb6763f45ac9e740",
+          "bytes": 18667,
+          "serialization_adjustments": [
+            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+          ]
+        }
+      }
+    },
+    {
+      "id": "protocols/B3_iv_zero",
+      "canonical": true,
+      "files": {
+        "model.ant": {
+          "path": "model.ant",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_iv_zero.ant",
+          "source_sha256": "1965d8ab7f224f9d60a5f438ecc724b642466290f8267d39ed9d883e82f0c585",
+          "sha256": "1965d8ab7f224f9d60a5f438ecc724b642466290f8267d39ed9d883e82f0c585",
+          "bytes": 2188,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "model.xml",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_iv_zero.xml",
+          "source_sha256": "aca0663d11322057401528d0bfb3380427248190e2c78d479c46d31164aa2201",
+          "sha256": "dc5ec935ac9c7a570a2afd8e6a59f8d82b6b2318195c5d77b16a431a29748a27",
+          "bytes": 17022,
+          "serialization_adjustments": [
+            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+          ]
+        }
+      }
+    },
+    {
+      "id": "protocols/B3_slow_boundary",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/B3_slow_boundary/model.ant",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_slow_boundary.ant",
+          "source_sha256": "7b13d6190667b94abb1242c750d886ccd9a0471018bc8761e74936d6009f4b35",
+          "sha256": "7b13d6190667b94abb1242c750d886ccd9a0471018bc8761e74936d6009f4b35",
+          "bytes": 2562,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/B3_slow_boundary/model.xml",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_slow_boundary.xml",
+          "source_sha256": "a8a305a192a41a59da7868b98c38d6720dfaa5a4039b763cbfe6328229d925f3",
+          "sha256": "3a9ca24e0f21c59de9b79e79d122ace6b490a1a44e89f1345f3434bffb80b967",
+          "bytes": 22153,
+          "serialization_adjustments": [
+            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+          ]
+        }
+      }
+    },
+    {
+      "id": "protocols/B3_slow_daily4",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/B3_slow_daily4/model.ant",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_slow_daily4.ant",
+          "source_sha256": "51f15f91113f56b4b780cf59d1eddad4b36692bd03a6e671ef8a7dc32ef50769",
+          "sha256": "51f15f91113f56b4b780cf59d1eddad4b36692bd03a6e671ef8a7dc32ef50769",
+          "bytes": 2487,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/B3_slow_daily4/model.xml",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_slow_daily4.xml",
+          "source_sha256": "1d3ed2f3acf4f8a6a199150cb302174fd2707ac4f4fd07d5f54e78830c2b62cd",
+          "sha256": "1d16159ce299d71b232f3c11e01beaa5faef619ca79c4e26be068120447ac0c2",
+          "bytes": 21317,
+          "serialization_adjustments": [
+            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+          ]
+        }
+      }
+    },
+    {
+      "id": "protocols/B3_slow_zero",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/B3_slow_zero/model.ant",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_slow_zero.ant",
+          "source_sha256": "7c591bb2c363dbe46b68a040180e0c750d578c760cfcb4113a2a6098de180e30",
+          "sha256": "7c591bb2c363dbe46b68a040180e0c750d578c760cfcb4113a2a6098de180e30",
+          "bytes": 2410,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/B3_slow_zero/model.xml",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_slow_zero.xml",
+          "source_sha256": "6bcd9c7711224fed18a59023185e52163ad29ac7a2eafc7fe22f815a9124025d",
+          "sha256": "378f865716ea6513fa96552e7a71cd712edb83b629be9953a8d676db07e484a9",
+          "bytes": 19656,
+          "serialization_adjustments": [
+            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+          ]
+        }
+      }
+    },
+    {
+      "id": "protocols/B4_fast_boundary",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/B4_fast_boundary/model.ant",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_fast_boundary.ant",
+          "source_sha256": "968180b523a9bb06af1b9458b750076460778c95c65aaf3b7b42e46bb89439e8",
+          "sha256": "968180b523a9bb06af1b9458b750076460778c95c65aaf3b7b42e46bb89439e8",
+          "bytes": 2500,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/B4_fast_boundary/model.xml",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_fast_boundary.xml",
+          "source_sha256": "623e11b5db438f166733ec5ab5a00307133cd025f3bc299e1e75f94e4e7afea8",
+          "sha256": "d8fb49394ef215a2e2629d5265d0098c42641fb393f08e2f3dbaee9ff4585b98",
+          "bytes": 20942,
+          "serialization_adjustments": [
+            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+          ]
+        }
+      }
+    },
+    {
+      "id": "protocols/B4_fast_daily4",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/B4_fast_daily4/model.ant",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_fast_daily4.ant",
+          "source_sha256": "f6bd7fc3d62d586dd9a77a7d8f3070b09fba71dfd9a944615bd2462aee5f57df",
+          "sha256": "f6bd7fc3d62d586dd9a77a7d8f3070b09fba71dfd9a944615bd2462aee5f57df",
+          "bytes": 2425,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/B4_fast_daily4/model.xml",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_fast_daily4.xml",
+          "source_sha256": "174a583b8d17e77c2cc590c3d9ae3debc7b14941d9bbbb379e6e49073b97aa36",
+          "sha256": "75ff7def13bc4878a2194f331f3a7cb6e71e2e5e9403b6e613a6e8a968a1c84a",
+          "bytes": 20106,
+          "serialization_adjustments": [
+            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+          ]
+        }
+      }
+    },
+    {
+      "id": "protocols/B4_fast_zero",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/B4_fast_zero/model.ant",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_fast_zero.ant",
+          "source_sha256": "f4bb9c51219f579b7c377a2af3451be5be4ca9b64ba0232841d4546b5dbb5fa7",
+          "sha256": "f4bb9c51219f579b7c377a2af3451be5be4ca9b64ba0232841d4546b5dbb5fa7",
+          "bytes": 2348,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/B4_fast_zero/model.xml",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_fast_zero.xml",
+          "source_sha256": "85639f3563a4c2efaac53bbbe9a5001be422b75c1d3a2a23fa5d33d6f9e73b4a",
+          "sha256": "237b9eb6811ef25c5bfc05527f256526e02299957727a90f6d8938625dd89bad",
+          "bytes": 18445,
+          "serialization_adjustments": [
+            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+          ]
+        }
+      }
+    },
+    {
+      "id": "protocols/B4_iv_boundary",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/B4_iv_boundary/model.ant",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_iv_boundary.ant",
+          "source_sha256": "90f7c9bc849e503cc812efa8076f08f5ae7d2c839ad82d0c01254269aa837fa6",
+          "sha256": "90f7c9bc849e503cc812efa8076f08f5ae7d2c839ad82d0c01254269aa837fa6",
+          "bytes": 2429,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/B4_iv_boundary/model.xml",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_iv_boundary.xml",
+          "source_sha256": "28a26f50510c3f2781d9f52f7b45e320fb19948a6006cd46a0407b182205fd22",
+          "sha256": "fd08083d583630c9ab2f4d9ce5c5107d384b05faaa724275baf1806ea04910d1",
+          "bytes": 20374,
+          "serialization_adjustments": [
+            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+          ]
+        }
+      }
+    },
+    {
+      "id": "protocols/B4_iv_daily4",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/B4_iv_daily4/model.ant",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_iv_daily4.ant",
+          "source_sha256": "ec62c7e6714e710c5142cfc5159c182d3426ad3d17e2fad3df80451d90374a0b",
+          "sha256": "ec62c7e6714e710c5142cfc5159c182d3426ad3d17e2fad3df80451d90374a0b",
+          "bytes": 2362,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/B4_iv_daily4/model.xml",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_iv_daily4.xml",
+          "source_sha256": "ef66bf2891fd097d4cdc109676265cca8029afcabe43ea76217e8eaf5b5f96d3",
+          "sha256": "e9699d1bf4a5b91418beab153146877a7b568065e52285085db636eab984ff2f",
+          "bytes": 19546,
+          "serialization_adjustments": [
+            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+          ]
+        }
+      }
+    },
+    {
+      "id": "protocols/B4_iv_zero",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/B4_iv_zero/model.ant",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_iv_zero.ant",
+          "source_sha256": "ae632b0fd8127c57a9570800d282e9e6533448c3998c7cdd2b20a91e90751669",
+          "sha256": "ae632b0fd8127c57a9570800d282e9e6533448c3998c7cdd2b20a91e90751669",
+          "bytes": 2301,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/B4_iv_zero/model.xml",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_iv_zero.xml",
+          "source_sha256": "3a43750f0fd6c5ba7fa4a877a6b5998e2153de7473947c984cdf3da44de5e654",
+          "sha256": "a7bec086323f246e8ba2ff365a2cf3a96d3e115e16df930fe580edaf22328938",
+          "bytes": 17901,
+          "serialization_adjustments": [
+            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+          ]
+        }
+      }
+    },
+    {
+      "id": "protocols/B4_slow_boundary",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/B4_slow_boundary/model.ant",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_slow_boundary.ant",
+          "source_sha256": "5c8667a8749bf05f7fa8e9c6c55a86d6530913358e1b7b74ea822e3ab7355886",
+          "sha256": "5c8667a8749bf05f7fa8e9c6c55a86d6530913358e1b7b74ea822e3ab7355886",
+          "bytes": 2675,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/B4_slow_boundary/model.xml",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_slow_boundary.xml",
+          "source_sha256": "6350aa26acf89795daa4eddf6b65b93a945618353e0057c36591f2769d894a00",
+          "sha256": "2c70909b380dc49959f8a51ce0f0280c3c7bbc2afb7d423d51e1913d3bc46e44",
+          "bytes": 23032,
+          "serialization_adjustments": [
+            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+          ]
+        }
+      }
+    },
+    {
+      "id": "protocols/B4_slow_daily4",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/B4_slow_daily4/model.ant",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_slow_daily4.ant",
+          "source_sha256": "b3c0733aa0e6006a3b074e0ea72719cbb8d98b868efd3445b1715c6d4e51e60d",
+          "sha256": "b3c0733aa0e6006a3b074e0ea72719cbb8d98b868efd3445b1715c6d4e51e60d",
+          "bytes": 2600,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/B4_slow_daily4/model.xml",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_slow_daily4.xml",
+          "source_sha256": "9c2209b1720141cbbf0bc23c90bb72c6a1eebd0b0a175e9cc1d5b79f2a8308e2",
+          "sha256": "8116c62f96a1be8f34265e5f23face65c72111ed12b9ffb10fc0dd32d134b9c8",
+          "bytes": 22196,
+          "serialization_adjustments": [
+            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+          ]
+        }
+      }
+    },
+    {
+      "id": "protocols/B4_slow_zero",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/B4_slow_zero/model.ant",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_slow_zero.ant",
+          "source_sha256": "bd1000ae21de80375deca6131f4bc9236eecc24036df2e6800cb456f9e51c74a",
+          "sha256": "bd1000ae21de80375deca6131f4bc9236eecc24036df2e6800cb456f9e51c74a",
+          "bytes": 2523,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/B4_slow_zero/model.xml",
+          "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_slow_zero.xml",
+          "source_sha256": "3a5997cea2439cfeb7b205a740e29e2bf155da376adadf26fd0e6b795fdb0230",
+          "sha256": "bd3d2ed347b52bfa9c9a09be134d76d72ff1239e2f3e2fd391666a53bec125eb",
+          "bytes": 20535,
+          "serialization_adjustments": [
+            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+          ]
+        }
+      }
+    }
+  ]
+}

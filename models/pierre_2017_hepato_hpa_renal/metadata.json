@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "id": "pierre_2017_hepato_hpa_renal",
+  "short_name": "Pierre2017",
+  "title": "The Hepato-Hypothalamic-Pituitary-Adrenal-Renal Axis: Mathematical Modeling of Cortisol's Production, Metabolism, and Seasonal Variation",
+  "publication_year": 2017,
+  "citation": "Pierre K, Schlesinger N, Androulakis IP. The Hepato-Hypothalamic-Pituitary-Adrenal-Renal Axis: Mathematical Modeling of Cortisol’s Production, Metabolism, and Seasonal Variation. Journal of Biological Rhythms. 2017;32(5):469–484.",
+  "doi": "10.1177/0748730417729929",
+  "publication_url": "https://doi.org/10.1177/0748730417729929",
+  "snapshot_date": "2026-12-11",
+  "scientific_evidence_review_date": "2026-12-10",
+  "model_identity": "Independent full 32-state source reconstruction with explicit BMAL-loss and numerical unit interpretations.",
+  "implementation_scope": "Coupled endocrine, glucocorticoid receptor, peripheral clock, inflammation, cortisol/cortisone conversion and clearance dynamics.",
+  "canonical_files": {
+    "antimony": "model.ant",
+    "sbml": "model.xml",
+    "interface": "interface.json",
+    "module": "module.json"
+  },
+  "formats": [
+    "Antimony",
+    "SBML"
+  ],
+  "scientific_status": "Full model and substantial seasonal/population experiments execute; published waveform, population and sensitivity results remain unreproduced.",
+  "complete_paper_replication": false,
+  "independent_biological_validation": false,
+  "clinical_validation": false,
+  "direct_clinical_outcome_output": false,
+  "archival_numerical_evidence": "Six full 32-state archived SBML transport cases passed; maximum scaled difference 2.56e-8. Later Linux verification separately passed 6/6 cases.",
+  "packaging_validation": "See package validation report; archival numerical checks are not new executions of the packaged snapshot.",
+  "units": {
+    "time": "hour",
+    "physical_mapping": "Time is measured in hours; hormone and receptor variables use the source model’s numerical scales.",
+    "sbml_declared_time_units": null,
+    "annotation_caution": "The canonical XML does not declare timeUnits; numerical source time is hours. A simulator must not assume that the coefficients are in inverse seconds."
+  },
+  "initial_conditions": "The complete author 32-state initialization was not recovered. Exports retain the declared numerical state and their burn-in/seasonal assumptions; physical mixed µM/nM reconciliation is unresolved.",
+  "inputs": [
+    "Photoperiod and seasonal adrenal response exponent",
+    "Parameter realization",
+    "Intervention timing, including HSD1 knockout"
+  ],
+  "outputs": [
+    "Cortisol and cortisone model trajectories",
+    "HPA, receptor, peripheral clock and inflammatory model states"
+  ],
+  "limitations": [
+    "Printed BMAL-loss-state and other source notation conflicts remain explicit equation interpretations.",
+    "Source seasons combine photoperiod with adrenal-exponent changes; changing photoperiod alone is a different experiment.",
+    "HSD1 knockout changes k8a to zero rather than resetting all HSD1 states; complete author initialization and physical assay mappings remain unresolved."
+  ],
+  "license": {
+    "status": "unspecified",
+    "spdx_identifier": "NOASSERTION",
+    "upstream_code_redistribution_granted": false,
+    "note": "Source citations and implementation provenance are recorded per model."
+  },
+  "provenance": [
+    {
+      "archive": "replication_workspace",
+      "path": "models/pierre_2017_hepato_hpa_renal/metadata.json",
+      "sha256": "bad6bd2f340c72fcb184c69451037c45b22994defacb4d1c86e6869bd20a5a49",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/pierre_2017_hepato_hpa_renal/MODEL_CARD.md",
+      "sha256": "ed4a24d76677a2f297a7fb3ebeb0b197111d5d09555a54750eba70b0bf9cddd7",
+      "included_in_package": false
+    },
+    {
+      "archive": "project_workspace",
+      "path": "presentations/INFLECT_HPA_20261210_Ensemble/paper_reports/Pierre2017.md",
+      "sha256": "1e0a95275ba7368653348df04435dcf15f66ee1f56b93295a418507458cb2b83",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/pierre_2017_hepato_hpa_renal/FULL_REPRODUCTION_REPORT.md",
+      "sha256": "858e5a01f59d4a774c8eb2235f6ab2574ac92f0c057061e8666f13fd72577f30",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/pierre_2017_hepato_hpa_renal/SBML_LINUX_VERIFICATION_REPORT.md",
+      "sha256": "4b90da9a3e2d1ac2fedd93c46e233a1afd9e033a2c6be91b93aa23a95e13d1bd",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/pierre_2017_hepato_hpa_renal/SEASONAL_FACTORIAL_REPORT.md",
+      "sha256": "8f1dd5e4f79f909223162af2c423254b63fea0526af2292cca9dd18d8d10ff8a",
+      "included_in_package": false
+    }
+  ],
+  "canonical_protocol": {
+    "variant": "full32/biology",
+    "description": "The canonical 32-state model uses declared numerical initial states, the printed cytoplasmic BMAL-loss interpretation (nuclear_loss=0), raw numerical scales (interface_scale=signal_scale=1), spring exponent nseason=1 and daily recurring light from hour 6 to 18. Other seasons require coherent changes to photoperiod and adrenal exponent; this default is not a saved seasonal population.",
+    "archival_verified_window_hours": 48,
+    "finite_schedule_horizon_hours": null,
+    "extends_schedule_automatically": true
+  }
+}

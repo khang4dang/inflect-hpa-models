@@ -1,0 +1,33 @@
+{
+  "status": "pass",
+  "date": "2026-12-11",
+  "unit_tests": {
+    "command": "python -m unittest discover -s tests -v",
+    "tests": 9,
+    "failures": 0,
+    "errors": 0,
+    "elapsed_seconds": 52.06
+  },
+  "finite_schedule_guards": [
+    {
+      "model_id": "rao_2018_chronopharmacology",
+      "requested_hours": 73,
+      "rejected": true
+    },
+    {
+      "model_id": "rao_2019_allostatic_hpa",
+      "requested_hours": 121,
+      "rejected": true
+    },
+    {
+      "model_id": "li_2024_gcn2_hpa",
+      "requested_hours": 49,
+      "rejected": true
+    }
+  ],
+  "test_files": {
+    "tests/test_li2022_export.py": "178990982f56e54c11980c3142ac648b0d4aa283fe079a9dbf3430bae787254c",
+    "tests/test_module_validation.py": "469e1573e60996b9b046f2284e07c9c114a7f308f2306c6c349a94dd6f2e0f3f"
+  },
+  "scope": "New exporter equation/trajectory checks, validator falsification tests, and runner schedule guards. These are software/portability checks, not full paper reproduction."
+}

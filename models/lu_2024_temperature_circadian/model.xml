@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+  <model metaid="lu2024_temperature_nominal" id="lu2024_temperature_nominal" substanceUnits="dimensionless" timeUnits="hour" extentUnits="dimensionless">
+    <listOfUnitDefinitions>
+      <unitDefinition id="hour">
+        <listOfUnits>
+          <unit kind="second" exponent="1" scale="3" multiplier="3.6"/>
+        </listOfUnits>
+      </unitDefinition>
+    </listOfUnitDefinitions>
+    <listOfCompartments>
+      <compartment id="cell" spatialDimensions="3" size="1" units="dimensionless" constant="true"/>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species id="mPerCry" compartment="cell" initialConcentration="1" substanceUnits="dimensionless" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="PerCry" compartment="cell" initialConcentration="1" substanceUnits="dimensionless" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="nucPerCry" compartment="cell" initialConcentration="1" substanceUnits="dimensionless" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="mBmal1" compartment="cell" initialConcentration="1" substanceUnits="dimensionless" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="Bmal1" compartment="cell" initialConcentration="1" substanceUnits="dimensionless" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="nucBmal1" compartment="cell" initialConcentration="1" substanceUnits="dimensionless" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="ClockBmal1" compartment="cell" initialConcentration="1" substanceUnits="dimensionless" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="actHSF1" compartment="cell" initialConcentration="1" substanceUnits="dimensionless" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="indHSP" compartment="cell" initialConcentration="1" substanceUnits="dimensionless" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="TS1" compartment="cell" initialConcentration="1" substanceUnits="dimensionless" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="TS2" compartment="cell" initialConcentration="1" substanceUnits="dimensionless" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+    </listOfSpecies>
+    <listOfParameters>
+      <parameter id="T" value="38.5" units="dimensionless" constant="false"/>
+      <parameter id="next_switch" value="12" units="hour" constant="false"/>
+    </listOfParameters>
+    <listOfRules>
+      <rateRule variable="mPerCry">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus/>
+            <apply>
+              <times/>
+              <apply>
+                <divide/>
+                <apply>
+                  <times/>
+                  <cn type="integer"> 9 </cn>
+                  <apply>
+                    <plus/>
+                    <ci> ClockBmal1 </ci>
+                    <cn> 0.01 </cn>
+                  </apply>
+                </apply>
+                <apply>
+                  <plus/>
+                  <cn type="integer"> 1 </cn>
+                  <apply>
+                    <power/>
+                    <apply>
+                      <divide/>
+                      <ci> nucPerCry </ci>
+                      <cn> 0.56 </cn>
+                    </apply>
+                    <cn type="integer"> 8 </cn>
+                  </apply>
+                  <ci> ClockBmal1 </ci>
+                  <cn> 0.01 </cn>
+                </apply>
+              </apply>
+              <apply>
+                <plus/>
+                <cn type="integer"> 1 </cn>
+                <apply>
+                  <divide/>
+                  <apply>
+                    <times/>
+                    <cn> 39.9689 </cn>
+                    <ci> actHSF1 </ci>
+                  </apply>
+                  <apply>
+                    <plus/>
+                    <cn> 1.0723 </cn>
+                    <ci> actHSF1 </ci>
+                    <apply>
+                      <divide/>
+                      <ci> indHSP </ci>
+                      <ci> ClockBmal1 </ci>
+                    </apply>
+                  </apply>
+                </apply>
+              </apply>
+            </apply>
+            <apply>
+              <times/>
+              <cn> 0.12 </cn>
+              <ci> mPerCry </ci>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="PerCry">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <plus/>
+            <apply>
+              <minus/>
+              <apply>
+                <times/>
+                <cn> 0.3 </cn>
+                <apply>
+                  <power/>
+                  <ci> mPerCry </ci>
+                  <cn type="integer"> 2 </cn>
+                </apply>
+              </apply>
+              <apply>
+                <times/>
+                <cn> 0.29 </cn>
+                <ci> PerCry </ci>
+              </apply>
+            </apply>
+            <apply>
+              <times/>
+              <cn> 0.02 </cn>
+              <ci> nucPerCry </ci>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="nucPerCry">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus/>
+            <apply>
+              <times/>
+              <cn> 0.24 </cn>
+              <ci> PerCry </ci>
+            </apply>
+            <apply>
+              <times/>
+              <cn> 0.14 </cn>
+              <ci> nucPerCry </ci>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="mBmal1">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus/>
+            <apply>
+              <divide/>
+              <apply>
+                <times/>
+                <cn> 3.6 </cn>
+                <apply>
+                  <power/>
+                  <ci> nucPerCry </ci>
+                  <cn type="integer"> 3 </cn>
+                </apply>
+              </apply>
+              <apply>
+                <plus/>
+                <apply>
+                  <power/>
+                  <cn> 2.16 </cn>
+                  <cn type="integer"> 3 </cn>
+                </apply>
+                <apply>
+                  <power/>
+                  <ci> nucPerCry </ci>
+                  <cn type="integer"> 3 </cn>
+                </apply>
+              </apply>
+            </apply>
+            <apply>
+              <times/>
+              <cn> 0.75 </cn>
+              <ci> mBmal1 </ci>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="Bmal1">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <plus/>
+            <apply>
+              <minus/>
+              <apply>
+                <times/>
+                <cn> 0.24 </cn>
+                <ci> mBmal1 </ci>
+              </apply>
+              <apply>
+                <times/>
+                <cn> 0.51 </cn>
+                <ci> Bmal1 </ci>
+              </apply>
+            </apply>
+            <apply>
+              <times/>
+              <cn> 0.06 </cn>
+              <ci> nucBmal1 </ci>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="nucBmal1">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <plus/>
+            <apply>
+              <minus/>
+              <apply>
+                <times/>
+                <cn> 0.45 </cn>
+                <ci> Bmal1 </ci>
+              </apply>
+              <apply>
+                <times/>
+                <cn> 0.27 </cn>
+                <ci> nucBmal1 </ci>
+              </apply>
+            </apply>
+            <apply>
+              <times/>
+              <cn> 0.003 </cn>
+              <ci> ClockBmal1 </ci>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="ClockBmal1">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus/>
+            <apply>
+              <times/>
+              <cn> 0.09 </cn>
+              <ci> nucBmal1 </ci>
+            </apply>
+            <apply>
+              <times/>
+              <cn> 0.093 </cn>
+              <ci> ClockBmal1 </ci>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="actHSF1">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus/>
+            <apply>
+              <divide/>
+              <apply>
+                <times/>
+                <cn> 0.3343 </cn>
+                <apply>
+                  <minus/>
+                  <cn> 20.8923 </cn>
+                  <ci> actHSF1 </ci>
+                </apply>
+                <apply>
+                  <plus/>
+                  <cn type="integer"> 1 </cn>
+                  <apply>
+                    <divide/>
+                    <apply>
+                      <times/>
+                      <cn> 27.1731 </cn>
+                      <ci> TS2 </ci>
+                    </apply>
+                    <apply>
+                      <plus/>
+                      <cn> 3.676 </cn>
+                      <ci> TS2 </ci>
+                    </apply>
+                  </apply>
+                </apply>
+              </apply>
+              <ci> indHSP </ci>
+            </apply>
+            <apply>
+              <times/>
+              <cn> 20.6516 </cn>
+              <ci> actHSF1 </ci>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="indHSP">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus/>
+            <apply>
+              <divide/>
+              <apply>
+                <times/>
+                <cn> 8.718 </cn>
+                <ci> actHSF1 </ci>
+              </apply>
+              <ci> indHSP </ci>
+            </apply>
+            <apply>
+              <times/>
+              <cn> 2.3686 </cn>
+              <ci> indHSP </ci>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="TS1">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus/>
+            <apply>
+              <plus/>
+              <apply>
+                <times/>
+                <cn> 0.13 </cn>
+                <cn type="integer"> 37 </cn>
+              </apply>
+              <apply>
+                <times/>
+                <cn> 0.65 </cn>
+                <apply>
+                  <minus/>
+                  <ci> T </ci>
+                  <cn type="integer"> 37 </cn>
+                </apply>
+              </apply>
+            </apply>
+            <apply>
+              <times/>
+              <cn> 0.65 </cn>
+              <ci> TS1 </ci>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="TS2">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus/>
+            <apply>
+              <divide/>
+              <apply>
+                <times/>
+                <cn type="integer"> 8 </cn>
+                <apply>
+                  <power/>
+                  <apply>
+                    <divide/>
+                    <ci> TS1 </ci>
+                    <cn type="integer"> 20 </cn>
+                  </apply>
+                  <cn type="integer"> 3 </cn>
+                </apply>
+              </apply>
+              <apply>
+                <plus/>
+                <cn type="integer"> 1 </cn>
+                <apply>
+                  <power/>
+                  <apply>
+                    <divide/>
+                    <ci> TS1 </ci>
+                    <cn type="integer"> 20 </cn>
+                  </apply>
+                  <cn type="integer"> 3 </cn>
+                </apply>
+              </apply>
+            </apply>
+            <apply>
+              <times/>
+              <cn> 0.45 </cn>
+              <ci> TS2 </ci>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+    </listOfRules>
+    <listOfEvents>
+      <event id="temperature_switch" useValuesFromTriggerTime="true">
+        <trigger initialValue="false" persistent="true">
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <geq/>
+              <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/time"> time </csymbol>
+              <ci> next_switch </ci>
+            </apply>
+          </math>
+        </trigger>
+        <listOfEventAssignments>
+          <eventAssignment variable="T">
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <apply>
+                <minus/>
+                <cn type="integer"> 74 </cn>
+                <ci> T </ci>
+              </apply>
+            </math>
+          </eventAssignment>
+          <eventAssignment variable="next_switch">
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <apply>
+                <plus/>
+                <ci> next_switch </ci>
+                <cn type="integer"> 12 </cn>
+              </apply>
+            </math>
+          </eventAssignment>
+        </listOfEventAssignments>
+      </event>
+    </listOfEvents>
+  </model>
+</sbml>

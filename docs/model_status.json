@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "snapshot_date": "2026-12-11",
+  "scientific_evidence_review_date": "2026-12-10",
+  "model_count": 10,
+  "licensing_status": "unspecified",
+  "clinical_validation": false,
+  "note": "All ten model modules have both Antimony and SBML files. Scientific scope, physical scales and verification coverage differ. Li2022 has newly passed full-equation derivative/internal-structure checks and smaller-network trajectory verification; full-network trajectory and global consistency checks were not run. Li2023 full precursor verification remains incomplete. Lu2024 export is nominal single-cell only.",
+  "models": [
+    {
+      "id": "rao_2017_hpa_variability",
+      "short_name": "Rao2017",
+      "doi": "10.1210/en.2017-00544",
+      "model_identity": "Independent source reconstruction with three-stage and four-stage light-transit interpretations.",
+      "implementation_scope": "Coupled CRH–ACTH–corticosterone, glucocorticoid receptor, light-transit and stress states; 15 states in the primary three-stage interpretation and 17 in the alternative, including the stress bookkeeping state.",
+      "formats": [
+        "Antimony",
+        "SBML"
+      ],
+      "scientific_status": "Executable reconstruction; original male/female populations and complete published results remain unreproduced.",
+      "complete_paper_replication": false,
+      "clinical_validation": false
+    },
+    {
+      "id": "rao_2018_chronopharmacology",
+      "short_name": "Rao2018",
+      "doi": "10.1080/07420528.2018.1498098",
+      "model_identity": "Independent coupled HPA/PK reconstruction with explicit inherited equation hypotheses.",
+      "implementation_scope": "HPA/receptor/light equations coupled to IV, fast oral or slow oral synthetic glucocorticoid delivery. Nine equation/route layouts and 27 archived portability cases are available.",
+      "formats": [
+        "Antimony",
+        "SBML"
+      ],
+      "scientific_status": "Executable reconstruction; printed-parameter and separately inferred-candidate results remain distinct. Several scoped curves agree, while full-paper replication remains incomplete.",
+      "complete_paper_replication": false,
+      "clinical_validation": false
+    },
+    {
+      "id": "rao_2019_allostatic_hpa",
+      "short_name": "Rao2019",
+      "doi": "10.1038/s41598-019-47605-7",
+      "model_identity": "Independent reconstruction informed by a recovered author parameter archive; author and printed nuclear-loss interpretations remain separate.",
+      "implementation_scope": "HPA/receptor model with light-transit, allostatic/stress and entrainment protocols. Light and stress exports preserve their protocol-specific event semantics.",
+      "formats": [
+        "Antimony",
+        "SBML"
+      ],
+      "scientific_status": "Extensive archived-population and perturbation experiments are complete; source-equation, population, stability and figure disagreements remain.",
+      "complete_paper_replication": false,
+      "clinical_validation": false
+    },
+    {
+      "id": "scherholz_2020_sex_chronopharm",
+      "short_name": "Scherholz2020",
+      "doi": "10.1080/07420528.2019.1660357",
+      "model_identity": "Independent coupled rat HPA/PK reconstruction; B3/B4 qualified variants and the derivative-only F3 interpretation are distinct.",
+      "implementation_scope": "HPA/receptor/light dynamics with IV and oral drug delivery under declared receptor and transit hypotheses. The corrected export series preserves full initial-value precision.",
+      "formats": [
+        "Antimony",
+        "SBML"
+      ],
+      "scientific_status": "PK subcomparisons and conditional schedule-transfer studies are complete; original phenotype populations and complete hormone-response results remain unmatched or unavailable.",
+      "complete_paper_replication": false,
+      "clinical_validation": false
+    },
+    {
+      "id": "pierre_2017_hepato_hpa_renal",
+      "short_name": "Pierre2017",
+      "doi": "10.1177/0748730417729929",
+      "model_identity": "Independent full 32-state source reconstruction with explicit BMAL-loss and numerical unit interpretations.",
+      "implementation_scope": "Coupled endocrine, glucocorticoid receptor, peripheral clock, inflammation, cortisol/cortisone conversion and clearance dynamics.",
+      "formats": [
+        "Antimony",
+        "SBML"
+      ],
+      "scientific_status": "Full model and substantial seasonal/population experiments execute; published waveform, population and sensitivity results remain unreproduced.",
+      "complete_paper_replication": false,
+      "clinical_validation": false
+    },
+    {
+      "id": "li_2021_scn_hpa",
+      "short_name": "Li2021",
+      "doi": "10.1038/s41598-021-97019-7",
+      "model_identity": "Independent 23-state implementation of the recovered author-form SCN/HPA model; printed alternatives are separately identified.",
+      "implementation_scope": "One eight-state SCN core oscillator, one eight-state shell oscillator and seven shared HPA/receptor states. AVP influences HPA dynamics; this formulation has no HPA-to-SCN feedback.",
+      "formats": [
+        "Antimony",
+        "SBML"
+      ],
+      "scientific_status": "Source tables and many published results are reproduced; full-paper replication remains open because observation definitions, independent population outcomes and physical mappings remain unresolved.",
+      "complete_paper_replication": false,
+      "clinical_validation": false
+    },
+    {
+      "id": "li_2022_scn_hpa",
+      "short_name": "Li2022",
+      "doi": "10.3389/fendo.2022.960351",
+      "model_identity": "Independent source-form SCN network/HPA implementation; fixed-topology Antimony/SBML export with full-equation derivative checks and a smaller-network trajectory check.",
+      "implementation_scope": "200 SCN core and 600 shell neurons, each with eight states, plus seven shared HPA/receptor states: 6,407 ODE states. The HPA subsystem does not feed back into the neuronal network.",
+      "formats": [
+        "Antimony",
+        "SBML"
+      ],
+      "scientific_status": "Source-scale implementation and all 3,360 primary experiments execute; 15/19 descriptive requirement rows are verified, with Figure 3, Figure 7 and Figure 10 requirements still open.",
+      "complete_paper_replication": false,
+      "clinical_validation": false,
+      "packaging_validation": "Full 6407-state internal structure and six all-equation derivative fixtures passed; small71 all consistency categories and49h trajectory passed. Full-network global consistency and trajectory not run."
+    },
+    {
+      "id": "li_2023_scn_hpa_periphery",
+      "short_name": "Li2023",
+      "doi": "10.1177/07487304231188541",
+      "model_identity": "Recovered adjacent author precursor; not an authenticated exact Li2023 model.",
+      "implementation_scope": "200 core cells, 600 shell cells, seven shared HPA states, four shared peripheral transport/receptor states and 1,000 seven-state peripheral clocks: 13,411 ODE states.",
+      "formats": [
+        "Antimony",
+        "SBML"
+      ],
+      "scientific_status": "The precursor is implemented and numerically studied; exact Li2023 supplements and schedule spreadsheet remain unauthenticated. No whole main figure is marked source-exact complete.",
+      "complete_paper_replication": false,
+      "clinical_validation": false
+    },
+    {
+      "id": "lu_2024_temperature_circadian",
+      "short_name": "Lu2024",
+      "doi": "10.3389/fsysb.2024.1256398",
+      "model_identity": "Independent nominal single-cell temperature/heat-shock/circadian-clock implementation.",
+      "implementation_scope": "Eleven nominal ODE states: seven molecular-clock coordinates, active HSF1, inducible HSP and two temperature-sensing states. This is an HPA-related thermal-context model; it produces no cortisol.",
+      "formats": [
+        "Antimony",
+        "SBML"
+      ],
+      "scientific_status": "Nominal and large population research implementations exist, but this interchange package contains the nominal single-cell export only. Figure/calibration and source-data questions remain.",
+      "complete_paper_replication": false,
+      "clinical_validation": false
+    },
+    {
+      "id": "li_2024_gcn2_hpa",
+      "short_name": "Li2024",
+      "doi": "10.1152/physiolgenomics.00030.2024",
+      "model_identity": "Independent final-journal-article reconstruction with literal and inherited-clock interpretations; synthetic neuronal population.",
+      "implementation_scope": "500 eleven-state neurons with integrated-stress-response/circadian dynamics and seven shared HPA/receptor states: 5,507 ODE states.",
+      "formats": [
+        "Antimony",
+        "SBML"
+      ],
+      "scientific_status": "Full model and main experiment families execute with scoped agreements and substantial quantitative differences. Selected long-horizon numerical problems remain.",
+      "complete_paper_replication": false,
+      "clinical_validation": false
+    }
+  ],
+  "models_with_both_formats": 10
+}

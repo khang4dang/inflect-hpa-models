@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "model_id": "li_2021_scn_hpa",
+  "source_workspace": "INFLECT_Mechanistic_Model_Replication",
+  "copied_without_equation_changes": true,
+  "canonical_variant": "full23/li2021",
+  "canonical_scope": "Complete 23-state SCN-HPA equation implementation with the recorded export's light protocol and initial state.",
+  "verified_protocol_horizon_hours": null,
+  "variants": [
+    {
+      "id": "full23/li2021",
+      "canonical": true,
+      "files": {
+        "model.ant": {
+          "path": "model.ant",
+          "source_path": "results_local/li2021_full_paper_20261203/protocols_v1/li2021.ant",
+          "source_sha256": "5fb519895f5950b2ca459be599411fef157a18ad8eae63ddbde23b6f2c46fe87",
+          "sha256": "a156e5d8a7b48177ec293a9c1a2942a4426828379ca856ff406798cdc039f24c",
+          "bytes": 4584,
+          "serialization_adjustments": [
+            "Mirrored existing SBML model-wide unit declarations in Antimony; equations and initial values unchanged"
+          ]
+        },
+        "model.xml": {
+          "path": "model.xml",
+          "source_path": "results_local/li2021_full_paper_20261203/protocols_v1/li2021.xml",
+          "source_sha256": "8903443d59b6d82c5556610e9277e3a66d124df0e4fd03982193806a897e04dc",
+          "sha256": "8903443d59b6d82c5556610e9277e3a66d124df0e4fd03982193806a897e04dc",
+          "bytes": 31637,
+          "serialization_adjustments": []
+        }
+      }
+    }
+  ]
+}

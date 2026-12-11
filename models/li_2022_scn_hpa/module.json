@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "model_id": "li_2022_scn_hpa",
+  "name": "Li2022",
+  "files": {
+    "antimony": "model.ant",
+    "sbml": "model.xml",
+    "interface": "interface.json",
+    "model_card": "MODEL_CARD.md",
+    "metadata": "metadata.json"
+  },
+  "sha256": {
+    "model.ant": "55cb4d796395217eb7877bddfc987a5aa2e97a61171dff139f0b9bd9c3382d20",
+    "model.xml": "042adf9071e8d8b58d60ab186df206b2d33fb90d509ac9806ac77a5aa5ce0b24"
+  },
+  "sbml": {
+    "level": 3,
+    "version": 2,
+    "model_id": "li2022_scn_hpa_fixed_ld12"
+  },
+  "state_count": 6407,
+  "time_unit": "hour",
+  "outputs": [
+    {
+      "id": "hpa_CRH",
+      "units": "dimensionless",
+      "interpretation": "Model state; see MODEL_CARD.md for its biological meaning and numerical scale."
+    },
+    {
+      "id": "hpa_ACTH",
+      "units": "dimensionless",
+      "interpretation": "Model state; see MODEL_CARD.md for its biological meaning and numerical scale."
+    },
+    {
+      "id": "hpa_CORT",
+      "units": "dimensionless",
+      "interpretation": "Model state; see MODEL_CARD.md for its biological meaning and numerical scale."
+    },
+    {
+      "id": "hpa_DRN",
+      "units": "dimensionless",
+      "interpretation": "Model state; see MODEL_CARD.md for its biological meaning and numerical scale."
+    }
+  ],
+  "initialization": "Use the shipped initial values at time 0. They are protocol-specific.",
+  "schedule": {
+    "type": "recurring_or_static",
+    "max_supported_time_hours": null,
+    "note": "The runner checks requested duration against finite event schedules. Simulation test durations are recorded in the verification reports."
+  },
+  "scope": "Full 6407-state, 200-core/600-shell author-equation branch; frozen graph and heterogeneity; LD12; all-one initials. No topology rewiring or physiological concentration calibration.",
+  "units_note": "Time is measured in hours; hormone and receptor variables use the source model’s numerical scales.",
+  "status": {
+    "full_paper_replication": false,
+    "clinical_validation": false,
+    "scientific_status": "Source-scale implementation and all 3,360 primary experiments execute; 15/19 descriptive requirement rows are verified, with Figure 3, Figure 7 and Figure 10 requirements still open.",
+    "packaging_validation": "See ../../docs/validation_report.json and model-specific validation.json where present."
+  },
+  "composition": {
+    "independent_module": true,
+    "automatic_physiological_coupling_supported": false,
+    "namespace": "li_2022_scn_hpa",
+    "note": "Modules retain original internal identifiers. Use separate simulator instances; explicit unit, hormone-identity and feedback mappings are required before composition."
+  }
+}

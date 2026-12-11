@@ -1,0 +1,553 @@
+{
+  "schema_version": "1.0",
+  "model_id": "rao_2017_hpa_variability",
+  "sbml_model_id": "rao2017_3",
+  "time": {
+    "source_unit": "hour",
+    "sbml_declared_unit": null
+  },
+  "states": [
+    {
+      "id": "CRH",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "CRH",
+        "value": "1.89619226942273",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "ACTH",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "ACTH",
+        "value": "1.07540562798892",
+        "constant": "false"
+      },
+      "event_managed": true
+    },
+    {
+      "id": "CORT",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "CORT",
+        "value": "0.737253104657078",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "GRmRNA",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "GRmRNA",
+        "value": "22.8451520828684",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "GR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "GR",
+        "value": "483.415119950348",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "DR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "DR",
+        "value": "2.31892127319748",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "DRN",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "DRN",
+        "value": "5.20372615007606",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "light1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "light1",
+        "value": "0.0632916070759623",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "light2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "light2",
+        "value": "0.237974365421776",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "light3",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "light3",
+        "value": "0.479020330016665",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "dark1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "dark1",
+        "value": "0.936708392924038",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "dark2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "dark2",
+        "value": "0.762025634578224",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "dark3",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "dark3",
+        "value": "0.520979669983335",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "light_effect",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "light_effect",
+        "value": "0.0770829953399723",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "stressor",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "stressor",
+        "value": "0",
+        "constant": "false"
+      },
+      "event_managed": true
+    }
+  ],
+  "assignment_variables": [],
+  "parameters": [
+    {
+      "id": "kp1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kp1",
+        "value": "0.3819",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Vd1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Vd1",
+        "value": "0.3492",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Kd1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Kd1",
+        "value": "4.3875",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kp2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kp2",
+        "value": "0.4561",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Vd2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Vd2",
+        "value": "1.0015",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Kd2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Kd2",
+        "value": "0.8488",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Vd3",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Vd3",
+        "value": "0.7245",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Kd3",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Kd3",
+        "value": "0.1807",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "receptor0",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "receptor0",
+        "value": "540.7",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "mrna0",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "mrna0",
+        "value": "25.8",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "ksyn_mrna",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "ksyn_mrna",
+        "value": "2.9",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "rf",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "rf",
+        "value": "0.49",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kre",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kre",
+        "value": "0.57",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kon",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kon",
+        "value": "0.00329",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kdeg_receptor",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kdeg_receptor",
+        "value": "0.0572",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kT",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kT",
+        "value": "0.63",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kimp",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kimp",
+        "value": "0.5",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kstress_out",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kstress_out",
+        "value": "6.79",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "ks",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "ks",
+        "value": "40",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kt",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kt",
+        "value": "0.92",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kus",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kus",
+        "value": "1",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "hill",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "hill",
+        "value": "2",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kdeg_effect",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kdeg_effect",
+        "value": "0.92",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "keff",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "keff",
+        "value": "25",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "IC50",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "IC50",
+        "value": "26.2",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "KM",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "KM",
+        "value": "0.1",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Kp1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Kp1",
+        "value": "1.5",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Kp2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Kp2",
+        "value": "5",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kp3",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kp3",
+        "value": "0.375",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "light_signal",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "light_signal",
+        "value": "0",
+        "constant": "false"
+      },
+      "event_managed": true
+    },
+    {
+      "id": "next_on",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "next_on",
+        "value": "7",
+        "constant": "false"
+      },
+      "event_managed": true
+    },
+    {
+      "id": "next_off",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "next_off",
+        "value": "21",
+        "constant": "false"
+      },
+      "event_managed": true
+    },
+    {
+      "id": "ACTH_time1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "ACTH_time1",
+        "value": "1000000000",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "ACTH_time2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "ACTH_time2",
+        "value": "1000000000",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "ACTH_amount",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "ACTH_amount",
+        "value": "0.5",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "stress_time1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "stress_time1",
+        "value": "1000000000",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "stress_time2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "stress_time2",
+        "value": "1000000000",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "stress_amount",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "stress_amount",
+        "value": "1",
+        "constant": "true"
+      },
+      "event_managed": false
+    }
+  ],
+  "event_targets": [
+    "ACTH",
+    "light_signal",
+    "next_off",
+    "next_on",
+    "stressor"
+  ],
+  "event_count": 6,
+  "units_note": "SBML attributes and initial values are preserved for the exported protocol, using the source model’s numerical scales."
+}

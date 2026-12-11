@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "id": "rao_2018_chronopharmacology",
+  "short_name": "Rao2018",
+  "title": "Modeling the influence of chronopharmacological administration of synthetic glucocorticoids",
+  "publication_year": 2018,
+  "citation": "Rao RT, Scherholz ML, Androulakis IP. Modeling the Influence of Chronopharmacological Administration of Synthetic Glucocorticoids on the Hypothalamic-Pituitary-Adrenal Axis. Chronobiology International. 2018;35(12):1619–1636.",
+  "doi": "10.1080/07420528.2018.1498098",
+  "publication_url": "https://doi.org/10.1080/07420528.2018.1498098",
+  "snapshot_date": "2026-12-11",
+  "scientific_evidence_review_date": "2026-12-10",
+  "model_identity": "Independent coupled HPA/PK reconstruction with explicit inherited equation hypotheses.",
+  "implementation_scope": "HPA/receptor/light equations coupled to IV, fast oral or slow oral synthetic glucocorticoid delivery. Nine equation/route layouts and 27 archived portability cases are available.",
+  "canonical_files": {
+    "antimony": "model.ant",
+    "sbml": "model.xml",
+    "interface": "interface.json",
+    "module": "module.json"
+  },
+  "formats": [
+    "Antimony",
+    "SBML"
+  ],
+  "scientific_status": "Executable reconstruction; printed-parameter and separately inferred-candidate results remain distinct. Several scoped curves agree, while full-paper replication remains incomplete.",
+  "complete_paper_replication": false,
+  "independent_biological_validation": false,
+  "clinical_validation": false,
+  "direct_clinical_outcome_output": false,
+  "archival_numerical_evidence": "27/27 archived Antimony/libSBML/CVODE cases passed; maximum scaled error 3.9732e-9.",
+  "packaging_validation": "See package validation report; archival numerical checks are not new executions of the packaged snapshot.",
+  "units": {
+    "time": "hour",
+    "physical_mapping": "Time is measured in hours; hormone and receptor variables use the source model’s numerical scales.",
+    "sbml_declared_time_units": null,
+    "annotation_caution": "The canonical XML does not declare timeUnits; numerical source time is hours. A simulator must not assume that the coefficients are in inverse seconds."
+  },
+  "initial_conditions": "Receptor transcript/free-receptor source baselines are retained; full endocrine/light initialization, warmup and dose history depend on the selected hypothesis/protocol. Drug-free or pre-equilibrated states must not be silently interchanged.",
+  "inputs": [
+    "Light schedule",
+    "Delivery route, normalized dose, clock and repeat schedule",
+    "Named light/receptor equation hypothesis"
+  ],
+  "outputs": [
+    "Endogenous corticosterone and HPA/receptor states",
+    "Normalized synthetic drug and delivery-compartment states"
+  ],
+  "limitations": [
+    "Physical dose, bioavailability, distribution volume and relative binding potency are unresolved; normalized model dose is not a clinical dose.",
+    "Missing constants, transit indexing, nuclear-receptor loss and challenge semantics remain explicit alternatives.",
+    "Some source comparisons involve an inferred candidate; fitting to published model curves is not independent biological validation."
+  ],
+  "license": {
+    "status": "unspecified",
+    "spdx_identifier": "NOASSERTION",
+    "upstream_code_redistribution_granted": false,
+    "note": "Source citations and implementation provenance are recorded per model."
+  },
+  "provenance": [
+    {
+      "archive": "replication_workspace",
+      "path": "models/rao_2018_chronopharmacology/metadata.json",
+      "sha256": "611c72acc6c15f52ff3334a70f62c381a7bd9a3a704219cc10e53fd57b53982e",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/rao_2018_chronopharmacology/MODEL_CARD.md",
+      "sha256": "fd0d15f27c9cddb6eadb2b359fc929c6f74f6647b8c06f2ce335d791f405f64f",
+      "included_in_package": false
+    },
+    {
+      "archive": "project_workspace",
+      "path": "presentations/INFLECT_HPA_20261210_Ensemble/paper_reports/Rao2018.md",
+      "sha256": "ca55c79fcb01098a6d77157824cce72a63a6afdda49f8157dd65dd59cbcd452f",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/rao_2018_chronopharmacology/HPA_REPRODUCTION_REPORT.md",
+      "sha256": "150509852e882ad6e7db171de5fe9b1531a91cd785b84fd847e59e432ebd2f8c",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/rao_2018_chronopharmacology/ROBUST_PRESERVATION_REPORT.md",
+      "sha256": "72e515e68bf449572c26378de601379b99812afac05d8c9565815f66724b6243",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "docs/HPA_AUTHORIZED_UNBLOCKING_20261125.md",
+      "sha256": "028ec4b6094f2e5ea889d26d09da8dcb239e3529d405866d28fd256621bd6020",
+      "included_in_package": false
+    }
+  ],
+  "canonical_protocol": {
+    "variant": "protocols/H3R_iv_zero",
+    "description": "The canonical H3R/IV model is a zero-drug reference with CRH, ACTH and CORT initialized to one and light initially off. Its hard-coded light switches cover only hours 0–72, with light on at 6/30/54 and off at 18/42/66. Running beyond 72 hours does not continue the intended daily schedule. Time-zero additive events, where present in other variants, are already folded into initial values.",
+    "archival_verified_window_hours": 72,
+    "finite_schedule_horizon_hours": 72,
+    "extends_schedule_automatically": false
+  }
+}

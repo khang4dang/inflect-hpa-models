@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "id": "li_2021_scn_hpa",
+  "short_name": "Li2021",
+  "title": "Light entrainment of the SCN circadian clock and implications for personalized alterations of corticosterone rhythms in shift work and jet lag",
+  "publication_year": 2021,
+  "citation": "Li Y, Androulakis IP. Light entrainment of the SCN circadian clock and implications for personalized alterations of corticosterone rhythms in shift work and jet lag. Scientific Reports. 2021;11:17929.",
+  "doi": "10.1038/s41598-021-97019-7",
+  "publication_url": "https://doi.org/10.1038/s41598-021-97019-7",
+  "snapshot_date": "2026-12-11",
+  "scientific_evidence_review_date": "2026-12-10",
+  "model_identity": "Independent 23-state implementation of the recovered author-form SCN/HPA model; printed alternatives are separately identified.",
+  "implementation_scope": "One eight-state SCN core oscillator, one eight-state shell oscillator and seven shared HPA/receptor states. AVP influences HPA dynamics; this formulation has no HPA-to-SCN feedback.",
+  "canonical_files": {
+    "antimony": "model.ant",
+    "sbml": "model.xml",
+    "interface": "interface.json",
+    "module": "module.json"
+  },
+  "formats": [
+    "Antimony",
+    "SBML"
+  ],
+  "scientific_status": "Source tables and many published results are reproduced; full-paper replication remains open because observation definitions, independent population outcomes and physical mappings remain unresolved.",
+  "complete_paper_replication": false,
+  "independent_biological_validation": false,
+  "clinical_validation": false,
+  "direct_clinical_outcome_output": false,
+  "archival_numerical_evidence": "Archived derivative and nominal independent solver checks passed; 60 derivative fixtures had maximum scaled error 8.338e-16 and nominal DOP853/Radau comparison 4.1095e-8. Antimony/SBML nominal transport was executed.",
+  "packaging_validation": "See package validation report; archival numerical checks are not new executions of the packaged snapshot.",
+  "units": {
+    "time": "hour",
+    "physical_mapping": "Time is measured in hours; hormone and receptor variables use the source model’s numerical scales.",
+    "sbml_declared_time_units": "hour"
+  },
+  "initial_conditions": "The nominal source initial state is one for all 23 states. Light and protocol transitions require the declared event/host schedule; a baseline export alone does not reproduce all jet-lag and shift-work experiments.",
+  "inputs": [
+    "Light period, photoperiod, intensity and phase",
+    "Core/shell and AVP–HPA coupling parameters",
+    "Named source versus printed equation alternatives"
+  ],
+  "outputs": [
+    "Clock transcripts/proteins, VIP and AVP",
+    "CRH, ACTH, rodent corticosterone and receptor states"
+  ],
+  "limitations": [
+    "Recovered code and printed table differ in binding and clock/receptor expressions; do not silently mix versions.",
+    "Published recovery statistics depend on phase wrapping, missing-crossing handling and observation conventions.",
+    "Released author code lacked a license file at inspected revision; its original source is not included in this package."
+  ],
+  "license": {
+    "status": "unspecified",
+    "spdx_identifier": "NOASSERTION",
+    "upstream_code_redistribution_granted": false,
+    "note": "Source citations and implementation provenance are recorded per model."
+  },
+  "provenance": [
+    {
+      "archive": "replication_workspace",
+      "path": "models/li_2021_scn_hpa/metadata.json",
+      "sha256": "14ea31f93dbb0c8876b7c4d9c02ef4058dad0b7615478680b8fa0a519861f72a",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/li_2021_scn_hpa/MODEL_CARD.md",
+      "sha256": "a9aa0014a190683e57f0fdd66ca35275390591c918949d40427fdc27f5e9351b",
+      "included_in_package": false
+    },
+    {
+      "archive": "project_workspace",
+      "path": "presentations/INFLECT_HPA_20261210_Ensemble/paper_reports/Li2021.md",
+      "sha256": "3067dbeb319ba5f3b33527bcea6b3b20734cfe1c4ab32429c2c4f60ea7c6d1cd",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/li_2021_scn_hpa/EQUATION_AUDIT.md",
+      "sha256": "809292c8a3b2b1e2624888afce9e885a441c7e63b8705197d685fde57ccd055b",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/li_2021_scn_hpa/REPRODUCTION_REPORT.md",
+      "sha256": "61e3e9ec306e326b8ef6fce5e2f6d175a46d95e6d33c8648913b2e6a43196ae6",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/li_2021_scn_hpa/HIGH_PRECISION_EXTREMA_REPORT_20261203.md",
+      "sha256": "8c7e6cd6c8f6966884991cc3e0a465e177d64cdcf692fce04ee5f0b659bc6024",
+      "included_in_package": false
+    }
+  ],
+  "canonical_protocol": {
+    "variant": "full23/li2021",
+    "description": "The canonical 23-state author-form model starts all states at one, with light_intensity=0.04, period=24 and photoperiod=12. The light event repeats indefinitely, beginning with a switch off at hour 12. Jet-lag, shift-work and staged coupling protocols require their explicit schedule changes; the baseline file does not replay them automatically.",
+    "archival_verified_window_hours": null,
+    "finite_schedule_horizon_hours": null,
+    "extends_schedule_automatically": true
+  }
+}

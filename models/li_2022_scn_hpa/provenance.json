@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "model_id": "li_2022_scn_hpa",
+  "source_workspace": "INFLECT_Mechanistic_Model_Replication",
+  "generated_from_reference": true,
+  "copied_without_equation_changes": false,
+  "canonical_variant": "fixed800_baseline",
+  "canonical_scope": "Full 6407-state, 200-core/600-shell author-equation branch; frozen graph and heterogeneity; LD12; all-one initials. No topology rewiring or physiological concentration calibration.",
+  "verified_protocol_horizon_hours": null,
+  "verification_scope": "Full equations and paired serialization verified; independent 49-hour trajectory check applies only to the 71-state example.",
+  "exporter": {
+    "path": "scripts/export_li2022.py",
+    "sha256": "f380bbb459fce078b9f05a0c632d4250b978bf957d64046644192f5d00a67290",
+    "bytes": 7200
+  },
+  "reference_input_manifest": {
+    "path": "reference/li2022/inputs.json",
+    "sha256": "57ed20e187cb7a455110714feac0d00e12ce15151181124b4fb0be85420a088c",
+    "bytes": 3168
+  },
+  "source_files": [
+    {
+      "path": "src/inflect_repro/li2022_author.py",
+      "sha256": "9aa249504b10d2bf18c4e3ab1431b97f96eca191fc200150fc83ee6605061aaf"
+    },
+    {
+      "path": "src/inflect_repro/li2022_network.py",
+      "sha256": "3ff31e0dd93e47b99f1f673e9ed735051cdf7be96cb91cf0e5bcb12059204a07"
+    },
+    {
+      "path": "src/inflect_repro/li2022_protocols.py",
+      "sha256": "e75290f33f55c867d77cc886a3bc3d286b121ef907d06bd1f3e70dbab31b67c9"
+    }
+  ],
+  "reference_fixtures": [
+    {
+      "path": "reference/li2022/full_inputs.npz",
+      "sha256": "442c535d2274c4da430860265a8d211bc4fad0f4dac5560becc15ea07769e015",
+      "bytes": 242157
+    },
+    {
+      "path": "reference/li2022/small_inputs.npz",
+      "sha256": "220aee5d6b530c04d0a2a5780006fb3bfa5fd0cc1571c9ecf2f57ea65db7ed1e",
+      "bytes": 16347
+    },
+    {
+      "path": "reference/li2022/full_reference_rhs.npz",
+      "sha256": "d0103626127b0a89ab67c0ebad95d3a1f9f6362346a52687b1ee68997dde5421",
+      "bytes": 381425
+    },
+    {
+      "path": "reference/li2022/small_reference_rhs.npz",
+      "sha256": "5e1881a94a806d358579c0bce1be4c7e2fa306843ef3c97fe325f784f546891e",
+      "bytes": 3470
+    }
+  ],
+  "variants": [
+    {
+      "id": "fixed800_baseline",
+      "canonical": true,
+      "files": {
+        "model.ant": {
+          "path": "model.ant",
+          "sha256": "55cb4d796395217eb7877bddfc987a5aa2e97a61171dff139f0b9bd9c3382d20",
+          "bytes": 6821605,
+          "generated_from_reference": true
+        },
+        "model.xml": {
+          "path": "model.xml",
+          "sha256": "042adf9071e8d8b58d60ab186df206b2d33fb90d509ac9806ac77a5aa5ce0b24",
+          "bytes": 35739514,
+          "generated_from_reference": true
+        }
+      }
+    },
+    {
+      "id": "example8_baseline",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "examples/small.ant",
+          "sha256": "9c556444679c2c03daa902a0a3dfdd68c1a2f08eab86d7c7bc37023973f58670",
+          "bytes": 18671,
+          "generated_from_reference": true
+        },
+        "model.xml": {
+          "path": "examples/small.xml",
+          "sha256": "df861bb6e7997b1988b4eecf327072865b9c98d316650bf12bf4d08071047843",
+          "bytes": 115829,
+          "generated_from_reference": true
+        }
+      }
+    }
+  ]
+}

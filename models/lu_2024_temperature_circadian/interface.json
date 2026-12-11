@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.0",
+  "model_id": "lu_2024_temperature_circadian",
+  "sbml_model_id": "lu2024_temperature_nominal",
+  "time": {
+    "source_unit": "hour",
+    "sbml_declared_unit": "hour"
+  },
+  "states": [
+    {
+      "id": "mPerCry",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "mPerCry",
+        "compartment": "cell",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "PerCry",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "PerCry",
+        "compartment": "cell",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "nucPerCry",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "nucPerCry",
+        "compartment": "cell",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "mBmal1",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "mBmal1",
+        "compartment": "cell",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Bmal1",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "Bmal1",
+        "compartment": "cell",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "nucBmal1",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "nucBmal1",
+        "compartment": "cell",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "ClockBmal1",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "ClockBmal1",
+        "compartment": "cell",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "actHSF1",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "actHSF1",
+        "compartment": "cell",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "indHSP",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "indHSP",
+        "compartment": "cell",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "TS1",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "TS1",
+        "compartment": "cell",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "TS2",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "TS2",
+        "compartment": "cell",
+        "initialConcentration": "1",
+        "substanceUnits": "dimensionless",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    }
+  ],
+  "assignment_variables": [],
+  "parameters": [
+    {
+      "id": "T",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "T",
+        "value": "38.5",
+        "units": "dimensionless",
+        "constant": "false"
+      },
+      "event_managed": true
+    },
+    {
+      "id": "next_switch",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "next_switch",
+        "value": "12",
+        "units": "hour",
+        "constant": "false"
+      },
+      "event_managed": true
+    },
+    {
+      "id": "cell",
+      "sbml_type": "compartment",
+      "attributes": {
+        "id": "cell",
+        "spatialDimensions": "3",
+        "size": "1",
+        "units": "dimensionless",
+        "constant": "true"
+      },
+      "event_managed": false
+    }
+  ],
+  "event_targets": [
+    "T",
+    "next_switch"
+  ],
+  "event_count": 1,
+  "units_note": "SBML attributes and initial values are preserved for the exported protocol, using the source model’s numerical scales."
+}

@@ -1,0 +1,46 @@
+model lu2024_temperature_nominal()
+  unit hour = 3600 second;
+  compartment cell = 1;
+  cell has dimensionless;
+  species mPerCry in cell, PerCry in cell, nucPerCry in cell, mBmal1 in cell, Bmal1 in cell, nucBmal1 in cell, ClockBmal1 in cell, actHSF1 in cell, indHSP in cell, TS1 in cell, TS2 in cell;
+  mPerCry = 1;
+  PerCry = 1;
+  nucPerCry = 1;
+  mBmal1 = 1;
+  Bmal1 = 1;
+  nucBmal1 = 1;
+  ClockBmal1 = 1;
+  actHSF1 = 1;
+  indHSP = 1;
+  TS1 = 1;
+  TS2 = 1;
+  mPerCry has dimensionless;
+  PerCry has dimensionless;
+  nucPerCry has dimensionless;
+  mBmal1 has dimensionless;
+  Bmal1 has dimensionless;
+  nucBmal1 has dimensionless;
+  ClockBmal1 has dimensionless;
+  actHSF1 has dimensionless;
+  indHSP has dimensionless;
+  TS1 has dimensionless;
+  TS2 has dimensionless;
+  mPerCry' = 9*(ClockBmal1+0.01)/(1+(nucPerCry/0.56)^8+ClockBmal1+0.01)*(1+39.9689*actHSF1/(1.0723+actHSF1+indHSP/ClockBmal1))-0.12*mPerCry;
+  PerCry' = 0.3*mPerCry^2-0.29*PerCry+0.02*nucPerCry;
+  nucPerCry' = 0.24*PerCry-0.14*nucPerCry;
+  mBmal1' = 3.6*nucPerCry^3/(2.16^3+nucPerCry^3)-0.75*mBmal1;
+  Bmal1' = 0.24*mBmal1-0.51*Bmal1+0.06*nucBmal1;
+  nucBmal1' = 0.45*Bmal1-0.27*nucBmal1+0.003*ClockBmal1;
+  ClockBmal1' = 0.09*nucBmal1-0.093*ClockBmal1;
+  actHSF1' = 0.3343*(20.8923-actHSF1)*(1+27.1731*TS2/(3.6760+TS2))/indHSP-20.6516*actHSF1;
+  indHSP' = 8.7180*actHSF1/indHSP-2.3686*indHSP;
+  TS1' = 0.13*37+0.65*(T-37)-0.65*TS1;
+  TS2' = 8*(TS1/20)^3/(1+(TS1/20)^3)-0.45*TS2;
+  var T = 38.5;
+  var next_switch = 12;
+  T has dimensionless;
+  next_switch has hour;
+  temperature_switch: at (time >= next_switch), t0=false: T = 74-T, next_switch = next_switch+12;
+// Match model-wide units already declared in paired SBML.
+time_unit=hour; substance=dimensionless; extent=dimensionless;
+end

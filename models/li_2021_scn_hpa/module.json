@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "model_id": "li_2021_scn_hpa",
+  "name": "Li2021",
+  "files": {
+    "antimony": "model.ant",
+    "sbml": "model.xml",
+    "interface": "interface.json",
+    "model_card": "MODEL_CARD.md",
+    "metadata": "metadata.json"
+  },
+  "sha256": {
+    "model.ant": "a156e5d8a7b48177ec293a9c1a2942a4426828379ca856ff406798cdc039f24c",
+    "model.xml": "8903443d59b6d82c5556610e9277e3a66d124df0e4fd03982193806a897e04dc"
+  },
+  "sbml": {
+    "level": 3,
+    "version": 2,
+    "model_id": "li2021_scn_hpa_author"
+  },
+  "state_count": 23,
+  "time_unit": "hour",
+  "outputs": [
+    {
+      "id": "CRH",
+      "units": "dimensionless",
+      "interpretation": "Model state; see MODEL_CARD.md for its biological meaning and numerical scale."
+    },
+    {
+      "id": "ACTH",
+      "units": "dimensionless",
+      "interpretation": "Model state; see MODEL_CARD.md for its biological meaning and numerical scale."
+    },
+    {
+      "id": "CORT",
+      "units": "dimensionless",
+      "interpretation": "Model state; see MODEL_CARD.md for its biological meaning and numerical scale."
+    },
+    {
+      "id": "DRN",
+      "units": "dimensionless",
+      "interpretation": "Model state; see MODEL_CARD.md for its biological meaning and numerical scale."
+    },
+    {
+      "id": "VIP",
+      "units": "dimensionless",
+      "interpretation": "Model state; see MODEL_CARD.md for its biological meaning and numerical scale."
+    },
+    {
+      "id": "AVP",
+      "units": "dimensionless",
+      "interpretation": "Model state; see MODEL_CARD.md for its biological meaning and numerical scale."
+    }
+  ],
+  "initialization": "Use the shipped initial values at time 0. They are protocol-specific.",
+  "schedule": {
+    "type": "recurring_or_static",
+    "max_supported_time_hours": null,
+    "note": "The runner checks requested duration against finite event schedules. Simulation test durations are recorded in the verification reports."
+  },
+  "scope": "Complete 23-state SCN-HPA equation implementation with the recorded export's light protocol and initial state.",
+  "units_note": "Time is measured in hours; hormone and receptor variables use the source model’s numerical scales.",
+  "status": {
+    "full_paper_replication": false,
+    "clinical_validation": false,
+    "scientific_status": "Source tables and many published results are reproduced; full-paper replication remains open because observation definitions, independent population outcomes and physical mappings remain unresolved.",
+    "packaging_validation": "See ../../docs/validation_report.json and model-specific validation.json where present."
+  },
+  "composition": {
+    "independent_module": true,
+    "automatic_physiological_coupling_supported": false,
+    "namespace": "li_2021_scn_hpa",
+    "note": "Modules retain original internal identifiers. Use separate simulator instances; explicit unit, hormone-identity and feedback mappings are required before composition."
+  }
+}

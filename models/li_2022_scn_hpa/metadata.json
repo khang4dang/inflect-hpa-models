@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "id": "li_2022_scn_hpa",
+  "short_name": "Li2022",
+  "title": "Light-induced synchronization of the SCN coupled oscillators and implications for entraining the HPA axis",
+  "publication_year": 2022,
+  "citation": "Li Y, Androulakis IP. Light-induced synchronization of the SCN coupled oscillators and implications for entraining the HPA axis. Frontiers in Endocrinology. 2022;13:960351.",
+  "doi": "10.3389/fendo.2022.960351",
+  "publication_url": "https://doi.org/10.3389/fendo.2022.960351",
+  "snapshot_date": "2026-12-11",
+  "scientific_evidence_review_date": "2026-12-10",
+  "model_identity": "Independent source-form SCN network/HPA implementation; fixed-topology Antimony/SBML export with full-equation derivative checks and a smaller-network trajectory check.",
+  "implementation_scope": "200 SCN core and 600 shell neurons, each with eight states, plus seven shared HPA/receptor states: 6,407 ODE states. The HPA subsystem does not feed back into the neuronal network.",
+  "canonical_files": {
+    "antimony": "model.ant",
+    "sbml": "model.xml",
+    "interface": "interface.json",
+    "module": "module.json"
+  },
+  "formats": [
+    "Antimony",
+    "SBML"
+  ],
+  "scientific_status": "Source-scale implementation and all 3,360 primary experiments execute; 15/19 descriptive requirement rows are verified, with Figure 3, Figure 7 and Figure 10 requirements still open.",
+  "complete_paper_replication": false,
+  "independent_biological_validation": false,
+  "clinical_validation": false,
+  "direct_clinical_outcome_output": false,
+  "archival_numerical_evidence": "The pre-existing Python/C implementation passed 12 direct MATLAB derivative fixtures and independent 24-hour SCN/HPA comparisons. A separate full 6,407-state, 2,400-hour independent-solver refinement passed its declared gates. Those historical checks do not validate the new SBML export by themselves.",
+  "packaging_validation": "New packaging validation on 11 December 2026 passed two tests: all 6,407 state equations in six independent derivative fixtures (maximum absolute SBML/reference difference 3.0421e-14), matching Antimony/SBML equations, initial values, events and global unit declarations, and full-model libSBML internal consistency with zero errors/warnings. The 71-state example passed all libSBML consistency categories and a 49-hour CVODE/DOP853 trajectory comparison over 197 samples (maximum normalized error 1.6661e-8), including light transitions at 12, 24, 36 and 48 hours. Full-network global consistency checks, RoadRunner compilation and full-network trajectory/population simulation were not executed for this packaging milestone.",
+  "units": {
+    "time": "hour",
+    "physical_mapping": "Time is measured in hours; hormone and receptor variables use the source model’s numerical scales.",
+    "sbml_declared_time_units": "hour"
+  },
+  "initial_conditions": "All 6,407 states initially equal one. The canonical fixed geometry uses core seed 200 and shell seed 9; Bernoulli p=0.3 topology uses MT19937 source draw order. Source 20-dimensional Sobol-derived cell coefficients are numerically frozen with core/shell scale 1.02/1.036 and heterogeneity 0.955+0.06*s. Baseline LD12 has dawn at hour 0, light=1 and kc=1/150. Both VIP and AVP are driven by PERCRY; shell neighbor normalization uses degree+1. Random rewiring and seasonal schedule changes are excluded.",
+  "inputs": [
+    "Light schedule",
+    "Fixed core/shell topology, local and external coupling",
+    "Neuronal heterogeneity and initial states"
+  ],
+  "outputs": [
+    "Individual and ensemble clock/transmitter states",
+    "CRH, ACTH, rodent corticosterone and receptor states"
+  ],
+  "limitations": [
+    "A fixed-topology export does not implement the full stochastic topology-switching or seasonal protocol families.",
+    "Figure 7 source coefficient/settling and Figure 10 window/invariance questions remain unresolved.",
+    "Hormone values retain an arbitrary source scale; there is no authenticated human cortisol conversion.",
+    "The full 6,407-state export has internal structure and equation checks, but no new full-network global consistency, RoadRunner compilation or trajectory verification."
+  ],
+  "license": {
+    "status": "unspecified",
+    "spdx_identifier": "NOASSERTION",
+    "upstream_code_redistribution_granted": false,
+    "note": "Source citations and implementation provenance are recorded per model."
+  },
+  "provenance": [
+    {
+      "archive": "replication_workspace",
+      "path": "models/li_2022_scn_hpa/metadata.json",
+      "sha256": "23d5ab9b7878f3252bafd6c240177c25dacd2e8b4e14d8364b96910590f8c1d8",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/li_2022_scn_hpa/MODEL_CARD.md",
+      "sha256": "b250b167bf5ceef1b64d183cb8689d109c8e42f5a51e9c2560649db4eaffc040",
+      "included_in_package": false
+    },
+    {
+      "archive": "project_workspace",
+      "path": "presentations/INFLECT_HPA_20261210_Ensemble/paper_reports/Li2022.md",
+      "sha256": "d0335e4f71ac08a00188d31cf8d91862f4edc19218dd6a745446fa3e1563bfab",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/li_2022_scn_hpa/AUTHOR_SOURCE_AUDIT.md",
+      "sha256": "1e95f0de747c7cfe8c5f64da7a03717d65479a00dc0844d0e0f40c21efa9e007",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/li_2022_scn_hpa/FIGURE7_GLOBAL_COEFFICIENT_REPORT_20261203.md",
+      "sha256": "2431c734a5697dbc1f51a5bb7226692dfbf772eac3ed0277c0049e30f4776d8c",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/li_2022_scn_hpa/FIGURE10_FIXED_HORIZON_REPORT_20261203.md",
+      "sha256": "122128cd4fbadd40719bdd8d3d58c71c7d4016e3611b952dfc43b6699e2966bf",
+      "included_in_package": false
+    }
+  ],
+  "packaging_validation_report": "validation.json",
+  "canonical_protocol": {
+    "variant": "fixed800_baseline",
+    "description": "Full 6,407-state author-equation baseline with all-one initial values, a frozen 200-core/600-shell topology and recurring LD12 light, dawn at hour 0, intensity 1, and kc=1/150. This export contains no stochastic rewiring or seasonal graph regeneration.",
+    "archival_verified_window_hours": null,
+    "finite_schedule_horizon_hours": null,
+    "extends_schedule_automatically": true
+  }
+}

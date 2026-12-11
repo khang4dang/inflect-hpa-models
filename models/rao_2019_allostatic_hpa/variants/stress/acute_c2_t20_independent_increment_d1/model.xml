@@ -1,0 +1,510 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created by libAntimony version v3.3.0 with libSBML version 5.21.2. -->
+<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+  <model metaid="hpa" id="hpa">
+    <listOfParameters>
+      <parameter id="k0" value="0.381925841634067" constant="true"/>
+      <parameter id="k1" value="3.06681115512865" constant="true"/>
+      <parameter id="k2" value="0.349160115657042" constant="true"/>
+      <parameter id="k3" value="4.3875119800207" constant="true"/>
+      <parameter id="k4" value="0.456119328338128" constant="true"/>
+      <parameter id="k5" value="1.00149445116453" constant="true"/>
+      <parameter id="k6" value="0.848751479345601" constant="true"/>
+      <parameter id="k7" value="0.803316775590302" constant="true"/>
+      <parameter id="k8" value="0.724499581144526" constant="true"/>
+      <parameter id="k9" value="0.180743285128964" constant="true"/>
+      <parameter id="k10" value="2.99890752350971" constant="true"/>
+      <parameter id="h0" value="0.7965" constant="true"/>
+      <parameter id="h1" value="1.0577" constant="true"/>
+      <parameter id="h2" value="0.5084" constant="true"/>
+      <parameter id="h3" value="1.9627" constant="true"/>
+      <parameter id="h4" value="0.6857" constant="true"/>
+      <parameter id="h5" value="0.5129" constant="true"/>
+      <parameter id="h6" value="0.3069" constant="true"/>
+      <parameter id="h7" value="0.7097" constant="true"/>
+      <parameter id="h8" value="0.3618" constant="true"/>
+      <parameter id="h9" value="0.4695" constant="true"/>
+      <parameter id="h10" value="2.9" constant="true"/>
+      <parameter id="h11" value="26.2" constant="true"/>
+      <parameter id="h12" value="0.112403101" constant="true"/>
+      <parameter id="h13" value="1.19876124" constant="true"/>
+      <parameter id="h14" value="0.49" constant="true"/>
+      <parameter id="h15" value="0.57" constant="true"/>
+      <parameter id="h16" value="0.00329" constant="true"/>
+      <parameter id="h17" value="0.0572" constant="true"/>
+      <parameter id="h18" value="0.63" constant="true"/>
+      <parameter id="h19" value="0.1401" constant="true"/>
+      <parameter id="h20" value="1.0577" constant="true"/>
+      <parameter id="h21" value="20" constant="true"/>
+      <parameter id="h22" value="1.1" constant="true"/>
+      <parameter id="h23" value="6" constant="true"/>
+      <parameter id="h24" value="2" constant="true"/>
+      <parameter id="h25" value="45" constant="true"/>
+      <parameter id="h26" value="4" constant="true"/>
+      <parameter id="h27" value="4" constant="true"/>
+      <parameter id="h28" value="0.1" constant="true"/>
+      <parameter id="h29" value="0.4" constant="true"/>
+      <parameter id="h30" value="4" constant="true"/>
+      <parameter id="h31" value="45" constant="true"/>
+      <parameter id="h32" value="4" constant="true"/>
+      <parameter id="h33" value="4" constant="true"/>
+      <parameter id="h34" value="0.45" constant="true"/>
+      <parameter id="h35" value="4" constant="true"/>
+      <parameter id="h36" value="45" constant="true"/>
+      <parameter id="h37" value="4" constant="true"/>
+      <parameter id="h38" value="4" constant="true"/>
+      <parameter id="h39" value="0.1" constant="true"/>
+      <parameter id="h40" value="1.24" constant="true"/>
+      <parameter id="h41" value="1.2" constant="true"/>
+      <parameter id="h42" value="1.2" constant="true"/>
+      <parameter id="h43" value="0.003" constant="true"/>
+      <parameter id="h44" value="15.787" constant="true"/>
+      <parameter id="h45" value="81.68" constant="true"/>
+      <parameter id="h46" value="0.14" constant="true"/>
+      <parameter id="l0" value="0.92" constant="true"/>
+      <parameter id="l1" value="0.92" constant="true"/>
+      <parameter id="l2" value="1" constant="true"/>
+      <parameter id="l3" value="8" constant="true"/>
+      <parameter id="l4" value="0.1" constant="true"/>
+      <parameter id="l5" value="1" constant="true"/>
+      <parameter id="l6" value="0.1" constant="true"/>
+      <parameter id="f0" value="6.53671910362268" constant="true"/>
+      <parameter id="f1" value="1.62794580266537" constant="true"/>
+      <parameter id="f2" value="0.72812286397091" constant="true"/>
+      <parameter id="CRH" value="4.55265011249494" constant="false"/>
+      <parameter id="ACTH" value="0.850798641069183" constant="false"/>
+      <parameter id="CORT" value="3.80047820836364" constant="false"/>
+      <parameter id="GRmRNA" value="21.0308038409883" constant="false"/>
+      <parameter id="GR" value="406.130413216994" constant="false"/>
+      <parameter id="DR" value="7.92945149558431" constant="false"/>
+      <parameter id="DRN" value="8.16749764945107" constant="false"/>
+      <parameter id="light1" value="0" constant="false"/>
+      <parameter id="light2" value="0" constant="false"/>
+      <parameter id="light3" value="0" constant="false"/>
+      <parameter id="light4" value="0" constant="false"/>
+      <parameter id="light_effect" value="2.03823511970357e-07" constant="false"/>
+      <parameter id="dark1" value="1" constant="false"/>
+      <parameter id="dark2" value="1" constant="false"/>
+      <parameter id="dark3" value="1" constant="false"/>
+      <parameter id="dark4" value="0.999999999999999" constant="false"/>
+      <parameter id="dark5" value="0.999999999999999" constant="false"/>
+      <parameter id="illumination" value="1" constant="false"/>
+      <parameter id="CORT_integral" value="0" constant="false"/>
+    </listOfParameters>
+    <listOfRules>
+      <rateRule variable="CRH">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus/>
+            <apply>
+              <divide/>
+              <apply>
+                <times/>
+                <apply>
+                  <plus/>
+                  <cn type="integer"> 2 </cn>
+                  <apply>
+                    <times/>
+                    <cn type="integer"> 40 </cn>
+                    <cn type="integer"> 1 </cn>
+                    <apply>
+                      <exp/>
+                      <apply>
+                        <times/>
+                        <cn> -6.79 </cn>
+                        <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/time"> time </csymbol>
+                      </apply>
+                    </apply>
+                  </apply>
+                </apply>
+                <ci> k0 </ci>
+                <ci> f0 </ci>
+              </apply>
+              <apply>
+                <plus/>
+                <ci> f0 </ci>
+                <ci> DRN </ci>
+              </apply>
+            </apply>
+            <apply>
+              <divide/>
+              <apply>
+                <times/>
+                <ci> k2 </ci>
+                <ci> CRH </ci>
+                <apply>
+                  <plus/>
+                  <cn type="integer"> 1 </cn>
+                  <apply>
+                    <divide/>
+                    <ci> light_effect </ci>
+                    <apply>
+                      <plus/>
+                      <cn type="integer"> 1 </cn>
+                      <ci> light_effect </ci>
+                    </apply>
+                  </apply>
+                </apply>
+              </apply>
+              <apply>
+                <plus/>
+                <ci> k3 </ci>
+                <ci> CRH </ci>
+              </apply>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="ACTH">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus/>
+            <apply>
+              <divide/>
+              <apply>
+                <times/>
+                <ci> k4 </ci>
+                <ci> f1 </ci>
+                <ci> CRH </ci>
+              </apply>
+              <apply>
+                <plus/>
+                <ci> f1 </ci>
+                <ci> DRN </ci>
+              </apply>
+            </apply>
+            <apply>
+              <divide/>
+              <apply>
+                <times/>
+                <ci> k5 </ci>
+                <ci> ACTH </ci>
+              </apply>
+              <apply>
+                <plus/>
+                <ci> k6 </ci>
+                <ci> ACTH </ci>
+              </apply>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="CORT">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus/>
+            <apply>
+              <times/>
+              <ci> f2 </ci>
+              <ci> ACTH </ci>
+            </apply>
+            <apply>
+              <divide/>
+              <apply>
+                <times/>
+                <ci> k8 </ci>
+                <ci> CORT </ci>
+              </apply>
+              <apply>
+                <plus/>
+                <ci> k9 </ci>
+                <ci> CORT </ci>
+              </apply>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="GRmRNA">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus/>
+            <apply>
+              <times/>
+              <ci> h10 </ci>
+              <apply>
+                <minus/>
+                <cn type="integer"> 1 </cn>
+                <apply>
+                  <divide/>
+                  <ci> DRN </ci>
+                  <apply>
+                    <plus/>
+                    <ci> h11 </ci>
+                    <ci> DRN </ci>
+                  </apply>
+                </apply>
+              </apply>
+            </apply>
+            <apply>
+              <times/>
+              <ci> h12 </ci>
+              <ci> GRmRNA </ci>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="GR">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus/>
+            <apply>
+              <minus/>
+              <apply>
+                <plus/>
+                <apply>
+                  <times/>
+                  <ci> h13 </ci>
+                  <ci> GRmRNA </ci>
+                </apply>
+                <apply>
+                  <times/>
+                  <ci> h14 </ci>
+                  <ci> h15 </ci>
+                  <ci> DRN </ci>
+                </apply>
+              </apply>
+              <apply>
+                <times/>
+                <ci> h16 </ci>
+                <ci> CORT </ci>
+                <ci> GR </ci>
+              </apply>
+            </apply>
+            <apply>
+              <times/>
+              <ci> h17 </ci>
+              <ci> GR </ci>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="DR">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus/>
+            <apply>
+              <times/>
+              <ci> h16 </ci>
+              <ci> CORT </ci>
+              <ci> GR </ci>
+            </apply>
+            <apply>
+              <times/>
+              <ci> h18 </ci>
+              <ci> DR </ci>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="DRN">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus/>
+            <apply>
+              <times/>
+              <ci> h18 </ci>
+              <ci> DR </ci>
+            </apply>
+            <apply>
+              <times/>
+              <ci> h15 </ci>
+              <ci> DRN </ci>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="light1">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <times/>
+            <ci> l0 </ci>
+            <apply>
+              <minus/>
+              <ci> illumination </ci>
+              <ci> light1 </ci>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="light2">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <times/>
+            <ci> l1 </ci>
+            <apply>
+              <minus/>
+              <ci> light1 </ci>
+              <ci> light2 </ci>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="light3">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <times/>
+            <ci> l1 </ci>
+            <apply>
+              <minus/>
+              <ci> light2 </ci>
+              <ci> light3 </ci>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="light4">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <times/>
+            <ci> l1 </ci>
+            <apply>
+              <minus/>
+              <ci> light3 </ci>
+              <ci> light4 </ci>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="light_effect">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus/>
+            <apply>
+              <divide/>
+              <apply>
+                <times/>
+                <ci> l2 </ci>
+                <apply>
+                  <power/>
+                  <ci> light4 </ci>
+                  <cn type="integer"> 2 </cn>
+                </apply>
+              </apply>
+              <apply>
+                <plus/>
+                <cn> 0.01 </cn>
+                <apply>
+                  <power/>
+                  <ci> light4 </ci>
+                  <cn type="integer"> 2 </cn>
+                </apply>
+              </apply>
+            </apply>
+            <apply>
+              <times/>
+              <ci> l1 </ci>
+              <ci> light_effect </ci>
+              <apply>
+                <plus/>
+                <cn type="integer"> 1 </cn>
+                <apply>
+                  <times/>
+                  <cn type="integer"> 25 </cn>
+                  <apply>
+                    <power/>
+                    <ci> dark4 </ci>
+                    <cn type="integer"> 2 </cn>
+                  </apply>
+                </apply>
+              </apply>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="dark1">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <times/>
+            <ci> l1 </ci>
+            <apply>
+              <minus/>
+              <apply>
+                <minus/>
+                <cn type="integer"> 1 </cn>
+                <ci> illumination </ci>
+              </apply>
+              <ci> dark1 </ci>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="dark2">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <times/>
+            <ci> l1 </ci>
+            <apply>
+              <minus/>
+              <ci> dark1 </ci>
+              <ci> dark2 </ci>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="dark3">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <times/>
+            <ci> l1 </ci>
+            <apply>
+              <minus/>
+              <ci> dark2 </ci>
+              <ci> dark3 </ci>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="dark4">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <times/>
+            <ci> l1 </ci>
+            <apply>
+              <minus/>
+              <ci> dark3 </ci>
+              <ci> dark4 </ci>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="dark5">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <times/>
+            <ci> l1 </ci>
+            <apply>
+              <minus/>
+              <ci> dark4 </ci>
+              <ci> dark5 </ci>
+            </apply>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="CORT_integral">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <ci> CORT </ci>
+        </math>
+      </rateRule>
+    </listOfRules>
+    <listOfEvents>
+      <event id="_E0" useValuesFromTriggerTime="true">
+        <trigger initialValue="true" persistent="true">
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <geq/>
+              <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/time"> time </csymbol>
+              <cn type="integer"> 1 </cn>
+            </apply>
+          </math>
+        </trigger>
+        <listOfEventAssignments>
+          <eventAssignment variable="illumination">
+            <math xmlns="http://www.w3.org/1998/Math/MathML">
+              <cn type="integer"> 0 </cn>
+            </math>
+          </eventAssignment>
+        </listOfEventAssignments>
+      </event>
+    </listOfEvents>
+  </model>
+</sbml>

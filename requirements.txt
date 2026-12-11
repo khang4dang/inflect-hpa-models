@@ -1,0 +1,6 @@
+# Versions available in the environment used for the packaging checks.
+antimony==3.3.0
+python-libsbml==5.21.2
+libroadrunner==2.11.0
+numpy==2.5.5
+scipy==1.18.1

@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "model_id": "rao_2019_allostatic_hpa",
+  "name": "Rao2019",
+  "files": {
+    "antimony": "model.ant",
+    "sbml": "model.xml",
+    "interface": "interface.json",
+    "model_card": "MODEL_CARD.md",
+    "metadata": "metadata.json"
+  },
+  "sha256": {
+    "model.ant": "3ffada6405f91c239538360be15a61824ea2f75f37230fd7ccb747464f632f2b",
+    "model.xml": "8da73e4463eaf809a6dff66f696ff6b757723e46935c1656a6a456bddfd84514"
+  },
+  "sbml": {
+    "level": 3,
+    "version": 2,
+    "model_id": "hpa"
+  },
+  "state_count": 17,
+  "time_unit": "hour",
+  "outputs": [
+    {
+      "id": "CRH",
+      "units": "not_declared",
+      "interpretation": "Model state; see MODEL_CARD.md for its biological meaning and numerical scale."
+    },
+    {
+      "id": "ACTH",
+      "units": "not_declared",
+      "interpretation": "Model state; see MODEL_CARD.md for its biological meaning and numerical scale."
+    },
+    {
+      "id": "CORT",
+      "units": "not_declared",
+      "interpretation": "Model state; see MODEL_CARD.md for its biological meaning and numerical scale."
+    },
+    {
+      "id": "DRN",
+      "units": "not_declared",
+      "interpretation": "Model state; see MODEL_CARD.md for its biological meaning and numerical scale."
+    }
+  ],
+  "initialization": "Use the shipped initial values at time 0. They are protocol-specific.",
+  "schedule": {
+    "type": "finite",
+    "max_supported_time_hours": 120,
+    "note": "The runner checks requested duration against finite event schedules. Simulation test durations are recorded in the verification reports."
+  },
+  "scope": "Recorded grid1 author-law nominal light protocol; acute/periodic stress alternatives remain distinct variants.",
+  "units_note": "Time is measured in hours; hormone and receptor variables use the source model’s numerical scales.",
+  "status": {
+    "full_paper_replication": false,
+    "clinical_validation": false,
+    "scientific_status": "Extensive archived-population and perturbation experiments are complete; source-equation, population, stability and figure disagreements remain.",
+    "packaging_validation": "See ../../docs/validation_report.json and model-specific validation.json where present."
+  },
+  "composition": {
+    "independent_module": true,
+    "automatic_physiological_coupling_supported": false,
+    "namespace": "rao_2019_allostatic_hpa",
+    "note": "Modules retain original internal identifiers. Use separate simulator instances; explicit unit, hormone-identity and feedback mappings are required before composition."
+  }
+}

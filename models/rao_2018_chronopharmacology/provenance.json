@@ -1,0 +1,605 @@
+{
+  "schema_version": "1.0",
+  "model_id": "rao_2018_chronopharmacology",
+  "source_workspace": "INFLECT_Mechanistic_Model_Replication",
+  "copied_without_equation_changes": true,
+  "canonical_variant": "protocols/H3R_iv_zero",
+  "canonical_scope": "H3R, IV route, zero-drug reference; other hypotheses/routes/dosing protocols are separate variants.",
+  "verified_protocol_horizon_hours": 72,
+  "variants": [
+    {
+      "id": "protocols/H3R_fast_cessation",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/H3R_fast_cessation/model.ant",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H3R_fast_cessation.ant",
+          "source_sha256": "22d5c3b9814f0784b0051b69a6e127e0ca589ed37f8fca7c86997fe9fb7c503e",
+          "sha256": "22d5c3b9814f0784b0051b69a6e127e0ca589ed37f8fca7c86997fe9fb7c503e",
+          "bytes": 2573,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/H3R_fast_cessation/model.xml",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H3R_fast_cessation.xml",
+          "source_sha256": "131dba3e741d7fbd89afcdc2b97e6410a33f1f88d544a6529d14b4b5904b14e9",
+          "sha256": "131dba3e741d7fbd89afcdc2b97e6410a33f1f88d544a6529d14b4b5904b14e9",
+          "bytes": 19388,
+          "serialization_adjustments": []
+        }
+      }
+    },
+    {
+      "id": "protocols/H3R_fast_daily",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/H3R_fast_daily/model.ant",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H3R_fast_daily.ant",
+          "source_sha256": "3999b456c3b17af71bbd1e325b3aaf2317c927055938fe199781466190f74b9b",
+          "sha256": "3999b456c3b17af71bbd1e325b3aaf2317c927055938fe199781466190f74b9b",
+          "bytes": 2664,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/H3R_fast_daily/model.xml",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H3R_fast_daily.xml",
+          "source_sha256": "aef3b0983f139d92a339c9011f54d53515be4ad873ddf18731c0052374c8e8a9",
+          "sha256": "aef3b0983f139d92a339c9011f54d53515be4ad873ddf18731c0052374c8e8a9",
+          "bytes": 21214,
+          "serialization_adjustments": []
+        }
+      }
+    },
+    {
+      "id": "protocols/H3R_fast_zero",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/H3R_fast_zero/model.ant",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H3R_fast_zero.ant",
+          "source_sha256": "f26c52a320f9646c797c0f7cd33b16e9c9aa7c78f31c67e9796a7b07efa71c93",
+          "sha256": "f26c52a320f9646c797c0f7cd33b16e9c9aa7c78f31c67e9796a7b07efa71c93",
+          "bytes": 2546,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/H3R_fast_zero/model.xml",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H3R_fast_zero.xml",
+          "source_sha256": "c49c1b4d8f9104d0441b4a7d83bcf15b187c70011cf118648b26e2f5f5732bf8",
+          "sha256": "c49c1b4d8f9104d0441b4a7d83bcf15b187c70011cf118648b26e2f5f5732bf8",
+          "bytes": 18782,
+          "serialization_adjustments": []
+        }
+      }
+    },
+    {
+      "id": "protocols/H3R_iv_cessation",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/H3R_iv_cessation/model.ant",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H3R_iv_cessation.ant",
+          "source_sha256": "e99d1fa7e4f9c122bf2c527956d2a132cb37a35b7645129c4e4d47c9ed1f0194",
+          "sha256": "e99d1fa7e4f9c122bf2c527956d2a132cb37a35b7645129c4e4d47c9ed1f0194",
+          "bytes": 2554,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/H3R_iv_cessation/model.xml",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H3R_iv_cessation.xml",
+          "source_sha256": "352fd4f4374df4c86a776e75dbb7ede47a6a0f722c7282ea47240c61ad880b40",
+          "sha256": "352fd4f4374df4c86a776e75dbb7ede47a6a0f722c7282ea47240c61ad880b40",
+          "bytes": 19047,
+          "serialization_adjustments": []
+        }
+      }
+    },
+    {
+      "id": "protocols/H3R_iv_daily",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/H3R_iv_daily/model.ant",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H3R_iv_daily.ant",
+          "source_sha256": "a0dc01be7f8987c9525531e4bb6804549fb0000d8f88237b30347157d53244c6",
+          "sha256": "a0dc01be7f8987c9525531e4bb6804549fb0000d8f88237b30347157d53244c6",
+          "bytes": 2643,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/H3R_iv_daily/model.xml",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H3R_iv_daily.xml",
+          "source_sha256": "e780506a1be828082b27ee8ad72d23fe535c11c65702c45c099070583f401efd",
+          "sha256": "e780506a1be828082b27ee8ad72d23fe535c11c65702c45c099070583f401efd",
+          "bytes": 20871,
+          "serialization_adjustments": []
+        }
+      }
+    },
+    {
+      "id": "protocols/H3R_iv_zero",
+      "canonical": true,
+      "files": {
+        "model.ant": {
+          "path": "model.ant",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H3R_iv_zero.ant",
+          "source_sha256": "16d364383741f084b597c042ecccf1c5c520ccbd1458962670bb1ef0380d81e2",
+          "sha256": "16d364383741f084b597c042ecccf1c5c520ccbd1458962670bb1ef0380d81e2",
+          "bytes": 2531,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "model.xml",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H3R_iv_zero.xml",
+          "source_sha256": "95b1fedded34801289bcae500fb5791a08bb5ff14eec232ac1ba5976525e0e4f",
+          "sha256": "95b1fedded34801289bcae500fb5791a08bb5ff14eec232ac1ba5976525e0e4f",
+          "bytes": 18445,
+          "serialization_adjustments": []
+        }
+      }
+    },
+    {
+      "id": "protocols/H3R_slow_cessation",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/H3R_slow_cessation/model.ant",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H3R_slow_cessation.ant",
+          "source_sha256": "5f8d243ff9b328a7465c1014fe5bfd1aede6ab36ebfc6e3262981b6f1db5e3f3",
+          "sha256": "5f8d243ff9b328a7465c1014fe5bfd1aede6ab36ebfc6e3262981b6f1db5e3f3",
+          "bytes": 2643,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/H3R_slow_cessation/model.xml",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H3R_slow_cessation.xml",
+          "source_sha256": "5097a1e16e43760251c39656d0d60e599132015dd0d33a40e2b81d89cdb8278d",
+          "sha256": "5097a1e16e43760251c39656d0d60e599132015dd0d33a40e2b81d89cdb8278d",
+          "bytes": 20243,
+          "serialization_adjustments": []
+        }
+      }
+    },
+    {
+      "id": "protocols/H3R_slow_daily",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/H3R_slow_daily/model.ant",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H3R_slow_daily.ant",
+          "source_sha256": "7024775c43279e892a127c0f341cccb12f0a9330b7b8f7b1ec0b6d4b38713fe0",
+          "sha256": "7024775c43279e892a127c0f341cccb12f0a9330b7b8f7b1ec0b6d4b38713fe0",
+          "bytes": 2734,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/H3R_slow_daily/model.xml",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H3R_slow_daily.xml",
+          "source_sha256": "57825426d7ed491d2040adc393b2d251b1a0df38136fe2d27c12562fbdd1faa9",
+          "sha256": "57825426d7ed491d2040adc393b2d251b1a0df38136fe2d27c12562fbdd1faa9",
+          "bytes": 22069,
+          "serialization_adjustments": []
+        }
+      }
+    },
+    {
+      "id": "protocols/H3R_slow_zero",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/H3R_slow_zero/model.ant",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H3R_slow_zero.ant",
+          "source_sha256": "f9b0a7e36b396fc7a4d3a6a066f28f462842753865d7e309292911fb9ee6cff5",
+          "sha256": "f9b0a7e36b396fc7a4d3a6a066f28f462842753865d7e309292911fb9ee6cff5",
+          "bytes": 2616,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/H3R_slow_zero/model.xml",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H3R_slow_zero.xml",
+          "source_sha256": "d02c476c3a0c813d5443cfdd77ba91089e9dd5fbaea464da0f7ffc83c8f958e6",
+          "sha256": "d02c476c3a0c813d5443cfdd77ba91089e9dd5fbaea464da0f7ffc83c8f958e6",
+          "bytes": 19637,
+          "serialization_adjustments": []
+        }
+      }
+    },
+    {
+      "id": "protocols/H4A_fast_cessation",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/H4A_fast_cessation/model.ant",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4A_fast_cessation.ant",
+          "source_sha256": "929ecabb6300f35184f02a0ae485321bf6c2234100de3722d8dff3b0b8a10af1",
+          "sha256": "929ecabb6300f35184f02a0ae485321bf6c2234100de3722d8dff3b0b8a10af1",
+          "bytes": 2670,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/H4A_fast_cessation/model.xml",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4A_fast_cessation.xml",
+          "source_sha256": "4c12333c70f13ffd1e0849a55d0d95dd9389f5c16413a195a4da1175a5040b80",
+          "sha256": "4c12333c70f13ffd1e0849a55d0d95dd9389f5c16413a195a4da1175a5040b80",
+          "bytes": 20162,
+          "serialization_adjustments": []
+        }
+      }
+    },
+    {
+      "id": "protocols/H4A_fast_daily",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/H4A_fast_daily/model.ant",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4A_fast_daily.ant",
+          "source_sha256": "08222430e32479f3d84cba858b3e6f3270f99aa74415ecf17ab8ebcfed74b946",
+          "sha256": "08222430e32479f3d84cba858b3e6f3270f99aa74415ecf17ab8ebcfed74b946",
+          "bytes": 2761,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/H4A_fast_daily/model.xml",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4A_fast_daily.xml",
+          "source_sha256": "fa44884b40b5ae8b5ee03de9dc6e1e3b89e4120a1396d65b916c13c0ffd91aed",
+          "sha256": "fa44884b40b5ae8b5ee03de9dc6e1e3b89e4120a1396d65b916c13c0ffd91aed",
+          "bytes": 21988,
+          "serialization_adjustments": []
+        }
+      }
+    },
+    {
+      "id": "protocols/H4A_fast_zero",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/H4A_fast_zero/model.ant",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4A_fast_zero.ant",
+          "source_sha256": "3da37833a97b35214da4539c6b31ad7f1e884524ec82b4dab3a0af32ef09c351",
+          "sha256": "3da37833a97b35214da4539c6b31ad7f1e884524ec82b4dab3a0af32ef09c351",
+          "bytes": 2643,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/H4A_fast_zero/model.xml",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4A_fast_zero.xml",
+          "source_sha256": "93b7ff8c214b83f9e912c9933023e4e4aff40c4e522c6e57c807c09db64e3325",
+          "sha256": "93b7ff8c214b83f9e912c9933023e4e4aff40c4e522c6e57c807c09db64e3325",
+          "bytes": 19556,
+          "serialization_adjustments": []
+        }
+      }
+    },
+    {
+      "id": "protocols/H4A_iv_cessation",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/H4A_iv_cessation/model.ant",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4A_iv_cessation.ant",
+          "source_sha256": "9aef7d7f6d419d9cb63aa105bcf98fbc25117c28cef0d05c9bcab3c7c6a31a78",
+          "sha256": "9aef7d7f6d419d9cb63aa105bcf98fbc25117c28cef0d05c9bcab3c7c6a31a78",
+          "bytes": 2651,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/H4A_iv_cessation/model.xml",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4A_iv_cessation.xml",
+          "source_sha256": "1016ee244e634f578a52dceb0e9ac3f710ea17639eec5d389eae5a1298af7580",
+          "sha256": "1016ee244e634f578a52dceb0e9ac3f710ea17639eec5d389eae5a1298af7580",
+          "bytes": 19821,
+          "serialization_adjustments": []
+        }
+      }
+    },
+    {
+      "id": "protocols/H4A_iv_daily",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/H4A_iv_daily/model.ant",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4A_iv_daily.ant",
+          "source_sha256": "f31385817e61be1a23946f16048f3fe17dc280086dfa2c0709b1a33955d27d71",
+          "sha256": "f31385817e61be1a23946f16048f3fe17dc280086dfa2c0709b1a33955d27d71",
+          "bytes": 2740,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/H4A_iv_daily/model.xml",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4A_iv_daily.xml",
+          "source_sha256": "5e90319ca88cd892b3247a46bac332a4dd8b2e29e09d256c0cb0a3040e891eae",
+          "sha256": "5e90319ca88cd892b3247a46bac332a4dd8b2e29e09d256c0cb0a3040e891eae",
+          "bytes": 21645,
+          "serialization_adjustments": []
+        }
+      }
+    },
+    {
+      "id": "protocols/H4A_iv_zero",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/H4A_iv_zero/model.ant",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4A_iv_zero.ant",
+          "source_sha256": "1ca9312b61b5f19e21e84950270fb36a852a8fe2b7474d29970c30c2b50515da",
+          "sha256": "1ca9312b61b5f19e21e84950270fb36a852a8fe2b7474d29970c30c2b50515da",
+          "bytes": 2628,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/H4A_iv_zero/model.xml",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4A_iv_zero.xml",
+          "source_sha256": "f534e1ea1a770649a0b2bc615d648c84f0398ae50e70f8046cebbe39db99f0e8",
+          "sha256": "f534e1ea1a770649a0b2bc615d648c84f0398ae50e70f8046cebbe39db99f0e8",
+          "bytes": 19219,
+          "serialization_adjustments": []
+        }
+      }
+    },
+    {
+      "id": "protocols/H4A_slow_cessation",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/H4A_slow_cessation/model.ant",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4A_slow_cessation.ant",
+          "source_sha256": "68a3ca46a758871973e99d13cd6bc0e370af0d6a77135ed66ca649c2a4e8e8fd",
+          "sha256": "68a3ca46a758871973e99d13cd6bc0e370af0d6a77135ed66ca649c2a4e8e8fd",
+          "bytes": 2740,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/H4A_slow_cessation/model.xml",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4A_slow_cessation.xml",
+          "source_sha256": "23b59ab2a0b934a29b229192e63fba30a1a294ff39541d5387da66130648dd02",
+          "sha256": "23b59ab2a0b934a29b229192e63fba30a1a294ff39541d5387da66130648dd02",
+          "bytes": 21017,
+          "serialization_adjustments": []
+        }
+      }
+    },
+    {
+      "id": "protocols/H4A_slow_daily",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/H4A_slow_daily/model.ant",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4A_slow_daily.ant",
+          "source_sha256": "a20c0c93d28388aaf3a3835cac2200a8f4ebd1f1f43f0edf78e1fff5a8bdab37",
+          "sha256": "a20c0c93d28388aaf3a3835cac2200a8f4ebd1f1f43f0edf78e1fff5a8bdab37",
+          "bytes": 2831,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/H4A_slow_daily/model.xml",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4A_slow_daily.xml",
+          "source_sha256": "e21732f7051f07b0cca0a99fbbf35308c0bb59d71473e59132c069fbca761e2a",
+          "sha256": "e21732f7051f07b0cca0a99fbbf35308c0bb59d71473e59132c069fbca761e2a",
+          "bytes": 22843,
+          "serialization_adjustments": []
+        }
+      }
+    },
+    {
+      "id": "protocols/H4A_slow_zero",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/H4A_slow_zero/model.ant",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4A_slow_zero.ant",
+          "source_sha256": "44476997dbe2d28df789c4cddb1afb9667978a19685b660b05d0b892d272af81",
+          "sha256": "44476997dbe2d28df789c4cddb1afb9667978a19685b660b05d0b892d272af81",
+          "bytes": 2713,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/H4A_slow_zero/model.xml",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4A_slow_zero.xml",
+          "source_sha256": "a5ddced6e3404ddb806da25c3666fb0b2e3bb367f1262bbb6197a282a90b9830",
+          "sha256": "a5ddced6e3404ddb806da25c3666fb0b2e3bb367f1262bbb6197a282a90b9830",
+          "bytes": 20411,
+          "serialization_adjustments": []
+        }
+      }
+    },
+    {
+      "id": "protocols/H4R_fast_cessation",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/H4R_fast_cessation/model.ant",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4R_fast_cessation.ant",
+          "source_sha256": "076263adc905688c1882b7bdd1eff0aa90b06a411c24c90d39a79e0d2fa8c47b",
+          "sha256": "076263adc905688c1882b7bdd1eff0aa90b06a411c24c90d39a79e0d2fa8c47b",
+          "bytes": 2673,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/H4R_fast_cessation/model.xml",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4R_fast_cessation.xml",
+          "source_sha256": "1d672bab7726ba70ca2bdc2a13de466f568ffee438a0bd46bab261a6aae664a9",
+          "sha256": "1d672bab7726ba70ca2bdc2a13de466f568ffee438a0bd46bab261a6aae664a9",
+          "bytes": 20190,
+          "serialization_adjustments": []
+        }
+      }
+    },
+    {
+      "id": "protocols/H4R_fast_daily",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/H4R_fast_daily/model.ant",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4R_fast_daily.ant",
+          "source_sha256": "b188728bcd26d9e4677ccf20f53228ab156538e6222aeb737c7fbd94f4b23e6e",
+          "sha256": "b188728bcd26d9e4677ccf20f53228ab156538e6222aeb737c7fbd94f4b23e6e",
+          "bytes": 2764,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/H4R_fast_daily/model.xml",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4R_fast_daily.xml",
+          "source_sha256": "4a2af4b698a9adadafb84743a1cd687b8aa06cef604ab865a5c50af0f1f01520",
+          "sha256": "4a2af4b698a9adadafb84743a1cd687b8aa06cef604ab865a5c50af0f1f01520",
+          "bytes": 22016,
+          "serialization_adjustments": []
+        }
+      }
+    },
+    {
+      "id": "protocols/H4R_fast_zero",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/H4R_fast_zero/model.ant",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4R_fast_zero.ant",
+          "source_sha256": "f45c2923cd80e80902c3e826d7ca33be9f1629903349794a03660586043d4490",
+          "sha256": "f45c2923cd80e80902c3e826d7ca33be9f1629903349794a03660586043d4490",
+          "bytes": 2646,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/H4R_fast_zero/model.xml",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4R_fast_zero.xml",
+          "source_sha256": "04658ad87ec540931c273fcd2d415a07e4b2ede5407f4b3c075b70da1ed9faae",
+          "sha256": "04658ad87ec540931c273fcd2d415a07e4b2ede5407f4b3c075b70da1ed9faae",
+          "bytes": 19584,
+          "serialization_adjustments": []
+        }
+      }
+    },
+    {
+      "id": "protocols/H4R_iv_cessation",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/H4R_iv_cessation/model.ant",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4R_iv_cessation.ant",
+          "source_sha256": "d2866bb0ce25a05116e56c7b8689e0914dc1f81f340dfd640df20fb6201b6414",
+          "sha256": "d2866bb0ce25a05116e56c7b8689e0914dc1f81f340dfd640df20fb6201b6414",
+          "bytes": 2654,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/H4R_iv_cessation/model.xml",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4R_iv_cessation.xml",
+          "source_sha256": "6ae2f79905a7e8223e34df28cc3d98fd112be34ddf72e8008ad0ed1c12f8036a",
+          "sha256": "6ae2f79905a7e8223e34df28cc3d98fd112be34ddf72e8008ad0ed1c12f8036a",
+          "bytes": 19849,
+          "serialization_adjustments": []
+        }
+      }
+    },
+    {
+      "id": "protocols/H4R_iv_daily",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/H4R_iv_daily/model.ant",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4R_iv_daily.ant",
+          "source_sha256": "6823ebb0bdb76874736f9648624529e32910cbfe5d3adbcf15c740d470f58710",
+          "sha256": "6823ebb0bdb76874736f9648624529e32910cbfe5d3adbcf15c740d470f58710",
+          "bytes": 2743,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/H4R_iv_daily/model.xml",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4R_iv_daily.xml",
+          "source_sha256": "1a8e7d1a9778843d174c2ae7ccfd75916d30b9dcc0598a04fd990d15503a58ed",
+          "sha256": "1a8e7d1a9778843d174c2ae7ccfd75916d30b9dcc0598a04fd990d15503a58ed",
+          "bytes": 21673,
+          "serialization_adjustments": []
+        }
+      }
+    },
+    {
+      "id": "protocols/H4R_iv_zero",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/H4R_iv_zero/model.ant",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4R_iv_zero.ant",
+          "source_sha256": "694023a37716c561a0ed027ed6d38b9941c93cb782e3d563fc4dc20a13f86565",
+          "sha256": "694023a37716c561a0ed027ed6d38b9941c93cb782e3d563fc4dc20a13f86565",
+          "bytes": 2631,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/H4R_iv_zero/model.xml",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4R_iv_zero.xml",
+          "source_sha256": "6907204526390b761cd9cb36e291024061caae5a556e9c85678ac1e0e7fd3c1d",
+          "sha256": "6907204526390b761cd9cb36e291024061caae5a556e9c85678ac1e0e7fd3c1d",
+          "bytes": 19247,
+          "serialization_adjustments": []
+        }
+      }
+    },
+    {
+      "id": "protocols/H4R_slow_cessation",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/H4R_slow_cessation/model.ant",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4R_slow_cessation.ant",
+          "source_sha256": "90d30f8d9c48a3aa2d6045065c41481382aa9c276aeeb1013c596a66c5d3aac9",
+          "sha256": "90d30f8d9c48a3aa2d6045065c41481382aa9c276aeeb1013c596a66c5d3aac9",
+          "bytes": 2743,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/H4R_slow_cessation/model.xml",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4R_slow_cessation.xml",
+          "source_sha256": "0d420760d35ea53670d047e97b7ff0f76125a0532c836874c5489002b4f41d61",
+          "sha256": "0d420760d35ea53670d047e97b7ff0f76125a0532c836874c5489002b4f41d61",
+          "bytes": 21045,
+          "serialization_adjustments": []
+        }
+      }
+    },
+    {
+      "id": "protocols/H4R_slow_daily",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/H4R_slow_daily/model.ant",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4R_slow_daily.ant",
+          "source_sha256": "573e22422f78369cde7ee0d32233b59dfdeacbdba997501cdefb98860702dac0",
+          "sha256": "573e22422f78369cde7ee0d32233b59dfdeacbdba997501cdefb98860702dac0",
+          "bytes": 2834,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/H4R_slow_daily/model.xml",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4R_slow_daily.xml",
+          "source_sha256": "cf3af62e12815c58f22e17176d5d34d4753c5a2047badc5d41abdd0101956782",
+          "sha256": "cf3af62e12815c58f22e17176d5d34d4753c5a2047badc5d41abdd0101956782",
+          "bytes": 22871,
+          "serialization_adjustments": []
+        }
+      }
+    },
+    {
+      "id": "protocols/H4R_slow_zero",
+      "canonical": false,
+      "files": {
+        "model.ant": {
+          "path": "variants/protocols/H4R_slow_zero/model.ant",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4R_slow_zero.ant",
+          "source_sha256": "eed511b3d27051f2cf0aa2709cf83e6c2e5abbec353fa4794bb48b40f98bacec",
+          "sha256": "eed511b3d27051f2cf0aa2709cf83e6c2e5abbec353fa4794bb48b40f98bacec",
+          "bytes": 2716,
+          "serialization_adjustments": []
+        },
+        "model.xml": {
+          "path": "variants/protocols/H4R_slow_zero/model.xml",
+          "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4R_slow_zero.xml",
+          "source_sha256": "ecfa4a18dbf4bbd6ded21e7d0e386ed82867886bdddbd4e3f43e9b9f682d8467",
+          "sha256": "ecfa4a18dbf4bbd6ded21e7d0e386ed82867886bdddbd4e3f43e9b9f682d8467",
+          "bytes": 20439,
+          "serialization_adjustments": []
+        }
+      }
+    }
+  ]
+}

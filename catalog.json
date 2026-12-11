@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0",
+  "snapshot_date": "2026-12-11",
+  "models": [
+    {
+      "id": "rao_2017_hpa_variability",
+      "name": "Rao2017",
+      "path": "models/rao_2017_hpa_variability",
+      "module": "models/rao_2017_hpa_variability/module.json",
+      "states": 15,
+      "formats": [
+        "Antimony",
+        "SBML"
+      ],
+      "scope": "Three-stage reconstruction, recorded equilibrated initial state and recurring light events; archived transport verified over 48 hours."
+    },
+    {
+      "id": "rao_2018_chronopharmacology",
+      "name": "Rao2018",
+      "path": "models/rao_2018_chronopharmacology",
+      "module": "models/rao_2018_chronopharmacology/module.json",
+      "states": 21,
+      "formats": [
+        "Antimony",
+        "SBML"
+      ],
+      "scope": "H3R, IV route, zero-drug reference; other hypotheses/routes/dosing protocols are separate variants."
+    },
+    {
+      "id": "rao_2019_allostatic_hpa",
+      "name": "Rao2019",
+      "path": "models/rao_2019_allostatic_hpa",
+      "module": "models/rao_2019_allostatic_hpa/module.json",
+      "states": 17,
+      "formats": [
+        "Antimony",
+        "SBML"
+      ],
+      "scope": "Recorded grid1 author-law nominal light protocol; acute/periodic stress alternatives remain distinct variants."
+    },
+    {
+      "id": "scherholz_2020_sex_chronopharm",
+      "name": "Scherholz2020",
+      "path": "models/scherholz_2020_sex_chronopharm",
+      "module": "models/scherholz_2020_sex_chronopharm/module.json",
+      "states": 15,
+      "formats": [
+        "Antimony",
+        "SBML"
+      ],
+      "scope": "B3 eligible reference, IV route, zero drug. Corrected precision-preserving SBML only; B3/B4 variants retained, F3 not dynamically qualified."
+    },
+    {
+      "id": "pierre_2017_hepato_hpa_renal",
+      "name": "Pierre2017",
+      "path": "models/pierre_2017_hepato_hpa_renal",
+      "module": "models/pierre_2017_hepato_hpa_renal/module.json",
+      "states": 32,
+      "formats": [
+        "Antimony",
+        "SBML"
+      ],
+      "scope": "Recorded 32-state reconstruction with embedded initial conditions and seasonal light protocol."
+    },
+    {
+      "id": "li_2021_scn_hpa",
+      "name": "Li2021",
+      "path": "models/li_2021_scn_hpa",
+      "module": "models/li_2021_scn_hpa/module.json",
+      "states": 23,
+      "formats": [
+        "Antimony",
+        "SBML"
+      ],
+      "scope": "Complete 23-state SCN-HPA equation implementation with the recorded export's light protocol and initial state."
+    },
+    {
+      "id": "li_2022_scn_hpa",
+      "name": "Li2022",
+      "path": "models/li_2022_scn_hpa",
+      "module": "models/li_2022_scn_hpa/module.json",
+      "states": 6407,
+      "formats": [
+        "Antimony",
+        "SBML"
+      ],
+      "scope": "Full 6407-state, 200-core/600-shell author-equation branch; frozen graph and heterogeneity; LD12; all-one initials. No topology rewiring or physiological concentration calibration."
+    },
+    {
+      "id": "li_2023_scn_hpa_periphery",
+      "name": "Li2023",
+      "path": "models/li_2023_scn_hpa_periphery",
+      "module": "models/li_2023_scn_hpa_periphery/module.json",
+      "states": 13411,
+      "formats": [
+        "Antimony",
+        "SBML"
+      ],
+      "scope": "Full 13411-state adjacent author precursor, LD12; exact Li2023 source identity and full-size trajectory verification remain unresolved. Small verified networks are variants."
+    },
+    {
+      "id": "lu_2024_temperature_circadian",
+      "name": "Lu2024",
+      "path": "models/lu_2024_temperature_circadian",
+      "module": "models/lu_2024_temperature_circadian/module.json",
+      "states": 11,
+      "formats": [
+        "Antimony",
+        "SBML"
+      ],
+      "scope": "Nominal 11-state single cell with recurring 12-hour temperature switches. Does not export all population instances."
+    },
+    {
+      "id": "li_2024_gcn2_hpa",
+      "name": "Li2024",
+      "path": "models/li_2024_gcn2_hpa",
+      "module": "models/li_2024_gcn2_hpa/module.json",
+      "states": 5507,
+      "formats": [
+        "Antimony",
+        "SBML"
+      ],
+      "scope": "5507-state, 500-cell inherited-clock combined intervention verification protocol. This canonical example includes interventions, not a generic untreated baseline. Literal interpretation and small protocols are variants."
+    }
+  ]
+}

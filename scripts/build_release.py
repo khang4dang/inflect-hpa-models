@@ -1,0 +1,105 @@
+#!/usr/bin/env python3
+"""Build a local, checksummed upload archive; never contacts GitHub."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import re
+import zipfile
+
+ROOT = Path(__file__).resolve().parents[1]
+EXCLUDED_PARTS = {".git", ".venv", "venv", "__pycache__", ".pytest_cache", "outputs", "output", "results_local", "build", "dist", "local_inputs", "source_pdfs_private", "logs"}
+ALLOWED_EXTENSIONS = {".ant", ".xml", ".json", ".md", ".py", ".txt"}
+SYNTHETIC_ARRAYS = {"reference/li2022/" + n + ".npz" for n in ("full_inputs", "full_reference_rhs", "small_inputs", "small_reference_rhs")}
+SECRET_MARKERS = re.compile(rb"-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{50,}")
+
+
+def sha(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def collect():
+    paths = []
+    for p in sorted(ROOT.rglob("*")):
+        rel = p.relative_to(ROOT)
+        if any(part in EXCLUDED_PARTS for part in rel.parts):
+            continue
+        if p.is_symlink():
+            raise ValueError(f"Symlinks are not allowed in the release: {rel}")
+        if not p.is_file() or p.name in {".gitkeep", "AGENTS.md", "release_manifest.json"}:
+            continue
+        if p.name != ".gitignore" and p.suffix not in ALLOWED_EXTENSIONS and rel.as_posix() not in SYNTHETIC_ARRAYS:
+            raise ValueError(f"Unreviewed file type: {rel}")
+        if SECRET_MARKERS.search(p.read_bytes()):
+            raise ValueError(f"Credential marker found; inspect locally: {rel}")
+        paths.append(p)
+    return paths
+
+
+def check_modules():
+    catalog = json.loads((ROOT / "catalog.json").read_text())
+    if len(catalog["models"]) != 10:
+        raise ValueError("Expected all ten canonical modules")
+    for model in catalog["models"]:
+        folder = ROOT / model["path"]
+        module = json.loads((folder / "module.json").read_text())
+        for name in ("model.ant", "model.xml"):
+            if sha(folder / name) != module["sha256"][name]:
+                raise ValueError(f"Stale module hash: {folder.name}/{name}")
+        for name in ("MODEL_CARD.md", "metadata.json", "interface.json"):
+            if not (folder / name).is_file():
+                raise ValueError(f"Missing module component: {folder.name}/{name}")
+    for name in ("docs/validation_report.json", "docs/smoke_report.json", "models/li_2022_scn_hpa/validation.json"):
+        report = json.loads((ROOT / name).read_text())
+        if report.get("status") != "pass":
+            raise ValueError(f"Required check not passing: {name}")
+    validation = json.loads((ROOT / "docs/validation_report.json").read_text())
+    expected_pairs = {p.parent.relative_to(ROOT / "models").as_posix() for p in (ROOT / "models").rglob("model.ant")}
+    if {r["module"] for r in validation["modules"]} != expected_pairs:
+        raise ValueError("Export validation coverage does not match the packaged pairs")
+    for record in validation["modules"]:
+        folder = ROOT / "models" / record["module"]
+        for key, name in (("antimony", "model.ant"), ("sbml", "model.xml")):
+            if sha(folder / name) != record["sha256"][key]:
+                raise ValueError(f"Stale export validation: {record['module']}/{name}")
+    smoke = json.loads((ROOT / "docs/smoke_report.json").read_text())
+    for record in smoke["models"]:
+        for name in ("model.ant", "model.xml"):
+            if sha(ROOT / "models" / record["model_id"] / name) != record["sha256"][name]:
+                raise ValueError(f"Stale trajectory smoke check: {record['model_id']}/{name}")
+    li2022 = json.loads((ROOT / "models/li_2022_scn_hpa/validation.json").read_text())
+    for name, expected in li2022["files"].items():
+        if sha(ROOT / name) != expected:
+            raise ValueError(f"Stale Li2022 validation: {name}")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output", type=Path, required=True)
+    args = parser.parse_args()
+    destination = args.output.resolve()
+    if ROOT == destination.parent or ROOT in destination.parents:
+        parser.error("Write the archive outside the repository to avoid recursive packaging")
+    check_modules()
+    paths = collect()
+    manifest = {"schema_version": "1.0", "snapshot_date": "2026-12-11", "intended_repository": "khang4dang/inflect-hpa-models", "intended_initial_visibility": "public", "remote_publication_status": "not_recorded_by_local_packaging", "model_count": 10, "scope": "Ten canonical Antimony/SBML modules plus archived protocol variants, documentation, packaging tools and reviewed synthetic Li2022 fixtures", "files": [{"path": p.relative_to(ROOT).as_posix(), "bytes": p.stat().st_size, "sha256": sha(p)} for p in paths]}
+    manifest_path = ROOT / "release_manifest.json"
+    manifest_path.write_text(json.dumps(manifest, indent=2) + "\n")
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(destination, "x", compression=zipfile.ZIP_DEFLATED, compresslevel=6) as archive:
+        for p in paths + [manifest_path]:
+            archive.write(p, "inflect-hpa-models/" + p.relative_to(ROOT).as_posix())
+    with zipfile.ZipFile(destination) as archive:
+        bad = archive.testzip()
+        if bad:
+            raise ValueError(f"Corrupted archive member: {bad}")
+        for record in manifest["files"]:
+            data = archive.read("inflect-hpa-models/" + record["path"])
+            if hashlib.sha256(data).hexdigest() != record["sha256"]:
+                raise ValueError(f"Archive hash mismatch: {record['path']}")
+    receipt = {"archive": str(destination), "bytes": destination.stat().st_size, "sha256": sha(destination), "files": len(paths) + 1, "models": 10, "zip_crc_and_all_file_hashes": "pass"}
+    print(json.dumps(receipt, indent=2))
+
+
+if __name__ == "__main__":
+    main()

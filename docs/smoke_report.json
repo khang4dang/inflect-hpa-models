@@ -1,0 +1,101 @@
+{
+  "check": "short_all_state_format_smoke",
+  "status": "pass",
+  "passed": 7,
+  "total": 7,
+  "scope": "Same CVODE engine, 24 hours, all states of canonical modules with <=32 states. This checks file-format agreement, not independent-solver or biological validation.",
+  "excluded": "Li2022, Li2023 and Li2024 full network trajectories; see their dedicated evidence and limitations.",
+  "models": [
+    {
+      "model_id": "rao_2017_hpa_variability",
+      "status": "pass",
+      "states": 15,
+      "horizon_hours": 24,
+      "samples": 97,
+      "max_scaled_format_difference": 0.0,
+      "tolerance": 1e-07,
+      "sha256": {
+        "model.ant": "f4efb79210a9ba62a680843240560b7ec888c3969f6f095bc30ea6a03f0ef91e",
+        "model.xml": "b17ac4b3794334ed0a6782145b9afed0bdc943fc3939d1d55f0c6dea232118a6"
+      }
+    },
+    {
+      "model_id": "rao_2018_chronopharmacology",
+      "status": "pass",
+      "states": 21,
+      "horizon_hours": 24,
+      "samples": 97,
+      "max_scaled_format_difference": 0.0,
+      "tolerance": 1e-07,
+      "sha256": {
+        "model.ant": "16d364383741f084b597c042ecccf1c5c520ccbd1458962670bb1ef0380d81e2",
+        "model.xml": "95b1fedded34801289bcae500fb5791a08bb5ff14eec232ac1ba5976525e0e4f"
+      }
+    },
+    {
+      "model_id": "rao_2019_allostatic_hpa",
+      "status": "pass",
+      "states": 17,
+      "horizon_hours": 24,
+      "samples": 97,
+      "max_scaled_format_difference": 0.0,
+      "tolerance": 1e-07,
+      "sha256": {
+        "model.ant": "3ffada6405f91c239538360be15a61824ea2f75f37230fd7ccb747464f632f2b",
+        "model.xml": "8da73e4463eaf809a6dff66f696ff6b757723e46935c1656a6a456bddfd84514"
+      }
+    },
+    {
+      "model_id": "scherholz_2020_sex_chronopharm",
+      "status": "pass",
+      "states": 15,
+      "horizon_hours": 24,
+      "samples": 97,
+      "max_scaled_format_difference": 2.7803696762165417e-13,
+      "tolerance": 1e-07,
+      "sha256": {
+        "model.ant": "1965d8ab7f224f9d60a5f438ecc724b642466290f8267d39ed9d883e82f0c585",
+        "model.xml": "dc5ec935ac9c7a570a2afd8e6a59f8d82b6b2318195c5d77b16a431a29748a27"
+      }
+    },
+    {
+      "model_id": "pierre_2017_hepato_hpa_renal",
+      "status": "pass",
+      "states": 32,
+      "horizon_hours": 24,
+      "samples": 97,
+      "max_scaled_format_difference": 0.0,
+      "tolerance": 1e-07,
+      "sha256": {
+        "model.ant": "d8d3bd7eee1e96ae281a5d7e191d00c361c524ef8795677fd17bea569c34f846",
+        "model.xml": "9b0809dfaeee58a3c4421509febdddf12f782d71cafe607c853104090a9779fc"
+      }
+    },
+    {
+      "model_id": "li_2021_scn_hpa",
+      "status": "pass",
+      "states": 23,
+      "horizon_hours": 24,
+      "samples": 97,
+      "max_scaled_format_difference": 0.0,
+      "tolerance": 1e-07,
+      "sha256": {
+        "model.ant": "a156e5d8a7b48177ec293a9c1a2942a4426828379ca856ff406798cdc039f24c",
+        "model.xml": "8903443d59b6d82c5556610e9277e3a66d124df0e4fd03982193806a897e04dc"
+      }
+    },
+    {
+      "model_id": "lu_2024_temperature_circadian",
+      "status": "pass",
+      "states": 11,
+      "horizon_hours": 24,
+      "samples": 97,
+      "max_scaled_format_difference": 0.0,
+      "tolerance": 1e-07,
+      "sha256": {
+        "model.ant": "7c3042547aa898b705c05384a36b38c21df821b19986956427593412ef5878aa",
+        "model.xml": "8970de27368e8bed69fb5942ccf642c9ac5ff0b64cf4b9beaa3a13c5dd2e0aa8"
+      }
+    }
+  ]
+}

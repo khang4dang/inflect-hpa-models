@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "id": "lu_2024_temperature_circadian",
+  "short_name": "Lu2024",
+  "title": "Mathematical modeling of temperature-induced circadian rhythms",
+  "publication_year": 2024,
+  "citation": "Lu L, Li Y, Schloss R, Androulakis IP. Mathematical modeling of temperature-induced circadian rhythms. Frontiers in Systems Biology. 2024;4:1256398.",
+  "doi": "10.3389/fsysb.2024.1256398",
+  "publication_url": "https://doi.org/10.3389/fsysb.2024.1256398",
+  "snapshot_date": "2026-12-11",
+  "scientific_evidence_review_date": "2026-12-10",
+  "model_identity": "Independent nominal single-cell temperature/heat-shock/circadian-clock implementation.",
+  "implementation_scope": "Eleven nominal ODE states: seven molecular-clock coordinates, active HSF1, inducible HSP and two temperature-sensing states. This is an HPA-related thermal-context model; it produces no cortisol.",
+  "canonical_files": {
+    "antimony": "model.ant",
+    "sbml": "model.xml",
+    "interface": "interface.json",
+    "module": "module.json"
+  },
+  "formats": [
+    "Antimony",
+    "SBML"
+  ],
+  "scientific_status": "Nominal and large population research implementations exist, but this interchange package contains the nominal single-cell export only. Figure/calibration and source-data questions remain.",
+  "complete_paper_replication": false,
+  "independent_biological_validation": false,
+  "clinical_validation": false,
+  "direct_clinical_outcome_output": false,
+  "archival_numerical_evidence": "Six focused nominal export tests passed. A 4,800-hour burn-in plus 72-hour CVODE/DOP853 comparison had maximum scaled error 3.16188e-7; exact 12-hour temperature events were checked.",
+  "packaging_validation": "See package validation report; archival numerical checks are not new executions of the packaged snapshot.",
+  "units": {
+    "time": "hour",
+    "physical_mapping": "Time is hours. T is numerically expressed in degrees Celsius in the nominal forcing; biochemical states retain source numerical coordinates. Dimensionless SBML carrier annotations do not establish physical biochemical assay units.",
+    "sbml_declared_time_units": "hour"
+  },
+  "initial_conditions": "All eleven initial states are one. The canonical nominal protocol starts T=38.5 and switches every 12 hours using T=74−T; it is a temperature-driven single cell, not the complete published population.",
+  "inputs": [
+    "Prescribed temperature and switch schedule",
+    "Nominal clock/heat-shock parameters"
+  ],
+  "outputs": [
+    "Clock transcript/protein states",
+    "Active HSF1, inducible HSP and temperature-sensing coordinates"
+  ],
+  "limitations": [
+    "Population-level Antimony/SBML transport is not included or verified by the nominal export.",
+    "The model supplies thermal circadian context and has no cortisol output or HPA feedback in this standalone module.",
+    "Specific publication figures and calibration phase relationships remain unresolved; neither full-paper nor independent biological validation is claimed."
+  ],
+  "license": {
+    "status": "unspecified",
+    "spdx_identifier": "NOASSERTION",
+    "upstream_code_redistribution_granted": false,
+    "note": "Source citations and implementation provenance are recorded per model."
+  },
+  "provenance": [
+    {
+      "archive": "replication_workspace",
+      "path": "models/lu_2024_temperature_circadian/metadata.json",
+      "sha256": "d7d89c6ee90d68da558dbf8164c59cd243a54979a4637ec30303ba13c842ccae",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/lu_2024_temperature_circadian/MODEL_CARD.md",
+      "sha256": "98d683798a21afe9fdcfb1fd4478f656d7873e20d2c975a10457e3e86560a0a6",
+      "included_in_package": false
+    },
+    {
+      "archive": "project_workspace",
+      "path": "presentations/INFLECT_HPA_20261210_Ensemble/paper_reports/Lu2024.md",
+      "sha256": "280f39c8baf4f4423c57e5f54139a4013e24163e06814af8c00420822be5cbbf",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/lu_2024_temperature_circadian/SBML_PORTABILITY_REPORT_20261203.md",
+      "sha256": "d10079a346cc5d0bd5f0fa0a62a7fe203d0d1832278fe747543f3d650a76ea7a",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/lu_2024_temperature_circadian/POPULATION_COMPLETION_REPORT.md",
+      "sha256": "290f4b213f59f97d039ed81d647f024c69b7e9c9eb1c007b6b04f40ec223268c",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/lu_2024_temperature_circadian/CALIBRATION_IDENTIFIABILITY_REPORT_20261203.md",
+      "sha256": "de1f165c0a3d8718ea67b87f9d1bf21c2f908299aeff91b9f5fd0372f25e48f5",
+      "included_in_package": false
+    }
+  ],
+  "canonical_protocol": {
+    "variant": "nominal/lu2024_nominal",
+    "description": "The canonical file is the nominal 11-state single cell, all-one initialization, and recurring 12-hour temperature switches from 38.5 to 35.5 degrees Celsius and back. The archived 4,800-hour settling plus 72-hour comparison is verification evidence for this nominal protocol, not population transport.",
+    "archival_verified_window_hours": 4872,
+    "finite_schedule_horizon_hours": null,
+    "extends_schedule_automatically": true
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "id": "scherholz_2020_sex_chronopharm",
+  "short_name": "Scherholz2020",
+  "title": "Modeling inter-sex and inter-individual variability in response to chronopharmacological administration of synthetic glucocorticoids",
+  "publication_year": 2020,
+  "citation": "Scherholz ML, Rao RT, Androulakis IP. Modeling inter-sex and inter-individual variability in response to chronopharmacological administration of synthetic glucocorticoids. Chronobiology International. 2020;37(2):281–296. Online 2019.",
+  "doi": "10.1080/07420528.2019.1660357",
+  "publication_url": "https://doi.org/10.1080/07420528.2019.1660357",
+  "snapshot_date": "2026-12-11",
+  "scientific_evidence_review_date": "2026-12-10",
+  "model_identity": "Independent coupled rat HPA/PK reconstruction; B3/B4 qualified variants and the derivative-only F3 interpretation are distinct.",
+  "implementation_scope": "HPA/receptor/light dynamics with IV and oral drug delivery under declared receptor and transit hypotheses. The corrected export series preserves full initial-value precision.",
+  "canonical_files": {
+    "antimony": "model.ant",
+    "sbml": "model.xml",
+    "interface": "interface.json",
+    "module": "module.json"
+  },
+  "formats": [
+    "Antimony",
+    "SBML"
+  ],
+  "scientific_status": "PK subcomparisons and conditional schedule-transfer studies are complete; original phenotype populations and complete hormone-response results remain unmatched or unavailable.",
+  "complete_paper_replication": false,
+  "independent_biological_validation": false,
+  "clinical_validation": false,
+  "direct_clinical_outcome_output": false,
+  "archival_numerical_evidence": "18/18 representative B3/B4 SBML/CVODE/Radau/roundtrip cases passed after an initial-value serialization correction; maximum scaled error 2.385e-9. F3 is derivative-only, not dynamically qualified.",
+  "packaging_validation": "See package validation report; archival numerical checks are not new executions of the packaged snapshot.",
+  "units": {
+    "time": "hour",
+    "physical_mapping": "Time is measured in hours; hormone and receptor variables use the source model’s numerical scales.",
+    "sbml_declared_time_units": "hour"
+  },
+  "initial_conditions": "Only GRmRNA=25.8 and GR=540.7 are supplied as starting source quantities. The full state vector, anchor, phase and warmup are implementation choices. Corrected exports must be used instead of historical raw serialization failures.",
+  "inputs": [
+    "Route, normalized dose and clock",
+    "B3/B4 equation interpretation and parameter anchor",
+    "Light and optional stress context"
+  ],
+  "outputs": [
+    "Rodent corticosterone and HPA/receptor trajectories",
+    "Normalized drug delivery and exposure states"
+  ],
+  "limitations": [
+    "IC50=26.2 and KM=0.1 are inherited candidates; complete units, original sex-specific cohorts and full initial states remain unresolved.",
+    "Of 882 original treatment protocols, 39 initially failed daily closure; extensions left 18 non-daily cases.",
+    "The four-anchor schedule study concerns unclassified model anchors, not a validated sex effect or clinical dosing recommendation."
+  ],
+  "license": {
+    "status": "unspecified",
+    "spdx_identifier": "NOASSERTION",
+    "upstream_code_redistribution_granted": false,
+    "note": "Source citations and implementation provenance are recorded per model."
+  },
+  "provenance": [
+    {
+      "archive": "replication_workspace",
+      "path": "models/scherholz_2020_sex_chronopharm/metadata.json",
+      "sha256": "4b7f4e5834e941bfc5e9ba862f9619a168cfc3bbc25e8c3d56087817e69f9e7d",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/scherholz_2020_sex_chronopharm/MODEL_CARD.md",
+      "sha256": "9ebe26661dc7f5ba01937eeeef6dfc3ad9b88367dd9a026689ebe1a38b424e71",
+      "included_in_package": false
+    },
+    {
+      "archive": "project_workspace",
+      "path": "presentations/INFLECT_HPA_20261210_Ensemble/paper_reports/Scherholz2020.md",
+      "sha256": "84209a2747a7847383d93e311a43a92b764845479d8f0e64ce01bc7527d53dea",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/scherholz_2020_sex_chronopharm/SBML_LINUX_REPORT.md",
+      "sha256": "43c157e9af682987d830c58b4ec3bcf26db34bf151e3e20c040171a06c5f97d7",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/scherholz_2020_sex_chronopharm/FULL_HPA_SOURCE_AUDIT.md",
+      "sha256": "c6f9bd138d2ca153e1dc19294849b809df1eb89ea34001707384eed362b0407c",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/scherholz_2020_sex_chronopharm/EXTENDED_RESPONSE_REPORT.md",
+      "sha256": "2d6c5972e5409932e219976690361403803404e72f63d79a0f9ad10b3ef9eb59",
+      "included_in_package": false
+    }
+  ],
+  "canonical_protocol": {
+    "variant": "protocols/B3_iv_zero",
+    "description": "The canonical corrected-precision B3/IV model is a zero-drug reference with a recorded equilibrated state and daily recurring light from hour 7 to 21. Its 48-hour transport verification does not establish all population/protocol behavior. Historical raw XML serialization failures are excluded from the paired exports.",
+    "archival_verified_window_hours": 48,
+    "finite_schedule_horizon_hours": null,
+    "extends_schedule_automatically": true
+  }
+}

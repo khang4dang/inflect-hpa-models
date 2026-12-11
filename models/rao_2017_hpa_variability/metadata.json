@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "id": "rao_2017_hpa_variability",
+  "short_name": "Rao2017",
+  "title": "Modeling the sex differences and interindividual variability in the activity of the hypothalamic-pituitary-adrenal axis",
+  "publication_year": 2017,
+  "citation": "Rao RT, Androulakis IP. Modeling the Sex Differences and Interindividual Variability in the Activity of the Hypothalamic-Pituitary-Adrenal Axis. Endocrinology. 2017;158(11):4017–4037.",
+  "doi": "10.1210/en.2017-00544",
+  "publication_url": "https://doi.org/10.1210/en.2017-00544",
+  "snapshot_date": "2026-12-11",
+  "scientific_evidence_review_date": "2026-12-10",
+  "model_identity": "Independent source reconstruction with three-stage and four-stage light-transit interpretations.",
+  "implementation_scope": "Coupled CRH–ACTH–corticosterone, glucocorticoid receptor, light-transit and stress states; 15 states in the primary three-stage interpretation and 17 in the alternative, including the stress bookkeeping state.",
+  "canonical_files": {
+    "antimony": "model.ant",
+    "sbml": "model.xml",
+    "interface": "interface.json",
+    "module": "module.json"
+  },
+  "formats": [
+    "Antimony",
+    "SBML"
+  ],
+  "scientific_status": "Executable reconstruction; original male/female populations and complete published results remain unreproduced.",
+  "complete_paper_replication": false,
+  "independent_biological_validation": false,
+  "clinical_validation": false,
+  "direct_clinical_outcome_output": false,
+  "archival_numerical_evidence": "Six representative Antimony/SBML cross-checks passed in the archived evidence. This does not certify every population or figure protocol.",
+  "packaging_validation": "See package validation report; archival numerical checks are not new executions of the packaged snapshot.",
+  "units": {
+    "time": "hour",
+    "physical_mapping": "Time is measured in hours; hormone and receptor variables use the source model’s numerical scales.",
+    "sbml_declared_time_units": null,
+    "annotation_caution": "The canonical XML does not declare timeUnits; numerical source time is hours. A simulator must not assume that the coefficients are in inverse seconds."
+  },
+  "initial_conditions": "Only receptor transcript and free-receptor baselines are source supplied; remaining initial states and equilibration are declared numerical choices. Use the exact initial values encoded in each export.",
+  "inputs": [
+    "Light schedule and transit interpretation",
+    "Stress or hormone challenge and timing",
+    "Feedback/adrenal parameter anchor"
+  ],
+  "outputs": [
+    "CRH, ACTH and rodent corticosterone",
+    "Receptor transcript, free and bound receptor, nuclear bound receptor"
+  ],
+  "limitations": [
+    "Missing saturation constants, transit indexing, hormone–receptor unit mapping and original cohort identity remain unresolved.",
+    "The declared saturation candidates KM=0.1 and IC50=26.2 and challenge magnitudes are assumptions, not recovered source values.",
+    "Conditional population and ACTH studies retain failures; numerical qualification is not recovery of the source sex-specific population."
+  ],
+  "license": {
+    "status": "unspecified",
+    "spdx_identifier": "NOASSERTION",
+    "upstream_code_redistribution_granted": false,
+    "note": "Source citations and implementation provenance are recorded per model."
+  },
+  "provenance": [
+    {
+      "archive": "replication_workspace",
+      "path": "models/rao_2017_hpa_variability/metadata.json",
+      "sha256": "bf4e83e7368b9fad292c7e8c6d7bb3c536417c0730e62892c9687ac5694e9365",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/rao_2017_hpa_variability/MODEL_CARD.md",
+      "sha256": "74b23c88010b0593039f9b942bd796b278c39a3c40575b5127923207036fa055",
+      "included_in_package": false
+    },
+    {
+      "archive": "project_workspace",
+      "path": "presentations/INFLECT_HPA_20261210_Ensemble/paper_reports/Rao2017.md",
+      "sha256": "5a15ba066962418de2930fc3ec8cf6ac5ee8737e1621a53610f4d5096bc58887",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/rao_2017_hpa_variability/HPA_REPRODUCTION_REPORT.md",
+      "sha256": "e9649b11053b40a91c728abc7021c44a28087329773104a9034e3c43d161e8c6",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/rao_2017_hpa_variability/SUPPLEMENT_METHODS_AUDIT.md",
+      "sha256": "1c859619ee6935ca9ba04ab584d9575d8ae4b6956a6f7cb00fa12c0e51845bbf",
+      "included_in_package": false
+    },
+    {
+      "archive": "replication_workspace",
+      "path": "models/rao_2017_hpa_variability/ACTH_INPUT_OBSERVATION_REPORT.md",
+      "sha256": "e735d6d927ba707faea26b61249905c7dc99b4df8414a23eab4d6fc243766d7c",
+      "included_in_package": false
+    }
+  ],
+  "canonical_protocol": {
+    "variant": "hpa/source_three_stage",
+    "description": "The canonical three-stage model starts from the recorded equilibrated state. Light repeats daily from hour 7 to hour 21. ACTH and stress pulses are disabled for ordinary runs by trigger times of 1e9 hours; pulse magnitudes remain 0.5 and 1. The 48-hour archived comparison is a verification window, not a limit built into the recurring light schedule.",
+    "archival_verified_window_hours": 48,
+    "finite_schedule_horizon_hours": null,
+    "extends_schedule_automatically": true
+  }
+}

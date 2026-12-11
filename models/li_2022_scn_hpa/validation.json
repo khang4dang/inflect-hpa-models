@@ -1,0 +1,61 @@
+{
+  "scope": "Fixed-graph Li2022 author-equation baseline; portability, not full paper reproduction",
+  "full_population_simulation": "not executed; full equations checked without expensive full JIT compilation",
+  "date": "2026-12-11",
+  "full": {
+    "states": 6407,
+    "sbml_errors": 0,
+    "sbml_warnings": 0,
+    "libsbml_check": "internal consistency",
+    "global_consistency_check": "not run; graph expansion makes global checks expensive",
+    "antimony_sbml_equations_initials_events_match": true,
+    "rhs_comparisons": 6,
+    "reference_vs_archival_rhs_max_abs": 4.440892098500626e-16,
+    "sbml_vs_archival_rhs_max_abs": 3.042011087472929e-14,
+    "rhs_absolute_tolerance": 2e-13,
+    "rhs_relative_tolerance": 2e-13
+  },
+  "small": {
+    "states": 71,
+    "sbml_errors": 0,
+    "sbml_warnings": 0,
+    "libsbml_check": "all consistency categories",
+    "global_consistency_check": "passed; all categories",
+    "antimony_sbml_equations_initials_events_match": true,
+    "rhs_comparisons": 6,
+    "reference_vs_archival_rhs_max_abs": 0.0,
+    "sbml_vs_archival_rhs_max_abs": 7.993605777301127e-15,
+    "rhs_absolute_tolerance": 2e-13,
+    "rhs_relative_tolerance": 2e-13
+  },
+  "small_trajectory": {
+    "hours": 49,
+    "states": 71,
+    "sample_count": 197,
+    "light_switches_checked": [
+      12,
+      24,
+      36,
+      48
+    ],
+    "max_absolute_error": 3.031671980124884e-08,
+    "max_normalized_error": 1.6660066574800822e-08,
+    "relative_tolerance": 2e-06,
+    "absolute_tolerance": 2e-08,
+    "reference_solver": "SciPy DOP853 segmented at light transitions",
+    "sbml_solver": "RoadRunner CVODE",
+    "roadrunner_version": "2.11.0"
+  },
+  "status": "pass",
+  "versions": {
+    "antimony": "3.3.0",
+    "libsbml": "5.21.2",
+    "numpy": "2.5.5"
+  },
+  "files": {
+    "models/li_2022_scn_hpa/model.ant": "55cb4d796395217eb7877bddfc987a5aa2e97a61171dff139f0b9bd9c3382d20",
+    "models/li_2022_scn_hpa/model.xml": "042adf9071e8d8b58d60ab186df206b2d33fb90d509ac9806ac77a5aa5ce0b24",
+    "models/li_2022_scn_hpa/examples/small.ant": "9c556444679c2c03daa902a0a3dfdd68c1a2f08eab86d7c7bc37023973f58670",
+    "models/li_2022_scn_hpa/examples/small.xml": "df861bb6e7997b1988b4eecf327072865b9c98d316650bf12bf4d08071047843"
+  }
+}

@@ -1,0 +1,529 @@
+{
+  "schema_version": "1.0",
+  "model_id": "rao_2018_chronopharmacology",
+  "sbml_model_id": "rao2018_H3R_iv_zero",
+  "time": {
+    "source_unit": "hour",
+    "sbml_declared_unit": null
+  },
+  "states": [
+    {
+      "id": "CRH",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "CRH",
+        "value": "1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "ACTH",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "ACTH",
+        "value": "1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "CORT",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "CORT",
+        "value": "1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "GR_mRNA",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "GR_mRNA",
+        "value": "25.8",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "GR",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "GR",
+        "value": "540.7",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "GR_bound",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "GR_bound",
+        "value": "0",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "GR_bound_N",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "GR_bound_N",
+        "value": "0",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "GIT",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "GIT",
+        "value": "0",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "TC1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "TC1",
+        "value": "0",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "TC2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "TC2",
+        "value": "0",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "TC3",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "TC3",
+        "value": "0",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "TC4",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "TC4",
+        "value": "0",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "TC5",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "TC5",
+        "value": "0",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "GC",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "GC",
+        "value": "0",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "light1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "light1",
+        "value": "0",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "light2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "light2",
+        "value": "0",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "light3",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "light3",
+        "value": "0",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "dark1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "dark1",
+        "value": "1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "dark2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "dark2",
+        "value": "1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "dark3",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "dark3",
+        "value": "1",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "light_effect",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "light_effect",
+        "value": "0",
+        "constant": "false"
+      },
+      "event_managed": false
+    }
+  ],
+  "assignment_variables": [],
+  "parameters": [
+    {
+      "id": "kp1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kp1",
+        "value": "0.28643",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Kp1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Kp1",
+        "value": "1.4911",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Vd1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Vd1",
+        "value": "0.3492",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Kd1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Kd1",
+        "value": "4.3875",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kp2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kp2",
+        "value": "0.4333",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Kp2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Kp2",
+        "value": "4.7662",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Vd2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Vd2",
+        "value": "1.0015",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Kd2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Kd2",
+        "value": "0.8488",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kp3",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kp3",
+        "value": "0.557",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Vd3",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Vd3",
+        "value": "0.7245",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "Kd3",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "Kd3",
+        "value": "0.1807",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "ksyn_mrna",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "ksyn_mrna",
+        "value": "2.9",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "mrna0",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "mrna0",
+        "value": "25.8",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "receptor0",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "receptor0",
+        "value": "540.7",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "rf",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "rf",
+        "value": "0.49",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kre",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kre",
+        "value": "0.57",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kon",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kon",
+        "value": "0.00329",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kdeg_receptor",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kdeg_receptor",
+        "value": "0.0572",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kT",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kT",
+        "value": "0.63",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "ka",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "ka",
+        "value": "0.42",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "ke",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "ke",
+        "value": "0.33",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kt_pk",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kt_pk",
+        "value": "1",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "IC50",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "IC50",
+        "value": "26.2",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kt_light",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kt_light",
+        "value": "0.92",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kus",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kus",
+        "value": "1",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "KM",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "KM",
+        "value": "0.1",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "hill",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "hill",
+        "value": "2",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kdeg_effect",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kdeg_effect",
+        "value": "0.92",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "keff",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "keff",
+        "value": "25",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "light_signal",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "light_signal",
+        "value": "0",
+        "constant": "false"
+      },
+      "event_managed": true
+    }
+  ],
+  "event_targets": [
+    "light_signal"
+  ],
+  "event_count": 6,
+  "units_note": "SBML attributes and initial values are preserved for the exported protocol, using the source model’s numerical scales."
+}
