@@ -1,6 +1,6 @@
 # INFLECT HPA models
 
-I organize my HPA-related model collection here as ten individual modules in Antimony and SBML Level 3 Version 2. The collection covers HPA dynamics, circadian regulation, pharmacology, peripheral clocks, and temperature responses.
+I organize HPA-related models from papers by Yannis Androulakis and collaborators into ten individual modules in Antimony and SBML Level 3 Version 2. The collection covers HPA dynamics, circadian regulation, pharmacology, peripheral clocks, and temperature responses.
 
 Each module includes its equations, parameters, initial conditions, event schedules, source references, and verification results. I use the same folder structure and runner across the collection.
 
