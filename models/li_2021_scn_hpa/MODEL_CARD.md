@@ -6,13 +6,30 @@ Li Y, Androulakis IP. Light entrainment of the SCN circadian clock and implicati
 
 [Metadata and implementation notes](metadata.json) · [Provenance and checksums](provenance.json)
 
-[States](#states) · [Reactions](#reactions) · [Rate rules](#rate-rules) · [Verification](#verification) · [Remaining checks](#remaining-checks)
+[Paper comparison](#paper-comparison) · [States](#states) · [Reactions](#reactions) · [Rate rules](#rate-rules) · [Verification](#verification) · [Remaining checks](#remaining-checks)
 
 ## Model and protocol
 
 This 23-state model combines an eight-state core oscillator, an eight-state shell oscillator, and seven HPA and receptor states. All states start at one. The defaults are `light_intensity = 0.04`, `period = 24` hours, and `photoperiod = 12` hours. The recurring light event first switches off at hour 12. Jet-lag, shift-work, and staged coupling studies use explicit protocol schedules.
 
 Time is measured in hours. Hormone and receptor variables use the source model’s numerical scales.
+
+## Paper comparison
+
+The 23 balances were checked against [Eqs. 1–24](https://doi.org/10.1038/s41598-021-97019-7), [Table 1](https://www.nature.com/articles/s41598-021-97019-7/tables/1) and [nominal.m, lines 86–160](https://github.com/IPAndroulakis/Light-SCN-HPA/blob/b539ebe473115ca2da0496bc691ffeb3ba133637/nominal.m#L86-L160). The default follows the MATLAB implementation.
+
+| Quantity | Paper | Default export |
+|---|---|---|
+| Daylight and half-saturation | 1 and 50 | 0.04 and 2, giving the same fraction of 1/51 |
+| Activator in Eqs. 2 and 10 | Inside the `k1b` factor | Outside the factor |
+| Shell exponents, rows 34–35 | 3 and 9 | 3.0919 and 8 |
+| Receptor binding, row 74 | 0.03 | 0.00329 |
+| `IC50` in Eq. 21 | Omitted from Table 1 | 26.2 |
+| Total nuclear loss, Eq. 24 | `0.49 × 0.57 × DRN` | `0.57 × DRN`, with 49% recycled |
+
+The switches `printed_denominator` and `printed_nuclear_loss` affect only their respective terms. Cytoplasmic and nuclear PER/CRY have different shell rate multipliers of 1.1 and 1.05. The 72-hour baseline was checked with repeating light. The shift-work and jet-lag experiments require their own schedules.
+
+[Source checks and numerical results](../../docs/PAPER_REVIEW.md#li2021)
 
 ## Reactions and signals
 
@@ -151,6 +168,14 @@ None. All state derivatives are determined by reaction stoichiometry and kinetic
 | --- | --- | --- | --- | --- | --- |
 | Default model | 23 | 24 | 97 | 0 | 2.512e-14 |
 
+### Extended protocol checks
+
+The [extended comparison](../../docs/protocol_checks.json) used the same sampling interval and tolerances. Each scenario includes all dynamic states.
+
+| Exports | Scenarios | Duration (h) | Between formats | Against original |
+| --- | --- | --- | --- | --- |
+| 1 | 1 | 72 | 0 | 1.063e-13 |
+
 <!-- end generated inventory -->
 
 ### Archived numerical checks
@@ -161,9 +186,9 @@ The archived implementation passed 60 derivative fixtures, with maximum scaled e
 
 | Check | Why it remains open and what would resolve it |
 |---|---|
-| Shift-work and jet-lag trajectories | The 24-hour comparison covers the recurring baseline. Light shifts and recovery over several days require explicit changes to the light schedule and a separate comparison with the reference solver. |
+| Shift-work and jet-lag trajectories | The 72-hour comparison covers the recurring baseline. Light shifts and recovery over several days require explicit changes to the light schedule and a separate comparison with the reference solver. |
 | Equation versions | The binding coefficient is 0.03 in the printed table and 0.00329 in the recovered code. The transcription denominator and nuclear receptor loss also differ. Each figure needs to be matched to the equations used to generate it. |
-| Figures 4 and 7 | The Figure 4 traces could represent peptides or transcripts. The Figure 7 time axis and light-shift onset also need confirmation. The plotting variables and original time arrays are needed to compare the same quantities. |
+| Figures 4 and 7 | Figure 4 identifies VIP, AVP and CORT. Its threshold is the minimum plus 90% of the range. The [actogram code](https://github.com/IPAndroulakis/Light-SCN-HPA/blob/b539ebe473115ca2da0496bc691ffeb3ba133637/actogram_yl.m#L20-L68) uses 90% of the maximum plus 10% of the mean. Figure 7 advances light by six hours on displayed day 200. The plotting arrays and the time origin after 1,200 hours of settling are needed to align both figures. |
 | Population recovery after light shifts | The archived source replay recovered all 2,404 recovery values. Only 421 independent estimates agreed within 0.1 day. Phase wrapping, missing crossings and the required duration of recovery need to be fixed before the refined trajectories are rescored. |
 
 Study-specific assumptions and original source records are listed in [metadata.json](metadata.json).

@@ -1,18 +1,28 @@
 # Li2023 — SCN–HPA–periphery precursor
 
-The adjacent precursor implementation connects the SCN and HPA axis to a population of peripheral clocks.
+An implementation based on related author code connects the SCN and HPA axis to a population of peripheral clocks.
 
 Li Y, Androulakis IP. The SCN-HPA-Periphery Circadian Timing System: Mathematical Modeling of Clock Synchronization and the Effects of Photoperiod on Jetlag Adaptation. Journal of Biological Rhythms. 2023;38(6):601–616. [DOI](https://doi.org/10.1177/07487304231188541).
 
 [Metadata and implementation notes](metadata.json) · [Provenance and checksums](provenance.json)
 
-[States](#states) · [Reactions](#reactions) · [Rate rules](#rate-rules) · [Verification](#verification) · [Remaining checks](#remaining-checks)
+[Paper comparison](#paper-comparison) · [States](#states) · [Reactions](#reactions) · [Rate rules](#rate-rules) · [Verification](#verification) · [Remaining checks](#remaining-checks)
 
 ## Model and protocol
 
-The full precursor contains 200 core cells, 600 shell cells, seven shared HPA states, four peripheral transport and receptor states, and 1,000 seven-state peripheral clocks. All 13,411 states start at one. A recurring light event sets dawn at hour zero and dusk at hour 12. Reduced networks are stored as separate variants.
+The expanded network contains 200 core cells, 600 shell cells, seven shared HPA states, four peripheral transport and receptor states, and 1,000 seven-state peripheral clocks. All 13,411 states start at one. A recurring light event sets dawn at hour zero and dusk at hour 12. Reduced networks are stored as separate variants.
 
 Time is measured in hours. Hormone and receptor variables use the source model’s numerical scales.
+
+## Paper comparison
+
+[Methods, pp. 603–604 and Figure 1](https://journals.sagepub.com/doi/full/10.1177/07487304231188541) describe a central clock, an HPA relay and 1,000 peripheral cells. The [related author code](https://github.com/IPAndroulakis/SCN_HPA_photoperiod/blob/be22e68b9d5dd1272824f4ad1733937a013e483a/Probability_dependent_prob_Rsyn.m#L251-L302) supplies the peripheral equations used here. The [listed supplement and two workbooks](https://journals.sagepub.com/doi/10.1177/07487304231188541#supplementary-materials) were unavailable for comparison. The [repository linked by the article](https://github.com/IPAndroulakis/Photoperiod-periphery) contained no implementation at review.
+
+The [precursor experiment](https://github.com/IPAndroulakis/SCN_HPA_photoperiod/blob/be22e68b9d5dd1272824f4ad1733937a013e483a/Probability_dependent_prob_Rsyn.m#L3-L64) uses 60 core cells, 180 shell cells and two peripheral cells in a connectivity sweep. For this export the populations were expanded to 200, 600 and 1,000 cells. Four peripheral signaling states were retained from 13 additional states. The other nine do not feed back into the clocks. The connection probability was fixed at `0.01 × (16/12)^4`, about 0.0316.
+
+The precursor uses a 0.25-hour transport time, peripheral inhibition constant 0.56 and transcription multiplier `1 + 1.8 × FGRN`. Its Sobol interval is 0.955–1.015. The ±3% specified in the paper would give 0.97–1.03 around 1. The 96-state variants were tested for 61 hours under 12 hours of light per day, constant darkness and 10 hours of light in a 30-hour cycle. Figure 2 removes peripheral coupling, Figure 4 holds midday fixed across seasons and Figures 6–8 use 175 separate schedules.
+
+[Source checks and numerical results](../../docs/PAPER_REVIEW.md#li2023)
 
 ## Reactions and signals
 
@@ -244,6 +254,14 @@ SCN core 0–1. SCN shell 0–5. Peripheral clocks 0–2. Shared IDs are retaine
 | --- | --- | --- | --- | --- | --- |
 | [LD12](variants/small_verified/LD12/model.ant) | 96 | 49 | 197 | 0 | 5.893e-14 |
 
+### Extended protocol checks
+
+The [extended comparison](../../docs/protocol_checks.json) used the same sampling interval and tolerances. Each scenario includes all dynamic states.
+
+| Exports | Scenarios | Duration (h) | Between formats | Against original |
+| --- | --- | --- | --- | --- |
+| 3 | 3 | 61 | 0 | 1.087e-13 |
+
 <!-- end generated inventory -->
 
 ### Archived numerical checks
@@ -254,7 +272,7 @@ The archived 96-state test system passed three protocols and 2,304 scalar deriva
 
 | Check | Why it remains open and what would resolve it |
 |---|---|
-| Full precursor trajectory | The 49-hour comparison covers the reduced 96-state network. The earlier full-size verification job timed out. A matching 13,411-state reference run and reaction-model run are still needed across light transitions. |
+| Full precursor trajectory | The 61-hour comparisons cover three reduced networks of 96 states each. The earlier full-size verification job timed out. A matching 13,411-state reference run and reaction-model run are still needed across light transitions. |
 | Published model identity | The equations come from an adjacent precursor. The final supplement, parameter set and generating scripts are needed to identify changes made for the 2023 paper. |
 | Peripheral receptor binding | The precursor uses coefficients of 0.00329 for free receptor loss and 1 for complex formation. Both are preserved as separate processes. A shared transfer would require confirmation of the receptor scales and units. |
 | Seasonal profiles in Figure 4 | The plotted hormone signal, phase origin and amplitude normalization need confirmation. A common definition is needed across seasons to compare the simulated peaks and amplitudes. |

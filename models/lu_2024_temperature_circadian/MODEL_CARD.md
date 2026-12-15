@@ -6,13 +6,23 @@ Lu L, Li Y, Schloss R, Androulakis IP. Mathematical modeling of temperature-indu
 
 [Metadata and implementation notes](metadata.json) · [Provenance and checksums](provenance.json)
 
-[States](#states) · [Reactions](#reactions) · [Rate rules](#rate-rules) · [Verification](#verification) · [Remaining checks](#remaining-checks)
+[Paper comparison](#paper-comparison) · [States](#states) · [Reactions](#reactions) · [Rate rules](#rate-rules) · [Verification](#verification) · [Remaining checks](#remaining-checks)
 
 ## Model and protocol
 
 The eleven states comprise seven molecular clock variables, active HSF1, inducible HSP, and two temperature signals. All states start at one. A recurring event switches temperature between 38.5 and 35.5 °C every 12 hours.
 
 Time is measured in hours, temperature in degrees Celsius, and cell states use the source model’s numerical scales.
+
+## Paper comparison
+
+The nominal cell follows [Eqs. 1–12 and Table 1](https://doi.org/10.3389/fsysb.2024.1256398). Extra digits for the nine fitted constants are taken from the [author implementation](https://github.com/IPAndroulakis/Temperature-induced-CR/blob/21dc726dc729c5bc15895d388090028aba79e4b6/Codes/Temp_HSF1_PCG_code.m#L1103-L1149). All eleven states start at one. The first warm interval is followed by a cool interval of equal length. The temperature signals are intermediate states. No HPA hormone is produced by this module.
+
+The extended comparison covered 4,800 hours of settling and another 72 hours. In the source plot, transcript peak time is aligned by subtracting 4,812 hours before taking the remainder modulo 24. This introduces a 12-hour offset relative to the protein phase.
+
+Eqs. 13–17 describe population analyses. The author archive contains a 1,000-cell workbook and a 72-member selection. The Figure S3 caption specifies 100 days. The [selection and plotting code](https://github.com/IPAndroulakis/Temperature-induced-CR/blob/21dc726dc729c5bc15895d388090028aba79e4b6/Codes/Temp_HSF1_PCG_code.m#L891-L1054) uses rows 500–1,000 over 20 days for selection and rows 1–500 over 50 days for the Figure 7 nominal estimate. The averaging interval matters when comparing synchrony.
+
+[Source checks and numerical results](../../docs/PAPER_REVIEW.md#lu2024)
 
 ## Reactions and signals
 
@@ -104,6 +114,14 @@ A dash marks an empty role. Modifiers influence the rate without being consumed.
 | --- | --- | --- | --- | --- | --- |
 | Default model | 11 | 24 | 97 | 0 | 1.708e-14 |
 
+### Extended protocol checks
+
+The [extended comparison](../../docs/protocol_checks.json) used the same sampling interval and tolerances. Each scenario includes all dynamic states.
+
+| Exports | Scenarios | Duration (h) | Between formats | Against original |
+| --- | --- | --- | --- | --- |
+| 1 | 1 | 4,872 | 0 | 4.711e-11 |
+
 <!-- end generated inventory -->
 
 ### Archived numerical checks
@@ -114,8 +132,7 @@ Six nominal export tests passed. A 4,800-hour settling run followed by a 72-hour
 
 | Check | Why it remains open and what would resolve it |
 |---|---|
-| Settled single-cell trajectory | The current 24-hour comparison covers the first temperature cycle. The longer archived check used the previous representation. A comparison after the same 4,800-hour settling period would check phase drift in the reaction model. |
-| Population simulations | The export represents one nominal cell. Reproducing the population plots requires the individual parameter sets, initial conditions and temperature histories for each simulated cohort. |
+| Population simulations | The archived cell workbook and selection are available. The membership, averaging windows and temperature histories used for the final panels need to be reconciled with the captions before the population summaries can be compared. |
 | Calibration and peak timing | The three calibration observations constrain three local combinations of nine parameters. The original optimization settings and additional phase observations are needed to resolve the remaining differences in transcript peak timing. |
 | Figures 5 and 6 | Nine discrepancies remained in the original comparison of 594 isolated plot components. Overlapping markers obscure the day associated with several observations. The numerical series are needed for a day-by-day comparison. |
 | Figure 7, six days out of seven | Only 40 of 72 plotted points could be distinguished independently under this schedule, below the required 44. The original coordinates are needed to resolve overlapping points. |

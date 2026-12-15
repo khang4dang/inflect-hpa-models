@@ -8,8 +8,8 @@
   "doi": "10.1177/07487304231188541",
   "publication_url": "https://doi.org/10.1177/07487304231188541",
   "snapshot_date": "2026-12-15",
-  "scientific_evidence_review_date": "2026-12-10",
-  "model_identity": "SCN–HPA–periphery network from the adjacent author precursor.",
+  "scientific_evidence_review_date": "2026-12-15",
+  "model_identity": "SCN–HPA–periphery network expanded from related author code. The final model supplement and two schedule workbooks were unavailable for comparison.",
   "implementation_scope": "200 core cells, 600 shell cells, seven shared HPA states, four shared peripheral transport/receptor states and 1,000 seven-state peripheral clocks: 13,411 dynamic states.",
   "canonical_files": {
     "antimony": "model.ant",
@@ -46,7 +46,7 @@
   ],
   "limitations": [
     "The unavailable target supplement has not established identity between this precursor and the exact 2023 publication model.",
-    "Full-size validation remains incomplete; reduced-size success cannot substitute for full 13,411-state transport verification.",
+    "The full network still needs a trajectory comparison across light switches.",
     "Nuclear bound receptor multiplies transcriptional activation; it is not interchangeable with adding circulating cortisol directly to clock mRNA."
   ],
   "license": {
@@ -95,10 +95,21 @@
   ],
   "canonical_protocol": {
     "variant": "full_precursor/LD12",
-    "description": "The canonical file is the full 13,411-state adjacent author precursor with all-one initials and a recurring LD12 light schedule, beginning with dawn at hour 0 and dusk at hour 12. Smaller verified-network variants are separate models with different state counts. Full-size structural and trajectory validation remains incomplete.",
+    "description": "The expanded precursor uses 13,411 initial values of one, with recurring dawn at hour 0 and dusk at hour 12. Format and derivative checks passed at full size. The three 96-state variants have trajectory comparisons through 61 hours.",
     "archival_verified_window_hours": null,
     "finite_schedule_horizon_hours": null,
     "extends_schedule_automatically": true
   },
-  "representation": "Named reactions with kinetic laws, protocol rules, and events"
+  "representation": "Named reactions with kinetic laws, protocol rules, and events",
+  "paper_review": {
+    "comparison": "MODEL_CARD.md#paper-comparison",
+    "numerical_checks": "../../docs/PAPER_REVIEW.md#li2023",
+    "source_sha256": {
+      "Li2023 pmc_eutils.xml": "d2e2014d17b98757154a86c5552ad343960ad6c5244d06c7450f29c59f8b12d3",
+      "Probability_dependent_prob_Rsyn.m": "9bb7ec804e7db365f5916093eed34727944bf56025816545de3a0d03a1a2c9d2",
+      "Li2023 author_sobol_points.npz": "903f4595f7617f4784ed211684bd1b0fc9fcb996c72f2a57c8a7ce545e62dce5",
+      "Li2023 article.html": "b0fd1aedb6041fd46e8d279f05af81bba2ea8984821e7cb5b961d1be8e4e777e"
+    }
+  },
+  "cort_identity": "Corticosterone on the model concentration scale."
 }

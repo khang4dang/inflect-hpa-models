@@ -6,13 +6,27 @@ Rao R, Androulakis IP. Allostatic adaptation and personalized physiological trad
 
 [Metadata and implementation notes](metadata.json) · [Provenance and checksums](provenance.json)
 
-[States](#states) · [Reactions](#reactions) · [Rate rules](#rate-rules) · [Verification](#verification) · [Remaining checks](#remaining-checks)
+[Paper comparison](#paper-comparison) · [States](#states) · [Reactions](#reactions) · [Rate rules](#rate-rules) · [Verification](#verification) · [Remaining checks](#remaining-checks)
 
 ## Model and protocol
 
 The default grid1 model uses the recorded parameter point, initial state, and author formulation for nuclear receptor loss. Dawn occurs at `7 + 24k` hours and dusk at `21 + 24k` hours through hour 117. A final light-off event occurs at hour 120. Variants include the printed nuclear-loss formulation and separate acute and periodic stress protocols.
 
 Time is measured in hours. Hormone and receptor variables use the source model’s numerical scales.
+
+## Paper comparison
+
+The [paper, pp. 3–5](https://doi.org/10.1038/s41598-019-47605-7), supplementary Eq. S1 and Tables S1–S4 were compared with the [MATLAB archive](https://github.com/AndroulakisGrp/RR_Allostasis_HPA). The default uses the first archived grid point and initial vector. The first `Kp1` is about 6.537, consistent with Table S4 row 7 but above the Table S1 upper bound of 6.
+
+| Term | Printed Eqs. 3, 5, 6 and 13 | Default export and MATLAB |
+|---|---|---|
+| Transit | Index 3 | Four light and five dark stages |
+| Dark input in light-effect removal | Linear | Square of dark stage 4 |
+| Nuclear complex loss | `rf × kre × DRN` | `kre × DRN`, with fraction `rf` recycled |
+
+The variants labeled `printed` change only the nuclear-loss term. The 120-hour light protocol is shorter than the 6,000-hour MATLAB example. All 16 acute tests use the same initial vector and grid point, with four hours measured from onset. Phase-specific equilibration and selection under chronic stress would be needed for the population comparison. In the eight periodic tests, `literal0` uses time in the sinusoid and `literal1` uses the constant 1. These tests isolate the additive CRH input. The MATLAB entrainment procedure also routes the signal through the light response.
+
+[Source checks and numerical results](../../docs/PAPER_REVIEW.md#rao2019)
 
 ## Reactions and signals
 
@@ -22,7 +36,7 @@ The default `GR_recycling` reaction returns part of the nuclear receptor pool to
 
 The [Antimony](model.ant) and [SBML](model.xml) files describe the same reaction network. The [module definition](module.json) lists outputs and schedules. The [interface](interface.json) records states, parameters, initial values, and event targets. The [variants](variants/) directory contains additional protocols.
 
-- HPA/receptor trajectories
+- CRH, ACTH, corticosterone and receptor trajectories
 - Protocol-dependent rhythm and recovery features
 
 <!-- begin generated inventory -->
@@ -146,6 +160,14 @@ Removed states `dark1`, `dark2`, `dark3`, `dark4`, `dark5`, `light1`, `light2`, 
 | --- | --- | --- | --- | --- | --- |
 | Default model | 17 | 24 | 97 | 0 | 6.393e-14 |
 
+### Extended protocol checks
+
+The [extended comparison](../../docs/protocol_checks.json) used the same sampling interval and tolerances. Each scenario includes all dynamic states.
+
+| Exports | Scenarios | Duration (h) | Between formats | Against original |
+| --- | --- | --- | --- | --- |
+| 44 | 44 | 4, 120 | 0 | 2.433e-09 |
+
 <!-- end generated inventory -->
 
 ### Archived numerical checks
@@ -156,10 +178,9 @@ All 44 archived Antimony/SBML/CVODE comparisons passed, covering 20 light protoc
 
 | Check | Why it remains open and what would resolve it |
 |---|---|
-| Light and stress trajectories | The 24-hour trajectory test covers the default light schedule. The 43 other files include alternate light schedules and acute or periodic stress. Comparisons through the full schedule and recovery period are needed to check event timing and accumulated exposure. |
 | Resolve differences between the archived code and the paper | The archive uses a squared darkness term and a different nuclear receptor loss law. The function and settings used for each figure are needed to select the appropriate formulation. |
 | Reproduce population selection | All 11,605 archived parameter vectors ran. Under the reconstructed archive equations, 2,109 missed at least one stated calibration band. The archived bounds also differ from Table S1. Unrounded parameters and the original selection rules are needed to explain these differences. |
 | Match stress responses and entrainment boundaries | None of six acute dose and response formulations matched the readable Figure 2c means. Only two of twelve partial entrainment comparisons passed. The original pulse size, periodic forcing expression, and amplitude convention are needed to repeat these tests. |
-| Verify recovery after light shifts | None of the 24 Figure 4 surface comparisons passed. The text and caption describe different shifts, and the recovery criterion is unclear. The light schedule, shift duration, and rule used to define resynchronization are needed. |
+| Verify recovery after light shifts | Methods specify a 96-hour temporary inversion and a permanent 10-hour delay to 17:00. Figure 4b calls the latter an inversion. The stated threshold is a daily phase difference within three minutes between consecutive CORT peaks. Peak detection, phase wrapping and persistence need confirmation. None of the 24 archived Figure 4 surface comparisons passed. |
 
 Study-specific assumptions and original source records are listed in [metadata.json](metadata.json).

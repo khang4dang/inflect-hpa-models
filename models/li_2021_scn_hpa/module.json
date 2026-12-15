@@ -34,7 +34,7 @@
     {
       "id": "CORT",
       "units": "dimensionless",
-      "interpretation": "Model state; see MODEL_CARD.md for its biological meaning and numerical scale."
+      "interpretation": "Corticosterone on the model concentration scale."
     },
     {
       "id": "DRN",
@@ -63,7 +63,7 @@
   "status": {
     "full_paper_replication": false,
     "clinical_validation": false,
-    "scientific_status": "Source tables and many published results are reproduced; full-paper replication remains open because observation definitions, independent population outcomes and physical mappings remain unresolved.",
+    "scientific_status": "All 23 balances agree with the nominal MATLAB equations. Table 1, the printed equations and the author implementation differ in several coefficients, the transcription denominator and nuclear receptor turnover. Figure-specific observation rules and population recovery remain unresolved.",
     "packaging_validation": "See ../../docs/validation_report.json and model-specific validation.json where present."
   },
   "composition": {

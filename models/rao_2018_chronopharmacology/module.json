@@ -34,7 +34,7 @@
     {
       "id": "CORT",
       "units": "not_declared",
-      "interpretation": "Model state; see MODEL_CARD.md for its biological meaning and numerical scale."
+      "interpretation": "Endogenous cortisol in the human HPA model, on the model concentration scale."
     },
     {
       "id": "GR_bound_N",

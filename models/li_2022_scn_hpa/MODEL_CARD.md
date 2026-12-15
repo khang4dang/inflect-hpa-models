@@ -6,13 +6,32 @@ Li Y, Androulakis IP. Light-induced synchronization of the SCN coupled oscillato
 
 [Metadata and implementation notes](metadata.json) · [Provenance and checksums](provenance.json)
 
-[States](#states) · [Reactions](#reactions) · [Rate rules](#rate-rules) · [Verification](#verification) · [Remaining checks](#remaining-checks)
+[Paper comparison](#paper-comparison) · [States](#states) · [Reactions](#reactions) · [Rate rules](#rate-rules) · [Verification](#verification) · [Remaining checks](#remaining-checks)
 
 ## Model and protocol
 
 The 6,407 states comprise eight states per neuron across 200 core and 600 shell neurons, plus seven shared HPA and receptor states. All states start at one. The default 12-hour light and 12-hour dark cycle begins at dawn with light intensity 1 and `kc = 1/150`. A smaller [example](examples/) contains two core neurons, six shell neurons, and 71 states.
 
 Time is measured in hours. Hormone and receptor variables use the source model’s numerical scales.
+
+## Paper comparison
+
+[Methods, Eqs. 1–34 and supplementary Tables 1–2](https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2022.960351/full) were compared with the [authors’ network equations](https://github.com/IPAndroulakis/SCN_HPA_photoperiod/blob/be22e68b9d5dd1272824f4ad1733937a013e483a/Probablity_dependent_model_properties.m#L533-L637). The 200-core and 600-shell layout comes from the network properties study. Light was disabled in that script. The export uses the [probability study’s daylight response](https://github.com/IPAndroulakis/SCN_HPA_photoperiod/blob/be22e68b9d5dd1272824f4ad1733937a013e483a/Probability_dependent_prob_Rsyn.m#L123-L131). The pairs of light intensity and half-saturation values (0.04, 2) and (1, 50) yield the same fraction.
+
+| Term | Published expression or table | Export following MATLAB |
+|---|---|---|
+| Per/Cry activation, Eqs. 2 and 10 | Full local input | Input halved before exponentiation in the numerator only, activator outside the `k1b` factor in the denominator |
+| VIP driver, Eq. 9 | Transcript | Cytoplasmic PER/CRY, also used for AVP |
+| Shell averages, Eqs. 28 and 30 | Neighbor count | Neighbor count plus one |
+| CRH clearance multiplier, Eq. 19 | Additional inner 1 | `1 + 8 × mean_shell_AVP` |
+| CORT production, Eq. 21 | Saturating | Linear in ACTH |
+| Nuclear receptor loss, Eq. 25 | Fractional | Full loss with 49% recycled |
+| Table 1, rows 30, 33 and 35 | 10.26, 10 and 9 | 9.324, 5 and 8 before cell variation |
+| Table 1, rows 55–56 and 74 | 1, 1 and 0.03 | 1.5, 1.5 and 0.00329 |
+
+The 20 Sobol multipliers span a nominal interval of 0.955–1.015, with base scales of 1.02 and 1.036. This differs from a ±3% interval centered on 1. One network is fixed at connection probability 0.3. Changing day length alone leaves the connections fixed. The seasonal study in Eqs. 31–34 and Figure 10 requires changes to the network.
+
+[Source checks and numerical results](../../docs/PAPER_REVIEW.md#li2022)
 
 ## Reactions and signals
 

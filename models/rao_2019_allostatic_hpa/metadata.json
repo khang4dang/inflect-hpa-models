@@ -8,7 +8,7 @@
   "doi": "10.1038/s41598-019-47605-7",
   "publication_url": "https://doi.org/10.1038/s41598-019-47605-7",
   "snapshot_date": "2026-12-15",
-  "scientific_evidence_review_date": "2026-12-10",
+  "scientific_evidence_review_date": "2026-12-15",
   "model_identity": "Independent reconstruction informed by a recovered author parameter archive; author and printed nuclear-loss interpretations remain separate.",
   "implementation_scope": "HPA/receptor model with light-transit, allostatic/stress and entrainment protocols. Light and stress exports preserve their protocol-specific event semantics.",
   "canonical_files": {
@@ -100,5 +100,16 @@
     "finite_schedule_horizon_hours": 120,
     "extends_schedule_automatically": false
   },
-  "representation": "Named reactions with kinetic laws, protocol rules, and events"
+  "representation": "Named reactions with kinetic laws, protocol rules, and events",
+  "paper_review": {
+    "comparison": "MODEL_CARD.md#paper-comparison",
+    "numerical_checks": "../../docs/PAPER_REVIEW.md#rao2019",
+    "source_sha256": {
+      "rao2019_allostatic.pdf": "964fba2e9756e3fe39d1ee34f0271d14bd5952783fe8d9c5361741e441d54186",
+      "rao2019_allostatic_supplement.docx": "81e48c0de84618afce1ca83ab127c23406cc3e0bd6959b33dd36b12bcf7b6947",
+      "rao2019_allostatic_code.zip": "5fa3ecda93a85ce69b9093dea111a5b65a5f4527aa1efa732ff950f0647bb4a8",
+      "RR_Allostasis_minimal_workspace.mat": "839add82ceee6dce52cecc574d6923a82371f03c60e4f010b3951191f3a067b2"
+    }
+  },
+  "cort_identity": "Corticosterone on the model concentration scale."
 }

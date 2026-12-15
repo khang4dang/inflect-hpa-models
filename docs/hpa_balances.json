@@ -1,0 +1,42 @@
+{
+  "rao_2017": {
+    "files_per_format": 2,
+    "source_values_per_format": 48,
+    "maximum_absolute_source_difference": 0.0,
+    "sbml_balance_checks": 128,
+    "maximum_absolute_balance_difference": 3.552713678800501e-15
+  },
+  "rao_2018": {
+    "files_per_format": 27,
+    "source_values_per_format": 648,
+    "maximum_absolute_source_difference": 0.0,
+    "sbml_balance_checks": 2412,
+    "maximum_absolute_balance_difference": 1.0658141036401503e-14
+  },
+  "rao_2019": {
+    "files_per_format": 44,
+    "source_values_per_format": 3660,
+    "maximum_absolute_source_difference": 5.684341886080802e-14,
+    "sbml_balance_checks": 2736,
+    "maximum_absolute_balance_difference": 2.1316282072803006e-14
+  },
+  "scherholz_2020": {
+    "files_per_format": 18,
+    "source_values_per_format": 432,
+    "maximum_absolute_source_difference": 0.0,
+    "sbml_balance_checks": 1320,
+    "maximum_absolute_balance_difference": 3.552713678800501e-15
+  },
+  "isolated_pk": {
+    "fast": {
+      "peak_time_h": 2.6795783846558234,
+      "peak_level": 0.41301933340617997,
+      "auc_to_infinity": 3.0303030303030303
+    },
+    "slow": {
+      "peak_time_h": 8.32855138258384,
+      "peak_level": 0.310549185280184,
+      "auc_to_infinity": 3.0303030303030303
+    }
+  }
+}

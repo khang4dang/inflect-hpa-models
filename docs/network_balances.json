@@ -1,0 +1,191 @@
+{
+  "status": "pass",
+  "seed": 20261215,
+  "absolute_tolerance": 1e-12,
+  "probe": "One uniform [0.2, 1.4) vector per file in SBML species order, initial forcing",
+  "files": 30,
+  "balances_checked": 32071,
+  "max_absolute_difference": 1.1368683772161603e-13,
+  "models": [
+    {
+      "path": "models/li_2022_scn_hpa/examples/small.xml",
+      "states": 71,
+      "max_absolute_difference": 3.885780586188048e-16,
+      "sha256": "bf2053b3518a34c86b7e3bdb48ebc47917f1cd8ee4b9cb3a64299d25e07ff0f7"
+    },
+    {
+      "path": "models/li_2022_scn_hpa/model.xml",
+      "states": 6407,
+      "max_absolute_difference": 2.4424906541753444e-14,
+      "sha256": "af91001a027c950721843b3f5b581c44372c9bb2da01946bd2bed274881bfd99"
+    },
+    {
+      "path": "models/li_2023_scn_hpa_periphery/model.xml",
+      "states": 13411,
+      "max_absolute_difference": 2.4424906541753444e-14,
+      "sha256": "dd0614b0f90c8e55278327bce115438a3c9603b753e2ababbd49241db08dd96a"
+    },
+    {
+      "path": "models/li_2023_scn_hpa_periphery/variants/small_verified/LD12/model.xml",
+      "states": 96,
+      "max_absolute_difference": 3.885780586188048e-16,
+      "sha256": "02f1da0992ec1b4277a9894c39a936ab24bafa859580f1bffd2e632addb3e20c"
+    },
+    {
+      "path": "models/li_2023_scn_hpa_periphery/variants/small_verified/dark/model.xml",
+      "states": 96,
+      "max_absolute_difference": 3.885780586188048e-16,
+      "sha256": "bfa77129a3174ce4579dde6117b4c602f53cf4ded700c19855a43f1c91c2afbe"
+    },
+    {
+      "path": "models/li_2023_scn_hpa_periphery/variants/small_verified/period30_light10/model.xml",
+      "states": 96,
+      "max_absolute_difference": 3.885780586188048e-16,
+      "sha256": "eb3c7d644900267fd0a9acd49cbc181749cadb4cbca7a48becb610f8a6828c30"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/model.xml",
+      "states": 5507,
+      "max_absolute_difference": 1.1368683772161603e-13,
+      "sha256": "2597d83858ecdee3fbf884164a0503f5363cb93658dbc2a320d54860cc95ebd5"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/full500/literal_supplement_combined/model.xml",
+      "states": 5507,
+      "max_absolute_difference": 1.1368683772161603e-13,
+      "sha256": "07e86f48a0d721cc46d70e2783d9dcd17d0d86cadd959720c67d672117fe22de"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_events/inherited_clock_hypothesis_coupling_changes/model.xml",
+      "states": 40,
+      "max_absolute_difference": 1.7763568394002505e-15,
+      "sha256": "523c9f04b274a23cfc124353e2a741d4d7a7f017d73534c9e821f355e8dcab55"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_events/inherited_clock_hypothesis_jetlag/model.xml",
+      "states": 40,
+      "max_absolute_difference": 1.7763568394002505e-15,
+      "sha256": "8f04a4a61a395d79177fa3a13c5572113e1f48670da17611cdd51d12ab7e6838"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_events/inherited_clock_hypothesis_light_pulse/model.xml",
+      "states": 40,
+      "max_absolute_difference": 1.7763568394002505e-15,
+      "sha256": "be9ed36067bdaecf6666251a353293010fdf786037a7a39c5cbfee43f6ac3cd3"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_events/inherited_clock_hypothesis_pool_changes/model.xml",
+      "states": 40,
+      "max_absolute_difference": 1.7763568394002505e-15,
+      "sha256": "c8e4d9f5e189a7492deedfbd13401d1e85869717488473fd0511be75310442f6"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_events/inherited_clock_hypothesis_stress_pulse/model.xml",
+      "states": 40,
+      "max_absolute_difference": 1.7763568394002505e-15,
+      "sha256": "432297a3125fb237c6474639018f849ee59ac500ab5798b6ffb731e8b0791c28"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_events/literal_supplement_coupling_changes/model.xml",
+      "states": 40,
+      "max_absolute_difference": 1.7763568394002505e-15,
+      "sha256": "272e23ac5526785dff8521dfb10c1995d26a6bf956533475f7ceaba4bfb3382b"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_events/literal_supplement_jetlag/model.xml",
+      "states": 40,
+      "max_absolute_difference": 1.7763568394002505e-15,
+      "sha256": "60bb0bc38cb190ac8969f0743d32e1d833055863d5ea9361e7b7bb82ce47a8f1"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_events/literal_supplement_light_pulse/model.xml",
+      "states": 40,
+      "max_absolute_difference": 1.7763568394002505e-15,
+      "sha256": "7671f28b1f621f8262af6c25205e387c5213f37145f0b96b241a68198fdb97b9"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_events/literal_supplement_pool_changes/model.xml",
+      "states": 40,
+      "max_absolute_difference": 1.7763568394002505e-15,
+      "sha256": "bfca7de8e57a2fed71fff2af5416997a28174327995b8f8d32c154cad807340c"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_events/literal_supplement_stress_pulse/model.xml",
+      "states": 40,
+      "max_absolute_difference": 1.7763568394002505e-15,
+      "sha256": "44d6139fd775747cb77f7e8c49da3ebd0da343488d67e10eed933e19e239cb49"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_network/inherited_clock_hypothesis_mutual_DD_inactive/model.xml",
+      "states": 40,
+      "max_absolute_difference": 1.7763568394002505e-15,
+      "sha256": "7d75f7e3e30f05143aeb5fbb4a3e55ad09d20c4fcffa5ae2496d6a6cb353567e"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_network/inherited_clock_hypothesis_mutual_LD_active/model.xml",
+      "states": 40,
+      "max_absolute_difference": 1.7763568394002505e-15,
+      "sha256": "f0cd06ec1d0e66d65f4bae4fff8e2f7f1db1be5f8db8aba5eb7c6461259fa4d8"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_network/inherited_clock_hypothesis_self_DD_inactive/model.xml",
+      "states": 40,
+      "max_absolute_difference": 1.7763568394002505e-15,
+      "sha256": "c1d8fc9fe898bc96dcf73ef6d47b4d7aed98f42ddc87a7018226ae60d2a723ef"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_network/inherited_clock_hypothesis_self_LD_active/model.xml",
+      "states": 40,
+      "max_absolute_difference": 1.7763568394002505e-15,
+      "sha256": "17be3884b9b5f2a788b4f36b46fa5011c8847b6af522dee1af417c2a2ecc439a"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_network/inherited_clock_hypothesis_uncoupled_DD_inactive/model.xml",
+      "states": 40,
+      "max_absolute_difference": 1.7763568394002505e-15,
+      "sha256": "2c077f3f2ca209c40a001684682c32c10ab06e85c6bb5812b8da64557c51ff60"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_network/inherited_clock_hypothesis_uncoupled_LD_active/model.xml",
+      "states": 40,
+      "max_absolute_difference": 1.7763568394002505e-15,
+      "sha256": "171df0d60515a33fd8de93b31630ba2460c0e7fe91bbd8ec59b7a957b8d50a6d"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_network/literal_supplement_mutual_DD_inactive/model.xml",
+      "states": 40,
+      "max_absolute_difference": 1.7763568394002505e-15,
+      "sha256": "dfad5d776101ff09032e1c673fe5ce329ce8058d9b0b9829a7a99169302bdc71"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_network/literal_supplement_mutual_LD_active/model.xml",
+      "states": 40,
+      "max_absolute_difference": 1.7763568394002505e-15,
+      "sha256": "e0f68503c642551c234fd00ece6d1d419907e440968303b0af43beea9f8d983f"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_network/literal_supplement_self_DD_inactive/model.xml",
+      "states": 40,
+      "max_absolute_difference": 1.7763568394002505e-15,
+      "sha256": "10208714a005d90e5c218e204ed9bf9d70a271b6b497d70aa8c5ad302eb7d8bb"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_network/literal_supplement_self_LD_active/model.xml",
+      "states": 40,
+      "max_absolute_difference": 1.7763568394002505e-15,
+      "sha256": "d2172c9ddd9e35adb0d099d0f995ada9a055b96e112df7fa12752fbf2d920473"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_network/literal_supplement_uncoupled_DD_inactive/model.xml",
+      "states": 40,
+      "max_absolute_difference": 1.7763568394002505e-15,
+      "sha256": "afe5282a4a0f72173fbeb741868a67005c88b339fe20a34c4b9d189610de452e"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_network/literal_supplement_uncoupled_LD_active/model.xml",
+      "states": 40,
+      "max_absolute_difference": 1.7763568394002505e-15,
+      "sha256": "d23a91caef27f33f1f56796b69f9e4ae9563c74b835a419cb45b78b90f2795a5"
+    }
+  ]
+}

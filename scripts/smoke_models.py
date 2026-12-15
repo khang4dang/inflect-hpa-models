@@ -22,15 +22,21 @@ VARIANTS = {
 }
 
 
-def simulate(source, hours, selections):
+def simulate(source, hours, selections, parameters=None):
     runner = roadrunner.RoadRunner(source)
+    for name, value in (parameters or {}).items():
+        runner[name] = value
     runner.integrator.relative_tolerance = 1e-9
     runner.integrator.absolute_tolerance = 1e-11
     runner.integrator.maximum_num_steps = 100000
-    return np.asarray(runner.simulate(0, hours, hours * 4 + 1, selections=selections))
+    trace = np.asarray(runner.simulate(0, hours, hours * 4 + 1, selections=selections))
+    if trace.shape != (hours * 4 + 1, len(selections)) or not np.isfinite(trace).all():
+        raise ValueError("Incomplete or non-finite trajectory")
+    np.testing.assert_allclose(trace[:, 0], np.arange(hours * 4 + 1) / 4, rtol=0, atol=1e-8)
+    return trace
 
 
-def check(path, hours, reference):
+def check(path, hours, reference, parameters=None, verify=None, signals=()):
     folder = ROOT / "models" / path
     if (folder / "interface.json").exists():
         interface = json.loads((folder / "interface.json").read_text())
@@ -40,22 +46,32 @@ def check(path, hours, reference):
         states = [s.get("id") for s in doc.findall(".//{*}species")
                   if s.get("boundaryCondition") == "false"]
         states += [s.get("variable") for s in doc.findall(".//{*}rateRule")]
-    selections = ["time", *states]
+    selections = ["time", *states, *signals]
     antimony.clearPreviousLoads()
     if antimony.loadAntimonyFile(str(folder / "model.ant")) < 0:
         raise RuntimeError(antimony.getLastError())
     converted = antimony.getSBMLString(antimony.getMainModuleName())
-    ant = simulate(converted, hours, selections)
-    sbml = simulate(str(folder / "model.xml"), hours, selections)
+    def run(source):
+        data = simulate(source, hours, selections, parameters)
+        if verify:
+            verify({key: data[:, i] for i, key in enumerate(selections)})
+        return data
+
+    ant = run(converted)
+    sbml = run(str(folder / "model.xml"))
     error = float(np.max(np.abs(ant - sbml) / (1 + np.abs(sbml))))
     passed = bool(np.isfinite(error) and error <= 1e-7)
     result = {"model_id": path, "states": len(states), "horizon_hours": hours,
               "samples": len(sbml), "max_scaled_format_difference": error, "tolerance": 1e-7,
               "sha256": {name: hashlib.sha256((folder / name).read_bytes()).hexdigest()
                          for name in ("model.ant", "model.xml")}}
+    if signals:
+        result["additional_signals"] = list(signals)
+    if parameters:
+        result["overrides"] = parameters
     if reference:
         baseline = reference / "models" / path / "model.xml"
-        before = simulate(str(baseline), hours, selections)
+        before = run(str(baseline))
         difference = float(np.max(np.abs(sbml - before) / (1 + np.abs(before))))
         result["max_scaled_rate_rule_difference"] = difference
         result["rate_rule_sha256"] = hashlib.sha256(baseline.read_bytes()).hexdigest()

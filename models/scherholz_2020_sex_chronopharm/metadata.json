@@ -8,7 +8,7 @@
   "doi": "10.1080/07420528.2019.1660357",
   "publication_url": "https://doi.org/10.1080/07420528.2019.1660357",
   "snapshot_date": "2026-12-15",
-  "scientific_evidence_review_date": "2026-12-10",
+  "scientific_evidence_review_date": "2026-12-15",
   "model_identity": "Independent coupled rat HPA/PK reconstruction; B3/B4 qualified variants and the derivative-only F3 interpretation are distinct.",
   "implementation_scope": "HPA/receptor/light dynamics with IV and oral drug delivery under declared receptor and transit hypotheses. The corrected export series preserves full initial-value precision.",
   "canonical_files": {
@@ -99,5 +99,14 @@
     "finite_schedule_horizon_hours": null,
     "extends_schedule_automatically": true
   },
-  "representation": "Named reactions with kinetic laws, protocol rules, and events"
+  "representation": "Named reactions with kinetic laws, protocol rules, and events",
+  "paper_review": {
+    "comparison": "MODEL_CARD.md#paper-comparison",
+    "numerical_checks": "../../docs/PAPER_REVIEW.md#scherholz2020",
+    "source_sha256": {
+      "scherholz2020_chronopharm.html": "8b978fb0da14ad275bfdf4146472ae1ea5bee04c1328fc0359f7799b9c4957ee",
+      "icbi_a_1660357_sm9120.pdf": "1987e6b3d2bf24fe91453734a435cc024dd578c5b80b429f9bf741a9c21f174e"
+    }
+  },
+  "cort_identity": "Corticosterone on the model concentration scale."
 }

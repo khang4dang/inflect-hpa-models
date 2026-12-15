@@ -2,14 +2,14 @@
   "schema_version": "1.0",
   "id": "rao_2018_chronopharmacology",
   "short_name": "Rao2018",
-  "title": "Modeling the influence of chronopharmacological administration of synthetic glucocorticoids",
+  "title": "Modeling the influence of chronopharmacological administration of synthetic glucocorticoids on the hypothalamic-pituitary-adrenal axis",
   "publication_year": 2018,
   "citation": "Rao RT, Scherholz ML, Androulakis IP. Modeling the Influence of Chronopharmacological Administration of Synthetic Glucocorticoids on the Hypothalamic-Pituitary-Adrenal Axis. Chronobiology International. 2018;35(12):1619–1636.",
   "doi": "10.1080/07420528.2018.1498098",
   "publication_url": "https://doi.org/10.1080/07420528.2018.1498098",
   "snapshot_date": "2026-12-15",
-  "scientific_evidence_review_date": "2026-12-10",
-  "model_identity": "Independent coupled HPA/PK reconstruction with explicit inherited equation hypotheses.",
+  "scientific_evidence_review_date": "2026-12-15",
+  "model_identity": "Human HPA model with endogenous cortisol and synthetic glucocorticoid pharmacokinetics.",
   "implementation_scope": "HPA/receptor/light equations coupled to IV, fast oral or slow oral synthetic glucocorticoid delivery. Nine equation/route layouts and 27 archived portability cases are available.",
   "canonical_files": {
     "antimony": "model.ant",
@@ -41,12 +41,12 @@
     "Named light/receptor equation hypothesis"
   ],
   "outputs": [
-    "Endogenous corticosterone and HPA/receptor states",
+    "Endogenous cortisol and HPA/receptor states",
     "Normalized synthetic drug and delivery-compartment states"
   ],
   "limitations": [
     "Physical dose, bioavailability, distribution volume and relative binding potency are unresolved; normalized model dose is not a clinical dose.",
-    "Missing constants, transit indexing, nuclear-receptor loss and challenge semantics remain explicit alternatives.",
+    "Transit indexing and nuclear receptor loss vary by hypothesis. The paper names a CRH challenge but refers to the ACTH equation. These dosing protocols omit hormone challenges.",
     "Some source comparisons involve an inferred candidate; fitting to published model curves is not independent biological validation."
   ],
   "license": {
@@ -100,5 +100,14 @@
     "finite_schedule_horizon_hours": 72,
     "extends_schedule_automatically": false
   },
-  "representation": "Named reactions with kinetic laws, protocol rules, and events"
+  "representation": "Named reactions with kinetic laws, protocol rules, and events",
+  "paper_review": {
+    "comparison": "MODEL_CARD.md#paper-comparison",
+    "numerical_checks": "../../docs/PAPER_REVIEW.md#rao2018",
+    "source_sha256": {
+      "rao2018_chrono.html": "45801c28894f8d40eb53ef1cfb486e0cfa9db2bf70c9a8a3bbea39ca1cdab05d",
+      "icbi_a_1498098_sm8609.pdf": "bc26240a2342375aa30e2226351fe294623a08f5d2c3bcae0822b6306e158d93"
+    }
+  },
+  "cort_identity": "Endogenous cortisol in the human HPA model, on the model concentration scale."
 }

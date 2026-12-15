@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "snapshot_date": "2026-12-15",
-  "scientific_evidence_review_date": "2026-12-10",
+  "scientific_evidence_review_date": "2026-12-15",
   "model_count": 10,
   "licensing_status": "unspecified",
   "clinical_validation": false,
@@ -26,7 +26,7 @@
       "id": "rao_2018_chronopharmacology",
       "short_name": "Rao2018",
       "doi": "10.1080/07420528.2018.1498098",
-      "model_identity": "Independent coupled HPA/PK reconstruction with explicit inherited equation hypotheses.",
+      "model_identity": "Human HPA model with endogenous cortisol and synthetic glucocorticoid pharmacokinetics.",
       "implementation_scope": "HPA/receptor/light equations coupled to IV, fast oral or slow oral synthetic glucocorticoid delivery. Nine equation/route layouts and 27 archived portability cases are available.",
       "formats": [
         "Antimony",
@@ -92,7 +92,7 @@
         "Antimony",
         "SBML"
       ],
-      "scientific_status": "Source tables and many published results are reproduced; full-paper replication remains open because observation definitions, independent population outcomes and physical mappings remain unresolved.",
+      "scientific_status": "All 23 balances agree with the nominal MATLAB equations. Table 1, the printed equations and the author implementation differ in several coefficients, the transcription denominator and nuclear receptor turnover. Figure-specific observation rules and population recovery remain unresolved.",
       "complete_paper_replication": false,
       "clinical_validation": false,
       "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json."
@@ -101,7 +101,7 @@
       "id": "li_2022_scn_hpa",
       "short_name": "Li2022",
       "doi": "10.3389/fendo.2022.960351",
-      "model_identity": "Independent source-form SCN network/HPA implementation; fixed-topology Antimony/SBML export with full-equation derivative checks and a smaller-network trajectory check.",
+      "model_identity": "Fixed SCN graph with the authors’ MATLAB kinetics, a 12-hour photoperiod and seven shared HPA states. Differences from Eqs. 2, 9, 10, 19, 21, 25, 28 and 30 and Supplementary Table 1 are detailed in the model card.",
       "implementation_scope": "200 SCN core and 600 shell neurons, each with eight states, plus seven shared HPA/receptor states: 6,407 dynamic states. The HPA subsystem does not feed back into the neuronal network.",
       "formats": [
         "Antimony",
@@ -116,7 +116,7 @@
       "id": "li_2023_scn_hpa_periphery",
       "short_name": "Li2023",
       "doi": "10.1177/07487304231188541",
-      "model_identity": "SCN–HPA–periphery network from the adjacent author precursor.",
+      "model_identity": "SCN–HPA–periphery network expanded from related author code. The final model supplement and two schedule workbooks were unavailable for comparison.",
       "implementation_scope": "200 core cells, 600 shell cells, seven shared HPA states, four shared peripheral transport/receptor states and 1,000 seven-state peripheral clocks: 13,411 dynamic states.",
       "formats": [
         "Antimony",
@@ -146,7 +146,7 @@
       "id": "li_2024_gcn2_hpa",
       "short_name": "Li2024",
       "doi": "10.1152/physiolgenomics.00030.2024",
-      "model_identity": "Independent final-journal-article reconstruction with literal and inherited-clock interpretations; synthetic neuronal population.",
+      "model_identity": "GCN2 and HPA model with a synthetic neuronal population. The literal_supplement variant implements supplementary Eq. 12. The default uses an alternative powered denominator.",
       "implementation_scope": "500 eleven-state neurons with integrated-stress-response/circadian dynamics and seven shared HPA/receptor states: 5,507 dynamic states.",
       "formats": [
         "Antimony",

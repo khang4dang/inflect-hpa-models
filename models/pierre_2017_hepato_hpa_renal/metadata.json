@@ -8,7 +8,7 @@
   "doi": "10.1177/0748730417729929",
   "publication_url": "https://doi.org/10.1177/0748730417729929",
   "snapshot_date": "2026-12-15",
-  "scientific_evidence_review_date": "2026-12-10",
+  "scientific_evidence_review_date": "2026-12-15",
   "model_identity": "Independent full 32-state source reconstruction with explicit BMAL-loss and numerical unit interpretations.",
   "implementation_scope": "Coupled endocrine, glucocorticoid receptor, peripheral clock, inflammation, cortisol/cortisone conversion and clearance dynamics.",
   "canonical_files": {
@@ -100,5 +100,13 @@
     "finite_schedule_horizon_hours": null,
     "extends_schedule_automatically": true
   },
-  "representation": "Named reactions with kinetic laws, protocol rules, and events"
+  "representation": "Named reactions with kinetic laws, protocol rules, and events",
+  "paper_review": {
+    "comparison": "MODEL_CARD.md#paper-comparison",
+    "numerical_checks": "../../docs/PAPER_REVIEW.md#pierre2017",
+    "source_sha256": {
+      "pierre-et-al-2017-the-hepato-hypothalamic-pituitary-adrenal-renal-axis-mathematical-modeling-of-cortisol-s-production.pdf": "aa4fcb56a85e520c07fd821d50841ab81fc54bae89b0347f21dbec4dc8e52312",
+      "Pierre2017 supplementary_material.pdf": "aad30ac65edb3bc2e8b4d69d4fc3d1d64bbcc19bfaa61d7c0712cdcb038da7df"
+    }
+  }
 }

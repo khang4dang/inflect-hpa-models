@@ -19,8 +19,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8693,
-      "sha256": "0f97f0d51f66b5d51d0fedd67d3eafecee41a9ba9e193f34008ce40147289912"
+      "bytes": 9410,
+      "sha256": "00308bbe2a9201d876d899b73a2622092feddd5baa7edcf162339a933c563b13"
     },
     {
       "path": "catalog.json",
@@ -29,18 +29,38 @@
     },
     {
       "path": "docs/MODULE_INTERFACE.md",
-      "bytes": 3226,
-      "sha256": "e551399e3e4fe48020d3289de7493c2c65c3212ff4dab1bfc78344807588602d"
+      "bytes": 3647,
+      "sha256": "77f8e53caacc7af8e27870a924ade15312d20eb40b2387401b148367c3e73b31"
+    },
+    {
+      "path": "docs/PAPER_REVIEW.md",
+      "bytes": 9407,
+      "sha256": "1417e7cc12ca450242225ba39d7bc2e4e544b613be7954cf2e05b0d57612b3d8"
+    },
+    {
+      "path": "docs/hpa_balances.json",
+      "bytes": 1264,
+      "sha256": "356a65acccfff2efc4f7ab4c121d4ea15d592e332f373b9141d463aed434a8ab"
     },
     {
       "path": "docs/model_status.json",
-      "bytes": 10332,
-      "sha256": "5bb1f3b416a29d8c1a4d5bb5c0b77012173000ca88d0cb07ef92392d9720a2e3"
+      "bytes": 10599,
+      "sha256": "f6a7980e4df81f178d2c1f46e9e4e289b7377a688a13ad393ddd111728807609"
+    },
+    {
+      "path": "docs/network_balances.json",
+      "bytes": 8539,
+      "sha256": "81ca638c6135e6676c146f3d9384a760ff3773a05de7a03cde6de281b2527a1b"
     },
     {
       "path": "docs/process_comparison.json",
       "bytes": 52348,
       "sha256": "377ee588520564b5988a1e670632e307694561ff301be1a9c0929b6dc4c921fb"
+    },
+    {
+      "path": "docs/protocol_checks.json",
+      "bytes": 78829,
+      "sha256": "3288165906406ded888c81dbe7653a511bce6f69c78a1a705276d0f3fe0be5a3"
     },
     {
       "path": "docs/smoke_report.json",
@@ -55,12 +75,12 @@
     {
       "path": "docs/validation_report.json",
       "bytes": 77833,
-      "sha256": "dce9e128a341921b77ab12340bd119a3e18f8a51eca5359378026aef26e93bc2"
+      "sha256": "c6f40643d63fe40100bb6d251e01d7d0635d8062c7879f6dae56c8816c01345e"
     },
     {
       "path": "models/li_2021_scn_hpa/MODEL_CARD.md",
-      "bytes": 10337,
-      "sha256": "5e0f731bb41449e5d2355933ac510c12db352113302d2f5b4e2435c0846b49f8"
+      "bytes": 12147,
+      "sha256": "d8415eb8f68658c06ca5590fbd044d3bffc5ff4df94ee8966edcc2ba542f7d3e"
     },
     {
       "path": "models/li_2021_scn_hpa/interface.json",
@@ -69,8 +89,8 @@
     },
     {
       "path": "models/li_2021_scn_hpa/metadata.json",
-      "bytes": 5495,
-      "sha256": "a92b6e4ca0b32828c1178b72d408721fc45bc7fcf3d2a7f7e3bd9d3e38330dd8"
+      "bytes": 6298,
+      "sha256": "12e9957143602788ece07ae3cbad6d557b4a227b08662afae92da6f44136a4df"
     },
     {
       "path": "models/li_2021_scn_hpa/model.ant",
@@ -84,8 +104,8 @@
     },
     {
       "path": "models/li_2021_scn_hpa/module.json",
-      "bytes": 3043,
-      "sha256": "072343347fe07c984bb2d59c721f8e4173180f9342d31e26a998fe180c52b376"
+      "bytes": 3102,
+      "sha256": "63f9c8553c4c976103d381198e508e76c446f6bb0d966216678dd6e0a267a6f5"
     },
     {
       "path": "models/li_2021_scn_hpa/provenance.json",
@@ -94,8 +114,8 @@
     },
     {
       "path": "models/li_2022_scn_hpa/MODEL_CARD.md",
-      "bytes": 12456,
-      "sha256": "f56cd1b93ae1d4a96783a4a1444dffcfb226a6e7cc1a382a16dc36e6a667333c"
+      "bytes": 14496,
+      "sha256": "bdbd840750d59962a5798ed164363db0ff4949e22b21fe6ea568da20666eb142"
     },
     {
       "path": "models/li_2022_scn_hpa/examples/small.ant",
@@ -134,8 +154,8 @@
     },
     {
       "path": "models/li_2022_scn_hpa/metadata.json",
-      "bytes": 6044,
-      "sha256": "6f81b5be2eeeefc51fbe3d8eb8feb6793d43ad317503979daead747d533b3a58"
+      "bytes": 6974,
+      "sha256": "f5b42f78b2db213975edcf2670bff2b6537261e13cf17a5c253482a7c2bf28df"
     },
     {
       "path": "models/li_2022_scn_hpa/model.ant",
@@ -149,8 +169,8 @@
     },
     {
       "path": "models/li_2022_scn_hpa/module.json",
-      "bytes": 2786,
-      "sha256": "db0eda92ac6ab37f6898868c10b94b7458b5222c08c9836f2266fde9714d827c"
+      "bytes": 2756,
+      "sha256": "89defb0f44af1baa6ca53938aa1d7e0ee03dd1a6bf48c131a6d38f4f4866576e"
     },
     {
       "path": "models/li_2022_scn_hpa/provenance.json",
@@ -164,8 +184,8 @@
     },
     {
       "path": "models/li_2023_scn_hpa_periphery/MODEL_CARD.md",
-      "bytes": 15632,
-      "sha256": "119907c5e673eadf75cae8a1a452f2d3cfa27e512d7c679241d60e977670ba0a"
+      "bytes": 17820,
+      "sha256": "0767d31887b04c86b50a4de624e878840b486cd40b940e152746be22fe8b0365"
     },
     {
       "path": "models/li_2023_scn_hpa_periphery/interface.json",
@@ -219,8 +239,8 @@
     },
     {
       "path": "models/li_2023_scn_hpa_periphery/metadata.json",
-      "bytes": 5605,
-      "sha256": "45f9f7b860ae73294b76b5229c2d3856ea352c617c48ce924755106ad2698516"
+      "bytes": 6196,
+      "sha256": "a887e8d0b6687d72972614cf9012e9809fb8c28b83f30d4b8ef8586eb582891b"
     },
     {
       "path": "models/li_2023_scn_hpa_periphery/model.ant",
@@ -234,8 +254,8 @@
     },
     {
       "path": "models/li_2023_scn_hpa_periphery/module.json",
-      "bytes": 2985,
-      "sha256": "6dcfa1ffb43f189b784131b6301282e0153e4d127fb5b392f0740df776b26d4d"
+      "bytes": 2955,
+      "sha256": "5c2c2b60a48327f3fed882b32fcab3e2987ffa6724ad874d90b3d6f67744be76"
     },
     {
       "path": "models/li_2023_scn_hpa_periphery/provenance.json",
@@ -274,8 +294,8 @@
     },
     {
       "path": "models/li_2024_gcn2_hpa/MODEL_CARD.md",
-      "bytes": 13895,
-      "sha256": "43fc6a6176a48f00a6ba24a62f3297acf0fc6a43199ebb69b43dd8fa4b421158"
+      "bytes": 16020,
+      "sha256": "5cc520366868fae84fe41c75985681cd38406d5c6d3c62116457831f957c3d62"
     },
     {
       "path": "models/li_2024_gcn2_hpa/interface.json",
@@ -299,8 +319,8 @@
     },
     {
       "path": "models/li_2024_gcn2_hpa/metadata.json",
-      "bytes": 5979,
-      "sha256": "345d6fa0e3bf43b11afcc2b13cad53c68274fe5557ac871b195de698ae10f751"
+      "bytes": 6553,
+      "sha256": "322b7e5537d698e9b94c0dc9d2d5e89c2c5b35f5d5377850c7aeda2649d7aa03"
     },
     {
       "path": "models/li_2024_gcn2_hpa/model.ant",
@@ -314,8 +334,8 @@
     },
     {
       "path": "models/li_2024_gcn2_hpa/module.json",
-      "bytes": 2756,
-      "sha256": "884a99c3c9931afa2e6b671a5381203c7be2cae2d654d42fe66e7f158e9d4160"
+      "bytes": 2726,
+      "sha256": "e62ea1946a59467886210cc767ba1059551f2914b17ec2df75409cafd0cd6760"
     },
     {
       "path": "models/li_2024_gcn2_hpa/provenance.json",
@@ -554,8 +574,8 @@
     },
     {
       "path": "models/lu_2024_temperature_circadian/MODEL_CARD.md",
-      "bytes": 7074,
-      "sha256": "021a915ccb5741e860fa077d1b896d082ac41908f1dfc54ecc65b746878a7a25"
+      "bytes": 8606,
+      "sha256": "0eb14b452f7117069ae3d5b11b9805ba641299142918b2eea650565055e699dc"
     },
     {
       "path": "models/lu_2024_temperature_circadian/interface.json",
@@ -564,8 +584,8 @@
     },
     {
       "path": "models/lu_2024_temperature_circadian/metadata.json",
-      "bytes": 5443,
-      "sha256": "10daadacb476ba07518199ebda228a0440f6094b37e401cc2d53b825e2825f78"
+      "bytes": 6114,
+      "sha256": "b67e3487a6ac0bcde62e84474e380ed0f3908ef58d6901356a1640c6b7b895b6"
     },
     {
       "path": "models/lu_2024_temperature_circadian/model.ant",
@@ -589,8 +609,8 @@
     },
     {
       "path": "models/pierre_2017_hepato_hpa_renal/MODEL_CARD.md",
-      "bytes": 10725,
-      "sha256": "068bb5e3530aefd7c541ba832dcf6c514a2347c888872c50e680a8f05be51fe2"
+      "bytes": 12226,
+      "sha256": "f41115060805f32906464edd102f7755937b5fbceb4348374914be77d803f564"
     },
     {
       "path": "models/pierre_2017_hepato_hpa_renal/interface.json",
@@ -599,8 +619,8 @@
     },
     {
       "path": "models/pierre_2017_hepato_hpa_renal/metadata.json",
-      "bytes": 5632,
-      "sha256": "238d3b8c79dc3a34a28d956b8132eaf8caa138e9023fbf5c2177f86252d6ef8b"
+      "bytes": 6116,
+      "sha256": "ce7c0e93299614f24de9837d27399333765a3a04df1ce0c2559e4958bc6e954a"
     },
     {
       "path": "models/pierre_2017_hepato_hpa_renal/model.ant",
@@ -624,8 +644,8 @@
     },
     {
       "path": "models/rao_2017_hpa_variability/MODEL_CARD.md",
-      "bytes": 7960,
-      "sha256": "333d2e2a4f2274348304361ba85351768df342fd661c91cbcc3a071d8c634bf6"
+      "bytes": 9222,
+      "sha256": "56d5539f12451ea2527e845c322c5574c4a044bc7c3153df4628d53904cdc9c7"
     },
     {
       "path": "models/rao_2017_hpa_variability/interface.json",
@@ -634,8 +654,8 @@
     },
     {
       "path": "models/rao_2017_hpa_variability/metadata.json",
-      "bytes": 5554,
-      "sha256": "810c758cc6b22b42883d72c55fb0d0d2a0878ea9a03addca40a2da5d9855f1be"
+      "bytes": 6037,
+      "sha256": "b45f06be6a71cd8b9b23b8a42dd8fd956e5166719b0c663cecbbbe9dc8e17fbc"
     },
     {
       "path": "models/rao_2017_hpa_variability/model.ant",
@@ -649,8 +669,8 @@
     },
     {
       "path": "models/rao_2017_hpa_variability/module.json",
-      "bytes": 2644,
-      "sha256": "3e5bf7723a5af80d65e088e7bed5ebbe6886535961aa77db4923194840a23342"
+      "bytes": 2614,
+      "sha256": "0e4312175a98dcc7e876fce2c60495e9b2ba3bca6160b61e4054fc322f4ee62d"
     },
     {
       "path": "models/rao_2017_hpa_variability/provenance.json",
@@ -669,8 +689,8 @@
     },
     {
       "path": "models/rao_2018_chronopharmacology/MODEL_CARD.md",
-      "bytes": 12141,
-      "sha256": "2158aeb65bf79c1dfaab7ad035faf4e8e79ea160ea41fab4f37105aa4f7eef5e"
+      "bytes": 13647,
+      "sha256": "e94d5a72f937c491ea4a17d6198b2c2f300e465413ad164899b50bd98821f94b"
     },
     {
       "path": "models/rao_2018_chronopharmacology/interface.json",
@@ -679,8 +699,8 @@
     },
     {
       "path": "models/rao_2018_chronopharmacology/metadata.json",
-      "bytes": 5627,
-      "sha256": "ae3f6ac94083c2ceb3a0d0326086ce9d1cfc6d736b1beedc3fba1386f2c8de24"
+      "bytes": 6195,
+      "sha256": "b7296974b379cbe62211126ce3890a2176296780494f26e7c1ebee07fa761fcf"
     },
     {
       "path": "models/rao_2018_chronopharmacology/model.ant",
@@ -694,8 +714,8 @@
     },
     {
       "path": "models/rao_2018_chronopharmacology/module.json",
-      "bytes": 2855,
-      "sha256": "90dc85e064944159a3c2aff214f1f7ee1dadaa3c987c3ec7fe1a843beac62ed7"
+      "bytes": 2854,
+      "sha256": "e2dde895104cf7cd9aef75828ec05d8bc3de069eb7ceca0dc4f280d50dc8671a"
     },
     {
       "path": "models/rao_2018_chronopharmacology/provenance.json",
@@ -964,8 +984,8 @@
     },
     {
       "path": "models/rao_2019_allostatic_hpa/MODEL_CARD.md",
-      "bytes": 13016,
-      "sha256": "47b9fe6b77b43b59f5f3ba3527159ba6e271a019eeb0da17cb0cc2acdbfba04b"
+      "bytes": 14592,
+      "sha256": "a66776cb27614781b084f4b188903ae4427690e48866dbe6741a00b984e02822"
     },
     {
       "path": "models/rao_2019_allostatic_hpa/interface.json",
@@ -974,8 +994,8 @@
     },
     {
       "path": "models/rao_2019_allostatic_hpa/metadata.json",
-      "bytes": 5540,
-      "sha256": "8327ba2fdcebaf92e72f2b9e7790aed19de5749f59a4449959230ca2d024dd45"
+      "bytes": 6208,
+      "sha256": "24067c22146073b03e99f1c6228b2cc7f43ac7584cf81ac2218d61b48ca813a0"
     },
     {
       "path": "models/rao_2019_allostatic_hpa/model.ant",
@@ -989,8 +1009,8 @@
     },
     {
       "path": "models/rao_2019_allostatic_hpa/module.json",
-      "bytes": 2632,
-      "sha256": "ac5e32bab2f779cb7a52f72e2b4614439d32af30a883e12d2cf600b927884bf7"
+      "bytes": 2602,
+      "sha256": "3a89c58fe7ee51a1eaf352e37759105d5b482d89837800a0db33d99dd5205573"
     },
     {
       "path": "models/rao_2019_allostatic_hpa/provenance.json",
@@ -1429,8 +1449,8 @@
     },
     {
       "path": "models/scherholz_2020_sex_chronopharm/MODEL_CARD.md",
-      "bytes": 10402,
-      "sha256": "54ed94bc533f0ffb55a5b9a1c222dff1432f710021e5ddcad6a22eb447f2ff76"
+      "bytes": 11678,
+      "sha256": "9bec358ddeb423a5f0de495fcf63e551edaf4dbae1e64754a9af9afe85fca775"
     },
     {
       "path": "models/scherholz_2020_sex_chronopharm/interface.json",
@@ -1439,8 +1459,8 @@
     },
     {
       "path": "models/scherholz_2020_sex_chronopharm/metadata.json",
-      "bytes": 5575,
-      "sha256": "f4f11e997927a7cb40a4ceca11cbec98e10cbcc78c10514c015c063c21505422"
+      "bytes": 6030,
+      "sha256": "c4e953a636ea9d8eba170d30db04c04e560a84f04e841388c3b3e23ec66a1c9a"
     },
     {
       "path": "models/scherholz_2020_sex_chronopharm/model.ant",
@@ -1454,8 +1474,8 @@
     },
     {
       "path": "models/scherholz_2020_sex_chronopharm/module.json",
-      "bytes": 2914,
-      "sha256": "9143d8f1547935df0299d8e10e4f564642f717cfdf933b10186ddd0f510a8318"
+      "bytes": 2884,
+      "sha256": "e3d185158aeadcedfca42cfa25dad2a904267bed3f27b6fa40f09c8bd104796d"
     },
     {
       "path": "models/scherholz_2020_sex_chronopharm/provenance.json",
@@ -1679,18 +1699,38 @@
     },
     {
       "path": "scripts/build_interfaces.py",
-      "bytes": 6645,
-      "sha256": "63af15a0904a317d079ddbf683bb092ad8476f8181a7efa7619f7972a69967ea"
+      "bytes": 6786,
+      "sha256": "d343a5137760bac2b7f93cd6e62de928697f52524a1ce9efe7bb0b15ed75e5f4"
     },
     {
       "path": "scripts/build_model_cards.py",
-      "bytes": 17665,
-      "sha256": "893d58488f6ff12033ab534bdd4368d79d058e73eac7090a114c7976ce6e5b0e"
+      "bytes": 18822,
+      "sha256": "9f0cdde41f4adc247202a2420af949086c6d4d15095ec3a90ed1063de451e476"
     },
     {
       "path": "scripts/build_release.py",
-      "bytes": 6401,
-      "sha256": "bce7eee1ca691062465fe606055c63e5f9399759c875b385cd3b40c9e0db6f88"
+      "bytes": 7847,
+      "sha256": "4b70f53fd36bafc323cf36aec1d3629631ae987ddcfd54acec15d45786d57a8b"
+    },
+    {
+      "path": "scripts/check_clock_balances.py",
+      "bytes": 6737,
+      "sha256": "c526593781e8cb5daf4c301677facec7553b11a7a2dfa9c0dd18a7d18182acc7"
+    },
+    {
+      "path": "scripts/check_network_balances.py",
+      "bytes": 15534,
+      "sha256": "f8c6b3abf720a2dfa6bc78fb7c0be41f050019991dfa30fad8df821f955af0e8"
+    },
+    {
+      "path": "scripts/check_protocols.py",
+      "bytes": 4837,
+      "sha256": "dd176c06cbe7fbe97db2f00c1a3a0aeb1370079ebc13205a3d5328fc1089eb46"
+    },
+    {
+      "path": "scripts/check_rao_sources.py",
+      "bytes": 12173,
+      "sha256": "ed60c7a6c77fc50caabb49ef8fcf058706fffcda491b19234cf6862706f289a8"
     },
     {
       "path": "scripts/clock_processes.py",
@@ -1729,8 +1769,8 @@
     },
     {
       "path": "scripts/smoke_models.py",
-      "bytes": 4248,
-      "sha256": "0862c4373eb9d10cf99663c55104250f1e908c1a9e3ac85fde0a47b76348397a"
+      "bytes": 4915,
+      "sha256": "c2043144f11cfdc3f7ea8bd7d1c02f42f40290ded760751905a25d700b2cfeff"
     },
     {
       "path": "scripts/validate_modules.py",

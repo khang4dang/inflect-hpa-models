@@ -222,7 +222,7 @@ def variants(folder, rows, default):
     return lines + ["</details>"]
 
 
-def check_text(folder, entries, balances, smoke, reference, tolerance):
+def check_text(folder, entries, balances, smoke, reference, tolerance, protocols):
     """Publish only checks that match the files currently in the collection."""
     for row in entries:
         for ext, key in (("ant", "antimony"), ("xml", "sbml")):
@@ -265,6 +265,19 @@ def check_text(folder, entries, balances, smoke, reference, tolerance):
                   "The [trajectory report](../../docs/smoke_report.json) records the largest scaled differences "
                   "between formats (tolerance 1e-7) and against the original rate-rule trajectories (tolerance 1e-6).",
                   table(["Protocol", "States", "Hours", "Samples", "Between formats", "Against original"], rows)]
+    if protocols:
+        unique = {row["model_id"] for row in protocols}
+        for row in protocols:
+            for name, digest in row["sha256"].items():
+                verify_hash(ROOT / "models" / row["model_id"] / name, digest)
+        fmt = max(r["max_scaled_format_difference"] for r in protocols)
+        original = max(r["max_scaled_rate_rule_difference"] for r in protocols)
+        hours = ", ".join(f"{h:,}" for h in sorted({r["horizon_hours"] for r in protocols}))
+        parts.extend(["### Extended protocol checks",
+                      "The [extended comparison](../../docs/protocol_checks.json) used the same sampling "
+                      "interval and tolerances. Each scenario includes all dynamic states.",
+                      table(["Exports", "Scenarios", "Duration (h)", "Between formats", "Against original"],
+                            [[len(unique), len(protocols), hours, f"{fmt:.4g}", f"{original:.4g}"]])])
     if (folder / "validation.json").exists():
         evidence = read(folder / "validation.json")
         for path, digest in evidence["files"].items():
@@ -287,7 +300,8 @@ def main():
     exports = read(DOCS / "validation_report.json")
     balances = read(DOCS / "process_comparison.json")
     smoke = read(DOCS / "smoke_report.json")
-    if any(report["status"] != "pass" for report in (exports, balances, smoke)):
+    extended = read(DOCS / "protocol_checks.json")
+    if any(report["status"] != "pass" for report in (exports, balances, smoke, extended)):
         raise ValueError("Resolve failed verification checks before refreshing the cards")
     for entry in read(ROOT / "catalog.json")["models"]:
         folder = ROOT / entry["path"]
@@ -302,7 +316,9 @@ def main():
         data = inventory(folder)
         parts = inventory_text(folder, entry, data)
         parts += variants(folder, files, data)
-        parts += check_text(folder, checks, files, runs, balances["reference_commit"], balances["tolerance"])
+        protocols = [r for r in extended["models"] if r["model_id"].split("/")[0] == entry["id"]]
+        parts += check_text(folder, checks, files, runs, balances["reference_commit"],
+                            balances["tolerance"], protocols)
         card.write_text(before + BEGIN + "\n\n" + "\n\n".join(parts) + "\n\n" + END + after)
         print(entry["name"], *(len(items) for items in data), flush=True)
 

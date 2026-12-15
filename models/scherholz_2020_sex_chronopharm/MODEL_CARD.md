@@ -6,13 +6,23 @@ Scherholz ML, Rao RT, Androulakis IP. Modeling inter-sex and inter-individual va
 
 [Metadata and implementation notes](metadata.json) · [Provenance and checksums](provenance.json)
 
-[States](#states) · [Reactions](#reactions) · [Rate rules](#rate-rules) · [Verification](#verification) · [Remaining checks](#remaining-checks)
+[Paper comparison](#paper-comparison) · [States](#states) · [Reactions](#reactions) · [Rate rules](#rate-rules) · [Verification](#verification) · [Remaining checks](#remaining-checks)
 
 ## Model and protocol
 
 The default B3/IV model is a zero-drug reference with a recorded equilibrated state. Light events repeat daily from hour 7 to 21, and dose events follow the selected protocol. The paired files preserve full initial-value precision. The inherited parameter candidates are `IC50 = 26.2` and `KM = 0.1`. B3 and B4 protocols are distinguished from the F3 equation interpretation.
 
 Time is measured in hours. Hormone and receptor variables use the source model’s numerical scales.
+
+## Paper comparison
+
+[Sections 3.1–3.4 and 4.1–4.2, Eqs. 1–22](https://pmc.ncbi.nlm.nih.gov/articles/PMC7054177/) and [supplementary Table 1 and Figures S1 and S4](https://doi.org/10.6084/m9.figshare.11316869.v1) were checked. The rat model uses corticosterone, increased CRH clearance in light and a dark-effect coefficient of 24. The undefined `R` in Eq. 7 is interpreted as bound receptor in both B3 and B4. Three and four transit stages are used, respectively.
+
+The daily examples dose at hours 4 and 28. Boundary cases give 0.3 at hours 0 and 48 and 1 at hours 7 and 31. These cases test event timing at light changes and at the endpoint. The paper varies dose timing in four-hour steps with 0.1, 1 and 10 times the nominal dose. The supplement illustrates groups of 50 males and 50 females. Membership of the cohorts used for each figure remains unresolved.
+
+The calculated fast and slow peaks after an isolated unit oral dose were 2.68 and 8.33 hours, compared with 2.8 and 8.4 hours in Section 4.2.
+
+[Source checks and numerical results](../../docs/PAPER_REVIEW.md#scherholz2020)
 
 ## Reactions and signals
 
@@ -155,6 +165,14 @@ Added states `GC_GIT`, `TC1`, `TC2`, `TC3`, `TC4`, `TC5`, `dark4`, `light4`. Add
 | Default model | 15 | 24 | 97 | 0 | 1.163e-13 |
 | [B3_slow_daily4](variants/protocols/B3_slow_daily4/model.ant) | 21 | 48 | 193 | 0 | 3.129e-13 |
 
+### Extended protocol checks
+
+The [extended comparison](../../docs/protocol_checks.json) used the same sampling interval and tolerances. Each scenario includes all dynamic states.
+
+| Exports | Scenarios | Duration (h) | Between formats | Against original |
+| --- | --- | --- | --- | --- |
+| 18 | 18 | 48 | 0 | 5.935e-10 |
+
 <!-- end generated inventory -->
 
 ### Archived numerical checks
@@ -165,9 +183,8 @@ All 18 archived B3/B4 SBML/CVODE/Radau/roundtrip comparisons passed after the in
 
 | Check | Why it remains open and what would resolve it |
 |---|---|
-| Remaining drug-delivery trajectories | The default and one slow oral protocol were simulated in the current trajectory check. The other 16 exports have balance and format checks. Their time courses across doses and boundary events remain to be compared. |
 | Confirm receptor translocation and initial conditions | Equation 7 leaves `R` undefined. B3 and B4 use bound receptor. All six tests of the free-receptor F3 interpretation failed dynamically. The intended symbol, `IC50`, `KM`, and complete starting state need to be confirmed from the original implementation. |
-| Recover the nominal and chronic cohorts | The original parameter arrays and cohort sizes are missing. The primary amplitude convention yielded no female-band candidates among 32,768 candidates. Parameter bounds and the amplitude convention are needed for the sex-specific comparisons. |
+| Recover the nominal and chronic cohorts | The supplement illustrates 50 animals per sex. The final cohort sizes and the parameter arrays used for each figure remain unresolved. The primary amplitude convention yielded no female-band candidates among 32,768 candidates. Parameter bounds and the amplitude convention are needed for the sex-specific comparisons. |
 | Resolve responses that did not repeat daily | Of 882 archived treatments, 39 initially failed the 24-hour repeatability check. Longer runs resolved 21, leaving 18 non-daily responses. The original settling criterion and treatment of these cases in population summaries need to be established. |
 
 Study-specific assumptions and original source records are listed in [metadata.json](metadata.json).

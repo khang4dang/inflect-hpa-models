@@ -8,8 +8,8 @@
   "doi": "10.1152/physiolgenomics.00030.2024",
   "publication_url": "https://doi.org/10.1152/physiolgenomics.00030.2024",
   "snapshot_date": "2026-12-15",
-  "scientific_evidence_review_date": "2026-12-10",
-  "model_identity": "Independent final-journal-article reconstruction with literal and inherited-clock interpretations; synthetic neuronal population.",
+  "scientific_evidence_review_date": "2026-12-15",
+  "model_identity": "GCN2 and HPA model with a synthetic neuronal population. The literal_supplement variant implements supplementary Eq. 12. The default uses an alternative powered denominator.",
   "implementation_scope": "500 eleven-state neurons with integrated-stress-response/circadian dynamics and seven shared HPA/receptor states: 5,507 dynamic states.",
   "canonical_files": {
     "antimony": "model.ant",
@@ -45,7 +45,7 @@
     "CRH, ACTH, corticosterone and receptor states"
   ],
   "limitations": [
-    "The final 2024 journal article and revised supplement define provenance; the early preprint is not silently substituted.",
+    "Both 500-cell files use kfb = 0.05 instead of the Table S1 value of zero. The mapping between the main-text stress coefficient and supplementary Eq. 16 remains unresolved.",
     "Literal versus inherited clock denominators and stress-coefficient conventions remain scientific hypotheses, not authenticated corrections.",
     "Representative SBML checks do not qualify every 2,400-hour scenario; source population, physical units and per-figure observation definitions remain unresolved."
   ],
@@ -95,10 +95,24 @@
   ],
   "canonical_protocol": {
     "variant": "full500/inherited_clock_hypothesis_combined",
-    "description": "The canonical inherited-clock file is a 48-hour combined-intervention verification example, not an untreated baseline. It changes GCN2 total/pool fraction at hour 12, applies a stress pulse at 18–21, changes eIF2alpha total/pool fraction at 24, sets ATF4 degradation to zero at 30, uncouples at 36 and recouples at 42, alongside light/stress schedule changes. Events end at hour 48; extension does not continue a periodic experimental schedule. The literal-clock combined protocol remains a separate full-size variant.",
+    "description": "The 48-hour test uses the powered Bmal1 denominator. The GCN2 pool changes at hour 12, stress is pulsed at hours 18–21, the eIF2α pool changes at hour 24 and ATF4 degradation is disabled at hour 30. Light resumes at hour 42 after a six-hour advance. Mutual coupling is disabled at hour 36 and only self-coupling resumes at hour 42.",
     "archival_verified_window_hours": 48,
     "finite_schedule_horizon_hours": 48,
     "extends_schedule_automatically": false
   },
-  "representation": "Named reactions with kinetic laws, protocol rules, and events"
+  "representation": "Named reactions with kinetic laws, protocol rules, and events",
+  "paper_review": {
+    "comparison": "MODEL_CARD.md#paper-comparison",
+    "numerical_checks": "../../docs/PAPER_REVIEW.md#li2024",
+    "source_sha256": {
+      "Li2024 journal_pmc.html": "a730d84a436746f20050a7d3226bbafb550c1d12ce323d0107ddb443075e0ca6",
+      "Li2024 revise-GCN2-SCN-SupplMatl.docx": "eece6ad0191bc2ef16c2400059c73777711dfd001ffb0eef6e2ba45ff1b6abf9"
+    }
+  },
+  "cort_identity": "Corticosterone on the model concentration scale.",
+  "supplement_equation_12": {
+    "antimony": "variants/full500/literal_supplement_combined/model.ant",
+    "sbml": "variants/full500/literal_supplement_combined/model.xml",
+    "denominator": "k4b + PCn^r"
+  }
 }

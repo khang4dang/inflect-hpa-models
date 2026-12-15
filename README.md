@@ -2,6 +2,8 @@
 
 Ten HPA-related models from papers by Yannis Androulakis and collaborators are provided as individual modules in Antimony and SBML Level 3 Version 2. Each module pairs a reaction network with its initial conditions, event schedules, and source references.
 
+The [paper-by-paper review](docs/PAPER_REVIEW.md) identifies which equations and parameters came from each article, supplement or author implementation. Each model card includes the comparison, tested protocols and remaining questions.
+
 ## How the processes are represented
 
 In [Rao2017](models/rao_2017_hpa_variability/model.ant), ACTH stimulates corticosterone production. Production and clearance are defined as separate reactions.
@@ -28,9 +30,9 @@ Select a count to open the corresponding list. The verification section in each 
 | [Pierre2017](models/pierre_2017_hepato_hpa_renal/MODEL_CARD.md) | [32](models/pierre_2017_hepato_hpa_renal/MODEL_CARD.md#states) | [71](models/pierre_2017_hepato_hpa_renal/MODEL_CARD.md#reactions) | [0](models/pierre_2017_hepato_hpa_renal/MODEL_CARD.md#rate-rules) | Hepato-HPA-renal model with spring photoperiod |
 | [Li2021](models/li_2021_scn_hpa/MODEL_CARD.md) | [23](models/li_2021_scn_hpa/MODEL_CARD.md#states) | [59](models/li_2021_scn_hpa/MODEL_CARD.md#reactions) | [0](models/li_2021_scn_hpa/MODEL_CARD.md#rate-rules) | Coupled SCN and HPA dynamics |
 | [Li2022](models/li_2022_scn_hpa/MODEL_CARD.md) | [6,407](models/li_2022_scn_hpa/MODEL_CARD.md#states) | [16,014](models/li_2022_scn_hpa/MODEL_CARD.md#reactions) | [0](models/li_2022_scn_hpa/MODEL_CARD.md#rate-rules) | Fixed 800-neuron SCN network coupled to the HPA axis |
-| [Li2023](models/li_2023_scn_hpa_periphery/MODEL_CARD.md) | [13,411](models/li_2023_scn_hpa_periphery/MODEL_CARD.md#states) | [33,022](models/li_2023_scn_hpa_periphery/MODEL_CARD.md#reactions) | [0](models/li_2023_scn_hpa_periphery/MODEL_CARD.md#rate-rules) | SCN, HPA, and peripheral clocks using the adjacent precursor implementation |
+| [Li2023](models/li_2023_scn_hpa_periphery/MODEL_CARD.md) | [13,411](models/li_2023_scn_hpa_periphery/MODEL_CARD.md#states) | [33,022](models/li_2023_scn_hpa_periphery/MODEL_CARD.md#reactions) | [0](models/li_2023_scn_hpa_periphery/MODEL_CARD.md#rate-rules) | SCN, HPA and peripheral clocks expanded from related author code |
 | [Lu2024](models/lu_2024_temperature_circadian/MODEL_CARD.md) | [11](models/lu_2024_temperature_circadian/MODEL_CARD.md#states) | [21](models/lu_2024_temperature_circadian/MODEL_CARD.md#reactions) | [2](models/lu_2024_temperature_circadian/MODEL_CARD.md#rate-rules) | Single-cell temperature, heat-shock, and circadian dynamics |
-| [Li2024](models/li_2024_gcn2_hpa/MODEL_CARD.md) | [5,507](models/li_2024_gcn2_hpa/MODEL_CARD.md#states) | [13,013](models/li_2024_gcn2_hpa/MODEL_CARD.md#reactions) | [0](models/li_2024_gcn2_hpa/MODEL_CARD.md#rate-rules) | 500-cell GCN2/HPA model with a 48-hour combined-intervention protocol |
+| [Li2024](models/li_2024_gcn2_hpa/MODEL_CARD.md) | [5,507](models/li_2024_gcn2_hpa/MODEL_CARD.md#states) | [13,013](models/li_2024_gcn2_hpa/MODEL_CARD.md#reactions) | [0](models/li_2024_gcn2_hpa/MODEL_CARD.md#rate-rules) | 500-cell GCN2/HPA intervention test with a powered denominator. [Supplementary Eq. 12 variant](models/li_2024_gcn2_hpa/MODEL_CARD.md#paper-comparison) |
 
 The collection contains 123 paired Antimony/SBML exports across the ten default models and their protocol variants. Li2022 also includes a small-network example.
 
@@ -68,6 +70,8 @@ The [module interface](docs/MODULE_INTERFACE.md) describes state identifiers, un
 
 ## Verification
 
+[Independent rate checks](docs/PAPER_REVIEW.md#numerical-evidence) cover all ten models. The [extended simulations](docs/protocol_checks.json) cover 124 scenarios across 119 default and variant exports. Full-size network checks cover instantaneous rates, with time courses tested on reduced networks.
+
 The [export checks](docs/validation_report.json) compare reaction participants, modifiers, kinetic laws, initial values, rules, and events in both formats. The [balance checks](docs/process_comparison.json) compare each state derivative with the [original rate-rule implementation](https://github.com/khang4dang/inflect-hpa-models/tree/dc571b4bda1428f08ae628699222a7a0134e0bdf). The [trajectory checks](docs/smoke_report.json) compare all states of the seven smaller default models over 24 hours and five additional protocols over 48 to 72 hours.
 
 The [Li2022 reference](reference/li2022/README.md) includes six full-network derivative fixtures and a 49-hour small-network comparison between RoadRunner and SciPy.
@@ -79,6 +83,7 @@ git worktree add --detach ../hpa-reference dc571b4bda1428f08ae628699222a7a0134e0
 .venv/bin/python scripts/validate_modules.py --all-variants --output docs/validation_report.json
 .venv/bin/python scripts/compare_processes.py --reference ../hpa-reference --output docs/process_comparison.json
 .venv/bin/python scripts/smoke_models.py --reference ../hpa-reference --output docs/smoke_report.json
+.venv/bin/python scripts/check_protocols.py --reference ../hpa-reference --output docs/protocol_checks.json
 .venv/bin/python -m unittest discover -s tests -v
 ```
 

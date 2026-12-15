@@ -6,13 +6,32 @@ Pierre K, Schlesinger N, Androulakis IP. The Hepato-Hypothalamic-Pituitary-Adren
 
 [Metadata and implementation notes](metadata.json) · [Provenance and checksums](provenance.json)
 
-[States](#states) · [Reactions](#reactions) · [Rate rules](#rate-rules) · [Verification](#verification) · [Remaining checks](#remaining-checks)
+[Paper comparison](#paper-comparison) · [States](#states) · [Reactions](#reactions) · [Rate rules](#rate-rules) · [Verification](#verification) · [Remaining checks](#remaining-checks)
 
 ## Model and protocol
 
-The default model uses the recorded initial state, the printed cytoplasmic BMAL-loss interpretation (`nuclear_loss = 0`), and numerical scales `interface_scale = signal_scale = 1`. The spring protocol sets `nseason = 1` with recurring light events at hours 6 and 18. Seasonal protocols vary photoperiod and the adrenal exponent together. The HSD1 knockout sets `k8a` to zero.
+The default model uses numerical starting values selected for the reconstruction, the printed cytoplasmic BMAL-loss interpretation (`nuclear_loss = 0`), and numerical scales `interface_scale = signal_scale = 1`. The spring protocol sets `nseason = 1` with recurring light events at hours 6 and 18. Seasonal protocols vary photoperiod and the adrenal exponent together. The HSD1 knockout sets `k8a` to zero.
 
 Time is measured in hours. Hormone and receptor variables use the source model’s numerical scales.
+
+## Paper comparison
+
+[Methods, pp. 471–473](https://doi.org/10.1177/0748730417729929), supplementary Eqs. 1–32 and Table S4 were checked. The two 15-minute transit times in Eqs. 4 and 9 are encoded as 0.25 hours. In Eqs. 10–15, peripheral free receptor loss and complex formation have different coefficients, 0.00329 and 1. They are represented by separate reactions. The central pair shares a binding rate.
+
+Eq. 21 uses cytoplasmic BMAL1 in the nuclear degradation term. Table S4 describes nuclear BMAL1 degradation. The default follows the equation. The alternative can be selected with `nuclear_loss = 1`. The receptor baselines are supplied in the supplement. The full starting vector is a numerical choice.
+
+All four seasonal protocols from Figure S1 and Table S4 were tested for 72 hours each. The light interval and adrenal response exponent must be changed together.
+
+| Season | Light hours | `nseason` |
+|---|---|---:|
+| Winter | 08–16 | 1.5 |
+| Spring | 06–18 | 1 |
+| Summer | 04–20 | 0.75 |
+| Autumn | 07–17 | 1.2 |
+
+Separate rate checks included HSD1 inhibition with `k8a = 0`. The seasonal waveforms and integrated cortisol budgets still depend on the source cohort, phase at initialization and concentration scales.
+
+[Source checks and numerical results](../../docs/PAPER_REVIEW.md#pierre2017)
 
 ## Reactions and signals
 
@@ -172,6 +191,14 @@ None. All state derivatives are determined by reaction stoichiometry and kinetic
 | --- | --- | --- | --- | --- | --- |
 | Default model | 32 | 24 | 97 | 0 | 4.812e-14 |
 
+### Extended protocol checks
+
+The [extended comparison](../../docs/protocol_checks.json) used the same sampling interval and tolerances. Each scenario includes all dynamic states.
+
+| Exports | Scenarios | Duration (h) | Between formats | Against original |
+| --- | --- | --- | --- | --- |
+| 1 | 4 | 72 | 0 | 2.646e-13 |
+
 <!-- end generated inventory -->
 
 ### Archived numerical checks
@@ -182,7 +209,6 @@ All six archived 32-state SBML comparisons passed, with maximum scaled error 2.5
 
 | Check | Why it remains open and what would resolve it |
 |---|---|
-| Seasonal reaction trajectories | The 24-hour trajectory check uses the spring settings. Other seasons require coordinated changes to the photoperiod and adrenal exponent, followed by repeated-cycle comparisons. |
 | Reproduce the seasonal waveform and phase | Neither interpretation of BMAL1 loss in Equation 21 matched Figure 2. All eight autumn phase comparisons failed, with an approximately eight-hour advance. A reference state with its clock time and forcing schedule is needed to check initialization and phase. |
 | Reconcile receptor and hormone units | The source combines µM, nM, and protein-normalized concentrations. The tested conversion did not recover the published rhythms. The original unit dictionary, protein reference, and concentration conversions are needed. |
 | Match the daily cortisol budgets | All 1,208 seasonal integrations of the fluxes converged, but none of the five Figure 4 panels matched. The source cohort, production formula, integration window, cortisol-to-cortisone ratio, and boxplot definitions are needed. |

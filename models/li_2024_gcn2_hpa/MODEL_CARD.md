@@ -6,15 +6,25 @@ Li Y, Lu L, Levy JL, Anthony TG, Androulakis IP. Computational modeling of the s
 
 [Metadata and implementation notes](metadata.json) · [Provenance and checksums](provenance.json)
 
-[States](#states) · [Reactions](#reactions) · [Rate rules](#rate-rules) · [Verification](#verification) · [Remaining checks](#remaining-checks)
+[Paper comparison](#paper-comparison) · [States](#states) · [Reactions](#reactions) · [Rate rules](#rate-rules) · [Verification](#verification) · [Remaining checks](#remaining-checks)
 
 ## Model and protocol
 
-The default inherited-clock model contains 500 synthetic neurons with eleven states each and seven shared HPA and receptor states, giving 5,507 states. The literal-clock and inherited-clock formulations are separate variants based on the final journal article and revised supplement.
+The default model contains 500 synthetic neurons with eleven states each and seven shared HPA and receptor states, giving 5,507 states. The published denominator and an alternative are provided separately.
 
-The 48-hour protocol uses events to change the GCN2 pool at hour 12, apply stress from hours 18 to 21, change the eIF2α pool at hour 24, and set ATF4 degradation to zero at hour 30. Neurons are uncoupled at hour 36 and recoupled at hour 42. The light and stress schedule ends at hour 48.
+In both 48-hour examples, the GCN2 pool changes to 20 at hour 12. The stress input rises from 2 to 5 at hour 18 and returns to 2 at hour 21. At hour 24 the eIF2α pool changes to 7.5 and stress returns to 1. At hour 30 light and ATF4 degradation are switched off. At hour 36 neurons are uncoupled and stress returns to 2. Light and self-coupling resume at hour 42. The initial mutual coupling is not restored. Stress returns to 1 at hour 48.
 
 Time is measured in hours. Hormone and receptor variables use the source model’s numerical scales.
+
+## Paper comparison
+
+**For the published Bmal1 equation, use the 500-cell [Antimony](variants/full500/literal_supplement_combined/model.ant) or [SBML](variants/full500/literal_supplement_combined/model.xml) variant.** [Supplementary Eq. 12 and Table S1, rows 30–31](https://doi.org/10.6084/m9.figshare.25805098.v1) give `k4b + PCn^r`, with nominal `k4b = 2.16 nM³` and `r = 3`. The [earlier MATLAB equations](https://github.com/IPAndroulakis/SCN_HPA_photoperiod/blob/be22e68b9d5dd1272824f4ad1733937a013e483a/Probablity_dependent_model_properties.m#L573-L609) use the same form. The default named `inherited_clock_hypothesis` tests `k4b^r + PCn^r`. At nominal parameters and nuclear PER/CRY of 1, the two activation fractions are 0.3165 and 0.0903, respectively.
+
+All 64 Table S1 entries were mapped across the 24 exports. After applying the 20 cell-specific multipliers, one explicit override remains. Every example uses feedback strength `kfb = 0.05`, while row 13 lists 0. The receptor and transcript start at 540.7 and 25.8. The other starting values and the neuronal geometry are reconstruction inputs.
+
+Both 500-cell files use a short intervention schedule. The six-hour light advance occurs within 48 hours. The [study](https://doi.org/10.1152/physiolgenomics.00030.2024) places the advance on day 21 in supplementary Section 1.2.1. Section 1.2.2 places both pulse experiments in constant darkness. The reduced-network light-pulse test uses darkness and the stress-pulse test uses a light/dark cycle.
+
+[Source checks and numerical results](../../docs/PAPER_REVIEW.md#li2024)
 
 ## Reactions and signals
 
@@ -173,6 +183,14 @@ Neurons 0–2. Shared IDs are retained.
 | --- | --- | --- | --- | --- | --- |
 | [inherited_clock_hypothesis_pool_changes](variants/small_events/inherited_clock_hypothesis_pool_changes/model.ant) | 40 | 48 | 193 | 0 | 3.343e-13 |
 
+### Extended protocol checks
+
+The [extended comparison](../../docs/protocol_checks.json) used the same sampling interval and tolerances. Each scenario includes all dynamic states.
+
+| Exports | Scenarios | Duration (h) | Between formats | Against original |
+| --- | --- | --- | --- | --- |
+| 22 | 22 | 48 | 0 | 3.798e-13 |
+
 <!-- end generated inventory -->
 
 ### Archived numerical checks
@@ -183,8 +201,8 @@ Two full 500-cell archived exports passed comparisons for all 5,507 state trajec
 
 | Check | Why it remains open and what would resolve it |
 |---|---|
-| Full 500-cell intervention trajectory | The current 48-hour comparison covers a 40-state pool-change protocol. Both full 5,507-state formulations need all-state comparisons through the combined stress, pool and coupling events. The two archived full-size checks used the earlier implementation. |
-| Clock equation and stress input | The Bmal1 denominator is given as `k4b + PCn^r` in the supplement and `k4b^r + PCn^r` in the earlier clock model. The executed expression and the mapping from the main-text stress coefficient to `ks*kp1` need confirmation for each protocol. |
+| Full 500-cell intervention trajectory | The current 48-hour comparisons cover all 22 reduced protocols with 40 states each. Both full 5,507-state formulations need all-state comparisons through the combined stress, pool and coupling events. The two archived full-size checks used the earlier implementation. |
+| Clock equation and stress input | The supplement specifies the unpowered constant in Eq. 12. The actual simulation files are needed to identify the form used for each figure. Supplementary Eq. 16 gives an effective coefficient of ks × kp1 = 0.6 × 0.38 = 0.228. The conversion to the single coefficient in main Eq. 12 needs confirmation for the parameter sweep. |
 | Neuronal population and waveforms | The 500-cell population is synthetic. The original neuron parameters, geometry and initial states are needed to match individual traces in Figure 2. Only one of six archived Figure 3 waveform comparisons passed. |
 | Long-term recurring stress | Of 32 archived 2,400-hour cases, nine failed numerical checks. The other 23 missed the timing target of ZT12 ± 2 hours for the final five peaks. Numerical convergence and agreement with the timing target must be assessed separately. |
 

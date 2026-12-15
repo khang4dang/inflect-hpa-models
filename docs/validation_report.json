@@ -1,6 +1,6 @@
 {
   "check": "antimony_sbml_export_consistency",
-  "checked_at_utc": "2026-12-15T06:35:08.483732+00:00",
+  "checked_at_utc": "2026-12-15T07:18:59.073941+00:00",
   "status": "pass",
   "passed": 123,
   "total": 123,

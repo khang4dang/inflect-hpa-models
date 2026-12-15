@@ -6,13 +6,23 @@ Rao RT, Androulakis IP. Modeling the Sex Differences and Interindividual Variabi
 
 [Metadata and implementation notes](metadata.json) · [Provenance and checksums](provenance.json)
 
-[States](#states) · [Reactions](#reactions) · [Rate rules](#rate-rules) · [Verification](#verification) · [Remaining checks](#remaining-checks)
+[Paper comparison](#paper-comparison) · [States](#states) · [Reactions](#reactions) · [Rate rules](#rate-rules) · [Verification](#verification) · [Remaining checks](#remaining-checks)
 
 ## Model and protocol
 
 The default 15-state model starts from the recorded equilibrated state. Daily light events switch on at hour 7 and off at hour 21. ACTH and stress pulse events have default trigger times of `1e9` hours and magnitudes of 0.5 and 1, respectively. The four-stage variant has 17 states. The parameter candidates are `KM = 0.1` and `IC50 = 26.2`.
 
 Time is measured in hours. Hormone and receptor variables use the source model’s numerical scales.
+
+## Paper comparison
+
+[Methods, pp. 4019–4022](https://doi.org/10.1210/en.2017-00544), Tables 1–2 and supplementary Eqs. 1–15 were checked. In this rodent model, light increases CRH clearance. Darkness is taken as the complement of light. Eqs. 3 and 5 leave the number of delay stages open. Both the three-stage and [four-stage](variants/hpa/four_stage_index_hypothesis/model.ant) implementations were tested for 48 hours.
+
+The selected values (`Kp1 = 1.5`, `Kp2 = 5`, `kp3 = 0.375`) fall within Table 1. The receptor baselines 540.7 and 25.8 enter the synthesis and turnover terms. The exported initial state comes from equilibration.
+
+**ACTH pulses are controlled by `ACTH_amount`.** Its default of 0.5 agrees with Table 2. The separate parameter `kimp` records the table value and is unused by the events. The timing tests activated ACTH at hours 6 and 30 and stress at 12 and 36. The unit stress pulse, hormone scale, `KM` and `IC50` need source confirmation. The supplementary methods were available. The separate Supplemental Table 1 with simulated rhythm summaries was unavailable.
+
+[Source checks and numerical results](../../docs/PAPER_REVIEW.md#rao2017)
 
 ## Reactions and signals
 
@@ -130,6 +140,14 @@ Added states `dark4`, `light4`. Added rule targets `dark4`, `light4`.
 | --- | --- | --- | --- | --- | --- |
 | Default model | 15 | 24 | 97 | 0 | 4.396e-12 |
 
+### Extended protocol checks
+
+The [extended comparison](../../docs/protocol_checks.json) used the same sampling interval and tolerances. Each scenario includes all dynamic states.
+
+| Exports | Scenarios | Duration (h) | Between formats | Against original |
+| --- | --- | --- | --- | --- |
+| 2 | 4 | 48 | 0 | 2.444e-11 |
+
 <!-- end generated inventory -->
 
 ### Archived numerical checks
@@ -140,7 +158,6 @@ Six representative Antimony/SBML comparisons passed in the archived verification
 
 | Check | Why it remains open and what would resolve it |
 |---|---|
-| Four-stage trajectory and challenge events | The 24-hour trajectory comparison uses the three-stage model with pulse triggers set to 1e9 hours. A run with active challenges and a separate four-stage trajectory are needed to check pulse timing and delayed responses. |
 | Confirm the light and receptor equations | The published methods omit `KM` and `IC50` and leave the light delay indexing incomplete. The values 0.1 and 26.2 and the choice of three or four stages need to be checked against the parameter file used for the figures. |
 | Reproduce the male and female rhythm distributions | The original sample arrays and selected cohorts are unavailable. At the reference scale of 1, the baseline search yielded 18 candidates in the male band and none in the female band. The hormone normalization and selection criteria are needed to compare both distributions. |
 | Match ACTH and stress challenges | The ACTH increment of 0.5 needs a concentration scale, and the stress pulse magnitude was unspecified. The assumed unit stress pulse missed the readable male response points in Figure 13. Both inputs should be checked against the original protocols. |

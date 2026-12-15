@@ -23,4 +23,6 @@ The runner starts at time zero with the complete exported initial state. It uses
 
 Each module runs in a separate simulator instance. When modules are connected, namespaces, hormone identities, concentration scales, reference volumes, time units, input drivers, and feedback equations are defined explicitly. This keeps repeated names such as `CORT` and `CRH` associated with their own model states.
 
-Li2022 uses a fixed graph, frozen neuronal coefficients, and recurring light events. Li2023 uses the adjacent precursor implementation. Lu2024 provides a nominal single cell. Each model card describes the corresponding default protocol and variants.
+In Rao2018, `CORT` is endogenous cortisol. In the rodent HPA models, `CORT` or `hpa_CORT` represents corticosterone. The [paper comparisons](PAPER_REVIEW.md) document each interpretation. Pierre2017 uses `Fcentral` and `Fperiphery` for cortisol. Lu2024 models a temperature-driven peripheral clock.
+
+Li2022 uses a fixed graph, frozen neuronal coefficients, and recurring light events. Li2023 uses an expanded precursor. The Li2024 default uses a powered Bmal1 denominator. The [supplementary Eq. 12 variant](../models/li_2024_gcn2_hpa/MODEL_CARD.md#paper-comparison) uses the unpowered constant. Each model card describes the corresponding default protocol and variants.

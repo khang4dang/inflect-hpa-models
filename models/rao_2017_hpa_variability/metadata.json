@@ -8,7 +8,7 @@
   "doi": "10.1210/en.2017-00544",
   "publication_url": "https://doi.org/10.1210/en.2017-00544",
   "snapshot_date": "2026-12-15",
-  "scientific_evidence_review_date": "2026-12-10",
+  "scientific_evidence_review_date": "2026-12-15",
   "model_identity": "Independent source reconstruction with three-stage and four-stage light-transit interpretations.",
   "implementation_scope": "Coupled CRH–ACTH–corticosterone, glucocorticoid receptor, light-transit and stress states; 15 states in the primary three-stage interpretation and 17 in the alternative, including the stress bookkeeping state.",
   "canonical_files": {
@@ -46,7 +46,7 @@
   ],
   "limitations": [
     "Missing saturation constants, transit indexing, hormone–receptor unit mapping and original cohort identity remain unresolved.",
-    "The declared saturation candidates KM=0.1 and IC50=26.2 and challenge magnitudes are assumptions, not recovered source values.",
+    "Table 2 reports an ACTH impulse of 0.5. ACTH_amount controls that increment in the events. The physical scale, unit stress bolus, KM = 0.1 and IC50 = 26.2 require confirmation.",
     "Conditional population and ACTH studies retain failures; numerical qualification is not recovery of the source sex-specific population."
   ],
   "license": {
@@ -100,5 +100,14 @@
     "finite_schedule_horizon_hours": null,
     "extends_schedule_automatically": true
   },
-  "representation": "Named reactions with kinetic laws, protocol rules, and events"
+  "representation": "Named reactions with kinetic laws, protocol rules, and events",
+  "paper_review": {
+    "comparison": "MODEL_CARD.md#paper-comparison",
+    "numerical_checks": "../../docs/PAPER_REVIEW.md#rao2017",
+    "source_sha256": {
+      "en.2017-00544.pdf": "cee030772b2fc646e7cf5d95b66ebde27374f9d70c0a3216d6c9ffc2f9f45c88",
+      "en.2017-00544.sd1.docx": "ac5da675fe01305c07a24289fb47da5ee264e18814c10809a789c424e73c674c"
+    }
+  },
+  "cort_identity": "Corticosterone on the model concentration scale."
 }

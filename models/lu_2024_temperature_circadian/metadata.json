@@ -8,7 +8,7 @@
   "doi": "10.3389/fsysb.2024.1256398",
   "publication_url": "https://doi.org/10.3389/fsysb.2024.1256398",
   "snapshot_date": "2026-12-15",
-  "scientific_evidence_review_date": "2026-12-10",
+  "scientific_evidence_review_date": "2026-12-15",
   "model_identity": "Independent nominal single-cell temperature/heat-shock/circadian-clock implementation.",
   "implementation_scope": "Eleven nominal dynamic states: seven molecular-clock coordinates, active HSF1, inducible HSP and two temperature-sensing states. This is an HPA-related thermal-context model; it produces no cortisol.",
   "canonical_files": {
@@ -98,5 +98,16 @@
     "finite_schedule_horizon_hours": null,
     "extends_schedule_automatically": true
   },
-  "representation": "Named reactions with kinetic laws, protocol rules, and events"
+  "representation": "Named reactions with kinetic laws, protocol rules, and events",
+  "paper_review": {
+    "comparison": "MODEL_CARD.md#paper-comparison",
+    "numerical_checks": "../../docs/PAPER_REVIEW.md#lu2024",
+    "source_sha256": {
+      "Lu2024 article.pdf": "c4ae15cf544e73ef6d6fb3e6b91276e7b2d9fe40afab2ccb61ec4c367629fab5",
+      "Lu2024 article.xml": "0f187c1fb52fdca22b7d40f077dda7f35454a9e740f6ef06ba79e18d10291a9a",
+      "Lu2024 supplementary_files.zip": "e92210154fcb981898fcc11beb5545b050f2f11a4fc29d78eaaed8e2f31e7da8",
+      "Lu2024 author_code.zip": "c876db15accfee7b26e135f0e6c96101761f152838b0dbfd011e2382fbde73fd",
+      "Lu2024 Temp_HSF1_PCG_code.m": "ed008c39e8b6109ed02d08d08461661bc3f1f562c8d498e442a58fd2229fc68e"
+    }
+  }
 }

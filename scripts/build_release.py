@@ -73,6 +73,26 @@ def check_modules():
         for name in ("model.ant", "model.xml"):
             if sha(ROOT / "models" / record["model_id"] / name) != record["sha256"][name]:
                 raise ValueError(f"Stale trajectory smoke check: {record['model_id']}/{name}")
+    network = json.loads((ROOT / "docs/network_balances.json").read_text())
+    checked = {row["path"]: row["sha256"] for row in network["models"]}
+    required = {row["path"]: row["sha256"] for row in balances["models"]
+                if row["path"].startswith(("models/li_2022_", "models/li_2023_", "models/li_2024_"))}
+    if network["status"] != "pass" or checked != required:
+        raise ValueError("Stale network balance checks")
+    extended = json.loads((ROOT / "docs/protocol_checks.json").read_text())
+    selected = {str(Path(row["path"]).parent.relative_to("models")): row for row in balances["models"]
+                if row["states"] < 100 and Path(row["path"]).name == "model.xml"}
+    tested = {r["model_id"] for r in extended["models"] if not r.get("overrides")}
+    if (tested != selected.keys() or extended["status"] != "pass"
+            or extended["reference_commit"] != balances["reference_commit"]):
+        raise ValueError("Incomplete protocol coverage or inconsistent reference")
+    for row in extended["models"]:
+        key = row["model_id"]
+        if row["status"] != "pass" or row["rate_rule_sha256"] != selected[key]["reference_sha256"]:
+            raise ValueError(f"Unverified protocol scenario for {key}")
+        for name in ("model.ant", "model.xml"):
+            if sha(ROOT / "models" / key / name) != row["sha256"][name]:
+                raise ValueError(f"Stale protocol evidence for {key}/{name}")
     li2022 = json.loads((ROOT / "models/li_2022_scn_hpa/validation.json").read_text())
     for name, expected in li2022["files"].items():
         if sha(ROOT / name) != expected:

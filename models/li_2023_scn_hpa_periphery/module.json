@@ -34,7 +34,7 @@
     {
       "id": "hpa_CORT",
       "units": "dimensionless",
-      "interpretation": "Model state; see MODEL_CARD.md for its biological meaning and numerical scale."
+      "interpretation": "Corticosterone on the model concentration scale."
     },
     {
       "id": "hpa_FGRN",
