@@ -9,70 +9,91 @@
   "states": [
     {
       "id": "CRH",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "CRH",
-        "value": "1.89619226942273",
+        "compartment": "system",
+        "initialConcentration": "1.89619226942273",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "ACTH",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "ACTH",
-        "value": "1.07540562798892",
+        "compartment": "system",
+        "initialConcentration": "1.07540562798892",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": true
     },
     {
       "id": "CORT",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "CORT",
-        "value": "0.737253104657078",
+        "compartment": "system",
+        "initialConcentration": "0.737253104657078",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "GRmRNA",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "GRmRNA",
-        "value": "22.8451520828684",
+        "compartment": "system",
+        "initialConcentration": "22.8451520828684",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "GR",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "GR",
-        "value": "483.415119950348",
+        "compartment": "system",
+        "initialConcentration": "483.415119950348",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "DR",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "DR",
-        "value": "2.31892127319748",
+        "compartment": "system",
+        "initialConcentration": "2.31892127319748",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "DRN",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "DRN",
-        "value": "5.20372615007606",
+        "compartment": "system",
+        "initialConcentration": "5.20372615007606",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
@@ -539,6 +560,17 @@
         "constant": "true"
       },
       "event_managed": false
+    },
+    {
+      "id": "system",
+      "sbml_type": "compartment",
+      "attributes": {
+        "id": "system",
+        "spatialDimensions": "3",
+        "size": "1",
+        "constant": "true"
+      },
+      "event_managed": false
     }
   ],
   "event_targets": [
@@ -549,5 +581,16 @@
     "stressor"
   ],
   "event_count": 6,
-  "units_note": "SBML attributes and initial values are preserved for the exported protocol, using the source model’s numerical scales."
+  "units_note": "SBML attributes and initial values are preserved for the exported protocol, using the source model’s numerical scales.",
+  "reaction_count": 13,
+  "rate_rule_targets": [
+    "light1",
+    "light2",
+    "light3",
+    "dark1",
+    "dark2",
+    "dark3",
+    "light_effect",
+    "stressor"
+  ]
 }

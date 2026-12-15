@@ -7,10 +7,10 @@
   "citation": "Lu L, Li Y, Schloss R, Androulakis IP. Mathematical modeling of temperature-induced circadian rhythms. Frontiers in Systems Biology. 2024;4:1256398.",
   "doi": "10.3389/fsysb.2024.1256398",
   "publication_url": "https://doi.org/10.3389/fsysb.2024.1256398",
-  "snapshot_date": "2026-12-11",
+  "snapshot_date": "2026-12-15",
   "scientific_evidence_review_date": "2026-12-10",
   "model_identity": "Independent nominal single-cell temperature/heat-shock/circadian-clock implementation.",
-  "implementation_scope": "Eleven nominal ODE states: seven molecular-clock coordinates, active HSF1, inducible HSP and two temperature-sensing states. This is an HPA-related thermal-context model; it produces no cortisol.",
+  "implementation_scope": "Eleven nominal dynamic states: seven molecular-clock coordinates, active HSF1, inducible HSP and two temperature-sensing states. This is an HPA-related thermal-context model; it produces no cortisol.",
   "canonical_files": {
     "antimony": "model.ant",
     "sbml": "model.xml",
@@ -27,7 +27,7 @@
   "clinical_validation": false,
   "direct_clinical_outcome_output": false,
   "archival_numerical_evidence": "Six focused nominal export tests passed. A 4,800-hour burn-in plus 72-hour CVODE/DOP853 comparison had maximum scaled error 3.16188e-7; exact 12-hour temperature events were checked.",
-  "packaging_validation": "See package validation report; archival numerical checks are not new executions of the packaged snapshot.",
+  "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json.",
   "units": {
     "time": "hour",
     "physical_mapping": "Time is hours. T is numerically expressed in degrees Celsius in the nominal forcing; biochemical states retain source numerical coordinates. Dimensionless SBML carrier annotations do not establish physical biochemical assay units.",
@@ -97,5 +97,6 @@
     "archival_verified_window_hours": 4872,
     "finite_schedule_horizon_hours": null,
     "extends_schedule_automatically": true
-  }
+  },
+  "representation": "Named reactions with kinetic laws, protocol rules, and events"
 }

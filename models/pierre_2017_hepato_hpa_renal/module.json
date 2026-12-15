@@ -10,8 +10,8 @@
     "metadata": "metadata.json"
   },
   "sha256": {
-    "model.ant": "d8d3bd7eee1e96ae281a5d7e191d00c361c524ef8795677fd17bea569c34f846",
-    "model.xml": "9b0809dfaeee58a3c4421509febdddf12f782d71cafe607c853104090a9779fc"
+    "model.ant": "454622815c97f821637b37f1ec5ed8592c846efa64a4e660ad85490f9bd8d167",
+    "model.xml": "43ebebf3ad59eea1d7723cf68d8f1e8089ff1d7bb342af8d27b4b67b939491e2"
   },
   "sbml": {
     "level": 3,
@@ -66,5 +66,8 @@
     "automatic_physiological_coupling_supported": false,
     "namespace": "pierre_2017_hepato_hpa_renal",
     "note": "Modules retain original internal identifiers. Use separate simulator instances; explicit unit, hormone-identity and feedback mappings are required before composition."
-  }
+  },
+  "reaction_count": 71,
+  "reaction_species_count": 32,
+  "rate_rule_count": 0
 }

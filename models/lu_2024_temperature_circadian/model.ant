@@ -25,17 +25,34 @@ model lu2024_temperature_nominal()
   indHSP has dimensionless;
   TS1 has dimensionless;
   TS2 has dimensionless;
-  mPerCry' = 9*(ClockBmal1+0.01)/(1+(nucPerCry/0.56)^8+ClockBmal1+0.01)*(1+39.9689*actHSF1/(1.0723+actHSF1+indHSP/ClockBmal1))-0.12*mPerCry;
-  PerCry' = 0.3*mPerCry^2-0.29*PerCry+0.02*nucPerCry;
-  nucPerCry' = 0.24*PerCry-0.14*nucPerCry;
-  mBmal1' = 3.6*nucPerCry^3/(2.16^3+nucPerCry^3)-0.75*mBmal1;
-  Bmal1' = 0.24*mBmal1-0.51*Bmal1+0.06*nucBmal1;
-  nucBmal1' = 0.45*Bmal1-0.27*nucBmal1+0.003*ClockBmal1;
-  ClockBmal1' = 0.09*nucBmal1-0.093*ClockBmal1;
-  actHSF1' = 0.3343*(20.8923-actHSF1)*(1+27.1731*TS2/(3.6760+TS2))/indHSP-20.6516*actHSF1;
-  indHSP' = 8.7180*actHSF1/indHSP-2.3686*indHSP;
+
+  // Biological processes
+  mPerCry_transcription: => mPerCry; 9*(ClockBmal1+0.01)/(1+(nucPerCry/0.56)^8+ClockBmal1+0.01)*(1+39.9689*actHSF1/(1.0723+actHSF1+indHSP/ClockBmal1));
+  mPerCry_decay: mPerCry =>; 0.12*mPerCry;
+  mBmal1_transcription: => mBmal1; 3.6*nucPerCry^3/(2.16^3+nucPerCry^3);
+  mBmal1_decay: mBmal1 =>; 0.75*mBmal1;
+  PerCry_translation: => PerCry; 0.3*mPerCry^2;
+  PerCry_nuclear_import: PerCry => nucPerCry; 0.24*PerCry;
+  PerCry_nuclear_export: nucPerCry => PerCry; 0.02*nucPerCry;
+  Bmal1_translation: => Bmal1; 0.24*mBmal1;
+  Bmal1_nuclear_import: Bmal1 => nucBmal1; 0.45*Bmal1;
+  Bmal1_nuclear_export: nucBmal1 => Bmal1; 0.06*nucBmal1;
+  ClockBmal1_formation: nucBmal1 => ClockBmal1; 0.09*nucBmal1;
+  ClockBmal1_dissociation: ClockBmal1 => nucBmal1; 0.003*ClockBmal1;
+  PerCry_degradation: PerCry =>; 0.05*PerCry;
+  nucPerCry_degradation: nucPerCry =>; 0.12*nucPerCry;
+  Bmal1_degradation: Bmal1 =>; 0.06*Bmal1;
+  nucBmal1_degradation: nucBmal1 =>; 0.12*nucBmal1;
+  ClockBmal1_degradation: ClockBmal1 =>; 0.09*ClockBmal1;
+  actHSF1_activation: => actHSF1; 0.3343*(20.8923-actHSF1)*(1+27.1731*TS2/(3.6760+TS2))/indHSP;
+  actHSF1_deactivation: actHSF1 =>; 20.6516*actHSF1;
+  indHSP_synthesis: => indHSP; 8.7180*actHSF1/indHSP;
+  indHSP_degradation: indHSP =>; 2.3686*indHSP;
+
+  // Signal dynamics and inactive protocol states
   TS1' = 0.13*37+0.65*(T-37)-0.65*TS1;
   TS2' = 8*(TS1/20)^3/(1+(TS1/20)^3)-0.45*TS2;
+
   var T = 38.5;
   var next_switch = 12;
   T has dimensionless;

@@ -2,7 +2,6 @@
   "schema_version": "1.0",
   "model_id": "scherholz_2020_sex_chronopharm",
   "source_workspace": "INFLECT_Mechanistic_Model_Replication",
-  "copied_without_equation_changes": true,
   "canonical_variant": "protocols/B3_iv_zero",
   "canonical_scope": "B3 eligible reference, IV route, zero drug. Corrected precision-preserving SBML only; B3/B4 variants retained, F3 not dynamically qualified.",
   "verified_protocol_horizon_hours": 48,
@@ -15,18 +14,20 @@
           "path": "variants/protocols/B3_fast_boundary/model.ant",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_fast_boundary.ant",
           "source_sha256": "c72cfd88be1688b62891a2edf18e9a8fbc7b7d08c2837f02e7326da322195419",
-          "sha256": "c72cfd88be1688b62891a2edf18e9a8fbc7b7d08c2837f02e7326da322195419",
-          "bytes": 2387,
-          "serialization_adjustments": []
+          "sha256": "0f5a8aea2b83b978af261e2d9863c78ad5d2e41a1e69c98edeaacaf0d6c6f434",
+          "bytes": 3104,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/B3_fast_boundary/model.xml",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_fast_boundary.xml",
           "source_sha256": "21462e861aacac1ae93f2a75ff293cf49eaeea8b8529441771593eafca5b238e",
-          "sha256": "fead9deb696918b3b50abe4b67709aca5a407328aa58a032e18bc963c15fa024",
-          "bytes": 20063,
+          "sha256": "8af35c4d770b25c4168f53c83ec91209e90d46f3955e0e89ce77178faf657677",
+          "bytes": 23603,
           "serialization_adjustments": [
-            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
           ]
         }
       }
@@ -39,18 +40,20 @@
           "path": "variants/protocols/B3_fast_daily4/model.ant",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_fast_daily4.ant",
           "source_sha256": "63dd78e36120afb920a2483eac6e75f22d7a1fc433f86bc05d8721ae2616d265",
-          "sha256": "63dd78e36120afb920a2483eac6e75f22d7a1fc433f86bc05d8721ae2616d265",
-          "bytes": 2312,
-          "serialization_adjustments": []
+          "sha256": "53597da1a5ba5ede823a9ac43bbcf58d2956e5c23e94d943cb36a1116b0d7002",
+          "bytes": 3029,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/B3_fast_daily4/model.xml",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_fast_daily4.xml",
           "source_sha256": "02ea45848df37a389a8ffd1005f53f5a94393ad129b9111b4775369531f74d7f",
-          "sha256": "b0b6a4cceb53a0fffc288df39374431d12b19503d075b59d96a5cba808f12b5d",
-          "bytes": 19227,
+          "sha256": "369071fe605399032a40ffb69620477dd0c7689b7b0a01333fc84d45075b477a",
+          "bytes": 22803,
           "serialization_adjustments": [
-            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
           ]
         }
       }
@@ -63,18 +66,20 @@
           "path": "variants/protocols/B3_fast_zero/model.ant",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_fast_zero.ant",
           "source_sha256": "57a27c98b0fbb7677bfd84f6303c69de26b42b24dd225910e33d1e4047adf07f",
-          "sha256": "57a27c98b0fbb7677bfd84f6303c69de26b42b24dd225910e33d1e4047adf07f",
-          "bytes": 2235,
-          "serialization_adjustments": []
+          "sha256": "97f730671930ebd8c6c4e6b00796ead34710f90f031478020d56ea72bffe8651",
+          "bytes": 2952,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/B3_fast_zero/model.xml",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_fast_zero.xml",
           "source_sha256": "a69c6ae85c09dca49db991c98b496061518d8c3624d1fa834a55191cd7724134",
-          "sha256": "3f771f894d9359655240bbb336f2c461338b4c5e398f27934971159e247d431d",
-          "bytes": 17566,
+          "sha256": "99003093222289de0ae7b08f103abe3b316b47b239648bb67694438554c95eb2",
+          "bytes": 21182,
           "serialization_adjustments": [
-            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
           ]
         }
       }
@@ -87,18 +92,20 @@
           "path": "variants/protocols/B3_iv_boundary/model.ant",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_iv_boundary.ant",
           "source_sha256": "f96a155da11b13d55538823f600f65bdb7ffe5dcf03b5bb1eac20c8b0afd5a71",
-          "sha256": "f96a155da11b13d55538823f600f65bdb7ffe5dcf03b5bb1eac20c8b0afd5a71",
-          "bytes": 2316,
-          "serialization_adjustments": []
+          "sha256": "32d38c89bd91c617455d91c1b18e46a476104b6c20bf3fc74fc2e7e1078ffec3",
+          "bytes": 2994,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/B3_iv_boundary/model.xml",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_iv_boundary.xml",
           "source_sha256": "0f167291768772fc62fffb157a35479bb0ee8b8f4af983624e70d3cc40e670cc",
-          "sha256": "cf1aae1f91b23311ebf065c00f6c71dc3f2be41651e29bd6354100566a0ba6b3",
-          "bytes": 19495,
+          "sha256": "622ceddda2061e93432c46241675605bc6464d464ef97c9f4462d4a01164456d",
+          "bytes": 22847,
           "serialization_adjustments": [
-            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
           ]
         }
       }
@@ -111,18 +118,20 @@
           "path": "variants/protocols/B3_iv_daily4/model.ant",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_iv_daily4.ant",
           "source_sha256": "b0d4afd4de9e92d4310ddd58cbecddd9a09bac33aadd9003bf670a8fee35480d",
-          "sha256": "b0d4afd4de9e92d4310ddd58cbecddd9a09bac33aadd9003bf670a8fee35480d",
-          "bytes": 2249,
-          "serialization_adjustments": []
+          "sha256": "4be41f1afbe7ef13a718a77f3bc1caaa481f377083126dff70669c9f44f7f0db",
+          "bytes": 2927,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/B3_iv_daily4/model.xml",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_iv_daily4.xml",
           "source_sha256": "2cd87e3f95d74f36f8d3e9af73fa419ab27ab300500689177e58ced054f49676",
-          "sha256": "7dfdc86932f0201e04c97c1549ef8c496301d686726c250edb6763f45ac9e740",
-          "bytes": 18667,
+          "sha256": "adc7c420ab196de20a34659144c046abb5e93227cdf0057752723088eeb83f7f",
+          "bytes": 22055,
           "serialization_adjustments": [
-            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
           ]
         }
       }
@@ -135,18 +144,20 @@
           "path": "model.ant",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_iv_zero.ant",
           "source_sha256": "1965d8ab7f224f9d60a5f438ecc724b642466290f8267d39ed9d883e82f0c585",
-          "sha256": "1965d8ab7f224f9d60a5f438ecc724b642466290f8267d39ed9d883e82f0c585",
-          "bytes": 2188,
-          "serialization_adjustments": []
+          "sha256": "45c025a14e5568ede1473d429ba1b6f0aedcafb401fc4e49091854413e5e291a",
+          "bytes": 2866,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "model.xml",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_iv_zero.xml",
           "source_sha256": "aca0663d11322057401528d0bfb3380427248190e2c78d479c46d31164aa2201",
-          "sha256": "dc5ec935ac9c7a570a2afd8e6a59f8d82b6b2318195c5d77b16a431a29748a27",
-          "bytes": 17022,
+          "sha256": "c4b213215fb7b2a1dbcc1857e4c3bd4836419d8262c0a2beaedf4a0eac2cb8bb",
+          "bytes": 20450,
           "serialization_adjustments": [
-            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
           ]
         }
       }
@@ -159,18 +170,20 @@
           "path": "variants/protocols/B3_slow_boundary/model.ant",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_slow_boundary.ant",
           "source_sha256": "7b13d6190667b94abb1242c750d886ccd9a0471018bc8761e74936d6009f4b35",
-          "sha256": "7b13d6190667b94abb1242c750d886ccd9a0471018bc8761e74936d6009f4b35",
-          "bytes": 2562,
-          "serialization_adjustments": []
+          "sha256": "81845bad3b9d0f8973a1752ad1899b7ec56898715d31e1fcbe63f525890172e6",
+          "bytes": 3583,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/B3_slow_boundary/model.xml",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_slow_boundary.xml",
           "source_sha256": "a8a305a192a41a59da7868b98c38d6720dfaa5a4039b763cbfe6328229d925f3",
-          "sha256": "3a9ca24e0f21c59de9b79e79d122ace6b490a1a44e89f1345f3434bffb80b967",
-          "bytes": 22153,
+          "sha256": "0bc98f6f12151ea1c1cd9950de84a7fccb8802b7576103eed2a28dca621229d0",
+          "bytes": 28112,
           "serialization_adjustments": [
-            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
           ]
         }
       }
@@ -183,18 +196,20 @@
           "path": "variants/protocols/B3_slow_daily4/model.ant",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_slow_daily4.ant",
           "source_sha256": "51f15f91113f56b4b780cf59d1eddad4b36692bd03a6e671ef8a7dc32ef50769",
-          "sha256": "51f15f91113f56b4b780cf59d1eddad4b36692bd03a6e671ef8a7dc32ef50769",
-          "bytes": 2487,
-          "serialization_adjustments": []
+          "sha256": "0519bb3944e485efdda5e7de844c314e01c7a8d69230ca869319bb18651f4e94",
+          "bytes": 3508,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/B3_slow_daily4/model.xml",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_slow_daily4.xml",
           "source_sha256": "1d3ed2f3acf4f8a6a199150cb302174fd2707ac4f4fd07d5f54e78830c2b62cd",
-          "sha256": "1d16159ce299d71b232f3c11e01beaa5faef619ca79c4e26be068120447ac0c2",
-          "bytes": 21317,
+          "sha256": "76f7db2e8d724ec7b360c8cb1c7aa3747f92082e96ac1fe17aa94d5d5b2e67f0",
+          "bytes": 27312,
           "serialization_adjustments": [
-            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
           ]
         }
       }
@@ -207,18 +222,20 @@
           "path": "variants/protocols/B3_slow_zero/model.ant",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_slow_zero.ant",
           "source_sha256": "7c591bb2c363dbe46b68a040180e0c750d578c760cfcb4113a2a6098de180e30",
-          "sha256": "7c591bb2c363dbe46b68a040180e0c750d578c760cfcb4113a2a6098de180e30",
-          "bytes": 2410,
-          "serialization_adjustments": []
+          "sha256": "a8ebb6e57010188f732cd6e67dc2cb37ba7c02ccc32d55ab4aae0d1c6beb5eb5",
+          "bytes": 3431,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/B3_slow_zero/model.xml",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B3_slow_zero.xml",
           "source_sha256": "6bcd9c7711224fed18a59023185e52163ad29ac7a2eafc7fe22f815a9124025d",
-          "sha256": "378f865716ea6513fa96552e7a71cd712edb83b629be9953a8d676db07e484a9",
-          "bytes": 19656,
+          "sha256": "4624d331e7798578eb4eb55faa6024802853c7eb0adb0ce012da24e80e2a53ec",
+          "bytes": 25691,
           "serialization_adjustments": [
-            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
           ]
         }
       }
@@ -231,18 +248,20 @@
           "path": "variants/protocols/B4_fast_boundary/model.ant",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_fast_boundary.ant",
           "source_sha256": "968180b523a9bb06af1b9458b750076460778c95c65aaf3b7b42e46bb89439e8",
-          "sha256": "968180b523a9bb06af1b9458b750076460778c95c65aaf3b7b42e46bb89439e8",
-          "bytes": 2500,
-          "serialization_adjustments": []
+          "sha256": "537c20709bdca05d7f06a8583d2769e5e4af6f5b553a176178c6412156c7f80d",
+          "bytes": 3221,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/B4_fast_boundary/model.xml",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_fast_boundary.xml",
           "source_sha256": "623e11b5db438f166733ec5ab5a00307133cd025f3bc299e1e75f94e4e7afea8",
-          "sha256": "d8fb49394ef215a2e2629d5265d0098c42641fb393f08e2f3dbaee9ff4585b98",
-          "bytes": 20942,
+          "sha256": "115794254e9f037eff2566aa5c9e1957b29588cc2eeaefa3fcfd51db76be630b",
+          "bytes": 24425,
           "serialization_adjustments": [
-            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
           ]
         }
       }
@@ -255,18 +274,20 @@
           "path": "variants/protocols/B4_fast_daily4/model.ant",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_fast_daily4.ant",
           "source_sha256": "f6bd7fc3d62d586dd9a77a7d8f3070b09fba71dfd9a944615bd2462aee5f57df",
-          "sha256": "f6bd7fc3d62d586dd9a77a7d8f3070b09fba71dfd9a944615bd2462aee5f57df",
-          "bytes": 2425,
-          "serialization_adjustments": []
+          "sha256": "a04a6a071265c4cceefb3189e082c3792ce7f0c90a8577856fa4ce6d0ff9b3a5",
+          "bytes": 3146,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/B4_fast_daily4/model.xml",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_fast_daily4.xml",
           "source_sha256": "174a583b8d17e77c2cc590c3d9ae3debc7b14941d9bbbb379e6e49073b97aa36",
-          "sha256": "75ff7def13bc4878a2194f331f3a7cb6e71e2e5e9403b6e613a6e8a968a1c84a",
-          "bytes": 20106,
+          "sha256": "a336bb7babdaecd2f07379d72dbbc3101b2f84fba7a77d3ccf19579f05189e91",
+          "bytes": 23625,
           "serialization_adjustments": [
-            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
           ]
         }
       }
@@ -279,18 +300,20 @@
           "path": "variants/protocols/B4_fast_zero/model.ant",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_fast_zero.ant",
           "source_sha256": "f4bb9c51219f579b7c377a2af3451be5be4ca9b64ba0232841d4546b5dbb5fa7",
-          "sha256": "f4bb9c51219f579b7c377a2af3451be5be4ca9b64ba0232841d4546b5dbb5fa7",
-          "bytes": 2348,
-          "serialization_adjustments": []
+          "sha256": "0e900f80fa92fc80cd6442d44dcc16b3c68c1aadac7b89df3422df9ccd0d4355",
+          "bytes": 3069,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/B4_fast_zero/model.xml",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_fast_zero.xml",
           "source_sha256": "85639f3563a4c2efaac53bbbe9a5001be422b75c1d3a2a23fa5d33d6f9e73b4a",
-          "sha256": "237b9eb6811ef25c5bfc05527f256526e02299957727a90f6d8938625dd89bad",
-          "bytes": 18445,
+          "sha256": "3812adb17128375cab44ac2c01c5e7bcc082b0c49012f772a499ffcc1a173da5",
+          "bytes": 22004,
           "serialization_adjustments": [
-            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
           ]
         }
       }
@@ -303,18 +326,20 @@
           "path": "variants/protocols/B4_iv_boundary/model.ant",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_iv_boundary.ant",
           "source_sha256": "90f7c9bc849e503cc812efa8076f08f5ae7d2c839ad82d0c01254269aa837fa6",
-          "sha256": "90f7c9bc849e503cc812efa8076f08f5ae7d2c839ad82d0c01254269aa837fa6",
-          "bytes": 2429,
-          "serialization_adjustments": []
+          "sha256": "34e0799380ade13d97d710eb2e38cede1550f16561848bb238109db6ec29b44a",
+          "bytes": 3111,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/B4_iv_boundary/model.xml",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_iv_boundary.xml",
           "source_sha256": "28a26f50510c3f2781d9f52f7b45e320fb19948a6006cd46a0407b182205fd22",
-          "sha256": "fd08083d583630c9ab2f4d9ce5c5107d384b05faaa724275baf1806ea04910d1",
-          "bytes": 20374,
+          "sha256": "100c845c0a62e9d260596e8a4b5c219ab7488a2c4e33d40efff5da80e3fad824",
+          "bytes": 23669,
           "serialization_adjustments": [
-            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
           ]
         }
       }
@@ -327,18 +352,20 @@
           "path": "variants/protocols/B4_iv_daily4/model.ant",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_iv_daily4.ant",
           "source_sha256": "ec62c7e6714e710c5142cfc5159c182d3426ad3d17e2fad3df80451d90374a0b",
-          "sha256": "ec62c7e6714e710c5142cfc5159c182d3426ad3d17e2fad3df80451d90374a0b",
-          "bytes": 2362,
-          "serialization_adjustments": []
+          "sha256": "8f64bcf7b8def8d77337a169972797f3aabe05b79e8b4eb322e1d6d8cabb8476",
+          "bytes": 3044,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/B4_iv_daily4/model.xml",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_iv_daily4.xml",
           "source_sha256": "ef66bf2891fd097d4cdc109676265cca8029afcabe43ea76217e8eaf5b5f96d3",
-          "sha256": "e9699d1bf4a5b91418beab153146877a7b568065e52285085db636eab984ff2f",
-          "bytes": 19546,
+          "sha256": "b63ddc43a1c5ce110ce861cc21edc9c2872f5f8f8250b5a9172b5c44bb4bd5b3",
+          "bytes": 22877,
           "serialization_adjustments": [
-            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
           ]
         }
       }
@@ -351,18 +378,20 @@
           "path": "variants/protocols/B4_iv_zero/model.ant",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_iv_zero.ant",
           "source_sha256": "ae632b0fd8127c57a9570800d282e9e6533448c3998c7cdd2b20a91e90751669",
-          "sha256": "ae632b0fd8127c57a9570800d282e9e6533448c3998c7cdd2b20a91e90751669",
-          "bytes": 2301,
-          "serialization_adjustments": []
+          "sha256": "92e4e62cf7b4e1ca69da73e88fff026e550413ec88f407ab5930b6f35d2952cf",
+          "bytes": 2983,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/B4_iv_zero/model.xml",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_iv_zero.xml",
           "source_sha256": "3a43750f0fd6c5ba7fa4a877a6b5998e2153de7473947c984cdf3da44de5e654",
-          "sha256": "a7bec086323f246e8ba2ff365a2cf3a96d3e115e16df930fe580edaf22328938",
-          "bytes": 17901,
+          "sha256": "cc62c87680129801bde863db87f83e64fc8debae5a579e167f5f7545ed856744",
+          "bytes": 21272,
           "serialization_adjustments": [
-            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
           ]
         }
       }
@@ -375,18 +404,20 @@
           "path": "variants/protocols/B4_slow_boundary/model.ant",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_slow_boundary.ant",
           "source_sha256": "5c8667a8749bf05f7fa8e9c6c55a86d6530913358e1b7b74ea822e3ab7355886",
-          "sha256": "5c8667a8749bf05f7fa8e9c6c55a86d6530913358e1b7b74ea822e3ab7355886",
-          "bytes": 2675,
-          "serialization_adjustments": []
+          "sha256": "408c8fc52cab32b7ec086d819830a95df037d867301414a333e84a643a464e82",
+          "bytes": 3700,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/B4_slow_boundary/model.xml",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_slow_boundary.xml",
           "source_sha256": "6350aa26acf89795daa4eddf6b65b93a945618353e0057c36591f2769d894a00",
-          "sha256": "2c70909b380dc49959f8a51ce0f0280c3c7bbc2afb7d423d51e1913d3bc46e44",
-          "bytes": 23032,
+          "sha256": "1c5084b86f984aefe1eee79ac389b856b73a30d99d56eb4bdf698ece946648cb",
+          "bytes": 28934,
           "serialization_adjustments": [
-            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
           ]
         }
       }
@@ -399,18 +430,20 @@
           "path": "variants/protocols/B4_slow_daily4/model.ant",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_slow_daily4.ant",
           "source_sha256": "b3c0733aa0e6006a3b074e0ea72719cbb8d98b868efd3445b1715c6d4e51e60d",
-          "sha256": "b3c0733aa0e6006a3b074e0ea72719cbb8d98b868efd3445b1715c6d4e51e60d",
-          "bytes": 2600,
-          "serialization_adjustments": []
+          "sha256": "9ee646cf11e59a3688379e9a7aabab1d25fbef70fd6788d7abca21497facc5ab",
+          "bytes": 3625,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/B4_slow_daily4/model.xml",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_slow_daily4.xml",
           "source_sha256": "9c2209b1720141cbbf0bc23c90bb72c6a1eebd0b0a175e9cc1d5b79f2a8308e2",
-          "sha256": "8116c62f96a1be8f34265e5f23face65c72111ed12b9ffb10fc0dd32d134b9c8",
-          "bytes": 22196,
+          "sha256": "f7cbd7dc34e1663c4da27194667ab66572d28d6868df3cd52a611df9e2abc3b9",
+          "bytes": 28134,
           "serialization_adjustments": [
-            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
           ]
         }
       }
@@ -423,21 +456,25 @@
           "path": "variants/protocols/B4_slow_zero/model.ant",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_slow_zero.ant",
           "source_sha256": "bd1000ae21de80375deca6131f4bc9236eecc24036df2e6800cb456f9e51c74a",
-          "sha256": "bd1000ae21de80375deca6131f4bc9236eecc24036df2e6800cb456f9e51c74a",
-          "bytes": 2523,
-          "serialization_adjustments": []
+          "sha256": "b55f475392f2c6a609f2ba3684f53c6a240738280245e44d99ff8de231fae911",
+          "bytes": 3548,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/B4_slow_zero/model.xml",
           "source_path": "results_local/scherholz_2020_sex_chronopharm/full_portability_linux_precision_20261125/B4_slow_zero.xml",
           "source_sha256": "3a5997cea2439cfeb7b205a740e29e2bf155da376adadf26fd0e6b795fdb0230",
-          "sha256": "bd3d2ed347b52bfa9c9a09be134d76d72ff1239e2f3e2fd391666a53bec125eb",
-          "bytes": 20535,
+          "sha256": "3e351bab866f0ce5374e2a8645a586019723f75178322ad64296a4a55bddb36b",
+          "bytes": 26513,
           "serialization_adjustments": [
-            "Added required XML declaration with UTF-8 encoding; SBML content unchanged"
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
           ]
         }
       }
     }
-  ]
+  ],
+  "representation": "named reactions with protocol rules and events",
+  "rate_rule_reference_commit": "dc571b4bda1428f08ae628699222a7a0134e0bdf"
 }

@@ -10,8 +10,8 @@
     "metadata": "metadata.json"
   },
   "sha256": {
-    "model.ant": "7c3042547aa898b705c05384a36b38c21df821b19986956427593412ef5878aa",
-    "model.xml": "8970de27368e8bed69fb5942ccf642c9ac5ff0b64cf4b9beaa3a13c5dd2e0aa8"
+    "model.ant": "7a6c0d95f90894bf2a8a0f81a33a631185bb510454bcb65f87d399c41ec19f0c",
+    "model.xml": "63e0fff2264a4d11b6cd054df43c77ed39c9fcb67018fc8aa88c4a52b4f1427b"
   },
   "sbml": {
     "level": 3,
@@ -66,5 +66,8 @@
     "automatic_physiological_coupling_supported": false,
     "namespace": "lu_2024_temperature_circadian",
     "note": "Modules retain original internal identifiers. Use separate simulator instances; explicit unit, hormone-identity and feedback mappings are required before composition."
-  }
+  },
+  "reaction_count": 21,
+  "reaction_species_count": 9,
+  "rate_rule_count": 2
 }

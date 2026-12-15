@@ -10,8 +10,8 @@
     "metadata": "metadata.json"
   },
   "sha256": {
-    "model.ant": "4ea106326c571c2702cfac6f65fd6e0b6c03ce4265607b171f79fb355ed72837",
-    "model.xml": "53e0012e2eae1d618a8ffc373071b8bc4b4e5748cecdeab2f494a61fb165affd"
+    "model.ant": "401e0c09b87f2792898513b568bb0a8b2eb0080865fb6eaf412118b677c212b9",
+    "model.xml": "2597d83858ecdee3fbf884164a0503f5363cb93658dbc2a320d54860cc95ebd5"
   },
   "sbml": {
     "level": 3,
@@ -61,5 +61,8 @@
     "automatic_physiological_coupling_supported": false,
     "namespace": "li_2024_gcn2_hpa",
     "note": "Modules retain original internal identifiers. Use separate simulator instances; explicit unit, hormone-identity and feedback mappings are required before composition."
-  }
+  },
+  "reaction_count": 13013,
+  "reaction_species_count": 5507,
+  "rate_rule_count": 0
 }

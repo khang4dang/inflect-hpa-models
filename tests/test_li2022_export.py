@@ -1,10 +1,10 @@
 """Li2022 export checks: full equations, independent RHS fixtures, small dynamics.
 
 python -m unittest discover -s tests -p 'test_li2022_export.py' -v
-This is a portability check, not a published-figure replication test.
 """
 import hashlib
 import json
+from math import prod
 from pathlib import Path
 import sys
 import unittest
@@ -17,59 +17,63 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from export_li2022 import state_ids
 from reference import load_inputs, rhs, simulate
+from validate_modules import ast_signature, compare_models
 
 MODEL = ROOT / "models" / "li_2022_scn_hpa"
-EVIDENCE = {"scope": "Fixed-graph Li2022 author-equation baseline; portability, not full paper reproduction",
-            "full_population_simulation": "not executed; full equations checked without expensive full JIT compilation",
-            "date": "2026-12-11"}
+EVIDENCE = {"scope": "Li2022 fixed network, reaction balances and reduced-network trajectories",
+            "full_population_simulation": "not executed",
+            "date": "2026-12-15"}
 
 
-def semantic_formula(math):
-    copy = math.deepCopy()
-    def strip(node):
-        if node.isNumber():
-            node.unsetUnits()
-        for i in range(node.getNumChildren()):
-            strip(node.getChild(i))
-    strip(copy)
-    return libsbml.formulaToL3String(copy)
+def arithmetic(tree, values):
+    """Evaluate only numeric SBML arithmetic and the declared model symbols."""
+    kind = tree[0]
+    if kind == "number":
+        return float.fromhex(tree[1])
+    if kind == libsbml.AST_NAME:
+        return values[tree[1]]
+    args = [arithmetic(child, values) for child in tree[2]]
+    if kind == libsbml.AST_PLUS:
+        return sum(args)
+    if kind == libsbml.AST_TIMES:
+        return prod(args)
+    if kind == libsbml.AST_MINUS:
+        return -args[0] if len(args) == 1 else args[0] - args[1]
+    if kind == libsbml.AST_DIVIDE:
+        return args[0] / args[1]
+    if kind == libsbml.AST_POWER:
+        return args[0] ** args[1]
+    raise ValueError(f"Unexpected Li2022 arithmetic node {kind}")
 
 
 class EquationEvaluator:
-    """Evaluate arithmetic directly from exported SBML, independent of writer."""
+    """Compute the sparse stoichiometry times the vector of SBML fluxes."""
     def __init__(self, model):
         self.constants = {p.getId(): p.getValue() for p in model.getListOfParameters() if p.isSetValue()}
         self.constants.update({c.getId(): c.getSize() for c in model.getListOfCompartments()})
-        self.assignments, self.rates = [], {}
-        for rule in model.getListOfRules():
-            code = compile(semantic_formula(rule.getMath()).replace("^", "**"), "<SBML rate rule>", "eval")
-            if rule.isAssignment():
-                self.assignments.append((rule.getVariable(), code))
-            elif rule.isRate():
-                self.rates[rule.getVariable()] = code
+        self.assignments = [(r.getVariable(), ast_signature(r.getMath()))
+                            for r in model.getListOfRules()]
+        self.fluxes = []
+        for reaction in model.getListOfReactions():
+            changes = [(ref.getSpecies(), sign * ref.getStoichiometry())
+                       for sign, refs in ((-1, reaction.getListOfReactants()),
+                                          (1, reaction.getListOfProducts()))
+                       for ref in refs]
+            self.fluxes.append((changes, ast_signature(reaction.getKineticLaw().getMath())))
 
     def rhs(self, names, state, light):
         values = dict(self.constants)
         values.update(zip(names, state))
         values["light"] = light
-        for name, code in self.assignments:
-            values[name] = eval(code, {"__builtins__": {}}, values)
-        return np.array([eval(self.rates[name], {"__builtins__": {}}, values) for name in names])
-
-
-def pair_signatures(model):
-    return {
-        "model_units": (model.getTimeUnits(), model.getSubstanceUnits(), model.getExtentUnits()),
-        "states": [(s.getId(), s.getInitialConcentration() if s.isSetInitialConcentration() else None,
-                    s.getInitialAmount() if s.isSetInitialAmount() else None, s.getCompartment())
-                   for s in model.getListOfSpecies()],
-        "parameters": [(p.getId(), p.getValue() if p.isSetValue() else None, p.getConstant())
-                       for p in model.getListOfParameters()],
-        "rules": [(r.getVariable(), r.isRate(), semantic_formula(r.getMath())) for r in model.getListOfRules()],
-        "events": [(semantic_formula(e.getTrigger().getMath()), e.getTrigger().getInitialValue(),
-                    [(a.getVariable(), semantic_formula(a.getMath())) for a in e.getListOfEventAssignments()])
-                   for e in model.getListOfEvents()],
-    }
+        for name, tree in self.assignments:
+            values[name] = arithmetic(tree, values)
+        # Each species is in a fixed unit-size compartment.
+        rates = dict.fromkeys(names, 0.)
+        for changes, tree in self.fluxes:
+            flux = arithmetic(tree, values)
+            for name, coefficient in changes:
+                rates[name] += coefficient * flux
+        return np.array([rates[name] for name in names])
 
 
 class Li2022ExportTests(unittest.TestCase):
@@ -104,7 +108,19 @@ class Li2022ExportTests(unittest.TestCase):
                 self.assertEqual(errors, [])
                 model = document.getModel()
                 self.assertEqual(model.getNumSpecies(), network.state_count)
-                self.assertEqual(sum(r.isRate() for r in model.getListOfRules()), network.state_count)
+                self.assertEqual({s.getId() for s in model.getListOfSpecies()}, set(names))
+                self.assertTrue(all(c.getConstant() and c.getSize() == 1
+                                    for c in model.getListOfCompartments()))
+                self.assertFalse(model.isSetConversionFactor())
+                self.assertFalse(any(s.getBoundaryCondition() or s.getConstant() or s.isSetConversionFactor()
+                                     for s in model.getListOfSpecies()))
+                self.assertTrue(all(r.isAssignment() for r in model.getListOfRules()))
+                self.assertGreater(model.getNumReactions(), 0)
+                production = model.getReaction("hpa_CORT_production")
+                self.assertIsNotNone(production)
+                self.assertEqual([m.getSpecies() for m in production.getListOfModifiers()], ["hpa_ACTH"])
+                self.assertEqual(production.getNumReactants(), 0)
+                self.assertEqual([p.getSpecies() for p in production.getListOfProducts()], ["hpa_CORT"])
                 self.assertEqual(len({r.getVariable() for r in model.getListOfRules()}), model.getNumRules())
                 self.assertEqual(model.getNumEvents(), 1)
                 self.assertEqual(model.getTimeUnits(), "hour")
@@ -112,8 +128,11 @@ class Li2022ExportTests(unittest.TestCase):
                 self.assertGreater(antimony.loadAntimonyFile(str(stem.with_suffix(".ant"))), 0,
                                    antimony.getLastError())
                 parsed = libsbml.readSBMLFromString(antimony.getSBMLString(antimony.getMainModuleName()))
-                # Compare equations, states and event behavior; explicit XML unit annotations do not change mathematics.
-                self.assertEqual(pair_signatures(model), pair_signatures(parsed.getModel()))
+                # Compare reactants, products, stoichiometries, modifiers, kinetic
+                # laws, initial values, assignment rules, units and light events.
+                issues, warnings = compare_models(parsed.getModel(), model)
+                self.assertEqual(issues, [])
+                self.assertEqual(warnings, [])
                 evaluator = EquationEvaluator(model)
                 max_reference_error, max_export_error = 0., 0.
                 with np.load(ROOT / "reference/li2022" / (size + "_reference_rhs.npz")) as fixtures:
@@ -127,6 +146,8 @@ class Li2022ExportTests(unittest.TestCase):
                             max_reference_error = max(max_reference_error, float(np.max(np.abs(reference-expected))))
                             max_export_error = max(max_export_error, float(np.max(np.abs(exported-expected))))
                 EVIDENCE[size] = {"states": network.state_count, "sbml_errors": len(errors),
+                                  "reactions": model.getNumReactions(), "rate_rules": 0,
+                                  "antimony_sbml_reactions_match": True,
                                   "sbml_warnings": document.getNumErrors() - len(errors),
                                   "libsbml_check": "internal consistency" if size == "full" else "all consistency categories",
                                   "global_consistency_check": ("not run; graph expansion makes global checks expensive"

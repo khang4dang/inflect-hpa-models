@@ -9,320 +9,416 @@
   "states": [
     {
       "id": "CRH",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "CRH",
-        "value": "1",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "ACTH",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "ACTH",
-        "value": "1",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "Fperiphery",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "Fperiphery",
-        "value": "0.3",
+        "compartment": "system",
+        "initialConcentration": "0.3",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "Fcentral",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "Fcentral",
-        "value": "0.3",
+        "compartment": "system",
+        "initialConcentration": "0.3",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "mRNA_Rcentral",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "mRNA_Rcentral",
-        "value": "25.8",
+        "compartment": "system",
+        "initialConcentration": "25.8",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "Rcentral",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "Rcentral",
-        "value": "540.7",
+        "compartment": "system",
+        "initialConcentration": "540.7",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "FRcentral",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "FRcentral",
-        "value": "1",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "FRNcentral",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "FRNcentral",
-        "value": "1",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "Pcentral",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "Pcentral",
-        "value": "1",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "MR",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "MR",
-        "value": "0.3",
+        "compartment": "system",
+        "initialConcentration": "0.3",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "FMR",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "FMR",
-        "value": "0.1",
+        "compartment": "system",
+        "initialConcentration": "0.1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "FMRN",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "FMRN",
-        "value": "0.1",
+        "compartment": "system",
+        "initialConcentration": "0.1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "GR",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "GR",
-        "value": "0.3",
+        "compartment": "system",
+        "initialConcentration": "0.3",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "FGR",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "FGR",
-        "value": "0.1",
+        "compartment": "system",
+        "initialConcentration": "0.1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "FGRN",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "FGRN",
-        "value": "0.1",
+        "compartment": "system",
+        "initialConcentration": "0.1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "PerCry_mRNA",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "PerCry_mRNA",
-        "value": "1",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "PERCRY",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "PERCRY",
-        "value": "1",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "PERCRYN",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "PERCRYN",
-        "value": "1",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "Bmal1_mRNA",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "Bmal1_mRNA",
-        "value": "1",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "BMAL1",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "BMAL1",
-        "value": "1",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "BMAL1N",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "BMAL1N",
-        "value": "1",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "CLOCKBMAL1",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "CLOCKBMAL1",
-        "value": "1",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "mRNA_P",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "mRNA_P",
-        "value": "1",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "P",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "P",
-        "value": "1",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "mRNA_Rp",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "mRNA_Rp",
-        "value": "1",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "Rp",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "Rp",
-        "value": "1",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "PR",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "PR",
-        "value": "0.1",
+        "compartment": "system",
+        "initialConcentration": "0.1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "HSD1_mRNA",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "HSD1_mRNA",
-        "value": "0.3",
+        "compartment": "system",
+        "initialConcentration": "0.3",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "HSD1",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "HSD1",
-        "value": "0.1",
+        "compartment": "system",
+        "initialConcentration": "0.1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "HSD2_mRNA",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "HSD2_mRNA",
-        "value": "1",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "HSD2",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "HSD2",
-        "value": "10",
+        "compartment": "system",
+        "initialConcentration": "10",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "E",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "E",
-        "value": "0.05",
+        "compartment": "system",
+        "initialConcentration": "0.05",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
@@ -1629,6 +1725,17 @@
         "constant": "false"
       },
       "event_managed": true
+    },
+    {
+      "id": "system",
+      "sbml_type": "compartment",
+      "attributes": {
+        "id": "system",
+        "spatialDimensions": "3",
+        "size": "1",
+        "constant": "true"
+      },
+      "event_managed": false
     }
   ],
   "event_targets": [
@@ -1637,5 +1744,7 @@
     "next_light_on"
   ],
   "event_count": 2,
-  "units_note": "SBML attributes and initial values are preserved for the exported protocol, using the source model’s numerical scales."
+  "units_note": "SBML attributes and initial values are preserved for the exported protocol, using the source model’s numerical scales.",
+  "reaction_count": 71,
+  "rate_rule_targets": []
 }

@@ -581,5 +581,7 @@
     "next_switch"
   ],
   "event_count": 1,
-  "units_note": "SBML attributes and initial values are preserved for the exported protocol, using the source model’s numerical scales."
+  "units_note": "SBML attributes and initial values are preserved for the exported protocol, using the source model’s numerical scales.",
+  "reaction_count": 59,
+  "rate_rule_targets": []
 }

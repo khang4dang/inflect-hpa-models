@@ -7,10 +7,10 @@
   "citation": "Li Y, Androulakis IP. Light-induced synchronization of the SCN coupled oscillators and implications for entraining the HPA axis. Frontiers in Endocrinology. 2022;13:960351.",
   "doi": "10.3389/fendo.2022.960351",
   "publication_url": "https://doi.org/10.3389/fendo.2022.960351",
-  "snapshot_date": "2026-12-11",
+  "snapshot_date": "2026-12-15",
   "scientific_evidence_review_date": "2026-12-10",
   "model_identity": "Independent source-form SCN network/HPA implementation; fixed-topology Antimony/SBML export with full-equation derivative checks and a smaller-network trajectory check.",
-  "implementation_scope": "200 SCN core and 600 shell neurons, each with eight states, plus seven shared HPA/receptor states: 6,407 ODE states. The HPA subsystem does not feed back into the neuronal network.",
+  "implementation_scope": "200 SCN core and 600 shell neurons, each with eight states, plus seven shared HPA/receptor states: 6,407 dynamic states. The HPA subsystem does not feed back into the neuronal network.",
   "canonical_files": {
     "antimony": "model.ant",
     "sbml": "model.xml",
@@ -27,7 +27,7 @@
   "clinical_validation": false,
   "direct_clinical_outcome_output": false,
   "archival_numerical_evidence": "The pre-existing Python/C implementation passed 12 direct MATLAB derivative fixtures and independent 24-hour SCN/HPA comparisons. A separate full 6,407-state, 2,400-hour independent-solver refinement passed its declared gates. Those historical checks do not validate the new SBML export by themselves.",
-  "packaging_validation": "New packaging validation on 11 December 2026 passed two tests: all 6,407 state equations in six independent derivative fixtures (maximum absolute SBML/reference difference 3.0421e-14), matching Antimony/SBML equations, initial values, events and global unit declarations, and full-model libSBML internal consistency with zero errors/warnings. The 71-state example passed all libSBML consistency categories and a 49-hour CVODE/DOP853 trajectory comparison over 197 samples (maximum normalized error 1.6661e-8), including light transitions at 12, 24, 36 and 48 hours. Full-network global consistency checks, RoadRunner compilation and full-network trajectory/population simulation were not executed for this packaging milestone.",
+  "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json. Full-network derivative fixtures and a 71-state trajectory comparison are recorded in validation.json.",
   "units": {
     "time": "hour",
     "physical_mapping": "Time is measured in hours; hormone and receptor variables use the source model’s numerical scales.",
@@ -100,5 +100,6 @@
     "archival_verified_window_hours": null,
     "finite_schedule_horizon_hours": null,
     "extends_schedule_automatically": true
-  }
+  },
+  "representation": "Named reactions with kinetic laws, protocol rules, and events"
 }

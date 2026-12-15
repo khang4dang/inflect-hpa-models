@@ -48,7 +48,7 @@ def main():
         writer = csv.writer(stream)
         writer.writerow(selections)
         writer.writerows(result)
-    print(f"Wrote {len(result)} rows to {args.output}; simulation is not biological validation")
+    print(f"Wrote {len(result)} rows to {args.output}")
 
 
 if __name__ == "__main__":

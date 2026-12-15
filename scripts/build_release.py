@@ -49,7 +49,7 @@ def check_modules():
         for name in ("MODEL_CARD.md", "metadata.json", "interface.json"):
             if not (folder / name).is_file():
                 raise ValueError(f"Missing module component: {folder.name}/{name}")
-    for name in ("docs/validation_report.json", "docs/smoke_report.json", "models/li_2022_scn_hpa/validation.json"):
+    for name in ("docs/process_comparison.json", "docs/validation_report.json", "docs/smoke_report.json", "models/li_2022_scn_hpa/validation.json"):
         report = json.loads((ROOT / name).read_text())
         if report.get("status") != "pass":
             raise ValueError(f"Required check not passing: {name}")
@@ -62,6 +62,12 @@ def check_modules():
         for key, name in (("antimony", "model.ant"), ("sbml", "model.xml")):
             if sha(folder / name) != record["sha256"][key]:
                 raise ValueError(f"Stale export validation: {record['module']}/{name}")
+    balances = json.loads((ROOT / "docs/process_comparison.json").read_text())
+    if {ROOT / entry["path"] for entry in balances["models"]} != set((ROOT / "models").rglob("*.xml")):
+        raise ValueError("Process comparison coverage does not match the packaged exports")
+    for result in balances["models"]:
+        if not result["reactions"] or sha(ROOT / result["path"]) != result["sha256"]:
+            raise ValueError(f"Missing or stale process comparison: {result['path']}")
     smoke = json.loads((ROOT / "docs/smoke_report.json").read_text())
     for record in smoke["models"]:
         for name in ("model.ant", "model.xml"):
@@ -82,7 +88,7 @@ def main():
         parser.error("Write the archive outside the repository to avoid recursive packaging")
     check_modules()
     paths = collect()
-    manifest = {"schema_version": "1.0", "snapshot_date": "2026-12-11", "intended_repository": "khang4dang/inflect-hpa-models", "intended_initial_visibility": "public", "remote_publication_status": "not_recorded_by_local_packaging", "model_count": 10, "scope": "Ten canonical Antimony/SBML modules plus archived protocol variants, documentation, packaging tools and reviewed synthetic Li2022 fixtures", "files": [{"path": p.relative_to(ROOT).as_posix(), "bytes": p.stat().st_size, "sha256": sha(p)} for p in paths]}
+    manifest = {"schema_version": "1.0", "snapshot_date": "2026-12-15", "intended_repository": "khang4dang/inflect-hpa-models", "intended_initial_visibility": "public", "remote_publication_status": "not_recorded_by_local_packaging", "model_count": 10, "scope": "Ten canonical reaction-based Antimony/SBML modules plus archived protocol variants, documentation, packaging tools and reviewed synthetic Li2022 fixtures", "files": [{"path": p.relative_to(ROOT).as_posix(), "bytes": p.stat().st_size, "sha256": sha(p)} for p in paths]}
     manifest_path = ROOT / "release_manifest.json"
     manifest_path.write_text(json.dumps(manifest, indent=2) + "\n")
     destination.parent.mkdir(parents=True, exist_ok=True)

@@ -7,7 +7,7 @@
   "citation": "Li Y, Androulakis IP. Light entrainment of the SCN circadian clock and implications for personalized alterations of corticosterone rhythms in shift work and jet lag. Scientific Reports. 2021;11:17929.",
   "doi": "10.1038/s41598-021-97019-7",
   "publication_url": "https://doi.org/10.1038/s41598-021-97019-7",
-  "snapshot_date": "2026-12-11",
+  "snapshot_date": "2026-12-15",
   "scientific_evidence_review_date": "2026-12-10",
   "model_identity": "Independent 23-state implementation of the recovered author-form SCN/HPA model; printed alternatives are separately identified.",
   "implementation_scope": "One eight-state SCN core oscillator, one eight-state shell oscillator and seven shared HPA/receptor states. AVP influences HPA dynamics; this formulation has no HPA-to-SCN feedback.",
@@ -27,7 +27,7 @@
   "clinical_validation": false,
   "direct_clinical_outcome_output": false,
   "archival_numerical_evidence": "Archived derivative and nominal independent solver checks passed; 60 derivative fixtures had maximum scaled error 8.338e-16 and nominal DOP853/Radau comparison 4.1095e-8. Antimony/SBML nominal transport was executed.",
-  "packaging_validation": "See package validation report; archival numerical checks are not new executions of the packaged snapshot.",
+  "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json.",
   "units": {
     "time": "hour",
     "physical_mapping": "Time is measured in hours; hormone and receptor variables use the source model’s numerical scales.",
@@ -98,5 +98,6 @@
     "archival_verified_window_hours": null,
     "finite_schedule_horizon_hours": null,
     "extends_schedule_automatically": true
-  }
+  },
+  "representation": "Named reactions with kinetic laws, protocol rules, and events"
 }

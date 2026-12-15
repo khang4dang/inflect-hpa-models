@@ -7,10 +7,10 @@
   "citation": "Li Y, Lu L, Levy JL, Anthony TG, Androulakis IP. Computational modeling of the synergistic role of GCN2 and the HPA axis in regulating the integrated stress response in the central circadian timing system. Physiological Genomics. 2024;56(8):531–543.",
   "doi": "10.1152/physiolgenomics.00030.2024",
   "publication_url": "https://doi.org/10.1152/physiolgenomics.00030.2024",
-  "snapshot_date": "2026-12-11",
+  "snapshot_date": "2026-12-15",
   "scientific_evidence_review_date": "2026-12-10",
   "model_identity": "Independent final-journal-article reconstruction with literal and inherited-clock interpretations; synthetic neuronal population.",
-  "implementation_scope": "500 eleven-state neurons with integrated-stress-response/circadian dynamics and seven shared HPA/receptor states: 5,507 ODE states.",
+  "implementation_scope": "500 eleven-state neurons with integrated-stress-response/circadian dynamics and seven shared HPA/receptor states: 5,507 dynamic states.",
   "canonical_files": {
     "antimony": "model.ant",
     "sbml": "model.xml",
@@ -27,7 +27,7 @@
   "clinical_validation": false,
   "direct_clinical_outcome_output": false,
   "archival_numerical_evidence": "Two full 500-cell archived exports passed all 5,507 state trajectories; maximum scaled difference was about 2.30e-9. Together with smaller network/event pilots, 24 representative cases support numerical transport only.",
-  "packaging_validation": "See package validation report; archival numerical checks are not new executions of the packaged snapshot.",
+  "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json.",
   "units": {
     "time": "hour",
     "physical_mapping": "Time is measured in hours; hormone and receptor variables use the source model’s numerical scales.",
@@ -99,5 +99,6 @@
     "archival_verified_window_hours": 48,
     "finite_schedule_horizon_hours": 48,
     "extends_schedule_automatically": false
-  }
+  },
+  "representation": "Named reactions with kinetic laws, protocol rules, and events"
 }

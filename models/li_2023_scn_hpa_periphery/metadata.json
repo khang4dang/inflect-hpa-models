@@ -7,10 +7,10 @@
   "citation": "Li Y, Androulakis IP. The SCN-HPA-Periphery Circadian Timing System: Mathematical Modeling of Clock Synchronization and the Effects of Photoperiod on Jetlag Adaptation. Journal of Biological Rhythms. 2023;38(6):601–616.",
   "doi": "10.1177/07487304231188541",
   "publication_url": "https://doi.org/10.1177/07487304231188541",
-  "snapshot_date": "2026-12-11",
+  "snapshot_date": "2026-12-15",
   "scientific_evidence_review_date": "2026-12-10",
-  "model_identity": "Recovered adjacent author precursor; not an authenticated exact Li2023 model.",
-  "implementation_scope": "200 core cells, 600 shell cells, seven shared HPA states, four shared peripheral transport/receptor states and 1,000 seven-state peripheral clocks: 13,411 ODE states.",
+  "model_identity": "SCN–HPA–periphery network from the adjacent author precursor.",
+  "implementation_scope": "200 core cells, 600 shell cells, seven shared HPA states, four shared peripheral transport/receptor states and 1,000 seven-state peripheral clocks: 13,411 dynamic states.",
   "canonical_files": {
     "antimony": "model.ant",
     "sbml": "model.xml",
@@ -27,7 +27,7 @@
   "clinical_validation": false,
   "direct_clinical_outcome_output": false,
   "archival_numerical_evidence": "A 96-state complete test system passed three protocols and 2,304 scalar derivative checks. The 13,411-state export exists, but its full-size structural/numerical verification did not complete: the producer timed out and dependent audit did not run.",
-  "packaging_validation": "See package validation report; archival numerical checks are not new executions of the packaged snapshot.",
+  "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json.",
   "units": {
     "time": "hour",
     "physical_mapping": "Time is measured in hours; hormone and receptor variables use the source model’s numerical scales.",
@@ -99,5 +99,6 @@
     "archival_verified_window_hours": null,
     "finite_schedule_horizon_hours": null,
     "extends_schedule_automatically": true
-  }
+  },
+  "representation": "Named reactions with kinetic laws, protocol rules, and events"
 }

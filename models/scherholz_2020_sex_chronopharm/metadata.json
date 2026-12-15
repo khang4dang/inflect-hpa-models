@@ -7,7 +7,7 @@
   "citation": "Scherholz ML, Rao RT, Androulakis IP. Modeling inter-sex and inter-individual variability in response to chronopharmacological administration of synthetic glucocorticoids. Chronobiology International. 2020;37(2):281–296. Online 2019.",
   "doi": "10.1080/07420528.2019.1660357",
   "publication_url": "https://doi.org/10.1080/07420528.2019.1660357",
-  "snapshot_date": "2026-12-11",
+  "snapshot_date": "2026-12-15",
   "scientific_evidence_review_date": "2026-12-10",
   "model_identity": "Independent coupled rat HPA/PK reconstruction; B3/B4 qualified variants and the derivative-only F3 interpretation are distinct.",
   "implementation_scope": "HPA/receptor/light dynamics with IV and oral drug delivery under declared receptor and transit hypotheses. The corrected export series preserves full initial-value precision.",
@@ -27,7 +27,7 @@
   "clinical_validation": false,
   "direct_clinical_outcome_output": false,
   "archival_numerical_evidence": "18/18 representative B3/B4 SBML/CVODE/Radau/roundtrip cases passed after an initial-value serialization correction; maximum scaled error 2.385e-9. F3 is derivative-only, not dynamically qualified.",
-  "packaging_validation": "See package validation report; archival numerical checks are not new executions of the packaged snapshot.",
+  "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json.",
   "units": {
     "time": "hour",
     "physical_mapping": "Time is measured in hours; hormone and receptor variables use the source model’s numerical scales.",
@@ -98,5 +98,6 @@
     "archival_verified_window_hours": 48,
     "finite_schedule_horizon_hours": null,
     "extends_schedule_automatically": true
-  }
+  },
+  "representation": "Named reactions with kinetic laws, protocol rules, and events"
 }

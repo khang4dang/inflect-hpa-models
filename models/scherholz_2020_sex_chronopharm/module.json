@@ -10,8 +10,8 @@
     "metadata": "metadata.json"
   },
   "sha256": {
-    "model.ant": "1965d8ab7f224f9d60a5f438ecc724b642466290f8267d39ed9d883e82f0c585",
-    "model.xml": "dc5ec935ac9c7a570a2afd8e6a59f8d82b6b2318195c5d77b16a431a29748a27"
+    "model.ant": "45c025a14e5568ede1473d429ba1b6f0aedcafb401fc4e49091854413e5e291a",
+    "model.xml": "c4b213215fb7b2a1dbcc1857e4c3bd4836419d8262c0a2beaedf4a0eac2cb8bb"
   },
   "sbml": {
     "level": 3,
@@ -66,5 +66,8 @@
     "automatic_physiological_coupling_supported": false,
     "namespace": "scherholz_2020_sex_chronopharm",
     "note": "Modules retain original internal identifiers. Use separate simulator instances; explicit unit, hormone-identity and feedback mappings are required before composition."
-  }
+  },
+  "reaction_count": 15,
+  "reaction_species_count": 8,
+  "rate_rule_count": 7
 }

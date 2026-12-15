@@ -1,4 +1,12 @@
 model hpa()
+  compartment system = 1;
+  species CRH in system;
+  species ACTH in system;
+  species CORT in system;
+  species GRmRNA in system;
+  species GR in system;
+  species DR in system;
+  species DRN in system;
 k0=0.3819258416340674;
 k1=3.0668111551286463;
 k2=0.34916011565704164;
@@ -85,24 +93,36 @@ dark3=0.99999999999999956;
 dark4=0.99999999999999933;
 dark5=0.99999999999999911;
 illumination=0.0;
-CRH'=((1.0+40*1.0*exp(-6.79*time)))*k0*f0/(f0+DRN)-k2*CRH*(1+light_effect/(1+light_effect))/(k3+CRH);
-ACTH'=k4*f1*CRH/(f1+DRN)-k5*ACTH/(k6+ACTH);
-CORT'=f2*ACTH-k8*CORT/(k9+CORT);
-GRmRNA'=h10*(1-DRN/(h11+DRN))-h12*GRmRNA;
-GR'=h13*GRmRNA+h14*h15*DRN-h16*CORT*GR-h17*GR;
-DR'=h16*CORT*GR-h18*DR;
-DRN'=h18*DR-h15*DRN;
-light1'=l0*(illumination-light1);
-light2'=l1*(light1-light2);
-light3'=l1*(light2-light3);
-light4'=l1*(light3-light4);
-light_effect'=l2*light4^2/(0.01+light4^2)-l1*light_effect*(1+25*dark4^2);
-dark1'=l1*(1-illumination-dark1);
-dark2'=l1*(dark1-dark2);
-dark3'=l1*(dark2-dark3);
-dark4'=l1*(dark3-dark4);
-dark5'=l1*(dark4-dark5);
+
+  // Biological processes
+  CRH_production: => CRH; ((1.0+40*1.0*exp(-6.79*time)))*k0*f0/(f0+DRN);
+  CRH_clearance: CRH =>; k2*CRH*(1+light_effect/(1+light_effect))/(k3+CRH);
+  ACTH_production: => ACTH; k4*f1*CRH/(f1+DRN);
+  ACTH_clearance: ACTH =>; k5*ACTH/(k6+ACTH);
+  CORT_production: => CORT; f2*ACTH;
+  CORT_clearance: CORT =>; k8*CORT/(k9+CORT);
+  GR_transcription: => GRmRNA; h10*(1-DRN/(h11+DRN));
+  GR_mRNA_degradation: GRmRNA =>; h12*GRmRNA;
+  GR_translation: => GR; h13*GRmRNA;
+  GR_degradation: GR =>; h17*GR;
+  GR_CORT_binding: GR => DR; h16*CORT*GR;
+  GR_nuclear_translocation: DR => DRN; h18*DR;
+  GR_recycling: DRN => GR; h14*h15*DRN;
+  GR_unrecycled_loss: DRN =>; (1-h14)*h15*DRN;
+
+  // Signal dynamics and inactive protocol states
+  light1' = l0*(illumination-light1);
+  light2' = l1*(light1-light2);
+  light3' = l1*(light2-light3);
+  light4' = l1*(light3-light4);
+  light_effect' = l2*light4^2/(0.01+light4^2)-l1*light_effect*(1+25*dark4^2);
+  dark1' = l1*(1-illumination-dark1);
+  dark2' = l1*(dark1-dark2);
+  dark3' = l1*(dark2-dark3);
+  dark4' = l1*(dark3-dark4);
+  dark5' = l1*(dark4-dark5);
+  CORT_integral' = CORT;
+
 CORT_integral=0;
-CORT_integral'=CORT;
 at (time >= 1.0): illumination=1;
 end

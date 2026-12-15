@@ -1,0 +1,1128 @@
+{
+  "status": "pass",
+  "reference_commit": "dc571b4bda1428f08ae628699222a7a0134e0bdf",
+  "pairs_including_example": 124,
+  "probes": "Initial state and three seeded positive state vectors at varying times",
+  "balances_checked": 135144,
+  "tolerance": 1e-11,
+  "metric": "abs(reaction balance - reference) / (1 + abs(reference))",
+  "max_scaled_difference": 1.5231184689889997e-15,
+  "models": [
+    {
+      "path": "models/li_2021_scn_hpa/model.xml",
+      "states": 23,
+      "reactions": 59,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 1.6342791257059246e-16,
+      "reference_sha256": "8903443d59b6d82c5556610e9277e3a66d124df0e4fd03982193806a897e04dc",
+      "sha256": "4ec15d84c15467bc9f9b4c4d581d9e0b3ab9aa72237dc35eda4355f19f2b32ff"
+    },
+    {
+      "path": "models/li_2022_scn_hpa/examples/small.xml",
+      "states": 71,
+      "reactions": 174,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 9.729763089876401e-17,
+      "reference_sha256": "df861bb6e7997b1988b4eecf327072865b9c98d316650bf12bf4d08071047843",
+      "sha256": "bf2053b3518a34c86b7e3bdb48ebc47917f1cd8ee4b9cb3a64299d25e07ff0f7"
+    },
+    {
+      "path": "models/li_2022_scn_hpa/model.xml",
+      "states": 6407,
+      "reactions": 16014,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 1.577387262121842e-16,
+      "reference_sha256": "042adf9071e8d8b58d60ab186df206b2d33fb90d509ac9806ac77a5aa5ce0b24",
+      "sha256": "af91001a027c950721843b3f5b581c44372c9bb2da01946bd2bed274881bfd99"
+    },
+    {
+      "path": "models/li_2023_scn_hpa_periphery/model.xml",
+      "states": 13411,
+      "reactions": 33022,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 1.577387262121842e-16,
+      "reference_sha256": "1bff9f792861d333aa132c027742ab9f14138117678631f449cf8d78ee54a01e",
+      "sha256": "dd0614b0f90c8e55278327bce115438a3c9603b753e2ababbd49241db08dd96a"
+    },
+    {
+      "path": "models/li_2023_scn_hpa_periphery/variants/small_verified/LD12/model.xml",
+      "states": 96,
+      "reactions": 233,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 9.192339671228378e-17,
+      "reference_sha256": "75a89cae3ac2a54f6de33c9e347a3018f830ec9aa141a023b724582d9f910879",
+      "sha256": "02f1da0992ec1b4277a9894c39a936ab24bafa859580f1bffd2e632addb3e20c"
+    },
+    {
+      "path": "models/li_2023_scn_hpa_periphery/variants/small_verified/dark/model.xml",
+      "states": 96,
+      "reactions": 233,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 9.192339671228378e-17,
+      "reference_sha256": "46ae9c51d8839ed8f7635dad768b5957e028e64ecf8fd9b067c14ca873a64291",
+      "sha256": "bfa77129a3174ce4579dde6117b4c602f53cf4ded700c19855a43f1c91c2afbe"
+    },
+    {
+      "path": "models/li_2023_scn_hpa_periphery/variants/small_verified/period30_light10/model.xml",
+      "states": 96,
+      "reactions": 233,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 9.192339671228378e-17,
+      "reference_sha256": "e9db44f3e0634de70940851b7c3430e43829c452511e58671d22c3736d451c4e",
+      "sha256": "eb3c7d644900267fd0a9acd49cbc181749cadb4cbca7a48becb610f8a6828c30"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/model.xml",
+      "states": 5507,
+      "reactions": 13013,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 1.5283057906021384e-16,
+      "reference_sha256": "53e0012e2eae1d618a8ffc373071b8bc4b4e5748cecdeab2f494a61fb165affd",
+      "sha256": "2597d83858ecdee3fbf884164a0503f5363cb93658dbc2a320d54860cc95ebd5"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/full500/literal_supplement_combined/model.xml",
+      "states": 5507,
+      "reactions": 13013,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 1.5283057906021384e-16,
+      "reference_sha256": "e1bfd6e948510edd9a057325b217fd00a4eda2fd9dfe6dfd12ff1f2730d8a201",
+      "sha256": "07e86f48a0d721cc46d70e2783d9dcd17d0d86cadd959720c67d672117fe22de"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_events/inherited_clock_hypothesis_coupling_changes/model.xml",
+      "states": 40,
+      "reactions": 91,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 1.0820623519165292e-16,
+      "reference_sha256": "c5826a0a943d0f6283d5210d0ca9275c0f19cbafd9bdc0f920978529336d1e75",
+      "sha256": "523c9f04b274a23cfc124353e2a741d4d7a7f017d73534c9e821f355e8dcab55"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_events/inherited_clock_hypothesis_jetlag/model.xml",
+      "states": 40,
+      "reactions": 91,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 1.0820623519165292e-16,
+      "reference_sha256": "bfb061d93f04fd86cbe8e55088928138cf6ec733d914e2962a98708bc4731eca",
+      "sha256": "8f04a4a61a395d79177fa3a13c5572113e1f48670da17611cdd51d12ab7e6838"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_events/inherited_clock_hypothesis_light_pulse/model.xml",
+      "states": 40,
+      "reactions": 91,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 1.0820623519165292e-16,
+      "reference_sha256": "d246f3d43450765b912b7842b235fbf28308a943d3ac9ae460c415e37ed0ce9c",
+      "sha256": "be9ed36067bdaecf6666251a353293010fdf786037a7a39c5cbfee43f6ac3cd3"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_events/inherited_clock_hypothesis_pool_changes/model.xml",
+      "states": 40,
+      "reactions": 91,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 1.0820623519165292e-16,
+      "reference_sha256": "374395c70e8bac666e919f4cc74b08bc2fe9e543db4d4eaf9c414eb1e9333938",
+      "sha256": "c8e4d9f5e189a7492deedfbd13401d1e85869717488473fd0511be75310442f6"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_events/inherited_clock_hypothesis_stress_pulse/model.xml",
+      "states": 40,
+      "reactions": 91,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 1.0820623519165292e-16,
+      "reference_sha256": "9509f1ded0f3d84bd91a5d8b90c20f273379895952a54851b15476aa155a3c7b",
+      "sha256": "432297a3125fb237c6474639018f849ee59ac500ab5798b6ffb731e8b0791c28"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_events/literal_supplement_coupling_changes/model.xml",
+      "states": 40,
+      "reactions": 91,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 1.0820623519165292e-16,
+      "reference_sha256": "2da3944939df08982aa00eebf2aa654c8a7c314c49315f97df5b47a25e809e47",
+      "sha256": "272e23ac5526785dff8521dfb10c1995d26a6bf956533475f7ceaba4bfb3382b"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_events/literal_supplement_jetlag/model.xml",
+      "states": 40,
+      "reactions": 91,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 1.0820623519165292e-16,
+      "reference_sha256": "5a60d4875fa26691772f042ec6b6845b131e13b3c4ca5b72bed78f669a8ae60f",
+      "sha256": "60bb0bc38cb190ac8969f0743d32e1d833055863d5ea9361e7b7bb82ce47a8f1"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_events/literal_supplement_light_pulse/model.xml",
+      "states": 40,
+      "reactions": 91,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 1.0820623519165292e-16,
+      "reference_sha256": "4d769c6ef1553e1caf00cd42ee17c662bc37da411129d960d91c21b4ab2cd171",
+      "sha256": "7671f28b1f621f8262af6c25205e387c5213f37145f0b96b241a68198fdb97b9"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_events/literal_supplement_pool_changes/model.xml",
+      "states": 40,
+      "reactions": 91,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 1.0820623519165292e-16,
+      "reference_sha256": "502f79d613ab88f278dcddb324eeebcaa64003f161780d6f34fa4810396b647f",
+      "sha256": "bfca7de8e57a2fed71fff2af5416997a28174327995b8f8d32c154cad807340c"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_events/literal_supplement_stress_pulse/model.xml",
+      "states": 40,
+      "reactions": 91,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 1.0820623519165292e-16,
+      "reference_sha256": "0afb09707e436da283169abd7e93f0606c830abe45e24da718b46ec068ac7106",
+      "sha256": "44d6139fd775747cb77f7e8c49da3ebd0da343488d67e10eed933e19e239cb49"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_network/inherited_clock_hypothesis_mutual_DD_inactive/model.xml",
+      "states": 40,
+      "reactions": 91,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 1.0820623519165292e-16,
+      "reference_sha256": "81e2a9bec365b94f95dc2b0c5fb4a0f27ca92bce444b6c9190f645f9ac70e1f4",
+      "sha256": "7d75f7e3e30f05143aeb5fbb4a3e55ad09d20c4fcffa5ae2496d6a6cb353567e"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_network/inherited_clock_hypothesis_mutual_LD_active/model.xml",
+      "states": 40,
+      "reactions": 91,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 1.0820623519165292e-16,
+      "reference_sha256": "5070ddac99a98575a69670dd6a8dc29b8a03391187d351a62209487e2add747d",
+      "sha256": "f0cd06ec1d0e66d65f4bae4fff8e2f7f1db1be5f8db8aba5eb7c6461259fa4d8"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_network/inherited_clock_hypothesis_self_DD_inactive/model.xml",
+      "states": 40,
+      "reactions": 91,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 1.0820623519165292e-16,
+      "reference_sha256": "81be40964fb8ae7340b449af4d8b4d2ce5203b7df406a2d632a52b04bfd41ba5",
+      "sha256": "c1d8fc9fe898bc96dcf73ef6d47b4d7aed98f42ddc87a7018226ae60d2a723ef"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_network/inherited_clock_hypothesis_self_LD_active/model.xml",
+      "states": 40,
+      "reactions": 91,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 1.0820623519165292e-16,
+      "reference_sha256": "f5a223af1fedf73b65e40a575d829c2a87873e395a9062da20056a34821fd16f",
+      "sha256": "17be3884b9b5f2a788b4f36b46fa5011c8847b6af522dee1af417c2a2ecc439a"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_network/inherited_clock_hypothesis_uncoupled_DD_inactive/model.xml",
+      "states": 40,
+      "reactions": 91,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 1.0820623519165292e-16,
+      "reference_sha256": "7b09f78e1dc1ff1d675fb0d7ada0cfabf56e4d822b5115d498c3cffb96bba860",
+      "sha256": "2c077f3f2ca209c40a001684682c32c10ab06e85c6bb5812b8da64557c51ff60"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_network/inherited_clock_hypothesis_uncoupled_LD_active/model.xml",
+      "states": 40,
+      "reactions": 91,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 1.0820623519165292e-16,
+      "reference_sha256": "0781f9a070c828cffb238bb24c9d78705dbe3fdeeeb1e8e8a1b1cd9a40800680",
+      "sha256": "171df0d60515a33fd8de93b31630ba2460c0e7fe91bbd8ec59b7a957b8d50a6d"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_network/literal_supplement_mutual_DD_inactive/model.xml",
+      "states": 40,
+      "reactions": 91,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 1.0820623519165292e-16,
+      "reference_sha256": "c5a3cb50de1f038315649892ff6b497d1703620aa67074365492bbbcf6b65f5a",
+      "sha256": "dfad5d776101ff09032e1c673fe5ce329ce8058d9b0b9829a7a99169302bdc71"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_network/literal_supplement_mutual_LD_active/model.xml",
+      "states": 40,
+      "reactions": 91,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 1.0820623519165292e-16,
+      "reference_sha256": "e9a952c6d4b7043faf2f27fa1a28965eab4d206f0cf466de4367361c87a19131",
+      "sha256": "e0f68503c642551c234fd00ece6d1d419907e440968303b0af43beea9f8d983f"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_network/literal_supplement_self_DD_inactive/model.xml",
+      "states": 40,
+      "reactions": 91,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 1.0820623519165292e-16,
+      "reference_sha256": "929024a8c7c9b7e2a94a998bfa3a1739108e52c6cec421266c217aabb8d7136c",
+      "sha256": "10208714a005d90e5c218e204ed9bf9d70a271b6b497d70aa8c5ad302eb7d8bb"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_network/literal_supplement_self_LD_active/model.xml",
+      "states": 40,
+      "reactions": 91,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 1.0820623519165292e-16,
+      "reference_sha256": "bc5105b5b7e3d4c2a97eb81423d7eab8feebd1eb81cfa0146d96e516ead9aa26",
+      "sha256": "d2172c9ddd9e35adb0d099d0f995ada9a055b96e112df7fa12752fbf2d920473"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_network/literal_supplement_uncoupled_DD_inactive/model.xml",
+      "states": 40,
+      "reactions": 91,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 1.0820623519165292e-16,
+      "reference_sha256": "2ffb5f6ee0b69256bab741c27162ee89bc6423c2dbdd25c30138fd5194c7a80f",
+      "sha256": "afe5282a4a0f72173fbeb741868a67005c88b339fe20a34c4b9d189610de452e"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/variants/small_network/literal_supplement_uncoupled_LD_active/model.xml",
+      "states": 40,
+      "reactions": 91,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 1.0820623519165292e-16,
+      "reference_sha256": "63b7aa3d2f303ce55269111914c4fef5f112bbb2be8c250d96910d7994ea6698",
+      "sha256": "d23a91caef27f33f1f56796b69f9e4ae9563c74b835a419cb45b78b90f2795a5"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/model.xml",
+      "states": 11,
+      "reactions": 21,
+      "retained_rate_rules": 2,
+      "max_scaled_difference": 4.7624271385046786e-17,
+      "reference_sha256": "8970de27368e8bed69fb5942ccf642c9ac5ff0b64cf4b9beaa3a13c5dd2e0aa8",
+      "sha256": "63e0fff2264a4d11b6cd054df43c77ed39c9fcb67018fc8aa88c4a52b4f1427b"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/model.xml",
+      "states": 32,
+      "reactions": 71,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 6.195584712923812e-16,
+      "reference_sha256": "9b0809dfaeee58a3c4421509febdddf12f782d71cafe607c853104090a9779fc",
+      "sha256": "43ebebf3ad59eea1d7723cf68d8f1e8089ff1d7bb342af8d27b4b67b939491e2"
+    },
+    {
+      "path": "models/rao_2017_hpa_variability/model.xml",
+      "states": 15,
+      "reactions": 13,
+      "retained_rate_rules": 8,
+      "max_scaled_difference": 8.747208326939394e-16,
+      "reference_sha256": "b17ac4b3794334ed0a6782145b9afed0bdc943fc3939d1d55f0c6dea232118a6",
+      "sha256": "1d8303aa22b7d2b10e2b15b0aa48f6617557badaee8b416db36db6131d379abc"
+    },
+    {
+      "path": "models/rao_2017_hpa_variability/variants/hpa/four_stage_index_hypothesis/model.xml",
+      "states": 17,
+      "reactions": 13,
+      "retained_rate_rules": 10,
+      "max_scaled_difference": 9.974214289480188e-16,
+      "reference_sha256": "6d6b6db660503f9126b82251d663618f45e7dbbbc08953a06dffdd9b7fbc967a",
+      "sha256": "38e797741c89fd9d53ee6d6663b5800f493596dee0e9eefa3c298f5832abdb58"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/model.xml",
+      "states": 21,
+      "reactions": 15,
+      "retained_rate_rules": 13,
+      "max_scaled_difference": 1.5980738077221935e-16,
+      "reference_sha256": "95b1fedded34801289bcae500fb5791a08bb5ff14eec232ac1ba5976525e0e4f",
+      "sha256": "8f0b70532c7115f9feb002d3b99ee1e42d431147a2bcc618826be28e43e38d23"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/variants/protocols/H3R_fast_cessation/model.xml",
+      "states": 21,
+      "reactions": 16,
+      "retained_rate_rules": 12,
+      "max_scaled_difference": 1.5980738077221935e-16,
+      "reference_sha256": "131dba3e741d7fbd89afcdc2b97e6410a33f1f88d544a6529d14b4b5904b14e9",
+      "sha256": "2bcc40800cc4019522e822c2804260a315f1c1402ecea2f8a2c0a54221045dfd"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/variants/protocols/H3R_fast_daily/model.xml",
+      "states": 21,
+      "reactions": 16,
+      "retained_rate_rules": 12,
+      "max_scaled_difference": 1.5980738077221935e-16,
+      "reference_sha256": "aef3b0983f139d92a339c9011f54d53515be4ad873ddf18731c0052374c8e8a9",
+      "sha256": "94997ad21d9b985ca1caa9a96e118e7288a083e9915368cb2bec17d3187691bf"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/variants/protocols/H3R_fast_zero/model.xml",
+      "states": 21,
+      "reactions": 16,
+      "retained_rate_rules": 12,
+      "max_scaled_difference": 1.5980738077221935e-16,
+      "reference_sha256": "c49c1b4d8f9104d0441b4a7d83bcf15b187c70011cf118648b26e2f5f5732bf8",
+      "sha256": "c05b845261c6a8be70c5c44022a2cd485a66b85c2a39e86fcc06b198c19829da"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/variants/protocols/H3R_iv_cessation/model.xml",
+      "states": 21,
+      "reactions": 15,
+      "retained_rate_rules": 13,
+      "max_scaled_difference": 1.5980738077221935e-16,
+      "reference_sha256": "352fd4f4374df4c86a776e75dbb7ede47a6a0f722c7282ea47240c61ad880b40",
+      "sha256": "dd23a9175b9b03a71d29b605cd33c879df3ca3af05b3f31df76e3c09d327d74f"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/variants/protocols/H3R_iv_daily/model.xml",
+      "states": 21,
+      "reactions": 15,
+      "retained_rate_rules": 13,
+      "max_scaled_difference": 1.9486972892223262e-16,
+      "reference_sha256": "e780506a1be828082b27ee8ad72d23fe535c11c65702c45c099070583f401efd",
+      "sha256": "8e24c7a136d1aafefa2366c0602d4710d8414cd2ebe73ced244a9a588050e8be"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/variants/protocols/H3R_slow_cessation/model.xml",
+      "states": 21,
+      "reactions": 23,
+      "retained_rate_rules": 7,
+      "max_scaled_difference": 1.5980738077221935e-16,
+      "reference_sha256": "5097a1e16e43760251c39656d0d60e599132015dd0d33a40e2b81d89cdb8278d",
+      "sha256": "2936e85e5511d32fe062c0f5ddd025ebd79575e3af995f1d68f45ece5d26ba96"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/variants/protocols/H3R_slow_daily/model.xml",
+      "states": 21,
+      "reactions": 23,
+      "retained_rate_rules": 7,
+      "max_scaled_difference": 1.5980738077221935e-16,
+      "reference_sha256": "57825426d7ed491d2040adc393b2d251b1a0df38136fe2d27c12562fbdd1faa9",
+      "sha256": "7977752f446d8704876f58b3dac01353e463064b317e391b121385eebbbd32a4"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/variants/protocols/H3R_slow_zero/model.xml",
+      "states": 21,
+      "reactions": 23,
+      "retained_rate_rules": 7,
+      "max_scaled_difference": 1.5980738077221935e-16,
+      "reference_sha256": "d02c476c3a0c813d5443cfdd77ba91089e9dd5fbaea464da0f7ffc83c8f958e6",
+      "sha256": "0bfc2cf92c81aa72a2fe2cab1e306d17eb6bc36952d5bcfe2413945073c8cd4b"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/variants/protocols/H4A_fast_cessation/model.xml",
+      "states": 23,
+      "reactions": 17,
+      "retained_rate_rules": 14,
+      "max_scaled_difference": 1.5980738077221935e-16,
+      "reference_sha256": "4c12333c70f13ffd1e0849a55d0d95dd9389f5c16413a195a4da1175a5040b80",
+      "sha256": "20729307afe9f03a879e6206d84b7c7a14ad38015040b07e434d69228103f7ef"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/variants/protocols/H4A_fast_daily/model.xml",
+      "states": 23,
+      "reactions": 17,
+      "retained_rate_rules": 14,
+      "max_scaled_difference": 1.5980738077221935e-16,
+      "reference_sha256": "fa44884b40b5ae8b5ee03de9dc6e1e3b89e4120a1396d65b916c13c0ffd91aed",
+      "sha256": "aee268de75b16fc3cf76586a6a4152602b657964da38f2d3742f6776fe6f2670"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/variants/protocols/H4A_fast_zero/model.xml",
+      "states": 23,
+      "reactions": 17,
+      "retained_rate_rules": 14,
+      "max_scaled_difference": 1.5980738077221935e-16,
+      "reference_sha256": "93b7ff8c214b83f9e912c9933023e4e4aff40c4e522c6e57c807c09db64e3325",
+      "sha256": "7ce8caf56297302db1751179af2d58a562cf1f2c0a071de819fba45d7d92abdd"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/variants/protocols/H4A_iv_cessation/model.xml",
+      "states": 23,
+      "reactions": 16,
+      "retained_rate_rules": 15,
+      "max_scaled_difference": 1.5980738077221935e-16,
+      "reference_sha256": "1016ee244e634f578a52dceb0e9ac3f710ea17639eec5d389eae5a1298af7580",
+      "sha256": "49953359b792ef31c6a32962a19537c2b2866f2754cfa77df8706651e9218008"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/variants/protocols/H4A_iv_daily/model.xml",
+      "states": 23,
+      "reactions": 16,
+      "retained_rate_rules": 15,
+      "max_scaled_difference": 1.9486972892223262e-16,
+      "reference_sha256": "5e90319ca88cd892b3247a46bac332a4dd8b2e29e09d256c0cb0a3040e891eae",
+      "sha256": "bc7453a058d6b5d6a43e058ae8bfe5f96a8912a243cc0b27d03bc3ada00b1ae5"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/variants/protocols/H4A_iv_zero/model.xml",
+      "states": 23,
+      "reactions": 16,
+      "retained_rate_rules": 15,
+      "max_scaled_difference": 1.5980738077221935e-16,
+      "reference_sha256": "f534e1ea1a770649a0b2bc615d648c84f0398ae50e70f8046cebbe39db99f0e8",
+      "sha256": "f90cbc9130f88ca40436b23824704e713363be74b61c9ce56f1cbc51a6964f0d"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/variants/protocols/H4A_slow_cessation/model.xml",
+      "states": 23,
+      "reactions": 24,
+      "retained_rate_rules": 9,
+      "max_scaled_difference": 1.5980738077221935e-16,
+      "reference_sha256": "23b59ab2a0b934a29b229192e63fba30a1a294ff39541d5387da66130648dd02",
+      "sha256": "a15c109ce514cb2ecf8ddd591f2afa13fc787cc6eb181adb74e3042b4d0feee1"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/variants/protocols/H4A_slow_daily/model.xml",
+      "states": 23,
+      "reactions": 24,
+      "retained_rate_rules": 9,
+      "max_scaled_difference": 1.5980738077221935e-16,
+      "reference_sha256": "e21732f7051f07b0cca0a99fbbf35308c0bb59d71473e59132c069fbca761e2a",
+      "sha256": "880dfdd6281c679088f5926f7a377b18674f009f8fc553408e697e94704a9f81"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/variants/protocols/H4A_slow_zero/model.xml",
+      "states": 23,
+      "reactions": 24,
+      "retained_rate_rules": 9,
+      "max_scaled_difference": 1.5980738077221935e-16,
+      "reference_sha256": "a5ddced6e3404ddb806da25c3666fb0b2e3bb367f1262bbb6197a282a90b9830",
+      "sha256": "86274b5727fc20910a90cdc5231a8c7d371676efbafb02f6d446fb8cb468111c"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/variants/protocols/H4R_fast_cessation/model.xml",
+      "states": 23,
+      "reactions": 16,
+      "retained_rate_rules": 14,
+      "max_scaled_difference": 1.5980738077221935e-16,
+      "reference_sha256": "1d672bab7726ba70ca2bdc2a13de466f568ffee438a0bd46bab261a6aae664a9",
+      "sha256": "ff3cd62ab2dd34fede266d9898e53ac8a8288edaf559a0925f48e28cf0eaabf4"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/variants/protocols/H4R_fast_daily/model.xml",
+      "states": 23,
+      "reactions": 16,
+      "retained_rate_rules": 14,
+      "max_scaled_difference": 1.5980738077221935e-16,
+      "reference_sha256": "4a2af4b698a9adadafb84743a1cd687b8aa06cef604ab865a5c50af0f1f01520",
+      "sha256": "76ccbeea5a4767c7ef8521a379de8a59cb759c78905e251b6632db4576bdb59e"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/variants/protocols/H4R_fast_zero/model.xml",
+      "states": 23,
+      "reactions": 16,
+      "retained_rate_rules": 14,
+      "max_scaled_difference": 1.5980738077221935e-16,
+      "reference_sha256": "04658ad87ec540931c273fcd2d415a07e4b2ede5407f4b3c075b70da1ed9faae",
+      "sha256": "87c34e4b4772d83669e47d0945c6deb8fbe826982a4efd4815b44db4ddbfc080"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/variants/protocols/H4R_iv_cessation/model.xml",
+      "states": 23,
+      "reactions": 15,
+      "retained_rate_rules": 15,
+      "max_scaled_difference": 1.5980738077221935e-16,
+      "reference_sha256": "6ae2f79905a7e8223e34df28cc3d98fd112be34ddf72e8008ad0ed1c12f8036a",
+      "sha256": "aa8a440092b396af0f51c2bd6234172a57321083b52c55a532804b4d0bc0d5ca"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/variants/protocols/H4R_iv_daily/model.xml",
+      "states": 23,
+      "reactions": 15,
+      "retained_rate_rules": 15,
+      "max_scaled_difference": 1.9486972892223262e-16,
+      "reference_sha256": "1a8e7d1a9778843d174c2ae7ccfd75916d30b9dcc0598a04fd990d15503a58ed",
+      "sha256": "742fab820605f4305bd630f57b9382545a543ded8216af889835f7748a19b08c"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/variants/protocols/H4R_iv_zero/model.xml",
+      "states": 23,
+      "reactions": 15,
+      "retained_rate_rules": 15,
+      "max_scaled_difference": 1.5980738077221935e-16,
+      "reference_sha256": "6907204526390b761cd9cb36e291024061caae5a556e9c85678ac1e0e7fd3c1d",
+      "sha256": "5ffe30a440374aa81b4dde24c3ae94a687734161a562349a3a01ad30a0d921a3"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/variants/protocols/H4R_slow_cessation/model.xml",
+      "states": 23,
+      "reactions": 23,
+      "retained_rate_rules": 9,
+      "max_scaled_difference": 1.5980738077221935e-16,
+      "reference_sha256": "0d420760d35ea53670d047e97b7ff0f76125a0532c836874c5489002b4f41d61",
+      "sha256": "d2493f293ba871c000dc7de27213c4c600559c37dc4ae8b3ec0b3cad6dc3bf79"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/variants/protocols/H4R_slow_daily/model.xml",
+      "states": 23,
+      "reactions": 23,
+      "retained_rate_rules": 9,
+      "max_scaled_difference": 1.5980738077221935e-16,
+      "reference_sha256": "cf3af62e12815c58f22e17176d5d34d4753c5a2047badc5d41abdd0101956782",
+      "sha256": "6ec80e83eba3d46f4ebd49870d122a3a777483d7a4649b0d2fd43d56abb22e41"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/variants/protocols/H4R_slow_zero/model.xml",
+      "states": 23,
+      "reactions": 23,
+      "retained_rate_rules": 9,
+      "max_scaled_difference": 1.5980738077221935e-16,
+      "reference_sha256": "ecfa4a18dbf4bbd6ded21e7d0e386ed82867886bdddbd4e3f43e9b9f682d8467",
+      "sha256": "a556e76ac2c830272d7ced8b084df09a2c4288bc3a60c48572c4771b4177407e"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/model.xml",
+      "states": 17,
+      "reactions": 14,
+      "retained_rate_rules": 10,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "8da73e4463eaf809a6dff66f696ff6b757723e46935c1656a6a456bddfd84514",
+      "sha256": "a6da4084374729ce7f85f7c55ff554d80b2e30fe6c2fb5842c33c1bc38f6d940"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/light/grid1_author_permanent_delay10/model.xml",
+      "states": 17,
+      "reactions": 14,
+      "retained_rate_rules": 10,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "cccfea4c6d8c8e66b9bdd7b4e2c3e0613e4cada6d2e42a10241a3cf563ce60b0",
+      "sha256": "591451d28b755d9cc7f32863e6d7ce15cdceca36fee7ee9432b09040b73ede61"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/light/grid1_author_permanent_delay12/model.xml",
+      "states": 17,
+      "reactions": 14,
+      "retained_rate_rules": 10,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "bd7ffa19ffacdd329a8451d2a48d72d8da7daaa7f51a5590a04cda810cbd5e23",
+      "sha256": "ebd873216d072242990a88dd56fd12ecc0a8c39d570aef7c70f4e4eb791bb4f4"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/light/grid1_author_transient_complement/model.xml",
+      "states": 17,
+      "reactions": 14,
+      "retained_rate_rules": 10,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "598dec9f24bf289d302e6887a49a30a6a7dfd90481fe6af2e964a82f4aca0703",
+      "sha256": "28b15bd76f5f8ccd742792d6a7ef064be005a868087ca0333942d215f0e4034a"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/light/grid1_author_transient_phase12/model.xml",
+      "states": 17,
+      "reactions": 14,
+      "retained_rate_rules": 10,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "8f940d499324a0e991b1aa983070c7c799cc97abdc99cfd90f55ea150caae6c1",
+      "sha256": "88e543d0fdc7d8cd4202a376ce593b427a7db85588f474235d4f9a5c56c45257"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/light/grid1_printed_nominal/model.xml",
+      "states": 17,
+      "reactions": 13,
+      "retained_rate_rules": 10,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "073f4ec1989766dbf887a1b319bce2b97894f751335a6eeb49712fcf557244f3",
+      "sha256": "9bfca69c4bc93501a98c49b969f5116dff3ac253b06986e9980440f85f019bb0"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/light/grid1_printed_permanent_delay10/model.xml",
+      "states": 17,
+      "reactions": 13,
+      "retained_rate_rules": 10,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "83219da2cd4d8631e54a5d660a79283f32399d77dac1e9c7243cdd8fa13aea19",
+      "sha256": "4dd1b120512add1859637a4425aa44deb61b1be7dff56b2ac1139bb9bd654ceb"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/light/grid1_printed_permanent_delay12/model.xml",
+      "states": 17,
+      "reactions": 13,
+      "retained_rate_rules": 10,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "04dd965e15773fabc325832fb2bce728e5155422fcea401e94684066bbfe36d3",
+      "sha256": "7f39a4695db9512749eb50ca90117ce30920975d06f9e04ceeac661afebcb20e"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/light/grid1_printed_transient_complement/model.xml",
+      "states": 17,
+      "reactions": 13,
+      "retained_rate_rules": 10,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "fe60590550e11f6beba234bf814d58a094a856eedec5200bf6287d6a34efeca9",
+      "sha256": "78ace1965eb503f3794bf1be1fe73a7b9ca3363ac453b6a3cab19ac332d69f41"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/light/grid1_printed_transient_phase12/model.xml",
+      "states": 17,
+      "reactions": 13,
+      "retained_rate_rules": 10,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "90897903d711380bafc3b686e08a7b5a1514dbd081d5f6f58cada1c95dd92e82",
+      "sha256": "3f1cdb8d87cfdfc152a819fffbfa7ed90d6665533a36f4719426fef51ced8d11"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/light/grid2_author_nominal/model.xml",
+      "states": 17,
+      "reactions": 14,
+      "retained_rate_rules": 10,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "802ce87f9727e2120f06794b6bac40215a01a7f186b3994d3e35a9730b5621d1",
+      "sha256": "3ae7de5aef69f69e9c6fed5fb78650cd2af5b97aa0f67afe2244f3f034f1fc84"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/light/grid2_author_permanent_delay10/model.xml",
+      "states": 17,
+      "reactions": 14,
+      "retained_rate_rules": 10,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "5040c7c0fe1c6c11f0d831a5784b688052a102c7a7e3c840893edd00181594fb",
+      "sha256": "6ed436a9503a78bb2188bb84f01eab7acded03527c203acf922f8f9a5c2e8d28"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/light/grid2_author_permanent_delay12/model.xml",
+      "states": 17,
+      "reactions": 14,
+      "retained_rate_rules": 10,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "438ab2b8a246bd3675bfd0758b5db3f17113779482e7fe51fe3a87fee71a7bb3",
+      "sha256": "70537685d049b740f01873b3bc774a71e2c2c0c69c5a6952a7bec34d452fb64c"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/light/grid2_author_transient_complement/model.xml",
+      "states": 17,
+      "reactions": 14,
+      "retained_rate_rules": 10,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "2026dd30d6ebef5508acaa6276e92fc5e1036cc7adef2e54587519c8ac500929",
+      "sha256": "cac1afc62146ed8ca8e941b17f223ec23effd447d7cca0384b7ca87e07fab32b"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/light/grid2_author_transient_phase12/model.xml",
+      "states": 17,
+      "reactions": 14,
+      "retained_rate_rules": 10,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "6498a6fd3375045545016e06b99887dbfb40e0b38811e615d0c4bda7c47d16c0",
+      "sha256": "3a1db885b443d9daee255bb27712ce586b69a75ba0af2a14f84d3232c4368eee"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/light/grid2_printed_nominal/model.xml",
+      "states": 17,
+      "reactions": 13,
+      "retained_rate_rules": 10,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "787f382602e653d3ec32c47db84a76cd34b808963665c2ab4ce9a91c85c50305",
+      "sha256": "5c06c05738da7c8332ef2288ba87359e46252c64d2d722bd3fe7570dcf854b15"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/light/grid2_printed_permanent_delay10/model.xml",
+      "states": 17,
+      "reactions": 13,
+      "retained_rate_rules": 10,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "57f868ee7613efb646881686f2d5e6f1c2cde2ac2c01b91a6e341b4626f25ff4",
+      "sha256": "42a00febf0356034cfb05006ef4cd842be506ac60d255b64162ff87acc135ef1"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/light/grid2_printed_permanent_delay12/model.xml",
+      "states": 17,
+      "reactions": 13,
+      "retained_rate_rules": 10,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "b4905a790a78451647f46caaeb1410e68ebab2c8f45cb2edce015b1a1dd5f131",
+      "sha256": "c4c7b8c550295e6858723727d9d59cb4c55362648a895af0863fce68c8f4faf2"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/light/grid2_printed_transient_complement/model.xml",
+      "states": 17,
+      "reactions": 13,
+      "retained_rate_rules": 10,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "90f7f546e866b20c00a83587c9c0e9d35cb947b0741afd7ee08d3ec1a271677c",
+      "sha256": "41fd830959fc04eae56e78e2b1827a3ca747c1b8aa1ba008cc70da0b13a49d3b"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/light/grid2_printed_transient_phase12/model.xml",
+      "states": 17,
+      "reactions": 13,
+      "retained_rate_rules": 10,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "6ee0223c2b09190b6c3dc7a9fb0b1dcaebd5523f008202a2c3c6b6bf2e77d03d",
+      "sha256": "d79abf49a313e99b5c6d4f53987739c0faf036c70f6dfaa3224719608909d546"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/stress/acute_c1_t20_independent_increment_d0/model.xml",
+      "states": 18,
+      "reactions": 14,
+      "retained_rate_rules": 11,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "7a54e47a2a73c8c29fc0891dcde3710967467904f4b5bd6f33f4f9ecce7d9e6d",
+      "sha256": "304a5775ff6dfb9aa6e4e6ac7fa2c877410ca4130fcac4bfc7039fdc876d55de"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/stress/acute_c1_t20_independent_increment_d1/model.xml",
+      "states": 18,
+      "reactions": 14,
+      "retained_rate_rules": 11,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "3c6e20c716936bd0501986317ae254c4a39da57c3c25230bd3dbd10241127b65",
+      "sha256": "44286fa31b7006144570a64fc1a14dc7c9db75ea35978dceb511ecd2de97f92f"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/stress/acute_c1_t20_multiplicative_d0/model.xml",
+      "states": 18,
+      "reactions": 14,
+      "retained_rate_rules": 11,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "4bf784813f30f9dc21feced67c9bd56d267f2cf90af62f8af53c3dce618b5a64",
+      "sha256": "9ee1897037b942eab3046790b99075754872668f04c281ebfe57462763ea2eb3"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/stress/acute_c1_t20_multiplicative_d1/model.xml",
+      "states": 18,
+      "reactions": 14,
+      "retained_rate_rules": 11,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "c43a261d035a30e6294f0391a4029f5672bdaee35aafae420bbc570fd534b056",
+      "sha256": "c9e2114881438f4452b84ac7916544a8198465d7ce5e501b7a44f7460ab837f8"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/stress/acute_c1_t6_independent_increment_d0/model.xml",
+      "states": 18,
+      "reactions": 14,
+      "retained_rate_rules": 11,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "1d8a174f07d56deb3a2673b7f8711c94fedf1ee9ee5e7d6488e609ae2340d1cb",
+      "sha256": "23e623019df0b981f2b5fb79f229aec1b2f55f73055f1fbd51ac8f1e0b12ec92"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/stress/acute_c1_t6_independent_increment_d1/model.xml",
+      "states": 18,
+      "reactions": 14,
+      "retained_rate_rules": 11,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "6a22a2bfa023ab8097d2a9f621883c274e4df517d423be4032ed9720366aecea",
+      "sha256": "92b78e1062369d17b9ee9a62c60a6dddd4867db74f96e96bdb74dff9283f44b5"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/stress/acute_c1_t6_multiplicative_d0/model.xml",
+      "states": 18,
+      "reactions": 14,
+      "retained_rate_rules": 11,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "50ae6ac0134c69e344d7112ae142d52d7763bce7d1e81259cf94f363e000d4e9",
+      "sha256": "bbe3c4c537c01194a13f2fbbd2d810876d2d1f1b538d5b51dea5a4e80c72d1a5"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/stress/acute_c1_t6_multiplicative_d1/model.xml",
+      "states": 18,
+      "reactions": 14,
+      "retained_rate_rules": 11,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "fd5414b8db37c083d3b9dfe5659e4e95a648580275b619d6765a29d7aed849bd",
+      "sha256": "058ae2cc69872a4acfaf95fee0ff993125c348e98792751942e39713ff442297"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/stress/acute_c2_t20_independent_increment_d0/model.xml",
+      "states": 18,
+      "reactions": 14,
+      "retained_rate_rules": 11,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "bd6776d513dedd5790365d2b33fdd5c895b4c8eb0cb59e5ce9723d8b6ccebc5c",
+      "sha256": "f43de3bc44d69e8bca379f55245057e80dcc4eb2003d701ab4aee66ce06af31b"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/stress/acute_c2_t20_independent_increment_d1/model.xml",
+      "states": 18,
+      "reactions": 14,
+      "retained_rate_rules": 11,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "1000cddf55d804ec44d53d8d8ea551102dcd4e922031449ba33aaadd42f792fb",
+      "sha256": "77f921baccb31775a49ea8df67b2fc9c242a4cb0a7aaffca1fb88737165c4103"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/stress/acute_c2_t20_multiplicative_d0/model.xml",
+      "states": 18,
+      "reactions": 14,
+      "retained_rate_rules": 11,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "c1f766c4e8a253b2799a5440b341fcf82e103c74600b82a826470e3fb0f8148f",
+      "sha256": "f896f6b1cbbabc6e58dc7b8e6e15821bae802598a216578a276f47b11d869fdf"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/stress/acute_c2_t20_multiplicative_d1/model.xml",
+      "states": 18,
+      "reactions": 14,
+      "retained_rate_rules": 11,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "8a0a0cc58170ef705f6aeebe4dc1ebed719620ae93336ad3094840e15a6b7971",
+      "sha256": "565072a1ac12f0fe0545563502fe6af050c57da877609b826ac5b1ebad8f1431"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/stress/acute_c2_t6_independent_increment_d0/model.xml",
+      "states": 18,
+      "reactions": 14,
+      "retained_rate_rules": 11,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "1cc68585d867aa7c9a1d02e50ebcd66cbeb588a0b90497b2388ef0cf663f8d16",
+      "sha256": "e717fbb96c72368eded2b395a86318ab1374d9fbf677e3e6f51cf926766e41d1"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/stress/acute_c2_t6_independent_increment_d1/model.xml",
+      "states": 18,
+      "reactions": 14,
+      "retained_rate_rules": 11,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "54f7af10312409e0eae1adfbb27bdfbf39ccfe8a908f4218feed32ce0896e626",
+      "sha256": "ea2509f4a3a52abbc397493614c9baa4f9912f6f6efd6468f76ad8be62dd3c4a"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/stress/acute_c2_t6_multiplicative_d0/model.xml",
+      "states": 18,
+      "reactions": 14,
+      "retained_rate_rules": 11,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "17d192efff7b5756b68ffe35366633870eec7e24cb71cb4407965a0ac7c71f57",
+      "sha256": "e50c918594490de38a0542ef2d3be913e395bc2c2c9e795e4a80276fea85f9df"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/stress/acute_c2_t6_multiplicative_d1/model.xml",
+      "states": 18,
+      "reactions": 14,
+      "retained_rate_rules": 11,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "2cdd49449825708ed3d65c2e5d2e9a221c68416ee3a449cb32b3c0f66b34cbc8",
+      "sha256": "feaeaf60eafb8a7daeb1c643582b3717b776649fef72aa7746c0b65bd792918c"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/stress/periodic_g1_literal0_a0.1/model.xml",
+      "states": 7,
+      "reactions": 15,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "b8fc7cf35edd460d0e07a293ac550001566d8dfa1d6a5f660aaa39842d4616ed",
+      "sha256": "dad9d5f77455deb8710ab709c8c4f49288327575dd8abe64fb7b411bd3d19bd7"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/stress/periodic_g1_literal0_a0/model.xml",
+      "states": 7,
+      "reactions": 15,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "ae132b22c3102ad97ce735cfb1084cc5847125caace4c1701aed588849edaa36",
+      "sha256": "9d2044622fbe824338e5c987d874e417b0c7ef22136731d5af8d2a421c045c94"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/stress/periodic_g1_literal1_a0.1/model.xml",
+      "states": 7,
+      "reactions": 15,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "f259920f7de162d576637281d86101131c3956f46e6991bafb671c7ecc054218",
+      "sha256": "e4efbcdd8825460e98d6987a9139d3670ba592f716862fb9283d012a86d5c4b0"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/stress/periodic_g1_literal1_a0/model.xml",
+      "states": 7,
+      "reactions": 15,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "3682ffe9bfadea03d63ce740ff62517ccc20348106ebccbcffb509e1f6599791",
+      "sha256": "f519fbb404aa12aa792e7653cce68bc6a4c5bf3d6e76c43e027f80da9df0804a"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/stress/periodic_g2_literal0_a0.1/model.xml",
+      "states": 7,
+      "reactions": 15,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "57f582835bee6b75b0230ff8fa9b69e899676e5519ba0586af65e5ede59c2002",
+      "sha256": "e9ef648d0864c1d995ab7804421034af1473ec433cd3fc83dd992a4940c8d260"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/stress/periodic_g2_literal0_a0/model.xml",
+      "states": 7,
+      "reactions": 15,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "61a6540f234af61e64b9c0d67055a65fbc0edd4e43919ab89912cfbd3224de92",
+      "sha256": "c9445967827f9aea14894f8628d7c2bcbd9a212779665a4951dbc4decb0dffd1"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/stress/periodic_g2_literal1_a0.1/model.xml",
+      "states": 7,
+      "reactions": 15,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "d46d2bb72b0528d60113e40807f6fc25e454f7a58e00d9f5f6caab76235a8432",
+      "sha256": "b2aac0de1ded3c1cf25b152e24f0396c3473b4636114af4f0baa22529cdbc3e5"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/variants/stress/periodic_g2_literal1_a0/model.xml",
+      "states": 7,
+      "reactions": 15,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 2.444554971241192e-16,
+      "reference_sha256": "b13dd26a5f9e89ac17d980691a55f7f351ce3bc7ed27d0753b4ea7b259688062",
+      "sha256": "533442d5e544ce58067694bf4e112d52db2d015b0fc0282ac2758ff8a46ab676"
+    },
+    {
+      "path": "models/scherholz_2020_sex_chronopharm/model.xml",
+      "states": 15,
+      "reactions": 15,
+      "retained_rate_rules": 7,
+      "max_scaled_difference": 2.1782293134737792e-16,
+      "reference_sha256": "dc5ec935ac9c7a570a2afd8e6a59f8d82b6b2318195c5d77b16a431a29748a27",
+      "sha256": "c4b213215fb7b2a1dbcc1857e4c3bd4836419d8262c0a2beaedf4a0eac2cb8bb"
+    },
+    {
+      "path": "models/scherholz_2020_sex_chronopharm/variants/protocols/B3_fast_boundary/model.xml",
+      "states": 16,
+      "reactions": 16,
+      "retained_rate_rules": 7,
+      "max_scaled_difference": 2.1782293134737792e-16,
+      "reference_sha256": "fead9deb696918b3b50abe4b67709aca5a407328aa58a032e18bc963c15fa024",
+      "sha256": "8af35c4d770b25c4168f53c83ec91209e90d46f3955e0e89ce77178faf657677"
+    },
+    {
+      "path": "models/scherholz_2020_sex_chronopharm/variants/protocols/B3_fast_daily4/model.xml",
+      "states": 16,
+      "reactions": 16,
+      "retained_rate_rules": 7,
+      "max_scaled_difference": 2.1782293134737792e-16,
+      "reference_sha256": "b0b6a4cceb53a0fffc288df39374431d12b19503d075b59d96a5cba808f12b5d",
+      "sha256": "369071fe605399032a40ffb69620477dd0c7689b7b0a01333fc84d45075b477a"
+    },
+    {
+      "path": "models/scherholz_2020_sex_chronopharm/variants/protocols/B3_fast_zero/model.xml",
+      "states": 16,
+      "reactions": 16,
+      "retained_rate_rules": 7,
+      "max_scaled_difference": 2.1782293134737792e-16,
+      "reference_sha256": "3f771f894d9359655240bbb336f2c461338b4c5e398f27934971159e247d431d",
+      "sha256": "99003093222289de0ae7b08f103abe3b316b47b239648bb67694438554c95eb2"
+    },
+    {
+      "path": "models/scherholz_2020_sex_chronopharm/variants/protocols/B3_iv_boundary/model.xml",
+      "states": 15,
+      "reactions": 15,
+      "retained_rate_rules": 7,
+      "max_scaled_difference": 1.5231184689889997e-15,
+      "reference_sha256": "cf1aae1f91b23311ebf065c00f6c71dc3f2be41651e29bd6354100566a0ba6b3",
+      "sha256": "622ceddda2061e93432c46241675605bc6464d464ef97c9f4462d4a01164456d"
+    },
+    {
+      "path": "models/scherholz_2020_sex_chronopharm/variants/protocols/B3_iv_daily4/model.xml",
+      "states": 15,
+      "reactions": 15,
+      "retained_rate_rules": 7,
+      "max_scaled_difference": 2.1782293134737792e-16,
+      "reference_sha256": "7dfdc86932f0201e04c97c1549ef8c496301d686726c250edb6763f45ac9e740",
+      "sha256": "adc7c420ab196de20a34659144c046abb5e93227cdf0057752723088eeb83f7f"
+    },
+    {
+      "path": "models/scherholz_2020_sex_chronopharm/variants/protocols/B3_slow_boundary/model.xml",
+      "states": 21,
+      "reactions": 23,
+      "retained_rate_rules": 7,
+      "max_scaled_difference": 2.1782293134737792e-16,
+      "reference_sha256": "3a9ca24e0f21c59de9b79e79d122ace6b490a1a44e89f1345f3434bffb80b967",
+      "sha256": "0bc98f6f12151ea1c1cd9950de84a7fccb8802b7576103eed2a28dca621229d0"
+    },
+    {
+      "path": "models/scherholz_2020_sex_chronopharm/variants/protocols/B3_slow_daily4/model.xml",
+      "states": 21,
+      "reactions": 23,
+      "retained_rate_rules": 7,
+      "max_scaled_difference": 2.1782293134737792e-16,
+      "reference_sha256": "1d16159ce299d71b232f3c11e01beaa5faef619ca79c4e26be068120447ac0c2",
+      "sha256": "76f7db2e8d724ec7b360c8cb1c7aa3747f92082e96ac1fe17aa94d5d5b2e67f0"
+    },
+    {
+      "path": "models/scherholz_2020_sex_chronopharm/variants/protocols/B3_slow_zero/model.xml",
+      "states": 21,
+      "reactions": 23,
+      "retained_rate_rules": 7,
+      "max_scaled_difference": 2.1782293134737792e-16,
+      "reference_sha256": "378f865716ea6513fa96552e7a71cd712edb83b629be9953a8d676db07e484a9",
+      "sha256": "4624d331e7798578eb4eb55faa6024802853c7eb0adb0ce012da24e80e2a53ec"
+    },
+    {
+      "path": "models/scherholz_2020_sex_chronopharm/variants/protocols/B4_fast_boundary/model.xml",
+      "states": 18,
+      "reactions": 16,
+      "retained_rate_rules": 9,
+      "max_scaled_difference": 6.004055290096243e-16,
+      "reference_sha256": "d8fb49394ef215a2e2629d5265d0098c42641fb393f08e2f3dbaee9ff4585b98",
+      "sha256": "115794254e9f037eff2566aa5c9e1957b29588cc2eeaefa3fcfd51db76be630b"
+    },
+    {
+      "path": "models/scherholz_2020_sex_chronopharm/variants/protocols/B4_fast_daily4/model.xml",
+      "states": 18,
+      "reactions": 16,
+      "retained_rate_rules": 9,
+      "max_scaled_difference": 6.004055290096243e-16,
+      "reference_sha256": "75ff7def13bc4878a2194f331f3a7cb6e71e2e5e9403b6e613a6e8a968a1c84a",
+      "sha256": "a336bb7babdaecd2f07379d72dbbc3101b2f84fba7a77d3ccf19579f05189e91"
+    },
+    {
+      "path": "models/scherholz_2020_sex_chronopharm/variants/protocols/B4_fast_zero/model.xml",
+      "states": 18,
+      "reactions": 16,
+      "retained_rate_rules": 9,
+      "max_scaled_difference": 6.004055290096243e-16,
+      "reference_sha256": "237b9eb6811ef25c5bfc05527f256526e02299957727a90f6d8938625dd89bad",
+      "sha256": "3812adb17128375cab44ac2c01c5e7bcc082b0c49012f772a499ffcc1a173da5"
+    },
+    {
+      "path": "models/scherholz_2020_sex_chronopharm/variants/protocols/B4_iv_boundary/model.xml",
+      "states": 17,
+      "reactions": 15,
+      "retained_rate_rules": 9,
+      "max_scaled_difference": 1.2597023760567274e-15,
+      "reference_sha256": "fd08083d583630c9ab2f4d9ce5c5107d384b05faaa724275baf1806ea04910d1",
+      "sha256": "100c845c0a62e9d260596e8a4b5c219ab7488a2c4e33d40efff5da80e3fad824"
+    },
+    {
+      "path": "models/scherholz_2020_sex_chronopharm/variants/protocols/B4_iv_daily4/model.xml",
+      "states": 17,
+      "reactions": 15,
+      "retained_rate_rules": 9,
+      "max_scaled_difference": 6.004055290096243e-16,
+      "reference_sha256": "e9699d1bf4a5b91418beab153146877a7b568065e52285085db636eab984ff2f",
+      "sha256": "b63ddc43a1c5ce110ce861cc21edc9c2872f5f8f8250b5a9172b5c44bb4bd5b3"
+    },
+    {
+      "path": "models/scherholz_2020_sex_chronopharm/variants/protocols/B4_iv_zero/model.xml",
+      "states": 17,
+      "reactions": 15,
+      "retained_rate_rules": 9,
+      "max_scaled_difference": 6.004055290096243e-16,
+      "reference_sha256": "a7bec086323f246e8ba2ff365a2cf3a96d3e115e16df930fe580edaf22328938",
+      "sha256": "cc62c87680129801bde863db87f83e64fc8debae5a579e167f5f7545ed856744"
+    },
+    {
+      "path": "models/scherholz_2020_sex_chronopharm/variants/protocols/B4_slow_boundary/model.xml",
+      "states": 23,
+      "reactions": 23,
+      "retained_rate_rules": 9,
+      "max_scaled_difference": 6.004055290096243e-16,
+      "reference_sha256": "2c70909b380dc49959f8a51ce0f0280c3c7bbc2afb7d423d51e1913d3bc46e44",
+      "sha256": "1c5084b86f984aefe1eee79ac389b856b73a30d99d56eb4bdf698ece946648cb"
+    },
+    {
+      "path": "models/scherholz_2020_sex_chronopharm/variants/protocols/B4_slow_daily4/model.xml",
+      "states": 23,
+      "reactions": 23,
+      "retained_rate_rules": 9,
+      "max_scaled_difference": 6.004055290096243e-16,
+      "reference_sha256": "8116c62f96a1be8f34265e5f23face65c72111ed12b9ffb10fc0dd32d134b9c8",
+      "sha256": "f7cbd7dc34e1663c4da27194667ab66572d28d6868df3cd52a611df9e2abc3b9"
+    },
+    {
+      "path": "models/scherholz_2020_sex_chronopharm/variants/protocols/B4_slow_zero/model.xml",
+      "states": 23,
+      "reactions": 23,
+      "retained_rate_rules": 9,
+      "max_scaled_difference": 6.004055290096243e-16,
+      "reference_sha256": "bd3d2ed347b52bfa9c9a09be134d76d72ff1239e2f3e2fd391666a53bec125eb",
+      "sha256": "3e351bab866f0ce5374e2a8645a586019723f75178322ad64296a4a55bddb36b"
+    }
+  ]
+}

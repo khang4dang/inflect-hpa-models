@@ -1,4 +1,12 @@
 model hpa()
+  compartment system = 1;
+  species CRH in system;
+  species ACTH in system;
+  species CORT in system;
+  species GRmRNA in system;
+  species GR in system;
+  species DR in system;
+  species DRN in system;
 k0=0.3819258416340674;
 k1=3.0668111551286463;
 k2=0.34916011565704164;
@@ -75,11 +83,22 @@ GR=406.13041321699393;
 DR=7.9294514955843107;
 DRN=8.1674976494510716;
 illumination=0.0;
-CRH'=k0*f0/(f0+DRN)-k2*CRH/(k3+CRH)+0.0*(1+sin(2*pi*time/24));
-ACTH'=k4*f1*CRH/(f1+DRN)-k5*ACTH/(k6+ACTH);
-CORT'=f2*ACTH-k8*CORT/(k9+CORT);
-GRmRNA'=h10*(1-DRN/(h11+DRN))-h12*GRmRNA;
-GR'=h13*GRmRNA+h14*h15*DRN-h16*CORT*GR-h17*GR;
-DR'=h16*CORT*GR-h18*DR;
-DRN'=h18*DR-h15*DRN;
+
+  // Biological processes
+  CRH_production: => CRH; k0*f0/(f0+DRN);
+  CRH_clearance: CRH =>; k2*CRH/(k3+CRH);
+  CRH_external_drive: => CRH; 0.0*(1+sin(2*pi*time/24));
+  ACTH_production: => ACTH; k4*f1*CRH/(f1+DRN);
+  ACTH_clearance: ACTH =>; k5*ACTH/(k6+ACTH);
+  CORT_production: => CORT; f2*ACTH;
+  CORT_clearance: CORT =>; k8*CORT/(k9+CORT);
+  GR_transcription: => GRmRNA; h10*(1-DRN/(h11+DRN));
+  GR_mRNA_degradation: GRmRNA =>; h12*GRmRNA;
+  GR_translation: => GR; h13*GRmRNA;
+  GR_degradation: GR =>; h17*GR;
+  GR_CORT_binding: GR => DR; h16*CORT*GR;
+  GR_nuclear_translocation: DR => DRN; h18*DR;
+  GR_recycling: DRN => GR; h14*h15*DRN;
+  GR_unrecycled_loss: DRN =>; (1-h14)*h15*DRN;
+
 end

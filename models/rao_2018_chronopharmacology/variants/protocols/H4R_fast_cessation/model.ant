@@ -3,6 +3,16 @@
 // Time-zero additive events are already folded into initial values.
 // Generated text: compiler/SBML/backend validation is a separate required gate.
 model rao2018_H4R_fast_cessation()
+  compartment system = 1;
+  species CRH in system;
+  species ACTH in system;
+  species CORT in system;
+  species GR_mRNA in system;
+  species GR in system;
+  species GR_bound in system;
+  species GR_bound_N in system;
+  species GIT in system;
+  species GC in system;
   CRH = 1;
   ACTH = 1;
   CORT = 1;
@@ -56,20 +66,31 @@ model rao2018_H4R_fast_cessation()
   kdeg_effect = 0.92000000000000004;
   keff = 25;
   light_signal = 0;
-  CRH' = kp1*Kp1/(Kp1+GR_bound_N)-Vd1*CRH*(1-light_effect/(1+light_effect))/(Kd1+CRH);
-  ACTH' = kp2*Kp2*CRH/(Kp2+GR_bound_N)-Vd2*ACTH/(Kd2+ACTH);
-  CORT' = kp3*ACTH-Vd3*CORT/(Kd3+CORT);
-  GR_mRNA' = ksyn_mrna*(1-GR_bound_N/(IC50+GR_bound_N))-ksyn_mrna/mrna0*GR_mRNA;
-  GR' = kdeg_receptor*receptor0/mrna0*GR_mRNA+rf*kre*GR_bound_N-kon*(CORT+GC)*GR-kdeg_receptor*GR;
-  GR_bound' = kon*(CORT+GC)*GR-kT*GR_bound;
-  GR_bound_N' = kT*GR_bound-rf*kre*GR_bound_N;
-  GIT' = -ka*GIT;
+
+  // Biological processes
+  CRH_production: => CRH; kp1*Kp1/(Kp1+GR_bound_N);
+  CRH_clearance: CRH =>; Vd1*CRH*(1-light_effect/(1+light_effect))/(Kd1+CRH);
+  ACTH_production: => ACTH; kp2*Kp2*CRH/(Kp2+GR_bound_N);
+  ACTH_clearance: ACTH =>; Vd2*ACTH/(Kd2+ACTH);
+  CORT_production: => CORT; kp3*ACTH;
+  CORT_clearance: CORT =>; Vd3*CORT/(Kd3+CORT);
+  GR_transcription: => GR_mRNA; ksyn_mrna*(1-GR_bound_N/(IC50+GR_bound_N));
+  GR_mRNA_degradation: GR_mRNA =>; ksyn_mrna/mrna0*GR_mRNA;
+  GR_translation: => GR; kdeg_receptor*receptor0/mrna0*GR_mRNA;
+  GR_degradation: GR =>; kdeg_receptor*GR;
+  GR_CORT_binding: GR => GR_bound; kon*CORT*GR;
+  GR_GC_binding: GR => GR_bound; kon*GC*GR;
+  GR_nuclear_translocation: GR_bound => GR_bound_N; kT*GR_bound;
+  GR_recycling: GR_bound_N => GR; rf*kre*GR_bound_N;
+  GC_elimination: GC =>; ke*GC;
+  GC_absorption: GIT => GC; ka*GIT;
+
+  // Signal dynamics and inactive protocol states
   TC1' = 0;
   TC2' = 0;
   TC3' = 0;
   TC4' = 0;
   TC5' = 0;
-  GC' = -ke*GC+ka*GIT;
   light1' = kt_light*(light_signal-light1);
   light2' = kt_light*(light1-light2);
   light3' = kt_light*(light2-light3);
@@ -79,6 +100,7 @@ model rao2018_H4R_fast_cessation()
   dark3' = kt_light*(dark2-dark3);
   dark4' = kt_light*(dark3-dark4);
   light_effect' = kus*light4^hill/(KM^hill+light4^hill)-kdeg_effect*light_effect*(1+keff*dark4);
+
   event_0000: at(time>=6): light_signal=1, GIT=GIT+1;
   event_0001: at(time>=18): light_signal=0;
   event_0002: at(time>=30): light_signal=1, GIT=GIT+1;

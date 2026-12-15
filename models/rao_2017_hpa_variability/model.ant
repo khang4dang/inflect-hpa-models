@@ -1,5 +1,13 @@
 // Recovered Rao2017 equations; unresolved inputs documented in sidecar.
 model rao2017_3()
+  compartment system = 1;
+  species CRH in system;
+  species ACTH in system;
+  species CORT in system;
+  species GRmRNA in system;
+  species GR in system;
+  species DR in system;
+  species DRN in system;
   CRH = 1.8961922694227302;
   ACTH = 1.0754056279889161;
   CORT = 0.73725310465707805;
@@ -47,21 +55,32 @@ model rao2017_3()
   light_signal=0; next_on=7; next_off=21;
   ACTH_time1=1e9; ACTH_time2=1e9; ACTH_amount=0.5;
   stress_time1=1e9; stress_time2=1e9; stress_amount=1;
-  CRH'=kp1*Kp1/(Kp1+DRN)*(1+ks*stressor)-Vd1*CRH*(1+light_effect/(1+light_effect))/(Kd1+CRH);
-  ACTH'=kp2*Kp2*CRH/(Kp2+DRN)-Vd2*ACTH/(Kd2+ACTH);
-  CORT'=kp3*ACTH-Vd3*CORT/(Kd3+CORT);
-  GRmRNA'=ksyn_mrna*(1-DRN/(IC50+DRN))-ksyn_mrna/mrna0*GRmRNA;
-  GR'=kdeg_receptor*receptor0/mrna0*GRmRNA+rf*kre*DRN-kon*CORT*GR-kdeg_receptor*GR;
-  DR'=kon*CORT*GR-kT*DR;
-  DRN'=kT*DR-rf*kre*DRN;
-  light1'=kt*(light_signal-light1);
-  dark1'=kt*(1-light_signal-dark1);
-  light2'=kt*(light1-light2);
-  dark2'=kt*(dark1-dark2);
-  light3'=kt*(light2-light3);
-  dark3'=kt*(dark2-dark3);
-  light_effect'=kus*light3^hill/(KM^hill+light3^hill)-kdeg_effect*light_effect*(1+keff*dark3);
-  stressor'=-kstress_out*stressor;
+
+  // Biological processes
+  CRH_production: => CRH; kp1*Kp1/(Kp1+DRN)*(1+ks*stressor);
+  CRH_clearance: CRH =>; Vd1*CRH*(1+light_effect/(1+light_effect))/(Kd1+CRH);
+  ACTH_production: => ACTH; kp2*Kp2*CRH/(Kp2+DRN);
+  ACTH_clearance: ACTH =>; Vd2*ACTH/(Kd2+ACTH);
+  CORT_production: => CORT; kp3*ACTH;
+  CORT_clearance: CORT =>; Vd3*CORT/(Kd3+CORT);
+  GR_transcription: => GRmRNA; ksyn_mrna*(1-DRN/(IC50+DRN));
+  GR_mRNA_degradation: GRmRNA =>; ksyn_mrna/mrna0*GRmRNA;
+  GR_translation: => GR; kdeg_receptor*receptor0/mrna0*GRmRNA;
+  GR_degradation: GR =>; kdeg_receptor*GR;
+  GR_CORT_binding: GR => DR; kon*CORT*GR;
+  GR_nuclear_translocation: DR => DRN; kT*DR;
+  GR_recycling: DRN => GR; rf*kre*DRN;
+
+  // Signal dynamics and inactive protocol states
+  light1' = kt*(light_signal-light1);
+  dark1' = kt*(1-light_signal-dark1);
+  light2' = kt*(light1-light2);
+  dark2' = kt*(dark1-dark2);
+  light3' = kt*(light2-light3);
+  dark3' = kt*(dark2-dark3);
+  light_effect' = kus*light3^hill/(KM^hill+light3^hill)-kdeg_effect*light_effect*(1+keff*dark3);
+  stressor' = -kstress_out*stressor;
+
   light_on: at(time>=next_on):light_signal=1,next_on=next_on+24;
   light_off: at(time>=next_off):light_signal=0,next_off=next_off+24;
   ACTH_pulse1: at(time>=ACTH_time1):ACTH=ACTH+ACTH_amount;

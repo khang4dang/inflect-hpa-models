@@ -10,8 +10,8 @@
     "metadata": "metadata.json"
   },
   "sha256": {
-    "model.ant": "16d364383741f084b597c042ecccf1c5c520ccbd1458962670bb1ef0380d81e2",
-    "model.xml": "95b1fedded34801289bcae500fb5791a08bb5ff14eec232ac1ba5976525e0e4f"
+    "model.ant": "4e8788c6fd1120d943677f7b5385db6d555873800176edb8c0130d820e5d7bd4",
+    "model.xml": "8f0b70532c7115f9feb002d3b99ee1e42d431147a2bcc618826be28e43e38d23"
   },
   "sbml": {
     "level": 3,
@@ -66,5 +66,8 @@
     "automatic_physiological_coupling_supported": false,
     "namespace": "rao_2018_chronopharmacology",
     "note": "Modules retain original internal identifiers. Use separate simulator instances; explicit unit, hormone-identity and feedback mappings are required before composition."
-  }
+  },
+  "reaction_count": 15,
+  "reaction_species_count": 8,
+  "rate_rule_count": 13
 }

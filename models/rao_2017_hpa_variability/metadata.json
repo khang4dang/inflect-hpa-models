@@ -7,7 +7,7 @@
   "citation": "Rao RT, Androulakis IP. Modeling the Sex Differences and Interindividual Variability in the Activity of the Hypothalamic-Pituitary-Adrenal Axis. Endocrinology. 2017;158(11):4017–4037.",
   "doi": "10.1210/en.2017-00544",
   "publication_url": "https://doi.org/10.1210/en.2017-00544",
-  "snapshot_date": "2026-12-11",
+  "snapshot_date": "2026-12-15",
   "scientific_evidence_review_date": "2026-12-10",
   "model_identity": "Independent source reconstruction with three-stage and four-stage light-transit interpretations.",
   "implementation_scope": "Coupled CRH–ACTH–corticosterone, glucocorticoid receptor, light-transit and stress states; 15 states in the primary three-stage interpretation and 17 in the alternative, including the stress bookkeeping state.",
@@ -27,7 +27,7 @@
   "clinical_validation": false,
   "direct_clinical_outcome_output": false,
   "archival_numerical_evidence": "Six representative Antimony/SBML cross-checks passed in the archived evidence. This does not certify every population or figure protocol.",
-  "packaging_validation": "See package validation report; archival numerical checks are not new executions of the packaged snapshot.",
+  "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json.",
   "units": {
     "time": "hour",
     "physical_mapping": "Time is measured in hours; hormone and receptor variables use the source model’s numerical scales.",
@@ -99,5 +99,6 @@
     "archival_verified_window_hours": 48,
     "finite_schedule_horizon_hours": null,
     "extends_schedule_automatically": true
-  }
+  },
+  "representation": "Named reactions with kinetic laws, protocol rules, and events"
 }

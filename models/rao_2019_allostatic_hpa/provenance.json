@@ -2,7 +2,6 @@
   "schema_version": "1.0",
   "model_id": "rao_2019_allostatic_hpa",
   "source_workspace": "INFLECT_Mechanistic_Model_Replication",
-  "copied_without_equation_changes": true,
   "canonical_variant": "light/grid1_author_nominal",
   "canonical_scope": "Recorded grid1 author-law nominal light protocol; acute/periodic stress alternatives remain distinct variants.",
   "verified_protocol_horizon_hours": 120,
@@ -15,17 +14,21 @@
           "path": "model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid1_author_nominal.ant",
           "source_sha256": "3ffada6405f91c239538360be15a61824ea2f75f37230fd7ccb747464f632f2b",
-          "sha256": "3ffada6405f91c239538360be15a61824ea2f75f37230fd7ccb747464f632f2b",
-          "bytes": 2687,
-          "serialization_adjustments": []
+          "sha256": "2128f13c6ad926de417b42fa7da94abef1ee4c535fc666e1059523452261c9f7",
+          "bytes": 3370,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid1_author_nominal.xml",
           "source_sha256": "8da73e4463eaf809a6dff66f696ff6b757723e46935c1656a6a456bddfd84514",
-          "sha256": "8da73e4463eaf809a6dff66f696ff6b757723e46935c1656a6a456bddfd84514",
-          "bytes": 23194,
-          "serialization_adjustments": []
+          "sha256": "a6da4084374729ce7f85f7c55ff554d80b2e30fe6c2fb5842c33c1bc38f6d940",
+          "bytes": 28101,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -37,17 +40,21 @@
           "path": "variants/light/grid1_author_permanent_delay10/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid1_author_permanent_delay10.ant",
           "source_sha256": "c4002703077f1c855d39dc95a0cec5f39469250f9f5cc5c40df6d367a4a49b7f",
-          "sha256": "c4002703077f1c855d39dc95a0cec5f39469250f9f5cc5c40df6d367a4a49b7f",
-          "bytes": 2873,
-          "serialization_adjustments": []
+          "sha256": "03dd4747d94d047fb9267c2b04b13a46de775defd43192619147b9b8cfc74b16",
+          "bytes": 3556,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/light/grid1_author_permanent_delay10/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid1_author_permanent_delay10.xml",
           "source_sha256": "cccfea4c6d8c8e66b9bdd7b4e2c3e0613e4cada6d2e42a10241a3cf563ce60b0",
-          "sha256": "cccfea4c6d8c8e66b9bdd7b4e2c3e0613e4cada6d2e42a10241a3cf563ce60b0",
-          "bytes": 26750,
-          "serialization_adjustments": []
+          "sha256": "591451d28b755d9cc7f32863e6d7ce15cdceca36fee7ee9432b09040b73ede61",
+          "bytes": 31657,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -59,17 +66,21 @@
           "path": "variants/light/grid1_author_permanent_delay12/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid1_author_permanent_delay12.ant",
           "source_sha256": "ae7e78ad188d8f5ae4e6ab9a9e203d7fbf4e47acd109fcb451978d32af6c429a",
-          "sha256": "ae7e78ad188d8f5ae4e6ab9a9e203d7fbf4e47acd109fcb451978d32af6c429a",
-          "bytes": 3058,
-          "serialization_adjustments": []
+          "sha256": "735840cb1c19523f70be8ea0e289e5ac5fed1f79ac65fce7b4ad57dc314a3a7a",
+          "bytes": 3741,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/light/grid1_author_permanent_delay12/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid1_author_permanent_delay12.xml",
           "source_sha256": "bd7ffa19ffacdd329a8451d2a48d72d8da7daaa7f51a5590a04cda810cbd5e23",
-          "sha256": "bd7ffa19ffacdd329a8451d2a48d72d8da7daaa7f51a5590a04cda810cbd5e23",
-          "bytes": 30305,
-          "serialization_adjustments": []
+          "sha256": "ebd873216d072242990a88dd56fd12ecc0a8c39d570aef7c70f4e4eb791bb4f4",
+          "bytes": 35212,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -81,17 +92,21 @@
           "path": "variants/light/grid1_author_transient_complement/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid1_author_transient_complement.ant",
           "source_sha256": "0c59d54e0cb6635b6f1a6f88b79553cd4fe3819ced8671927a570096f545bddf",
-          "sha256": "0c59d54e0cb6635b6f1a6f88b79553cd4fe3819ced8671927a570096f545bddf",
-          "bytes": 2724,
-          "serialization_adjustments": []
+          "sha256": "0d81e250749c797ec4da84049a42ea538a13fa0aac9eaebb4e3677c72fea8336",
+          "bytes": 3407,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/light/grid1_author_transient_complement/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid1_author_transient_complement.xml",
           "source_sha256": "598dec9f24bf289d302e6887a49a30a6a7dfd90481fe6af2e964a82f4aca0703",
-          "sha256": "598dec9f24bf289d302e6887a49a30a6a7dfd90481fe6af2e964a82f4aca0703",
-          "bytes": 23905,
-          "serialization_adjustments": []
+          "sha256": "28b15bd76f5f8ccd742792d6a7ef064be005a868087ca0333942d215f0e4034a",
+          "bytes": 28812,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -103,17 +118,21 @@
           "path": "variants/light/grid1_author_transient_phase12/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid1_author_transient_phase12.ant",
           "source_sha256": "7999598d0e20c0c7a7abc2ea0409055f1baa4631bcd3dc32269aa10a7cdb74fe",
-          "sha256": "7999598d0e20c0c7a7abc2ea0409055f1baa4631bcd3dc32269aa10a7cdb74fe",
-          "bytes": 3095,
-          "serialization_adjustments": []
+          "sha256": "b442bf353654140fed6367d85e077b620b056f71060bba8c008124a8594b84c1",
+          "bytes": 3778,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/light/grid1_author_transient_phase12/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid1_author_transient_phase12.xml",
           "source_sha256": "8f940d499324a0e991b1aa983070c7c799cc97abdc99cfd90f55ea150caae6c1",
-          "sha256": "8f940d499324a0e991b1aa983070c7c799cc97abdc99cfd90f55ea150caae6c1",
-          "bytes": 31016,
-          "serialization_adjustments": []
+          "sha256": "88e543d0fdc7d8cd4202a376ce593b427a7db85588f474235d4f9a5c56c45257",
+          "bytes": 35923,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -125,17 +144,21 @@
           "path": "variants/light/grid1_printed_nominal/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid1_printed_nominal.ant",
           "source_sha256": "3d390df4c2acd2967f4f23e8e4a92108e49792f36e9cf45c10a3564de157d84d",
-          "sha256": "3d390df4c2acd2967f4f23e8e4a92108e49792f36e9cf45c10a3564de157d84d",
-          "bytes": 2691,
-          "serialization_adjustments": []
+          "sha256": "94d2a9f207ed585c93b147489674d500d999c501cec76d4e635a01f528978e15",
+          "bytes": 3323,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/light/grid1_printed_nominal/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid1_printed_nominal.xml",
           "source_sha256": "073f4ec1989766dbf887a1b319bce2b97894f751335a6eeb49712fcf557244f3",
-          "sha256": "073f4ec1989766dbf887a1b319bce2b97894f751335a6eeb49712fcf557244f3",
-          "bytes": 23223,
-          "serialization_adjustments": []
+          "sha256": "9bfca69c4bc93501a98c49b969f5116dff3ac253b06986e9980440f85f019bb0",
+          "bytes": 27504,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -147,17 +170,21 @@
           "path": "variants/light/grid1_printed_permanent_delay10/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid1_printed_permanent_delay10.ant",
           "source_sha256": "856b4dfcf479c1a173eff19a614f864983b3cccf0edfd1f5ec6fa86131f370a6",
-          "sha256": "856b4dfcf479c1a173eff19a614f864983b3cccf0edfd1f5ec6fa86131f370a6",
-          "bytes": 2877,
-          "serialization_adjustments": []
+          "sha256": "c9428da68868e880656f80318b793833bb7653035ee9cfeeb8f38ebb944852c6",
+          "bytes": 3509,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/light/grid1_printed_permanent_delay10/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid1_printed_permanent_delay10.xml",
           "source_sha256": "83219da2cd4d8631e54a5d660a79283f32399d77dac1e9c7243cdd8fa13aea19",
-          "sha256": "83219da2cd4d8631e54a5d660a79283f32399d77dac1e9c7243cdd8fa13aea19",
-          "bytes": 26779,
-          "serialization_adjustments": []
+          "sha256": "4dd1b120512add1859637a4425aa44deb61b1be7dff56b2ac1139bb9bd654ceb",
+          "bytes": 31060,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -169,17 +196,21 @@
           "path": "variants/light/grid1_printed_permanent_delay12/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid1_printed_permanent_delay12.ant",
           "source_sha256": "155b74deea6bf6507d006ecf633e62b160f4d66ab75bf2643faf2760ae5767a7",
-          "sha256": "155b74deea6bf6507d006ecf633e62b160f4d66ab75bf2643faf2760ae5767a7",
-          "bytes": 3062,
-          "serialization_adjustments": []
+          "sha256": "3a8b7ed4b496f81ce2868e9fa092ecfc93a6ece7c6694f96c28b679452781b54",
+          "bytes": 3694,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/light/grid1_printed_permanent_delay12/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid1_printed_permanent_delay12.xml",
           "source_sha256": "04dd965e15773fabc325832fb2bce728e5155422fcea401e94684066bbfe36d3",
-          "sha256": "04dd965e15773fabc325832fb2bce728e5155422fcea401e94684066bbfe36d3",
-          "bytes": 30334,
-          "serialization_adjustments": []
+          "sha256": "7f39a4695db9512749eb50ca90117ce30920975d06f9e04ceeac661afebcb20e",
+          "bytes": 34615,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -191,17 +222,21 @@
           "path": "variants/light/grid1_printed_transient_complement/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid1_printed_transient_complement.ant",
           "source_sha256": "62f39420b36ca7ea30cbc53959fd332d139ef0bf3708d092fe1ec5cd7cd967f8",
-          "sha256": "62f39420b36ca7ea30cbc53959fd332d139ef0bf3708d092fe1ec5cd7cd967f8",
-          "bytes": 2728,
-          "serialization_adjustments": []
+          "sha256": "3dc7e4f286597de94e4d31cf9801cbb07bf0733c211f0c909a9c7e7e684da41f",
+          "bytes": 3360,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/light/grid1_printed_transient_complement/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid1_printed_transient_complement.xml",
           "source_sha256": "fe60590550e11f6beba234bf814d58a094a856eedec5200bf6287d6a34efeca9",
-          "sha256": "fe60590550e11f6beba234bf814d58a094a856eedec5200bf6287d6a34efeca9",
-          "bytes": 23934,
-          "serialization_adjustments": []
+          "sha256": "78ace1965eb503f3794bf1be1fe73a7b9ca3363ac453b6a3cab19ac332d69f41",
+          "bytes": 28215,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -213,17 +248,21 @@
           "path": "variants/light/grid1_printed_transient_phase12/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid1_printed_transient_phase12.ant",
           "source_sha256": "bd9afb2174fb5d3641b77a5c84458f172baecb0e195f57b6528dc03a580c7063",
-          "sha256": "bd9afb2174fb5d3641b77a5c84458f172baecb0e195f57b6528dc03a580c7063",
-          "bytes": 3099,
-          "serialization_adjustments": []
+          "sha256": "583e88619c1faa654e6505ddf795348497ef8d19c29656e30e90600b8e098e1c",
+          "bytes": 3731,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/light/grid1_printed_transient_phase12/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid1_printed_transient_phase12.xml",
           "source_sha256": "90897903d711380bafc3b686e08a7b5a1514dbd081d5f6f58cada1c95dd92e82",
-          "sha256": "90897903d711380bafc3b686e08a7b5a1514dbd081d5f6f58cada1c95dd92e82",
-          "bytes": 31045,
-          "serialization_adjustments": []
+          "sha256": "3f1cdb8d87cfdfc152a819fffbfa7ed90d6665533a36f4719426fef51ced8d11",
+          "bytes": 35326,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -235,17 +274,21 @@
           "path": "variants/light/grid2_author_nominal/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid2_author_nominal.ant",
           "source_sha256": "6b02cb0619914b9fc69d068a298e20c5c1cd5f09b51c04d05c5aec12c42e96d2",
-          "sha256": "6b02cb0619914b9fc69d068a298e20c5c1cd5f09b51c04d05c5aec12c42e96d2",
-          "bytes": 2686,
-          "serialization_adjustments": []
+          "sha256": "eac759c165b35163f2428132ca43b7f257253f970be3e9e7df0aceb14c236936",
+          "bytes": 3369,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/light/grid2_author_nominal/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid2_author_nominal.xml",
           "source_sha256": "802ce87f9727e2120f06794b6bac40215a01a7f186b3994d3e35a9730b5621d1",
-          "sha256": "802ce87f9727e2120f06794b6bac40215a01a7f186b3994d3e35a9730b5621d1",
-          "bytes": 23196,
-          "serialization_adjustments": []
+          "sha256": "3ae7de5aef69f69e9c6fed5fb78650cd2af5b97aa0f67afe2244f3f034f1fc84",
+          "bytes": 28103,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -257,17 +300,21 @@
           "path": "variants/light/grid2_author_permanent_delay10/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid2_author_permanent_delay10.ant",
           "source_sha256": "39a7b77cb53b097737a06eb4242c5d1ab532d25db42407350ad6e2f1fb6617bc",
-          "sha256": "39a7b77cb53b097737a06eb4242c5d1ab532d25db42407350ad6e2f1fb6617bc",
-          "bytes": 2872,
-          "serialization_adjustments": []
+          "sha256": "9b4abcc75b44c302c06999359f96b1e587b6e07813c657aa21446b4088a0a69c",
+          "bytes": 3555,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/light/grid2_author_permanent_delay10/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid2_author_permanent_delay10.xml",
           "source_sha256": "5040c7c0fe1c6c11f0d831a5784b688052a102c7a7e3c840893edd00181594fb",
-          "sha256": "5040c7c0fe1c6c11f0d831a5784b688052a102c7a7e3c840893edd00181594fb",
-          "bytes": 26752,
-          "serialization_adjustments": []
+          "sha256": "6ed436a9503a78bb2188bb84f01eab7acded03527c203acf922f8f9a5c2e8d28",
+          "bytes": 31659,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -279,17 +326,21 @@
           "path": "variants/light/grid2_author_permanent_delay12/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid2_author_permanent_delay12.ant",
           "source_sha256": "90d948e9e993ac695c60584359682792aea48826b3c85d5a600462ac4851c98b",
-          "sha256": "90d948e9e993ac695c60584359682792aea48826b3c85d5a600462ac4851c98b",
-          "bytes": 3057,
-          "serialization_adjustments": []
+          "sha256": "3b70144075e70f2532000f027fa0b42d3891152d63189caa4f91337a4466d640",
+          "bytes": 3740,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/light/grid2_author_permanent_delay12/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid2_author_permanent_delay12.xml",
           "source_sha256": "438ab2b8a246bd3675bfd0758b5db3f17113779482e7fe51fe3a87fee71a7bb3",
-          "sha256": "438ab2b8a246bd3675bfd0758b5db3f17113779482e7fe51fe3a87fee71a7bb3",
-          "bytes": 30307,
-          "serialization_adjustments": []
+          "sha256": "70537685d049b740f01873b3bc774a71e2c2c0c69c5a6952a7bec34d452fb64c",
+          "bytes": 35214,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -301,17 +352,21 @@
           "path": "variants/light/grid2_author_transient_complement/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid2_author_transient_complement.ant",
           "source_sha256": "22366630ae6525b11fd92fff1e26a0c74d0a0e6586bacdce906e6ee1c61a55ce",
-          "sha256": "22366630ae6525b11fd92fff1e26a0c74d0a0e6586bacdce906e6ee1c61a55ce",
-          "bytes": 2723,
-          "serialization_adjustments": []
+          "sha256": "bc7acb2458069190b835e9d464785f2cc9823fe49a966e98f7e615332fe13068",
+          "bytes": 3406,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/light/grid2_author_transient_complement/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid2_author_transient_complement.xml",
           "source_sha256": "2026dd30d6ebef5508acaa6276e92fc5e1036cc7adef2e54587519c8ac500929",
-          "sha256": "2026dd30d6ebef5508acaa6276e92fc5e1036cc7adef2e54587519c8ac500929",
-          "bytes": 23907,
-          "serialization_adjustments": []
+          "sha256": "cac1afc62146ed8ca8e941b17f223ec23effd447d7cca0384b7ca87e07fab32b",
+          "bytes": 28814,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -323,17 +378,21 @@
           "path": "variants/light/grid2_author_transient_phase12/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid2_author_transient_phase12.ant",
           "source_sha256": "b5e7c75ceee0b00eac9afd20d1d87e181b200a0ecdd2fa4e8aa7fa0f0fa655d8",
-          "sha256": "b5e7c75ceee0b00eac9afd20d1d87e181b200a0ecdd2fa4e8aa7fa0f0fa655d8",
-          "bytes": 3094,
-          "serialization_adjustments": []
+          "sha256": "b9ea78fb3341e7e15783297db07a21ed42d49f147a33028ba67f7e3995693de9",
+          "bytes": 3777,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/light/grid2_author_transient_phase12/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid2_author_transient_phase12.xml",
           "source_sha256": "6498a6fd3375045545016e06b99887dbfb40e0b38811e615d0c4bda7c47d16c0",
-          "sha256": "6498a6fd3375045545016e06b99887dbfb40e0b38811e615d0c4bda7c47d16c0",
-          "bytes": 31018,
-          "serialization_adjustments": []
+          "sha256": "3a1db885b443d9daee255bb27712ce586b69a75ba0af2a14f84d3232c4368eee",
+          "bytes": 35925,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -345,17 +404,21 @@
           "path": "variants/light/grid2_printed_nominal/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid2_printed_nominal.ant",
           "source_sha256": "75f3604b14f0c89b84b0053450cea24a78ac902704314718b6f2480762a3cdb8",
-          "sha256": "75f3604b14f0c89b84b0053450cea24a78ac902704314718b6f2480762a3cdb8",
-          "bytes": 2690,
-          "serialization_adjustments": []
+          "sha256": "e1d420f4c9149f7cec731b7a5d278f3e090144316a1fdca37f0af151e1b23e0a",
+          "bytes": 3322,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/light/grid2_printed_nominal/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid2_printed_nominal.xml",
           "source_sha256": "787f382602e653d3ec32c47db84a76cd34b808963665c2ab4ce9a91c85c50305",
-          "sha256": "787f382602e653d3ec32c47db84a76cd34b808963665c2ab4ce9a91c85c50305",
-          "bytes": 23225,
-          "serialization_adjustments": []
+          "sha256": "5c06c05738da7c8332ef2288ba87359e46252c64d2d722bd3fe7570dcf854b15",
+          "bytes": 27506,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -367,17 +430,21 @@
           "path": "variants/light/grid2_printed_permanent_delay10/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid2_printed_permanent_delay10.ant",
           "source_sha256": "90ba06b6a6b25416d7c88d3c39786bd229d6e0f9e70a2036f2ff6680a2b5790d",
-          "sha256": "90ba06b6a6b25416d7c88d3c39786bd229d6e0f9e70a2036f2ff6680a2b5790d",
-          "bytes": 2876,
-          "serialization_adjustments": []
+          "sha256": "8dc7cec4b571098beeb05f2ccfc5c6e1f682d0ee19e7e81b177e8bb9fbc91005",
+          "bytes": 3508,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/light/grid2_printed_permanent_delay10/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid2_printed_permanent_delay10.xml",
           "source_sha256": "57f868ee7613efb646881686f2d5e6f1c2cde2ac2c01b91a6e341b4626f25ff4",
-          "sha256": "57f868ee7613efb646881686f2d5e6f1c2cde2ac2c01b91a6e341b4626f25ff4",
-          "bytes": 26781,
-          "serialization_adjustments": []
+          "sha256": "42a00febf0356034cfb05006ef4cd842be506ac60d255b64162ff87acc135ef1",
+          "bytes": 31062,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -389,17 +456,21 @@
           "path": "variants/light/grid2_printed_permanent_delay12/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid2_printed_permanent_delay12.ant",
           "source_sha256": "5a2b564c0f24ce35ba9bdef606bfa78d2f1d1d06e369a76cf1fb36e8cea256f4",
-          "sha256": "5a2b564c0f24ce35ba9bdef606bfa78d2f1d1d06e369a76cf1fb36e8cea256f4",
-          "bytes": 3061,
-          "serialization_adjustments": []
+          "sha256": "1a3288cb402132ba4993342b3171b95c9ddb8d7d27a84ff4bca9bf90b1754464",
+          "bytes": 3693,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/light/grid2_printed_permanent_delay12/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid2_printed_permanent_delay12.xml",
           "source_sha256": "b4905a790a78451647f46caaeb1410e68ebab2c8f45cb2edce015b1a1dd5f131",
-          "sha256": "b4905a790a78451647f46caaeb1410e68ebab2c8f45cb2edce015b1a1dd5f131",
-          "bytes": 30336,
-          "serialization_adjustments": []
+          "sha256": "c4c7b8c550295e6858723727d9d59cb4c55362648a895af0863fce68c8f4faf2",
+          "bytes": 34617,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -411,17 +482,21 @@
           "path": "variants/light/grid2_printed_transient_complement/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid2_printed_transient_complement.ant",
           "source_sha256": "1fffc9dd0177aec61ecc927be640135fd9f5def9a404b5d634796c011d037b63",
-          "sha256": "1fffc9dd0177aec61ecc927be640135fd9f5def9a404b5d634796c011d037b63",
-          "bytes": 2727,
-          "serialization_adjustments": []
+          "sha256": "ebed8490ffba722097d3da5969e35ce24ff003ecb20cb506cc89430f74d04f26",
+          "bytes": 3359,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/light/grid2_printed_transient_complement/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid2_printed_transient_complement.xml",
           "source_sha256": "90f7f546e866b20c00a83587c9c0e9d35cb947b0741afd7ee08d3ec1a271677c",
-          "sha256": "90f7f546e866b20c00a83587c9c0e9d35cb947b0741afd7ee08d3ec1a271677c",
-          "bytes": 23936,
-          "serialization_adjustments": []
+          "sha256": "41fd830959fc04eae56e78e2b1827a3ca747c1b8aa1ba008cc70da0b13a49d3b",
+          "bytes": 28217,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -433,17 +508,21 @@
           "path": "variants/light/grid2_printed_transient_phase12/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid2_printed_transient_phase12.ant",
           "source_sha256": "20f4aacd709e6f316ca0e82ccba61c6559e00ca5b31d1613bad5d336bfc1ddf7",
-          "sha256": "20f4aacd709e6f316ca0e82ccba61c6559e00ca5b31d1613bad5d336bfc1ddf7",
-          "bytes": 3098,
-          "serialization_adjustments": []
+          "sha256": "f6f5a43a04687f88c4618578b2e6e30e5336acab7fcb680b78dcf561b7a5dcde",
+          "bytes": 3730,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/light/grid2_printed_transient_phase12/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_light_verification_20261125/grid2_printed_transient_phase12.xml",
           "source_sha256": "6ee0223c2b09190b6c3dc7a9fb0b1dcaebd5523f008202a2c3c6b6bf2e77d03d",
-          "sha256": "6ee0223c2b09190b6c3dc7a9fb0b1dcaebd5523f008202a2c3c6b6bf2e77d03d",
-          "bytes": 31047,
-          "serialization_adjustments": []
+          "sha256": "d79abf49a313e99b5c6d4f53987739c0faf036c70f6dfaa3224719608909d546",
+          "bytes": 35328,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -455,17 +534,21 @@
           "path": "variants/stress/acute_c1_t20_independent_increment_d0/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c1_t20_independent_increment_d0.ant",
           "source_sha256": "459881cefffbf77bda309a091443e7753b8d02f2d7fac5f9ea2ea7e68091bc0b",
-          "sha256": "459881cefffbf77bda309a091443e7753b8d02f2d7fac5f9ea2ea7e68091bc0b",
-          "bytes": 2381,
-          "serialization_adjustments": []
+          "sha256": "a008ec31b9a4962d09f1c29e0914eedfd55b9bb371f197aab74f6e9424dbf562",
+          "bytes": 3068,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/stress/acute_c1_t20_independent_increment_d0/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c1_t20_independent_increment_d0.xml",
           "source_sha256": "7a54e47a2a73c8c29fc0891dcde3710967467904f4b5bd6f33f4f9ecce7d9e6d",
-          "sha256": "7a54e47a2a73c8c29fc0891dcde3710967467904f4b5bd6f33f4f9ecce7d9e6d",
-          "bytes": 16956,
-          "serialization_adjustments": []
+          "sha256": "304a5775ff6dfb9aa6e4e6ac7fa2c877410ca4130fcac4bfc7039fdc876d55de",
+          "bytes": 21863,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -477,17 +560,21 @@
           "path": "variants/stress/acute_c1_t20_independent_increment_d1/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c1_t20_independent_increment_d1.ant",
           "source_sha256": "292885cf8d01c8e359745fd36d9dc85d00c715c8cc06425a47aed980f95968b7",
-          "sha256": "292885cf8d01c8e359745fd36d9dc85d00c715c8cc06425a47aed980f95968b7",
-          "bytes": 2381,
-          "serialization_adjustments": []
+          "sha256": "245854bf20bd989ae66f8a2b160dab926bd8f3d6f6fa05e404347fa139bc11a8",
+          "bytes": 3068,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/stress/acute_c1_t20_independent_increment_d1/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c1_t20_independent_increment_d1.xml",
           "source_sha256": "3c6e20c716936bd0501986317ae254c4a39da57c3c25230bd3dbd10241127b65",
-          "sha256": "3c6e20c716936bd0501986317ae254c4a39da57c3c25230bd3dbd10241127b65",
-          "bytes": 16956,
-          "serialization_adjustments": []
+          "sha256": "44286fa31b7006144570a64fc1a14dc7c9db75ea35978dceb511ecd2de97f92f",
+          "bytes": 21863,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -499,17 +586,21 @@
           "path": "variants/stress/acute_c1_t20_multiplicative_d0/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c1_t20_multiplicative_d0.ant",
           "source_sha256": "5defc3776b316d6fefd1a891379032b8fda2c7033e9c52b472f20c03fa478855",
-          "sha256": "5defc3776b316d6fefd1a891379032b8fda2c7033e9c52b472f20c03fa478855",
-          "bytes": 2383,
-          "serialization_adjustments": []
+          "sha256": "e4bdb1c8e9c49b7e8a44d752865c529edc71ac2e82e8deb770c3ea4de8030712",
+          "bytes": 3070,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/stress/acute_c1_t20_multiplicative_d0/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c1_t20_multiplicative_d0.xml",
           "source_sha256": "4bf784813f30f9dc21feced67c9bd56d267f2cf90af62f8af53c3dce618b5a64",
-          "sha256": "4bf784813f30f9dc21feced67c9bd56d267f2cf90af62f8af53c3dce618b5a64",
-          "bytes": 17000,
-          "serialization_adjustments": []
+          "sha256": "9ee1897037b942eab3046790b99075754872668f04c281ebfe57462763ea2eb3",
+          "bytes": 21907,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -521,17 +612,21 @@
           "path": "variants/stress/acute_c1_t20_multiplicative_d1/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c1_t20_multiplicative_d1.ant",
           "source_sha256": "0391409e98e3112b608100ccea7fce8b37a1960da4f8716554e99f24ac6bf044",
-          "sha256": "0391409e98e3112b608100ccea7fce8b37a1960da4f8716554e99f24ac6bf044",
-          "bytes": 2383,
-          "serialization_adjustments": []
+          "sha256": "bd8bf162412f2ac6b7eb860334bc744cfd7a33053bdcc15c2ec17032bcda3108",
+          "bytes": 3070,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/stress/acute_c1_t20_multiplicative_d1/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c1_t20_multiplicative_d1.xml",
           "source_sha256": "c43a261d035a30e6294f0391a4029f5672bdaee35aafae420bbc570fd534b056",
-          "sha256": "c43a261d035a30e6294f0391a4029f5672bdaee35aafae420bbc570fd534b056",
-          "bytes": 17000,
-          "serialization_adjustments": []
+          "sha256": "c9e2114881438f4452b84ac7916544a8198465d7ce5e501b7a44f7460ab837f8",
+          "bytes": 21907,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -543,17 +638,21 @@
           "path": "variants/stress/acute_c1_t6_independent_increment_d0/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c1_t6_independent_increment_d0.ant",
           "source_sha256": "8a76d933e91607614e28b55713c341b661ba12466df6ad9de5de061a55b9c5b5",
-          "sha256": "8a76d933e91607614e28b55713c341b661ba12466df6ad9de5de061a55b9c5b5",
-          "bytes": 2381,
-          "serialization_adjustments": []
+          "sha256": "6a8b4ad4ef78c37153f8505b53d9b1f2e92b1164515faad469b9c21a165526c8",
+          "bytes": 3068,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/stress/acute_c1_t6_independent_increment_d0/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c1_t6_independent_increment_d0.xml",
           "source_sha256": "1d8a174f07d56deb3a2673b7f8711c94fedf1ee9ee5e7d6488e609ae2340d1cb",
-          "sha256": "1d8a174f07d56deb3a2673b7f8711c94fedf1ee9ee5e7d6488e609ae2340d1cb",
-          "bytes": 16956,
-          "serialization_adjustments": []
+          "sha256": "23e623019df0b981f2b5fb79f229aec1b2f55f73055f1fbd51ac8f1e0b12ec92",
+          "bytes": 21863,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -565,17 +664,21 @@
           "path": "variants/stress/acute_c1_t6_independent_increment_d1/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c1_t6_independent_increment_d1.ant",
           "source_sha256": "79ffd2bc753e4aac0e147fffe84f85023ea62c56d0a9a061fd99758e5b9451ab",
-          "sha256": "79ffd2bc753e4aac0e147fffe84f85023ea62c56d0a9a061fd99758e5b9451ab",
-          "bytes": 2381,
-          "serialization_adjustments": []
+          "sha256": "827a067970c9fc791f386fe431de5d3a19327453473207f5576bf3871c89d541",
+          "bytes": 3068,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/stress/acute_c1_t6_independent_increment_d1/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c1_t6_independent_increment_d1.xml",
           "source_sha256": "6a22a2bfa023ab8097d2a9f621883c274e4df517d423be4032ed9720366aecea",
-          "sha256": "6a22a2bfa023ab8097d2a9f621883c274e4df517d423be4032ed9720366aecea",
-          "bytes": 16956,
-          "serialization_adjustments": []
+          "sha256": "92b78e1062369d17b9ee9a62c60a6dddd4867db74f96e96bdb74dff9283f44b5",
+          "bytes": 21863,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -587,17 +690,21 @@
           "path": "variants/stress/acute_c1_t6_multiplicative_d0/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c1_t6_multiplicative_d0.ant",
           "source_sha256": "d649b48ffbbf836b3d3dce23c49582a90295d7f1ee1e6ec741af37e09419df5c",
-          "sha256": "d649b48ffbbf836b3d3dce23c49582a90295d7f1ee1e6ec741af37e09419df5c",
-          "bytes": 2383,
-          "serialization_adjustments": []
+          "sha256": "f3b164d22fed3c7fc772f9afe36b33fd351f03d1476cf5cbb446bff0d2f53438",
+          "bytes": 3070,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/stress/acute_c1_t6_multiplicative_d0/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c1_t6_multiplicative_d0.xml",
           "source_sha256": "50ae6ac0134c69e344d7112ae142d52d7763bce7d1e81259cf94f363e000d4e9",
-          "sha256": "50ae6ac0134c69e344d7112ae142d52d7763bce7d1e81259cf94f363e000d4e9",
-          "bytes": 17000,
-          "serialization_adjustments": []
+          "sha256": "bbe3c4c537c01194a13f2fbbd2d810876d2d1f1b538d5b51dea5a4e80c72d1a5",
+          "bytes": 21907,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -609,17 +716,21 @@
           "path": "variants/stress/acute_c1_t6_multiplicative_d1/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c1_t6_multiplicative_d1.ant",
           "source_sha256": "58cc1ec92c673eb8873d538006c049024ba232e2f769c7552cc0dbb46b985906",
-          "sha256": "58cc1ec92c673eb8873d538006c049024ba232e2f769c7552cc0dbb46b985906",
-          "bytes": 2383,
-          "serialization_adjustments": []
+          "sha256": "0289cc593b35e13262fc27ac5988433a832ca53cc7922040efa9676709b55a54",
+          "bytes": 3070,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/stress/acute_c1_t6_multiplicative_d1/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c1_t6_multiplicative_d1.xml",
           "source_sha256": "fd5414b8db37c083d3b9dfe5659e4e95a648580275b619d6765a29d7aed849bd",
-          "sha256": "fd5414b8db37c083d3b9dfe5659e4e95a648580275b619d6765a29d7aed849bd",
-          "bytes": 17000,
-          "serialization_adjustments": []
+          "sha256": "058ae2cc69872a4acfaf95fee0ff993125c348e98792751942e39713ff442297",
+          "bytes": 21907,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -631,17 +742,21 @@
           "path": "variants/stress/acute_c2_t20_independent_increment_d0/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c2_t20_independent_increment_d0.ant",
           "source_sha256": "e59ab3fa2c5f557354b88bfa12f0523a46b1c28b29e18f883879c42c267af6c3",
-          "sha256": "e59ab3fa2c5f557354b88bfa12f0523a46b1c28b29e18f883879c42c267af6c3",
-          "bytes": 2381,
-          "serialization_adjustments": []
+          "sha256": "63042f9f55e0f3f634ce9573f8a03d2f04328f1bc27683e3bcb52371a47f5e1c",
+          "bytes": 3068,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/stress/acute_c2_t20_independent_increment_d0/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c2_t20_independent_increment_d0.xml",
           "source_sha256": "bd6776d513dedd5790365d2b33fdd5c895b4c8eb0cb59e5ce9723d8b6ccebc5c",
-          "sha256": "bd6776d513dedd5790365d2b33fdd5c895b4c8eb0cb59e5ce9723d8b6ccebc5c",
-          "bytes": 16956,
-          "serialization_adjustments": []
+          "sha256": "f43de3bc44d69e8bca379f55245057e80dcc4eb2003d701ab4aee66ce06af31b",
+          "bytes": 21863,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -653,17 +768,21 @@
           "path": "variants/stress/acute_c2_t20_independent_increment_d1/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c2_t20_independent_increment_d1.ant",
           "source_sha256": "5e4e74a1a2e93088da104e940a9f03b79cc1130a2d83cc410a728bcd4bb1442a",
-          "sha256": "5e4e74a1a2e93088da104e940a9f03b79cc1130a2d83cc410a728bcd4bb1442a",
-          "bytes": 2381,
-          "serialization_adjustments": []
+          "sha256": "f7c781ec4274cf4065dd5be5e14360964065273ab0c5a6aae50b2f91bf7da087",
+          "bytes": 3068,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/stress/acute_c2_t20_independent_increment_d1/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c2_t20_independent_increment_d1.xml",
           "source_sha256": "1000cddf55d804ec44d53d8d8ea551102dcd4e922031449ba33aaadd42f792fb",
-          "sha256": "1000cddf55d804ec44d53d8d8ea551102dcd4e922031449ba33aaadd42f792fb",
-          "bytes": 16956,
-          "serialization_adjustments": []
+          "sha256": "77f921baccb31775a49ea8df67b2fc9c242a4cb0a7aaffca1fb88737165c4103",
+          "bytes": 21863,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -675,17 +794,21 @@
           "path": "variants/stress/acute_c2_t20_multiplicative_d0/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c2_t20_multiplicative_d0.ant",
           "source_sha256": "1500fd45be0a7b5c4a30e693c9510a62cc4df33914bc31881fa2e248817eb81a",
-          "sha256": "1500fd45be0a7b5c4a30e693c9510a62cc4df33914bc31881fa2e248817eb81a",
-          "bytes": 2383,
-          "serialization_adjustments": []
+          "sha256": "5ce473ca286dc204e7b47db781832a8ca95a1f7556522925638ffc1267ff6fac",
+          "bytes": 3070,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/stress/acute_c2_t20_multiplicative_d0/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c2_t20_multiplicative_d0.xml",
           "source_sha256": "c1f766c4e8a253b2799a5440b341fcf82e103c74600b82a826470e3fb0f8148f",
-          "sha256": "c1f766c4e8a253b2799a5440b341fcf82e103c74600b82a826470e3fb0f8148f",
-          "bytes": 17000,
-          "serialization_adjustments": []
+          "sha256": "f896f6b1cbbabc6e58dc7b8e6e15821bae802598a216578a276f47b11d869fdf",
+          "bytes": 21907,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -697,17 +820,21 @@
           "path": "variants/stress/acute_c2_t20_multiplicative_d1/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c2_t20_multiplicative_d1.ant",
           "source_sha256": "e0ab708315fd114d4b7fff40352cf36e8fdae7a27dc9be834fdda9e7d4570f3e",
-          "sha256": "e0ab708315fd114d4b7fff40352cf36e8fdae7a27dc9be834fdda9e7d4570f3e",
-          "bytes": 2383,
-          "serialization_adjustments": []
+          "sha256": "d329a70fd0fd41e910877719bc531c0d35ca7c6c8bdbf73d406c1f4b19d8ca38",
+          "bytes": 3070,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/stress/acute_c2_t20_multiplicative_d1/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c2_t20_multiplicative_d1.xml",
           "source_sha256": "8a0a0cc58170ef705f6aeebe4dc1ebed719620ae93336ad3094840e15a6b7971",
-          "sha256": "8a0a0cc58170ef705f6aeebe4dc1ebed719620ae93336ad3094840e15a6b7971",
-          "bytes": 17000,
-          "serialization_adjustments": []
+          "sha256": "565072a1ac12f0fe0545563502fe6af050c57da877609b826ac5b1ebad8f1431",
+          "bytes": 21907,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -719,17 +846,21 @@
           "path": "variants/stress/acute_c2_t6_independent_increment_d0/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c2_t6_independent_increment_d0.ant",
           "source_sha256": "6d5332657d514734f20b2cb0114c6c56d822ede86ecaf4aab3ed9f022ecd192f",
-          "sha256": "6d5332657d514734f20b2cb0114c6c56d822ede86ecaf4aab3ed9f022ecd192f",
-          "bytes": 2381,
-          "serialization_adjustments": []
+          "sha256": "9b64f3b3be849624e8ad1e1512f7cb9b90e7d56976577332f68067cef61bf7d3",
+          "bytes": 3068,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/stress/acute_c2_t6_independent_increment_d0/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c2_t6_independent_increment_d0.xml",
           "source_sha256": "1cc68585d867aa7c9a1d02e50ebcd66cbeb588a0b90497b2388ef0cf663f8d16",
-          "sha256": "1cc68585d867aa7c9a1d02e50ebcd66cbeb588a0b90497b2388ef0cf663f8d16",
-          "bytes": 16956,
-          "serialization_adjustments": []
+          "sha256": "e717fbb96c72368eded2b395a86318ab1374d9fbf677e3e6f51cf926766e41d1",
+          "bytes": 21863,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -741,17 +872,21 @@
           "path": "variants/stress/acute_c2_t6_independent_increment_d1/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c2_t6_independent_increment_d1.ant",
           "source_sha256": "84c2a40c1dc33166b258d55fad39ebc078ac6e992bdd927d09e4d404eef318a9",
-          "sha256": "84c2a40c1dc33166b258d55fad39ebc078ac6e992bdd927d09e4d404eef318a9",
-          "bytes": 2381,
-          "serialization_adjustments": []
+          "sha256": "a600e5e66da02950baa88ebcb9b83a88a3b51f3647c19eaa3d65a87ccdeb6938",
+          "bytes": 3068,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/stress/acute_c2_t6_independent_increment_d1/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c2_t6_independent_increment_d1.xml",
           "source_sha256": "54f7af10312409e0eae1adfbb27bdfbf39ccfe8a908f4218feed32ce0896e626",
-          "sha256": "54f7af10312409e0eae1adfbb27bdfbf39ccfe8a908f4218feed32ce0896e626",
-          "bytes": 16956,
-          "serialization_adjustments": []
+          "sha256": "ea2509f4a3a52abbc397493614c9baa4f9912f6f6efd6468f76ad8be62dd3c4a",
+          "bytes": 21863,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -763,17 +898,21 @@
           "path": "variants/stress/acute_c2_t6_multiplicative_d0/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c2_t6_multiplicative_d0.ant",
           "source_sha256": "ee9f3481a7b8cbdc9e63e94e594dbeeb2fd2aa89cdbebeb2ca35733d7342b973",
-          "sha256": "ee9f3481a7b8cbdc9e63e94e594dbeeb2fd2aa89cdbebeb2ca35733d7342b973",
-          "bytes": 2383,
-          "serialization_adjustments": []
+          "sha256": "5a414e07e69b92cabb96429ceada6e84824c64c81a9e835d94af928611473d05",
+          "bytes": 3070,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/stress/acute_c2_t6_multiplicative_d0/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c2_t6_multiplicative_d0.xml",
           "source_sha256": "17d192efff7b5756b68ffe35366633870eec7e24cb71cb4407965a0ac7c71f57",
-          "sha256": "17d192efff7b5756b68ffe35366633870eec7e24cb71cb4407965a0ac7c71f57",
-          "bytes": 17000,
-          "serialization_adjustments": []
+          "sha256": "e50c918594490de38a0542ef2d3be913e395bc2c2c9e795e4a80276fea85f9df",
+          "bytes": 21907,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -785,17 +924,21 @@
           "path": "variants/stress/acute_c2_t6_multiplicative_d1/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c2_t6_multiplicative_d1.ant",
           "source_sha256": "68a873431a2aaf6523f50aa960dd04c943f5da1b804200098645cc17aa01d8b0",
-          "sha256": "68a873431a2aaf6523f50aa960dd04c943f5da1b804200098645cc17aa01d8b0",
-          "bytes": 2383,
-          "serialization_adjustments": []
+          "sha256": "4221699e6dea455c12eb4d537d4e01fa8139c99aae3aae7d0f8346a32bb5c988",
+          "bytes": 3070,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/stress/acute_c2_t6_multiplicative_d1/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/acute_c2_t6_multiplicative_d1.xml",
           "source_sha256": "2cdd49449825708ed3d65c2e5d2e9a221c68416ee3a449cb32b3c0f66b34cbc8",
-          "sha256": "2cdd49449825708ed3d65c2e5d2e9a221c68416ee3a449cb32b3c0f66b34cbc8",
-          "bytes": 17000,
-          "serialization_adjustments": []
+          "sha256": "feaeaf60eafb8a7daeb1c643582b3717b776649fef72aa7746c0b65bd792918c",
+          "bytes": 21907,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -807,17 +950,21 @@
           "path": "variants/stress/periodic_g1_literal0_a0.1/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/periodic_g1_literal0_a0.1.ant",
           "source_sha256": "54c0b6abd91583b4481fed1a76b80aafcfb45aae7596dcc5d219176799709637",
-          "sha256": "54c0b6abd91583b4481fed1a76b80aafcfb45aae7596dcc5d219176799709637",
-          "bytes": 1732,
-          "serialization_adjustments": []
+          "sha256": "9415ae7ba4545da87a4162a9efed27adfe3883df7f87f8958d50fe965c8086df",
+          "bytes": 2355,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/stress/periodic_g1_literal0_a0.1/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/periodic_g1_literal0_a0.1.xml",
           "source_sha256": "b8fc7cf35edd460d0e07a293ac550001566d8dfa1d6a5f660aaa39842d4616ed",
-          "sha256": "b8fc7cf35edd460d0e07a293ac550001566d8dfa1d6a5f660aaa39842d4616ed",
-          "bytes": 10618,
-          "serialization_adjustments": []
+          "sha256": "dad9d5f77455deb8710ab709c8c4f49288327575dd8abe64fb7b411bd3d19bd7",
+          "bytes": 15701,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -829,17 +976,21 @@
           "path": "variants/stress/periodic_g1_literal0_a0/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/periodic_g1_literal0_a0.ant",
           "source_sha256": "0549a843313738712fb7b395b0a943ddcb0a32b5af545d13681eea51b390568f",
-          "sha256": "0549a843313738712fb7b395b0a943ddcb0a32b5af545d13681eea51b390568f",
-          "bytes": 1732,
-          "serialization_adjustments": []
+          "sha256": "7c85382130e257d731afba96b16f46b35edfc025d46f9dc4c834bee15d334215",
+          "bytes": 2355,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/stress/periodic_g1_literal0_a0/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/periodic_g1_literal0_a0.xml",
           "source_sha256": "ae132b22c3102ad97ce735cfb1084cc5847125caace4c1701aed588849edaa36",
-          "sha256": "ae132b22c3102ad97ce735cfb1084cc5847125caace4c1701aed588849edaa36",
-          "bytes": 10631,
-          "serialization_adjustments": []
+          "sha256": "9d2044622fbe824338e5c987d874e417b0c7ef22136731d5af8d2a421c045c94",
+          "bytes": 15714,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -851,17 +1002,21 @@
           "path": "variants/stress/periodic_g1_literal1_a0.1/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/periodic_g1_literal1_a0.1.ant",
           "source_sha256": "6d87c5caf00ec3ffe4c46992ae6619e0ae78f0687004f7ac0300fda945ba727f",
-          "sha256": "6d87c5caf00ec3ffe4c46992ae6619e0ae78f0687004f7ac0300fda945ba727f",
-          "bytes": 1729,
-          "serialization_adjustments": []
+          "sha256": "38fac7a0d6511e1c252d001fab45f73d89c677c12b764cc88e93e3cdd95a6b04",
+          "bytes": 2352,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/stress/periodic_g1_literal1_a0.1/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/periodic_g1_literal1_a0.1.xml",
           "source_sha256": "f259920f7de162d576637281d86101131c3956f46e6991bafb671c7ecc054218",
-          "sha256": "f259920f7de162d576637281d86101131c3956f46e6991bafb671c7ecc054218",
-          "bytes": 10550,
-          "serialization_adjustments": []
+          "sha256": "e4efbcdd8825460e98d6987a9139d3670ba592f716862fb9283d012a86d5c4b0",
+          "bytes": 15633,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -873,17 +1028,21 @@
           "path": "variants/stress/periodic_g1_literal1_a0/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/periodic_g1_literal1_a0.ant",
           "source_sha256": "b06bb07350177be258e73d8e313686f09dd98999ea4ae2953002cad90581ca31",
-          "sha256": "b06bb07350177be258e73d8e313686f09dd98999ea4ae2953002cad90581ca31",
-          "bytes": 1729,
-          "serialization_adjustments": []
+          "sha256": "9dfb85146bbc10212d06cc8470647d8ba65bea55893a83450869936fc0207001",
+          "bytes": 2352,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/stress/periodic_g1_literal1_a0/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/periodic_g1_literal1_a0.xml",
           "source_sha256": "3682ffe9bfadea03d63ce740ff62517ccc20348106ebccbcffb509e1f6599791",
-          "sha256": "3682ffe9bfadea03d63ce740ff62517ccc20348106ebccbcffb509e1f6599791",
-          "bytes": 10563,
-          "serialization_adjustments": []
+          "sha256": "f519fbb404aa12aa792e7653cce68bc6a4c5bf3d6e76c43e027f80da9df0804a",
+          "bytes": 15646,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -895,17 +1054,21 @@
           "path": "variants/stress/periodic_g2_literal0_a0.1/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/periodic_g2_literal0_a0.1.ant",
           "source_sha256": "a2797b9bad6cc2d025546ef044830fcd4fc21a07ecbfa12e3a8afccbb378f75e",
-          "sha256": "a2797b9bad6cc2d025546ef044830fcd4fc21a07ecbfa12e3a8afccbb378f75e",
-          "bytes": 1731,
-          "serialization_adjustments": []
+          "sha256": "fda2ffc9f03d3298eafaa5309ef8c0a6388d91a882df8351880412c8f5175ba4",
+          "bytes": 2354,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/stress/periodic_g2_literal0_a0.1/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/periodic_g2_literal0_a0.1.xml",
           "source_sha256": "57f582835bee6b75b0230ff8fa9b69e899676e5519ba0586af65e5ede59c2002",
-          "sha256": "57f582835bee6b75b0230ff8fa9b69e899676e5519ba0586af65e5ede59c2002",
-          "bytes": 10620,
-          "serialization_adjustments": []
+          "sha256": "e9ef648d0864c1d995ab7804421034af1473ec433cd3fc83dd992a4940c8d260",
+          "bytes": 15703,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -917,17 +1080,21 @@
           "path": "variants/stress/periodic_g2_literal0_a0/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/periodic_g2_literal0_a0.ant",
           "source_sha256": "5d30c9061cc10fccca0a5765161cec44735025fc935cc4339f3d9ae9e158a7e5",
-          "sha256": "5d30c9061cc10fccca0a5765161cec44735025fc935cc4339f3d9ae9e158a7e5",
-          "bytes": 1731,
-          "serialization_adjustments": []
+          "sha256": "fedb9f5219568202316772b4ce505de75c833115c19f16a682281a599a88eac3",
+          "bytes": 2354,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/stress/periodic_g2_literal0_a0/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/periodic_g2_literal0_a0.xml",
           "source_sha256": "61a6540f234af61e64b9c0d67055a65fbc0edd4e43919ab89912cfbd3224de92",
-          "sha256": "61a6540f234af61e64b9c0d67055a65fbc0edd4e43919ab89912cfbd3224de92",
-          "bytes": 10633,
-          "serialization_adjustments": []
+          "sha256": "c9445967827f9aea14894f8628d7c2bcbd9a212779665a4951dbc4decb0dffd1",
+          "bytes": 15716,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -939,17 +1106,21 @@
           "path": "variants/stress/periodic_g2_literal1_a0.1/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/periodic_g2_literal1_a0.1.ant",
           "source_sha256": "659a986f83379e91758d304900ed20b14d0e63bbf885fa6a8d447fc677f2a7c6",
-          "sha256": "659a986f83379e91758d304900ed20b14d0e63bbf885fa6a8d447fc677f2a7c6",
-          "bytes": 1728,
-          "serialization_adjustments": []
+          "sha256": "e20a1e8cf8f1603183cac6ebc38917b7039034e49ab7de1e6aeb077d34f68760",
+          "bytes": 2351,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/stress/periodic_g2_literal1_a0.1/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/periodic_g2_literal1_a0.1.xml",
           "source_sha256": "d46d2bb72b0528d60113e40807f6fc25e454f7a58e00d9f5f6caab76235a8432",
-          "sha256": "d46d2bb72b0528d60113e40807f6fc25e454f7a58e00d9f5f6caab76235a8432",
-          "bytes": 10552,
-          "serialization_adjustments": []
+          "sha256": "b2aac0de1ded3c1cf25b152e24f0396c3473b4636114af4f0baa22529cdbc3e5",
+          "bytes": 15635,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -961,19 +1132,25 @@
           "path": "variants/stress/periodic_g2_literal1_a0/model.ant",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/periodic_g2_literal1_a0.ant",
           "source_sha256": "bf512c549b28b43c2bfde850ef56ed182e480ca424d2bdf6c06f88eb0b1d3870",
-          "sha256": "bf512c549b28b43c2bfde850ef56ed182e480ca424d2bdf6c06f88eb0b1d3870",
-          "bytes": 1728,
-          "serialization_adjustments": []
+          "sha256": "500ac174092cd0a8bfca85a9589bdef04be83d2f83a4d83b694ce5b53ef736bd",
+          "bytes": 2351,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/stress/periodic_g2_literal1_a0/model.xml",
           "source_path": "results_local/rao_2019_allostatic_hpa/sbml_stress_verification_20261125/periodic_g2_literal1_a0.xml",
           "source_sha256": "b13dd26a5f9e89ac17d980691a55f7f351ce3bc7ed27d0753b4ea7b259688062",
-          "sha256": "b13dd26a5f9e89ac17d980691a55f7f351ce3bc7ed27d0753b4ea7b259688062",
-          "bytes": 10565,
-          "serialization_adjustments": []
+          "sha256": "533442d5e544ce58067694bf4e112d52db2d015b0fc0282ac2758ff8a46ab676",
+          "bytes": 15648,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     }
-  ]
+  ],
+  "representation": "named reactions with protocol rules and events",
+  "rate_rule_reference_commit": "dc571b4bda1428f08ae628699222a7a0134e0bdf"
 }

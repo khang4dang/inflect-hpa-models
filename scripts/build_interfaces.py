@@ -39,20 +39,31 @@ def build_one(folder):
         for node in model.findall("s:" + child.replace("/", "/s:"), ns):
             sid = node.attrib["id"]
             records[sid] = {"id": sid, "sbml_type": category, "attributes": dict(node.attrib), "event_managed": sid in targets}
-    for sid in rates + assignments + OUTPUTS[model_id]:
+    reactions = model.findall("s:listOfReactions/s:reaction", ns)
+    participants = {ref.get("species") for reaction in reactions
+                    for side in ("listOfReactants", "listOfProducts")
+                    for ref in reaction.findall(f"s:{side}/s:speciesReference", ns)}
+    if not reactions or participants.intersection(rates + assignments):
+        raise ValueError(f"Invalid process states in {model_id}")
+    reaction_states = [key for key in records if key in participants]
+    states = reaction_states + rates
+    for sid in states + assignments + OUTPUTS[model_id]:
         if sid not in records:
             raise ValueError(f"Unknown declared symbol {model_id}: {sid}")
-    dynamic_ids = set(rates + assignments)
-    interface = {"schema_version": "1.0", "model_id": model_id, "sbml_model_id": model.attrib["id"], "time": {"source_unit": "hour", "sbml_declared_unit": model.get("timeUnits")}, "states": [records[x] for x in rates], "assignment_variables": [records[x] for x in assignments], "parameters": [v for k, v in records.items() if k not in dynamic_ids], "event_targets": targets, "event_count": len(model.findall("s:listOfEvents/s:event", ns)), "units_note": "SBML attributes and initial values are preserved for the exported protocol, using the source model’s numerical scales."}
+    dynamic_ids = set(states + assignments)
+    interface = {"schema_version": "1.0", "model_id": model_id, "sbml_model_id": model.attrib["id"], "time": {"source_unit": "hour", "sbml_declared_unit": model.get("timeUnits")}, "states": [records[x] for x in states], "assignment_variables": [records[x] for x in assignments], "parameters": [v for k, v in records.items() if k not in dynamic_ids], "event_targets": targets, "event_count": len(model.findall("s:listOfEvents/s:event", ns)), "units_note": "SBML attributes and initial values are preserved for the exported protocol, using the source model’s numerical scales."}
+    interface.update(reaction_count=len(reactions), rate_rule_targets=rates)
     write_json(folder / "interface.json", interface)
     metadata = json.loads((folder / "metadata.json").read_text())
     provenance_path = folder / "provenance.json"
     provenance = json.loads(provenance_path.read_text()) if provenance_path.exists() else {}
     unit_note = metadata["units"]["physical_mapping"]
     outputs = [{"id": sid, "units": records[sid]["attributes"].get("units", records[sid]["attributes"].get("substanceUnits", "not_declared")), "interpretation": "Model state; see MODEL_CARD.md for its biological meaning and numerical scale."} for sid in OUTPUTS[model_id]]
-    module = {"schema_version": "1.0", "model_id": model_id, "name": metadata.get("short_name", model_id), "files": {"antimony": "model.ant", "sbml": "model.xml", "interface": "interface.json", "model_card": "MODEL_CARD.md", "metadata": "metadata.json"}, "sha256": {name: hashlib.sha256((folder / name).read_bytes()).hexdigest() for name in ("model.ant", "model.xml")}, "sbml": {"level": int(root.get("level")), "version": int(root.get("version")), "model_id": model.attrib["id"]}, "state_count": len(rates), "time_unit": "hour", "outputs": outputs, "initialization": "Use the shipped initial values at time 0. They are protocol-specific.", "schedule": {"type": "finite" if model_id in FINITE_SCHEDULES else "recurring_or_static", "max_supported_time_hours": FINITE_SCHEDULES.get(model_id), "note": "The runner checks requested duration against finite event schedules. Simulation test durations are recorded in the verification reports."}, "scope": provenance.get("canonical_scope", metadata["implementation_scope"]), "units_note": unit_note, "status": {"full_paper_replication": False, "clinical_validation": False, "scientific_status": metadata["scientific_status"], "packaging_validation": "See ../../docs/validation_report.json and model-specific validation.json where present."}, "composition": {"independent_module": True, "automatic_physiological_coupling_supported": False, "namespace": model_id, "note": "Modules retain original internal identifiers. Use separate simulator instances; explicit unit, hormone-identity and feedback mappings are required before composition."}}
+    module = {"schema_version": "1.0", "model_id": model_id, "name": metadata.get("short_name", model_id), "files": {"antimony": "model.ant", "sbml": "model.xml", "interface": "interface.json", "model_card": "MODEL_CARD.md", "metadata": "metadata.json"}, "sha256": {name: hashlib.sha256((folder / name).read_bytes()).hexdigest() for name in ("model.ant", "model.xml")}, "sbml": {"level": int(root.get("level")), "version": int(root.get("version")), "model_id": model.attrib["id"]}, "state_count": len(states), "time_unit": "hour", "outputs": outputs, "initialization": "Use the shipped initial values at time 0. They are protocol-specific.", "schedule": {"type": "finite" if model_id in FINITE_SCHEDULES else "recurring_or_static", "max_supported_time_hours": FINITE_SCHEDULES.get(model_id), "note": "The runner checks requested duration against finite event schedules. Simulation test durations are recorded in the verification reports."}, "scope": provenance.get("canonical_scope", metadata["implementation_scope"]), "units_note": unit_note, "status": {"full_paper_replication": False, "clinical_validation": False, "scientific_status": metadata["scientific_status"], "packaging_validation": "See ../../docs/validation_report.json and model-specific validation.json where present."}, "composition": {"independent_module": True, "automatic_physiological_coupling_supported": False, "namespace": model_id, "note": "Modules retain original internal identifiers. Use separate simulator instances; explicit unit, hormone-identity and feedback mappings are required before composition."}}
+    module.update(reaction_count=len(reactions), reaction_species_count=len(reaction_states),
+                  rate_rule_count=len(rates))
     write_json(folder / "module.json", module)
-    return {"id": model_id, "name": module["name"], "path": "models/" + model_id, "module": "models/" + model_id + "/module.json", "states": len(rates), "formats": ["Antimony", "SBML"], "scope": module["scope"]}
+    return {"id": model_id, "name": module["name"], "path": "models/" + model_id, "module": "models/" + model_id + "/module.json", "states": len(states), "reactions": len(reactions), "rate_rules": len(rates), "formats": ["Antimony", "SBML"], "scope": module["scope"]}
 
 
 if __name__ == "__main__":
@@ -63,5 +74,5 @@ if __name__ == "__main__":
             print("Pending export:", model_id)
             continue
         modules.append(build_one(folder))
-    write_json(ROOT / "catalog.json", {"schema_version": "1.0", "snapshot_date": "2026-12-11", "models": modules})
+    write_json(ROOT / "catalog.json", {"schema_version": "1.0", "snapshot_date": "2026-12-15", "models": modules})
     print(f"Built interfaces for {len(modules)} modules")

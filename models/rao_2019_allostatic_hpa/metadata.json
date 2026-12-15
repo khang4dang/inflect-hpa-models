@@ -7,7 +7,7 @@
   "citation": "Rao R, Androulakis IP. Allostatic adaptation and personalized physiological trade-offs in the circadian regulation of the HPA axis: A mathematical modeling approach. Scientific Reports. 2019;9:11212.",
   "doi": "10.1038/s41598-019-47605-7",
   "publication_url": "https://doi.org/10.1038/s41598-019-47605-7",
-  "snapshot_date": "2026-12-11",
+  "snapshot_date": "2026-12-15",
   "scientific_evidence_review_date": "2026-12-10",
   "model_identity": "Independent reconstruction informed by a recovered author parameter archive; author and printed nuclear-loss interpretations remain separate.",
   "implementation_scope": "HPA/receptor model with light-transit, allostatic/stress and entrainment protocols. Light and stress exports preserve their protocol-specific event semantics.",
@@ -27,7 +27,7 @@
   "clinical_validation": false,
   "direct_clinical_outcome_output": false,
   "archival_numerical_evidence": "44/44 representative archived cases passed actual Antimony/SBML/CVODE comparison: 20 light and 24 acute/periodic protocols; maximum errors 9.60e-9 and 1.51e-8 respectively.",
-  "packaging_validation": "See package validation report; archival numerical checks are not new executions of the packaged snapshot.",
+  "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json.",
   "units": {
     "time": "hour",
     "physical_mapping": "Time is measured in hours; hormone and receptor variables use the source model’s numerical scales.",
@@ -99,5 +99,6 @@
     "archival_verified_window_hours": 120,
     "finite_schedule_horizon_hours": 120,
     "extends_schedule_automatically": false
-  }
+  },
+  "representation": "Named reactions with kinetic laws, protocol rules, and events"
 }

@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "snapshot_date": "2026-12-11",
+  "snapshot_date": "2026-12-15",
   "scientific_evidence_review_date": "2026-12-10",
   "model_count": 10,
   "licensing_status": "unspecified",
   "clinical_validation": false,
-  "note": "All ten model modules have both Antimony and SBML files. Scientific scope, physical scales and verification coverage differ. Li2022 has newly passed full-equation derivative/internal-structure checks and smaller-network trajectory verification; full-network trajectory and global consistency checks were not run. Li2023 full precursor verification remains incomplete. Lu2024 export is nominal single-cell only.",
+  "note": "Ten modules in reaction-based Antimony and SBML. Biological processes are represented by named reactions. Mathematical signals retain rate or assignment rules. Protocol switches and dosing are encoded as events.",
   "models": [
     {
       "id": "rao_2017_hpa_variability",
@@ -19,7 +19,8 @@
       ],
       "scientific_status": "Executable reconstruction; original male/female populations and complete published results remain unreproduced.",
       "complete_paper_replication": false,
-      "clinical_validation": false
+      "clinical_validation": false,
+      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json."
     },
     {
       "id": "rao_2018_chronopharmacology",
@@ -33,7 +34,8 @@
       ],
       "scientific_status": "Executable reconstruction; printed-parameter and separately inferred-candidate results remain distinct. Several scoped curves agree, while full-paper replication remains incomplete.",
       "complete_paper_replication": false,
-      "clinical_validation": false
+      "clinical_validation": false,
+      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json."
     },
     {
       "id": "rao_2019_allostatic_hpa",
@@ -47,7 +49,8 @@
       ],
       "scientific_status": "Extensive archived-population and perturbation experiments are complete; source-equation, population, stability and figure disagreements remain.",
       "complete_paper_replication": false,
-      "clinical_validation": false
+      "clinical_validation": false,
+      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json."
     },
     {
       "id": "scherholz_2020_sex_chronopharm",
@@ -61,7 +64,8 @@
       ],
       "scientific_status": "PK subcomparisons and conditional schedule-transfer studies are complete; original phenotype populations and complete hormone-response results remain unmatched or unavailable.",
       "complete_paper_replication": false,
-      "clinical_validation": false
+      "clinical_validation": false,
+      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json."
     },
     {
       "id": "pierre_2017_hepato_hpa_renal",
@@ -75,7 +79,8 @@
       ],
       "scientific_status": "Full model and substantial seasonal/population experiments execute; published waveform, population and sensitivity results remain unreproduced.",
       "complete_paper_replication": false,
-      "clinical_validation": false
+      "clinical_validation": false,
+      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json."
     },
     {
       "id": "li_2021_scn_hpa",
@@ -89,14 +94,15 @@
       ],
       "scientific_status": "Source tables and many published results are reproduced; full-paper replication remains open because observation definitions, independent population outcomes and physical mappings remain unresolved.",
       "complete_paper_replication": false,
-      "clinical_validation": false
+      "clinical_validation": false,
+      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json."
     },
     {
       "id": "li_2022_scn_hpa",
       "short_name": "Li2022",
       "doi": "10.3389/fendo.2022.960351",
       "model_identity": "Independent source-form SCN network/HPA implementation; fixed-topology Antimony/SBML export with full-equation derivative checks and a smaller-network trajectory check.",
-      "implementation_scope": "200 SCN core and 600 shell neurons, each with eight states, plus seven shared HPA/receptor states: 6,407 ODE states. The HPA subsystem does not feed back into the neuronal network.",
+      "implementation_scope": "200 SCN core and 600 shell neurons, each with eight states, plus seven shared HPA/receptor states: 6,407 dynamic states. The HPA subsystem does not feed back into the neuronal network.",
       "formats": [
         "Antimony",
         "SBML"
@@ -104,49 +110,52 @@
       "scientific_status": "Source-scale implementation and all 3,360 primary experiments execute; 15/19 descriptive requirement rows are verified, with Figure 3, Figure 7 and Figure 10 requirements still open.",
       "complete_paper_replication": false,
       "clinical_validation": false,
-      "packaging_validation": "Full 6407-state internal structure and six all-equation derivative fixtures passed; small71 all consistency categories and49h trajectory passed. Full-network global consistency and trajectory not run."
+      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json. Full-network derivative fixtures and a 71-state trajectory comparison are recorded in validation.json."
     },
     {
       "id": "li_2023_scn_hpa_periphery",
       "short_name": "Li2023",
       "doi": "10.1177/07487304231188541",
-      "model_identity": "Recovered adjacent author precursor; not an authenticated exact Li2023 model.",
-      "implementation_scope": "200 core cells, 600 shell cells, seven shared HPA states, four shared peripheral transport/receptor states and 1,000 seven-state peripheral clocks: 13,411 ODE states.",
+      "model_identity": "SCN–HPA–periphery network from the adjacent author precursor.",
+      "implementation_scope": "200 core cells, 600 shell cells, seven shared HPA states, four shared peripheral transport/receptor states and 1,000 seven-state peripheral clocks: 13,411 dynamic states.",
       "formats": [
         "Antimony",
         "SBML"
       ],
       "scientific_status": "The precursor is implemented and numerically studied; exact Li2023 supplements and schedule spreadsheet remain unauthenticated. No whole main figure is marked source-exact complete.",
       "complete_paper_replication": false,
-      "clinical_validation": false
+      "clinical_validation": false,
+      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json."
     },
     {
       "id": "lu_2024_temperature_circadian",
       "short_name": "Lu2024",
       "doi": "10.3389/fsysb.2024.1256398",
       "model_identity": "Independent nominal single-cell temperature/heat-shock/circadian-clock implementation.",
-      "implementation_scope": "Eleven nominal ODE states: seven molecular-clock coordinates, active HSF1, inducible HSP and two temperature-sensing states. This is an HPA-related thermal-context model; it produces no cortisol.",
+      "implementation_scope": "Eleven nominal dynamic states: seven molecular-clock coordinates, active HSF1, inducible HSP and two temperature-sensing states. This is an HPA-related thermal-context model; it produces no cortisol.",
       "formats": [
         "Antimony",
         "SBML"
       ],
       "scientific_status": "Nominal and large population research implementations exist, but this interchange package contains the nominal single-cell export only. Figure/calibration and source-data questions remain.",
       "complete_paper_replication": false,
-      "clinical_validation": false
+      "clinical_validation": false,
+      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json."
     },
     {
       "id": "li_2024_gcn2_hpa",
       "short_name": "Li2024",
       "doi": "10.1152/physiolgenomics.00030.2024",
       "model_identity": "Independent final-journal-article reconstruction with literal and inherited-clock interpretations; synthetic neuronal population.",
-      "implementation_scope": "500 eleven-state neurons with integrated-stress-response/circadian dynamics and seven shared HPA/receptor states: 5,507 ODE states.",
+      "implementation_scope": "500 eleven-state neurons with integrated-stress-response/circadian dynamics and seven shared HPA/receptor states: 5,507 dynamic states.",
       "formats": [
         "Antimony",
         "SBML"
       ],
       "scientific_status": "Full model and main experiment families execute with scoped agreements and substantial quantitative differences. Selected long-horizon numerical problems remain.",
       "complete_paper_replication": false,
-      "clinical_validation": false
+      "clinical_validation": false,
+      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json."
     }
   ],
   "models_with_both_formats": 10

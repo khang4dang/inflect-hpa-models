@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "snapshot_date": "2026-12-11",
+  "snapshot_date": "2026-12-15",
   "models": [
     {
       "id": "rao_2017_hpa_variability",
@@ -8,6 +8,8 @@
       "path": "models/rao_2017_hpa_variability",
       "module": "models/rao_2017_hpa_variability/module.json",
       "states": 15,
+      "reactions": 13,
+      "rate_rules": 8,
       "formats": [
         "Antimony",
         "SBML"
@@ -20,6 +22,8 @@
       "path": "models/rao_2018_chronopharmacology",
       "module": "models/rao_2018_chronopharmacology/module.json",
       "states": 21,
+      "reactions": 15,
+      "rate_rules": 13,
       "formats": [
         "Antimony",
         "SBML"
@@ -32,6 +36,8 @@
       "path": "models/rao_2019_allostatic_hpa",
       "module": "models/rao_2019_allostatic_hpa/module.json",
       "states": 17,
+      "reactions": 14,
+      "rate_rules": 10,
       "formats": [
         "Antimony",
         "SBML"
@@ -44,6 +50,8 @@
       "path": "models/scherholz_2020_sex_chronopharm",
       "module": "models/scherholz_2020_sex_chronopharm/module.json",
       "states": 15,
+      "reactions": 15,
+      "rate_rules": 7,
       "formats": [
         "Antimony",
         "SBML"
@@ -56,6 +64,8 @@
       "path": "models/pierre_2017_hepato_hpa_renal",
       "module": "models/pierre_2017_hepato_hpa_renal/module.json",
       "states": 32,
+      "reactions": 71,
+      "rate_rules": 0,
       "formats": [
         "Antimony",
         "SBML"
@@ -68,6 +78,8 @@
       "path": "models/li_2021_scn_hpa",
       "module": "models/li_2021_scn_hpa/module.json",
       "states": 23,
+      "reactions": 59,
+      "rate_rules": 0,
       "formats": [
         "Antimony",
         "SBML"
@@ -80,6 +92,8 @@
       "path": "models/li_2022_scn_hpa",
       "module": "models/li_2022_scn_hpa/module.json",
       "states": 6407,
+      "reactions": 16014,
+      "rate_rules": 0,
       "formats": [
         "Antimony",
         "SBML"
@@ -92,6 +106,8 @@
       "path": "models/li_2023_scn_hpa_periphery",
       "module": "models/li_2023_scn_hpa_periphery/module.json",
       "states": 13411,
+      "reactions": 33022,
+      "rate_rules": 0,
       "formats": [
         "Antimony",
         "SBML"
@@ -104,6 +120,8 @@
       "path": "models/lu_2024_temperature_circadian",
       "module": "models/lu_2024_temperature_circadian/module.json",
       "states": 11,
+      "reactions": 21,
+      "rate_rules": 2,
       "formats": [
         "Antimony",
         "SBML"
@@ -116,6 +134,8 @@
       "path": "models/li_2024_gcn2_hpa",
       "module": "models/li_2024_gcn2_hpa/module.json",
       "states": 5507,
+      "reactions": 13013,
+      "rate_rules": 0,
       "formats": [
         "Antimony",
         "SBML"

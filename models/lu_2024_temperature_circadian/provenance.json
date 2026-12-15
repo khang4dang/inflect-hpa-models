@@ -2,7 +2,6 @@
   "schema_version": "1.0",
   "model_id": "lu_2024_temperature_circadian",
   "source_workspace": "INFLECT_Mechanistic_Model_Replication",
-  "copied_without_equation_changes": true,
   "canonical_variant": "nominal/lu2024_nominal",
   "canonical_scope": "Nominal 11-state single cell with recurring 12-hour temperature switches. Does not export all population instances.",
   "verified_protocol_horizon_hours": null,
@@ -15,21 +14,25 @@
           "path": "model.ant",
           "source_path": "models/lu_2024_temperature_circadian/lu2024_nominal.ant",
           "source_sha256": "5198164985b35511ed631792158ed195e66817ff59e7f9f6d58ed8cbc725553b",
-          "sha256": "7c3042547aa898b705c05384a36b38c21df821b19986956427593412ef5878aa",
-          "bytes": 1763,
+          "sha256": "7a6c0d95f90894bf2a8a0f81a33a631185bb510454bcb65f87d399c41ec19f0c",
+          "bytes": 2519,
           "serialization_adjustments": [
-            "Mirrored existing SBML model-wide unit declarations in Antimony; equations and initial values unchanged"
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
           ]
         },
         "model.xml": {
           "path": "model.xml",
           "source_path": "models/lu_2024_temperature_circadian/lu2024_nominal.xml",
           "source_sha256": "8970de27368e8bed69fb5942ccf642c9ac5ff0b64cf4b9beaa3a13c5dd2e0aa8",
-          "sha256": "8970de27368e8bed69fb5942ccf642c9ac5ff0b64cf4b9beaa3a13c5dd2e0aa8",
-          "bytes": 13660,
-          "serialization_adjustments": []
+          "sha256": "63e0fff2264a4d11b6cd054df43c77ed39c9fcb67018fc8aa88c4a52b4f1427b",
+          "bytes": 20548,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     }
-  ]
+  ],
+  "representation": "named reactions with protocol rules and events",
+  "rate_rule_reference_commit": "dc571b4bda1428f08ae628699222a7a0134e0bdf"
 }

@@ -2,7 +2,6 @@
   "schema_version": "1.0",
   "model_id": "li_2023_scn_hpa_periphery",
   "source_workspace": "INFLECT_Mechanistic_Model_Replication",
-  "copied_without_equation_changes": true,
   "canonical_variant": "full_precursor/LD12",
   "canonical_scope": "Full 13411-state adjacent author precursor, LD12; exact Li2023 source identity and full-size trajectory verification remain unresolved. Small verified networks are variants.",
   "verified_protocol_horizon_hours": null,
@@ -15,19 +14,21 @@
           "path": "model.ant",
           "source_path": "results_local/li2023_precursor_sbml_20261203/full_extended/LD12.ant",
           "source_sha256": "367205045974fb1e79053369c2e27ee05b89862b45e93844a652fff3aaefa11d",
-          "sha256": "10d46b5bd152a59b49000210553c4adeadd5100c156afb2a68e04a80a1165a6d",
-          "bytes": 7843233,
+          "sha256": "f211d47aa7fa244eb4a2f14248753abab3fcac736ad48ac45ce000f7bd88b059",
+          "bytes": 9830720,
           "serialization_adjustments": [
-            "Mirrored existing SBML model-wide unit declarations in Antimony; equations and initial values unchanged"
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
           ]
         },
         "model.xml": {
           "path": "model.xml",
           "source_path": "results_local/li2023_precursor_sbml_20261203/full_extended/LD12.xml",
           "source_sha256": "1bff9f792861d333aa132c027742ab9f14138117678631f449cf8d78ee54a01e",
-          "sha256": "1bff9f792861d333aa132c027742ab9f14138117678631f449cf8d78ee54a01e",
-          "bytes": 40642896,
-          "serialization_adjustments": []
+          "sha256": "dd0614b0f90c8e55278327bce115438a3c9603b753e2ababbd49241db08dd96a",
+          "bytes": 40309751,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -39,19 +40,21 @@
           "path": "variants/small_verified/LD12/model.ant",
           "source_path": "results_local/li2023_precursor_sbml_20261203/small_v2/LD12.ant",
           "source_sha256": "6e77580544bbc0ea1e6e3f431ec45779e14b397d5564b2aa028c38474b09a054",
-          "sha256": "0d92cf2a3b8eb4268c1a1a2692dbe97b5e0c9dd7c67c659e05470fc620f821ed",
-          "bytes": 25019,
+          "sha256": "3bc776da864a9d94841fe3fa8a1aba7e72dc7167e439810f67b6dbf7cce7dfad",
+          "bytes": 37434,
           "serialization_adjustments": [
-            "Mirrored existing SBML model-wide unit declarations in Antimony; equations and initial values unchanged"
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
           ]
         },
         "model.xml": {
           "path": "variants/small_verified/LD12/model.xml",
           "source_path": "results_local/li2023_precursor_sbml_20261203/small_v2/LD12.xml",
           "source_sha256": "75a89cae3ac2a54f6de33c9e347a3018f830ec9aa141a023b724582d9f910879",
-          "sha256": "75a89cae3ac2a54f6de33c9e347a3018f830ec9aa141a023b724582d9f910879",
-          "bytes": 151138,
-          "serialization_adjustments": []
+          "sha256": "02f1da0992ec1b4277a9894c39a936ab24bafa859580f1bffd2e632addb3e20c",
+          "bytes": 241121,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -63,19 +66,21 @@
           "path": "variants/small_verified/dark/model.ant",
           "source_path": "results_local/li2023_precursor_sbml_20261203/small_v2/dark.ant",
           "source_sha256": "81f5f53759e97349ef80512124fd5627fa462cd88a69da4f5ae9e950904db27f",
-          "sha256": "9fd99c99a6ed83270aa69b4538a7bd565975cef509066e695be265c2db3c3095",
-          "bytes": 25019,
+          "sha256": "bae9e7d09bea10f38a5955c2e8398a2ba2b5b8a5610a28e53c403dca57dd0477",
+          "bytes": 37434,
           "serialization_adjustments": [
-            "Mirrored existing SBML model-wide unit declarations in Antimony; equations and initial values unchanged"
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
           ]
         },
         "model.xml": {
           "path": "variants/small_verified/dark/model.xml",
           "source_path": "results_local/li2023_precursor_sbml_20261203/small_v2/dark.xml",
           "source_sha256": "46ae9c51d8839ed8f7635dad768b5957e028e64ecf8fd9b067c14ca873a64291",
-          "sha256": "46ae9c51d8839ed8f7635dad768b5957e028e64ecf8fd9b067c14ca873a64291",
-          "bytes": 151138,
-          "serialization_adjustments": []
+          "sha256": "bfa77129a3174ce4579dde6117b4c602f53cf4ded700c19855a43f1c91c2afbe",
+          "bytes": 241121,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -87,21 +92,25 @@
           "path": "variants/small_verified/period30_light10/model.ant",
           "source_path": "results_local/li2023_precursor_sbml_20261203/small_v2/period30_light10.ant",
           "source_sha256": "43c63d8b5480bb7ee188e1a7a5c0972ad339debc41164afd87fd08c2eb1d8f15",
-          "sha256": "915408e8a2c60052c9dae132c760884b4a64e92b8d3748433b00890ff54016dc",
-          "bytes": 25019,
+          "sha256": "1f5ae3eb796569a9b73c5404564616f9dfce7a266a0e00a1ee44df6613f05390",
+          "bytes": 37434,
           "serialization_adjustments": [
-            "Mirrored existing SBML model-wide unit declarations in Antimony; equations and initial values unchanged"
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
           ]
         },
         "model.xml": {
           "path": "variants/small_verified/period30_light10/model.xml",
           "source_path": "results_local/li2023_precursor_sbml_20261203/small_v2/period30_light10.xml",
           "source_sha256": "e9db44f3e0634de70940851b7c3430e43829c452511e58671d22c3736d451c4e",
-          "sha256": "e9db44f3e0634de70940851b7c3430e43829c452511e58671d22c3736d451c4e",
-          "bytes": 151138,
-          "serialization_adjustments": []
+          "sha256": "eb3c7d644900267fd0a9acd49cbc181749cadb4cbca7a48becb610f8a6828c30",
+          "bytes": 241121,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     }
-  ]
+  ],
+  "representation": "named reactions with protocol rules and events",
+  "rate_rule_reference_commit": "dc571b4bda1428f08ae628699222a7a0134e0bdf"
 }

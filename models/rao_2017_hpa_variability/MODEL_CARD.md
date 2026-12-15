@@ -1,28 +1,39 @@
 # Rao2017 — Modeling the sex differences and interindividual variability in the activity of the hypothalamic-pituitary-adrenal axis
 
-I use this module to study HPA dynamics with three-stage and four-stage light-transit formulations.
+Three-stage and four-stage light-transit formulations connect the daily light cycle to HPA activity.
 
-**Reference:** Rao RT, Androulakis IP. Modeling the Sex Differences and Interindividual Variability in the Activity of the Hypothalamic-Pituitary-Adrenal Axis. Endocrinology. 2017;158(11):4017–4037. [DOI](https://doi.org/10.1210/en.2017-00544).
+Rao RT, Androulakis IP. Modeling the Sex Differences and Interindividual Variability in the Activity of the Hypothalamic-Pituitary-Adrenal Axis. Endocrinology. 2017;158(11):4017–4037. [DOI](https://doi.org/10.1210/en.2017-00544).
+
+[Metadata and implementation notes](metadata.json) · [Provenance and checksums](provenance.json)
 
 ## Model and protocol
 
-The default three-stage model has 15 states and starts from the recorded equilibrated state. Light repeats daily from hour 7 to 21. ACTH and stress pulses use trigger times of 1e9 hours, with magnitudes 0.5 and 1. The four-stage variant has 17 states.
+The default 15-state model starts from the recorded equilibrated state. Daily light events switch on at hour 7 and off at hour 21. ACTH and stress pulse events have default trigger times of `1e9` hours and magnitudes of 0.5 and 1, respectively. The four-stage variant has 17 states. The parameter candidates are `KM = 0.1` and `IC50 = 26.2`.
 
-I use the declared parameter candidates KM = 0.1 and IC50 = 26.2. The model tracks CRH, ACTH, rodent corticosterone, glucocorticoid receptors, light transit, and stress.
+Time is measured in hours. Hormone and receptor variables use the source model’s numerical scales.
 
-**Units:** Time is measured in hours; hormone and receptor variables use the source model’s numerical scales.
+## Reactions and signals
+
+ACTH stimulates corticosterone production. The two Antimony reactions below describe production and saturable clearance independently.
+
+```antimony
+CORT_production: => CORT; kp3*ACTH;
+CORT_clearance: CORT =>; Vd3*CORT/(Kd3+CORT);
+```
+
+Corticosterone also modulates `GR_CORT_binding`, which converts free receptor to bound receptor. Nuclear translocation and recycling are separate reactions. Rate rules describe the light and dark delay chains, the light effect, and stress decay.
 
 ## Files and outputs
 
-I provide the default equations in `model.ant` and the matching SBML in `model.xml`. `module.json` lists outputs and schedules, and `interface.json` records states, parameters, initial values, and event targets. Additional paired protocols are stored under `variants/` where available.
+The [Antimony](model.ant) and [SBML](model.xml) files describe the same reaction network. The [module definition](module.json) lists outputs and schedules. The [interface](interface.json) records states, parameters, initial values, and event targets. The [variants](variants/) directory contains additional protocols.
 
 - CRH, ACTH and rodent corticosterone
 - Receptor transcript, free and bound receptor, nuclear bound receptor
 
 ## Verification
 
-I check the paired Antimony/SBML files for matching equations, initial values, event semantics, and identifiers. Results are recorded in the [export validation report](../../docs/validation_report.json).
+The [export report](../../docs/validation_report.json) covers the Antimony and SBML representations, initial values, identifiers, and events.
 
-**Archived numerical checks:** Six representative Antimony/SBML comparisons passed in the archived verification records, with a 48-hour comparison window.
+### Archived numerical checks
 
-I keep the detailed source records and implementation notes in [metadata.json](metadata.json), with file origins and checksums in [provenance.json](provenance.json).
+Six representative Antimony/SBML comparisons passed in the archived verification records, with a 48-hour comparison window.

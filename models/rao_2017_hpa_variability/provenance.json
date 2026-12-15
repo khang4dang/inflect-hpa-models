@@ -2,7 +2,6 @@
   "schema_version": "1.0",
   "model_id": "rao_2017_hpa_variability",
   "source_workspace": "INFLECT_Mechanistic_Model_Replication",
-  "copied_without_equation_changes": true,
   "canonical_variant": "hpa/source_three_stage",
   "canonical_scope": "Three-stage reconstruction, recorded equilibrated initial state and recurring light events; archived transport verified over 48 hours.",
   "verified_protocol_horizon_hours": 48,
@@ -15,17 +14,21 @@
           "path": "variants/hpa/four_stage_index_hypothesis/model.ant",
           "source_path": "results_local/rao_2017_hpa_variability/sbml_hpa_20261119/four_stage_index_hypothesis.ant",
           "source_sha256": "f47da34601591183565a67d6753a1e3c8db178166bc5bb79de7f6a668ff1f2eb",
-          "sha256": "f47da34601591183565a67d6753a1e3c8db178166bc5bb79de7f6a668ff1f2eb",
-          "bytes": 2570,
-          "serialization_adjustments": []
+          "sha256": "89773a2b0fe21515ffa9a12d2796326d6cd4e846f1ad31cee9e42f4118f092fd",
+          "bytes": 3169,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/hpa/four_stage_index_hypothesis/model.xml",
           "source_path": "results_local/rao_2017_hpa_variability/sbml_hpa_20261119/four_stage_index_hypothesis.xml",
           "source_sha256": "6d6b6db660503f9126b82251d663618f45e7dbbbc08953a06dffdd9b7fbc967a",
-          "sha256": "6d6b6db660503f9126b82251d663618f45e7dbbbc08953a06dffdd9b7fbc967a",
-          "bytes": 19684,
-          "serialization_adjustments": []
+          "sha256": "38e797741c89fd9d53ee6d6663b5800f493596dee0e9eefa3c298f5832abdb58",
+          "bytes": 23935,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -37,19 +40,25 @@
           "path": "model.ant",
           "source_path": "results_local/rao_2017_hpa_variability/sbml_hpa_20261119/source_three_stage.ant",
           "source_sha256": "f4efb79210a9ba62a680843240560b7ec888c3969f6f095bc30ea6a03f0ef91e",
-          "sha256": "f4efb79210a9ba62a680843240560b7ec888c3969f6f095bc30ea6a03f0ef91e",
-          "bytes": 2451,
-          "serialization_adjustments": []
+          "sha256": "00de2ca9babcd7a0153d68c301107c3dad9b62f2d18ba1c929b65a422a523f78",
+          "bytes": 3046,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "model.xml",
           "source_path": "results_local/rao_2017_hpa_variability/sbml_hpa_20261119/source_three_stage.xml",
           "source_sha256": "b17ac4b3794334ed0a6782145b9afed0bdc943fc3939d1d55f0c6dea232118a6",
-          "sha256": "b17ac4b3794334ed0a6782145b9afed0bdc943fc3939d1d55f0c6dea232118a6",
-          "bytes": 18865,
-          "serialization_adjustments": []
+          "sha256": "1d8303aa22b7d2b10e2b15b0aa48f6617557badaee8b416db36db6131d379abc",
+          "bytes": 23116,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     }
-  ]
+  ],
+  "representation": "named reactions with protocol rules and events",
+  "rate_rule_reference_commit": "dc571b4bda1428f08ae628699222a7a0134e0bdf"
 }

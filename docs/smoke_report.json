@@ -1,101 +1,191 @@
 {
-  "check": "short_all_state_format_smoke",
+  "check": "all_state_trajectory_comparison",
+  "scope": "CVODE at 15-minute intervals for seven default models and five event protocols",
   "status": "pass",
-  "passed": 7,
-  "total": 7,
-  "scope": "Same CVODE engine, 24 hours, all states of canonical modules with <=32 states. This checks file-format agreement, not independent-solver or biological validation.",
-  "excluded": "Li2022, Li2023 and Li2024 full network trajectories; see their dedicated evidence and limitations.",
+  "passed": 12,
+  "total": 12,
   "models": [
     {
       "model_id": "rao_2017_hpa_variability",
-      "status": "pass",
       "states": 15,
       "horizon_hours": 24,
       "samples": 97,
       "max_scaled_format_difference": 0.0,
       "tolerance": 1e-07,
       "sha256": {
-        "model.ant": "f4efb79210a9ba62a680843240560b7ec888c3969f6f095bc30ea6a03f0ef91e",
-        "model.xml": "b17ac4b3794334ed0a6782145b9afed0bdc943fc3939d1d55f0c6dea232118a6"
-      }
+        "model.ant": "00de2ca9babcd7a0153d68c301107c3dad9b62f2d18ba1c929b65a422a523f78",
+        "model.xml": "1d8303aa22b7d2b10e2b15b0aa48f6617557badaee8b416db36db6131d379abc"
+      },
+      "max_scaled_rate_rule_difference": 4.395978274027545e-12,
+      "rate_rule_sha256": "b17ac4b3794334ed0a6782145b9afed0bdc943fc3939d1d55f0c6dea232118a6",
+      "status": "pass"
     },
     {
       "model_id": "rao_2018_chronopharmacology",
-      "status": "pass",
       "states": 21,
       "horizon_hours": 24,
       "samples": 97,
       "max_scaled_format_difference": 0.0,
       "tolerance": 1e-07,
       "sha256": {
-        "model.ant": "16d364383741f084b597c042ecccf1c5c520ccbd1458962670bb1ef0380d81e2",
-        "model.xml": "95b1fedded34801289bcae500fb5791a08bb5ff14eec232ac1ba5976525e0e4f"
-      }
+        "model.ant": "4e8788c6fd1120d943677f7b5385db6d555873800176edb8c0130d820e5d7bd4",
+        "model.xml": "8f0b70532c7115f9feb002d3b99ee1e42d431147a2bcc618826be28e43e38d23"
+      },
+      "max_scaled_rate_rule_difference": 3.0566945757085304e-13,
+      "rate_rule_sha256": "95b1fedded34801289bcae500fb5791a08bb5ff14eec232ac1ba5976525e0e4f",
+      "status": "pass"
     },
     {
       "model_id": "rao_2019_allostatic_hpa",
-      "status": "pass",
       "states": 17,
       "horizon_hours": 24,
       "samples": 97,
       "max_scaled_format_difference": 0.0,
       "tolerance": 1e-07,
       "sha256": {
-        "model.ant": "3ffada6405f91c239538360be15a61824ea2f75f37230fd7ccb747464f632f2b",
-        "model.xml": "8da73e4463eaf809a6dff66f696ff6b757723e46935c1656a6a456bddfd84514"
-      }
+        "model.ant": "2128f13c6ad926de417b42fa7da94abef1ee4c535fc666e1059523452261c9f7",
+        "model.xml": "a6da4084374729ce7f85f7c55ff554d80b2e30fe6c2fb5842c33c1bc38f6d940"
+      },
+      "max_scaled_rate_rule_difference": 6.393259901561184e-14,
+      "rate_rule_sha256": "8da73e4463eaf809a6dff66f696ff6b757723e46935c1656a6a456bddfd84514",
+      "status": "pass"
     },
     {
       "model_id": "scherholz_2020_sex_chronopharm",
-      "status": "pass",
       "states": 15,
       "horizon_hours": 24,
       "samples": 97,
-      "max_scaled_format_difference": 2.7803696762165417e-13,
+      "max_scaled_format_difference": 0.0,
       "tolerance": 1e-07,
       "sha256": {
-        "model.ant": "1965d8ab7f224f9d60a5f438ecc724b642466290f8267d39ed9d883e82f0c585",
-        "model.xml": "dc5ec935ac9c7a570a2afd8e6a59f8d82b6b2318195c5d77b16a431a29748a27"
-      }
+        "model.ant": "45c025a14e5568ede1473d429ba1b6f0aedcafb401fc4e49091854413e5e291a",
+        "model.xml": "c4b213215fb7b2a1dbcc1857e4c3bd4836419d8262c0a2beaedf4a0eac2cb8bb"
+      },
+      "max_scaled_rate_rule_difference": 1.163286739806774e-13,
+      "rate_rule_sha256": "dc5ec935ac9c7a570a2afd8e6a59f8d82b6b2318195c5d77b16a431a29748a27",
+      "status": "pass"
     },
     {
       "model_id": "pierre_2017_hepato_hpa_renal",
-      "status": "pass",
       "states": 32,
       "horizon_hours": 24,
       "samples": 97,
       "max_scaled_format_difference": 0.0,
       "tolerance": 1e-07,
       "sha256": {
-        "model.ant": "d8d3bd7eee1e96ae281a5d7e191d00c361c524ef8795677fd17bea569c34f846",
-        "model.xml": "9b0809dfaeee58a3c4421509febdddf12f782d71cafe607c853104090a9779fc"
-      }
+        "model.ant": "454622815c97f821637b37f1ec5ed8592c846efa64a4e660ad85490f9bd8d167",
+        "model.xml": "43ebebf3ad59eea1d7723cf68d8f1e8089ff1d7bb342af8d27b4b67b939491e2"
+      },
+      "max_scaled_rate_rule_difference": 4.812464734971245e-14,
+      "rate_rule_sha256": "9b0809dfaeee58a3c4421509febdddf12f782d71cafe607c853104090a9779fc",
+      "status": "pass"
     },
     {
       "model_id": "li_2021_scn_hpa",
-      "status": "pass",
       "states": 23,
       "horizon_hours": 24,
       "samples": 97,
       "max_scaled_format_difference": 0.0,
       "tolerance": 1e-07,
       "sha256": {
-        "model.ant": "a156e5d8a7b48177ec293a9c1a2942a4426828379ca856ff406798cdc039f24c",
-        "model.xml": "8903443d59b6d82c5556610e9277e3a66d124df0e4fd03982193806a897e04dc"
-      }
+        "model.ant": "2f0e0062c818b1201245a4227de7c54d23eb027b39ef5c25533e0bbc7e59804a",
+        "model.xml": "4ec15d84c15467bc9f9b4c4d581d9e0b3ab9aa72237dc35eda4355f19f2b32ff"
+      },
+      "max_scaled_rate_rule_difference": 2.5115198664106082e-14,
+      "rate_rule_sha256": "8903443d59b6d82c5556610e9277e3a66d124df0e4fd03982193806a897e04dc",
+      "status": "pass"
     },
     {
       "model_id": "lu_2024_temperature_circadian",
-      "status": "pass",
       "states": 11,
       "horizon_hours": 24,
       "samples": 97,
       "max_scaled_format_difference": 0.0,
       "tolerance": 1e-07,
       "sha256": {
-        "model.ant": "7c3042547aa898b705c05384a36b38c21df821b19986956427593412ef5878aa",
-        "model.xml": "8970de27368e8bed69fb5942ccf642c9ac5ff0b64cf4b9beaa3a13c5dd2e0aa8"
-      }
+        "model.ant": "7a6c0d95f90894bf2a8a0f81a33a631185bb510454bcb65f87d399c41ec19f0c",
+        "model.xml": "63e0fff2264a4d11b6cd054df43c77ed39c9fcb67018fc8aa88c4a52b4f1427b"
+      },
+      "max_scaled_rate_rule_difference": 1.7076685785553447e-14,
+      "rate_rule_sha256": "8970de27368e8bed69fb5942ccf642c9ac5ff0b64cf4b9beaa3a13c5dd2e0aa8",
+      "status": "pass"
+    },
+    {
+      "model_id": "rao_2018_chronopharmacology/variants/protocols/H4R_fast_daily",
+      "states": 23,
+      "horizon_hours": 72,
+      "samples": 289,
+      "max_scaled_format_difference": 0.0,
+      "tolerance": 1e-07,
+      "sha256": {
+        "model.ant": "1e269fdf231b8f39c227a9a1cad606f47fc151597af0d5d92161aa958ee9f76b",
+        "model.xml": "76ccbeea5a4767c7ef8521a379de8a59cb759c78905e251b6632db4576bdb59e"
+      },
+      "max_scaled_rate_rule_difference": 3.3751613732186486e-13,
+      "rate_rule_sha256": "4a2af4b698a9adadafb84743a1cd687b8aa06cef604ab865a5c50af0f1f01520",
+      "status": "pass"
+    },
+    {
+      "model_id": "rao_2018_chronopharmacology/variants/protocols/H3R_slow_cessation",
+      "states": 21,
+      "horizon_hours": 72,
+      "samples": 289,
+      "max_scaled_format_difference": 0.0,
+      "tolerance": 1e-07,
+      "sha256": {
+        "model.ant": "e2cd8d4f83d2ee92669b1bbba7d5bf67432b97252b765e3ffef015f1400674ad",
+        "model.xml": "2936e85e5511d32fe062c0f5ddd025ebd79575e3af995f1d68f45ece5d26ba96"
+      },
+      "max_scaled_rate_rule_difference": 1.5148350180234598e-13,
+      "rate_rule_sha256": "5097a1e16e43760251c39656d0d60e599132015dd0d33a40e2b81d89cdb8278d",
+      "status": "pass"
+    },
+    {
+      "model_id": "scherholz_2020_sex_chronopharm/variants/protocols/B3_slow_daily4",
+      "states": 21,
+      "horizon_hours": 48,
+      "samples": 193,
+      "max_scaled_format_difference": 0.0,
+      "tolerance": 1e-07,
+      "sha256": {
+        "model.ant": "0519bb3944e485efdda5e7de844c314e01c7a8d69230ca869319bb18651f4e94",
+        "model.xml": "76f7db2e8d724ec7b360c8cb1c7aa3747f92082e96ac1fe17aa94d5d5b2e67f0"
+      },
+      "max_scaled_rate_rule_difference": 3.1289992215513157e-13,
+      "rate_rule_sha256": "1d16159ce299d71b232f3c11e01beaa5faef619ca79c4e26be068120447ac0c2",
+      "status": "pass"
+    },
+    {
+      "model_id": "li_2023_scn_hpa_periphery/variants/small_verified/LD12",
+      "states": 96,
+      "horizon_hours": 49,
+      "samples": 197,
+      "max_scaled_format_difference": 0.0,
+      "tolerance": 1e-07,
+      "sha256": {
+        "model.ant": "3bc776da864a9d94841fe3fa8a1aba7e72dc7167e439810f67b6dbf7cce7dfad",
+        "model.xml": "02f1da0992ec1b4277a9894c39a936ab24bafa859580f1bffd2e632addb3e20c"
+      },
+      "max_scaled_rate_rule_difference": 5.892790552646821e-14,
+      "rate_rule_sha256": "75a89cae3ac2a54f6de33c9e347a3018f830ec9aa141a023b724582d9f910879",
+      "status": "pass"
+    },
+    {
+      "model_id": "li_2024_gcn2_hpa/variants/small_events/inherited_clock_hypothesis_pool_changes",
+      "states": 40,
+      "horizon_hours": 48,
+      "samples": 193,
+      "max_scaled_format_difference": 0.0,
+      "tolerance": 1e-07,
+      "sha256": {
+        "model.ant": "21aeb173c05b4ef538e0a284991808284cd5e9c8577a2711c442cc4a4769403c",
+        "model.xml": "c8e4d9f5e189a7492deedfbd13401d1e85869717488473fd0511be75310442f6"
+      },
+      "max_scaled_rate_rule_difference": 3.3426501581250484e-13,
+      "rate_rule_sha256": "374395c70e8bac666e919f4cc74b08bc2fe9e543db4d4eaf9c414eb1e9333938",
+      "status": "pass"
     }
-  ]
+  ],
+  "rate_rule_reference": "dc571b4bda1428f08ae628699222a7a0134e0bdf",
+  "rate_rule_tolerance": 1e-06
 }

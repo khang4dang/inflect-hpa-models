@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Created by libAntimony version v3.3.0 with libSBML version 5.21.2. -->
 <sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
   <model metaid="lu2024_temperature_nominal" id="lu2024_temperature_nominal" substanceUnits="dimensionless" timeUnits="hour" extentUnits="dimensionless">
     <listOfUnitDefinitions>
@@ -29,283 +30,6 @@
       <parameter id="next_switch" value="12" units="hour" constant="false"/>
     </listOfParameters>
     <listOfRules>
-      <rateRule variable="mPerCry">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus/>
-            <apply>
-              <times/>
-              <apply>
-                <divide/>
-                <apply>
-                  <times/>
-                  <cn type="integer"> 9 </cn>
-                  <apply>
-                    <plus/>
-                    <ci> ClockBmal1 </ci>
-                    <cn> 0.01 </cn>
-                  </apply>
-                </apply>
-                <apply>
-                  <plus/>
-                  <cn type="integer"> 1 </cn>
-                  <apply>
-                    <power/>
-                    <apply>
-                      <divide/>
-                      <ci> nucPerCry </ci>
-                      <cn> 0.56 </cn>
-                    </apply>
-                    <cn type="integer"> 8 </cn>
-                  </apply>
-                  <ci> ClockBmal1 </ci>
-                  <cn> 0.01 </cn>
-                </apply>
-              </apply>
-              <apply>
-                <plus/>
-                <cn type="integer"> 1 </cn>
-                <apply>
-                  <divide/>
-                  <apply>
-                    <times/>
-                    <cn> 39.9689 </cn>
-                    <ci> actHSF1 </ci>
-                  </apply>
-                  <apply>
-                    <plus/>
-                    <cn> 1.0723 </cn>
-                    <ci> actHSF1 </ci>
-                    <apply>
-                      <divide/>
-                      <ci> indHSP </ci>
-                      <ci> ClockBmal1 </ci>
-                    </apply>
-                  </apply>
-                </apply>
-              </apply>
-            </apply>
-            <apply>
-              <times/>
-              <cn> 0.12 </cn>
-              <ci> mPerCry </ci>
-            </apply>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="PerCry">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <plus/>
-            <apply>
-              <minus/>
-              <apply>
-                <times/>
-                <cn> 0.3 </cn>
-                <apply>
-                  <power/>
-                  <ci> mPerCry </ci>
-                  <cn type="integer"> 2 </cn>
-                </apply>
-              </apply>
-              <apply>
-                <times/>
-                <cn> 0.29 </cn>
-                <ci> PerCry </ci>
-              </apply>
-            </apply>
-            <apply>
-              <times/>
-              <cn> 0.02 </cn>
-              <ci> nucPerCry </ci>
-            </apply>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="nucPerCry">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus/>
-            <apply>
-              <times/>
-              <cn> 0.24 </cn>
-              <ci> PerCry </ci>
-            </apply>
-            <apply>
-              <times/>
-              <cn> 0.14 </cn>
-              <ci> nucPerCry </ci>
-            </apply>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="mBmal1">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus/>
-            <apply>
-              <divide/>
-              <apply>
-                <times/>
-                <cn> 3.6 </cn>
-                <apply>
-                  <power/>
-                  <ci> nucPerCry </ci>
-                  <cn type="integer"> 3 </cn>
-                </apply>
-              </apply>
-              <apply>
-                <plus/>
-                <apply>
-                  <power/>
-                  <cn> 2.16 </cn>
-                  <cn type="integer"> 3 </cn>
-                </apply>
-                <apply>
-                  <power/>
-                  <ci> nucPerCry </ci>
-                  <cn type="integer"> 3 </cn>
-                </apply>
-              </apply>
-            </apply>
-            <apply>
-              <times/>
-              <cn> 0.75 </cn>
-              <ci> mBmal1 </ci>
-            </apply>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="Bmal1">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <plus/>
-            <apply>
-              <minus/>
-              <apply>
-                <times/>
-                <cn> 0.24 </cn>
-                <ci> mBmal1 </ci>
-              </apply>
-              <apply>
-                <times/>
-                <cn> 0.51 </cn>
-                <ci> Bmal1 </ci>
-              </apply>
-            </apply>
-            <apply>
-              <times/>
-              <cn> 0.06 </cn>
-              <ci> nucBmal1 </ci>
-            </apply>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="nucBmal1">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <plus/>
-            <apply>
-              <minus/>
-              <apply>
-                <times/>
-                <cn> 0.45 </cn>
-                <ci> Bmal1 </ci>
-              </apply>
-              <apply>
-                <times/>
-                <cn> 0.27 </cn>
-                <ci> nucBmal1 </ci>
-              </apply>
-            </apply>
-            <apply>
-              <times/>
-              <cn> 0.003 </cn>
-              <ci> ClockBmal1 </ci>
-            </apply>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="ClockBmal1">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus/>
-            <apply>
-              <times/>
-              <cn> 0.09 </cn>
-              <ci> nucBmal1 </ci>
-            </apply>
-            <apply>
-              <times/>
-              <cn> 0.093 </cn>
-              <ci> ClockBmal1 </ci>
-            </apply>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="actHSF1">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus/>
-            <apply>
-              <divide/>
-              <apply>
-                <times/>
-                <cn> 0.3343 </cn>
-                <apply>
-                  <minus/>
-                  <cn> 20.8923 </cn>
-                  <ci> actHSF1 </ci>
-                </apply>
-                <apply>
-                  <plus/>
-                  <cn type="integer"> 1 </cn>
-                  <apply>
-                    <divide/>
-                    <apply>
-                      <times/>
-                      <cn> 27.1731 </cn>
-                      <ci> TS2 </ci>
-                    </apply>
-                    <apply>
-                      <plus/>
-                      <cn> 3.676 </cn>
-                      <ci> TS2 </ci>
-                    </apply>
-                  </apply>
-                </apply>
-              </apply>
-              <ci> indHSP </ci>
-            </apply>
-            <apply>
-              <times/>
-              <cn> 20.6516 </cn>
-              <ci> actHSF1 </ci>
-            </apply>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="indHSP">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus/>
-            <apply>
-              <divide/>
-              <apply>
-                <times/>
-                <cn> 8.718 </cn>
-                <ci> actHSF1 </ci>
-              </apply>
-              <ci> indHSP </ci>
-            </apply>
-            <apply>
-              <times/>
-              <cn> 2.3686 </cn>
-              <ci> indHSP </ci>
-            </apply>
-          </apply>
-        </math>
-      </rateRule>
       <rateRule variable="TS1">
         <math xmlns="http://www.w3.org/1998/Math/MathML">
           <apply>
@@ -377,6 +101,442 @@
         </math>
       </rateRule>
     </listOfRules>
+    <listOfReactions>
+      <reaction id="mPerCry_transcription" reversible="false">
+        <listOfProducts>
+          <speciesReference species="mPerCry" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference species="ClockBmal1"/>
+          <modifierSpeciesReference species="nucPerCry"/>
+          <modifierSpeciesReference species="actHSF1"/>
+          <modifierSpeciesReference species="indHSP"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <apply>
+                <divide/>
+                <apply>
+                  <times/>
+                  <cn type="integer"> 9 </cn>
+                  <apply>
+                    <plus/>
+                    <ci> ClockBmal1 </ci>
+                    <cn> 0.01 </cn>
+                  </apply>
+                </apply>
+                <apply>
+                  <plus/>
+                  <cn type="integer"> 1 </cn>
+                  <apply>
+                    <power/>
+                    <apply>
+                      <divide/>
+                      <ci> nucPerCry </ci>
+                      <cn> 0.56 </cn>
+                    </apply>
+                    <cn type="integer"> 8 </cn>
+                  </apply>
+                  <ci> ClockBmal1 </ci>
+                  <cn> 0.01 </cn>
+                </apply>
+              </apply>
+              <apply>
+                <plus/>
+                <cn type="integer"> 1 </cn>
+                <apply>
+                  <divide/>
+                  <apply>
+                    <times/>
+                    <cn> 39.9689 </cn>
+                    <ci> actHSF1 </ci>
+                  </apply>
+                  <apply>
+                    <plus/>
+                    <cn> 1.0723 </cn>
+                    <ci> actHSF1 </ci>
+                    <apply>
+                      <divide/>
+                      <ci> indHSP </ci>
+                      <ci> ClockBmal1 </ci>
+                    </apply>
+                  </apply>
+                </apply>
+              </apply>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="mPerCry_decay" reversible="false">
+        <listOfReactants>
+          <speciesReference species="mPerCry" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <cn> 0.12 </cn>
+              <ci> mPerCry </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="mBmal1_transcription" reversible="false">
+        <listOfProducts>
+          <speciesReference species="mBmal1" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference species="nucPerCry"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <divide/>
+              <apply>
+                <times/>
+                <cn> 3.6 </cn>
+                <apply>
+                  <power/>
+                  <ci> nucPerCry </ci>
+                  <cn type="integer"> 3 </cn>
+                </apply>
+              </apply>
+              <apply>
+                <plus/>
+                <apply>
+                  <power/>
+                  <cn> 2.16 </cn>
+                  <cn type="integer"> 3 </cn>
+                </apply>
+                <apply>
+                  <power/>
+                  <ci> nucPerCry </ci>
+                  <cn type="integer"> 3 </cn>
+                </apply>
+              </apply>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="mBmal1_decay" reversible="false">
+        <listOfReactants>
+          <speciesReference species="mBmal1" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <cn> 0.75 </cn>
+              <ci> mBmal1 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="PerCry_translation" reversible="false">
+        <listOfProducts>
+          <speciesReference species="PerCry" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference species="mPerCry"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <cn> 0.3 </cn>
+              <apply>
+                <power/>
+                <ci> mPerCry </ci>
+                <cn type="integer"> 2 </cn>
+              </apply>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="PerCry_nuclear_import" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PerCry" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="nucPerCry" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <cn> 0.24 </cn>
+              <ci> PerCry </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="PerCry_nuclear_export" reversible="false">
+        <listOfReactants>
+          <speciesReference species="nucPerCry" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PerCry" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <cn> 0.02 </cn>
+              <ci> nucPerCry </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="Bmal1_translation" reversible="false">
+        <listOfProducts>
+          <speciesReference species="Bmal1" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference species="mBmal1"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <cn> 0.24 </cn>
+              <ci> mBmal1 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="Bmal1_nuclear_import" reversible="false">
+        <listOfReactants>
+          <speciesReference species="Bmal1" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="nucBmal1" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <cn> 0.45 </cn>
+              <ci> Bmal1 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="Bmal1_nuclear_export" reversible="false">
+        <listOfReactants>
+          <speciesReference species="nucBmal1" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="Bmal1" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <cn> 0.06 </cn>
+              <ci> nucBmal1 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="ClockBmal1_formation" reversible="false">
+        <listOfReactants>
+          <speciesReference species="nucBmal1" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="ClockBmal1" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <cn> 0.09 </cn>
+              <ci> nucBmal1 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="ClockBmal1_dissociation" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ClockBmal1" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="nucBmal1" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <cn> 0.003 </cn>
+              <ci> ClockBmal1 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="PerCry_degradation" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PerCry" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <cn> 0.05 </cn>
+              <ci> PerCry </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="nucPerCry_degradation" reversible="false">
+        <listOfReactants>
+          <speciesReference species="nucPerCry" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <cn> 0.12 </cn>
+              <ci> nucPerCry </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="Bmal1_degradation" reversible="false">
+        <listOfReactants>
+          <speciesReference species="Bmal1" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <cn> 0.06 </cn>
+              <ci> Bmal1 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="nucBmal1_degradation" reversible="false">
+        <listOfReactants>
+          <speciesReference species="nucBmal1" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <cn> 0.12 </cn>
+              <ci> nucBmal1 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="ClockBmal1_degradation" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ClockBmal1" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <cn> 0.09 </cn>
+              <ci> ClockBmal1 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="actHSF1_activation" reversible="false">
+        <listOfProducts>
+          <speciesReference species="actHSF1" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference species="TS2"/>
+          <modifierSpeciesReference species="indHSP"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <divide/>
+              <apply>
+                <times/>
+                <cn> 0.3343 </cn>
+                <apply>
+                  <minus/>
+                  <cn> 20.8923 </cn>
+                  <ci> actHSF1 </ci>
+                </apply>
+                <apply>
+                  <plus/>
+                  <cn type="integer"> 1 </cn>
+                  <apply>
+                    <divide/>
+                    <apply>
+                      <times/>
+                      <cn> 27.1731 </cn>
+                      <ci> TS2 </ci>
+                    </apply>
+                    <apply>
+                      <plus/>
+                      <cn> 3.676 </cn>
+                      <ci> TS2 </ci>
+                    </apply>
+                  </apply>
+                </apply>
+              </apply>
+              <ci> indHSP </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="actHSF1_deactivation" reversible="false">
+        <listOfReactants>
+          <speciesReference species="actHSF1" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <cn> 20.6516 </cn>
+              <ci> actHSF1 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="indHSP_synthesis" reversible="false">
+        <listOfProducts>
+          <speciesReference species="indHSP" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference species="actHSF1"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <divide/>
+              <apply>
+                <times/>
+                <cn> 8.718 </cn>
+                <ci> actHSF1 </ci>
+              </apply>
+              <ci> indHSP </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="indHSP_degradation" reversible="false">
+        <listOfReactants>
+          <speciesReference species="indHSP" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <cn> 2.3686 </cn>
+              <ci> indHSP </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+    </listOfReactions>
     <listOfEvents>
       <event id="temperature_switch" useValuesFromTriggerTime="true">
         <trigger initialValue="false" persistent="true">

@@ -9,70 +9,104 @@
   "states": [
     {
       "id": "CRH",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "CRH",
-        "value": "1",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "ACTH",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "ACTH",
-        "value": "1",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "CORT",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "CORT",
-        "value": "1",
+        "compartment": "system",
+        "initialConcentration": "1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "GR_mRNA",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "GR_mRNA",
-        "value": "25.8",
+        "compartment": "system",
+        "initialConcentration": "25.8",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "GR",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "GR",
-        "value": "540.7",
+        "compartment": "system",
+        "initialConcentration": "540.7",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "GR_bound",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "GR_bound",
-        "value": "0",
+        "compartment": "system",
+        "initialConcentration": "0",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "GR_bound_N",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "GR_bound_N",
-        "value": "0",
+        "compartment": "system",
+        "initialConcentration": "0",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "GC",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "GC",
+        "compartment": "system",
+        "initialConcentration": "0",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
@@ -132,16 +166,6 @@
       "sbml_type": "parameter",
       "attributes": {
         "id": "TC5",
-        "value": "0",
-        "constant": "false"
-      },
-      "event_managed": false
-    },
-    {
-      "id": "GC",
-      "sbml_type": "parameter",
-      "attributes": {
-        "id": "GC",
         "value": "0",
         "constant": "false"
       },
@@ -519,11 +543,38 @@
         "constant": "false"
       },
       "event_managed": true
+    },
+    {
+      "id": "system",
+      "sbml_type": "compartment",
+      "attributes": {
+        "id": "system",
+        "spatialDimensions": "3",
+        "size": "1",
+        "constant": "true"
+      },
+      "event_managed": false
     }
   ],
   "event_targets": [
     "light_signal"
   ],
   "event_count": 6,
-  "units_note": "SBML attributes and initial values are preserved for the exported protocol, using the source model’s numerical scales."
+  "units_note": "SBML attributes and initial values are preserved for the exported protocol, using the source model’s numerical scales.",
+  "reaction_count": 15,
+  "rate_rule_targets": [
+    "GIT",
+    "TC1",
+    "TC2",
+    "TC3",
+    "TC4",
+    "TC5",
+    "light1",
+    "light2",
+    "light3",
+    "dark1",
+    "dark2",
+    "dark3",
+    "light_effect"
+  ]
 }

@@ -3,6 +3,21 @@
 // Time-zero additive events are already folded into initial values.
 // Generated text: compiler/SBML/backend validation is a separate required gate.
 model rao2018_H3R_slow_zero()
+  compartment system = 1;
+  species CRH in system;
+  species ACTH in system;
+  species CORT in system;
+  species GR_mRNA in system;
+  species GR in system;
+  species GR_bound in system;
+  species GR_bound_N in system;
+  species GIT in system;
+  species TC1 in system;
+  species TC2 in system;
+  species TC3 in system;
+  species TC4 in system;
+  species TC5 in system;
+  species GC in system;
   CRH = 1;
   ACTH = 1;
   CORT = 1;
@@ -54,20 +69,33 @@ model rao2018_H3R_slow_zero()
   kdeg_effect = 0.92000000000000004;
   keff = 25;
   light_signal = 0;
-  CRH' = kp1*Kp1/(Kp1+GR_bound_N)-Vd1*CRH*(1-light_effect/(1+light_effect))/(Kd1+CRH);
-  ACTH' = kp2*Kp2*CRH/(Kp2+GR_bound_N)-Vd2*ACTH/(Kd2+ACTH);
-  CORT' = kp3*ACTH-Vd3*CORT/(Kd3+CORT);
-  GR_mRNA' = ksyn_mrna*(1-GR_bound_N/(IC50+GR_bound_N))-ksyn_mrna/mrna0*GR_mRNA;
-  GR' = kdeg_receptor*receptor0/mrna0*GR_mRNA+rf*kre*GR_bound_N-kon*(CORT+GC)*GR-kdeg_receptor*GR;
-  GR_bound' = kon*(CORT+GC)*GR-kT*GR_bound;
-  GR_bound_N' = kT*GR_bound-rf*kre*GR_bound_N;
-  GIT' = -ka*GIT;
-  TC1' = kt_pk*(GIT-TC1);
-  TC2' = kt_pk*(TC1-TC2);
-  TC3' = kt_pk*(TC2-TC3);
-  TC4' = kt_pk*(TC3-TC4);
-  TC5' = kt_pk*(TC4-TC5);
-  GC' = -ke*GC+ka*TC5;
+
+  // Biological processes
+  CRH_production: => CRH; kp1*Kp1/(Kp1+GR_bound_N);
+  CRH_clearance: CRH =>; Vd1*CRH*(1-light_effect/(1+light_effect))/(Kd1+CRH);
+  ACTH_production: => ACTH; kp2*Kp2*CRH/(Kp2+GR_bound_N);
+  ACTH_clearance: ACTH =>; Vd2*ACTH/(Kd2+ACTH);
+  CORT_production: => CORT; kp3*ACTH;
+  CORT_clearance: CORT =>; Vd3*CORT/(Kd3+CORT);
+  GR_transcription: => GR_mRNA; ksyn_mrna*(1-GR_bound_N/(IC50+GR_bound_N));
+  GR_mRNA_degradation: GR_mRNA =>; ksyn_mrna/mrna0*GR_mRNA;
+  GR_translation: => GR; kdeg_receptor*receptor0/mrna0*GR_mRNA;
+  GR_degradation: GR =>; kdeg_receptor*GR;
+  GR_CORT_binding: GR => GR_bound; kon*CORT*GR;
+  GR_GC_binding: GR => GR_bound; kon*GC*GR;
+  GR_nuclear_translocation: GR_bound => GR_bound_N; kT*GR_bound;
+  GR_recycling: GR_bound_N => GR; rf*kre*GR_bound_N;
+  GC_elimination: GC =>; ke*GC;
+  GC_gut_depletion: GIT =>; ka*GIT;
+  GC_transit_to_TC1: => TC1; kt_pk*GIT;
+  GC_transit_to_TC2: TC1 => TC2; kt_pk*TC1;
+  GC_transit_to_TC3: TC2 => TC3; kt_pk*TC2;
+  GC_transit_to_TC4: TC3 => TC4; kt_pk*TC3;
+  GC_transit_to_TC5: TC4 => TC5; kt_pk*TC4;
+  GC_transit_exit: TC5 =>; kt_pk*TC5;
+  GC_delayed_absorption: => GC; ka*TC5;
+
+  // Signal dynamics and inactive protocol states
   light1' = kt_light*(light_signal-light1);
   light2' = kt_light*(light1-light2);
   light3' = kt_light*(light2-light3);
@@ -75,6 +103,7 @@ model rao2018_H3R_slow_zero()
   dark2' = kt_light*(dark1-dark2);
   dark3' = kt_light*(dark2-dark3);
   light_effect' = kus*light3^hill/(KM^hill+light3^hill)-kdeg_effect*light_effect*(1+keff*dark3);
+
   event_0000: at(time>=6): light_signal=1;
   event_0001: at(time>=18): light_signal=0;
   event_0002: at(time>=30): light_signal=1;

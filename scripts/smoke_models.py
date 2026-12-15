@@ -1,50 +1,87 @@
 #!/usr/bin/env python3
-"""Compare short all-state trajectories through both file formats for small modules.
-
-Large network compilation is intentionally excluded from this quick check;
-their model cards and dedicated checks retain their actual validation scope.
-"""
+"""Compare all-state trajectories from both formats and the rate-rule reference."""
 import argparse
 import hashlib
 import json
 from pathlib import Path
+import xml.etree.ElementTree as ET
 
 import antimony
 import numpy as np
 import roadrunner
 
-ROOT = Path(__file__).resolve().parents[1]
+from convert_processes import REFERENCE, ROOT
+
+# Exercise protocol transitions that are absent from the baseline runs.
+VARIANTS = {
+    "rao_2018_chronopharmacology/variants/protocols/H4R_fast_daily": 72,
+    "rao_2018_chronopharmacology/variants/protocols/H3R_slow_cessation": 72,
+    "scherholz_2020_sex_chronopharm/variants/protocols/B3_slow_daily4": 48,
+    "li_2023_scn_hpa_periphery/variants/small_verified/LD12": 49,
+    "li_2024_gcn2_hpa/variants/small_events/inherited_clock_hypothesis_pool_changes": 48,
+}
+
+
+def simulate(source, hours, selections):
+    runner = roadrunner.RoadRunner(source)
+    runner.integrator.relative_tolerance = 1e-9
+    runner.integrator.absolute_tolerance = 1e-11
+    runner.integrator.maximum_num_steps = 100000
+    return np.asarray(runner.simulate(0, hours, hours * 4 + 1, selections=selections))
+
+
+def check(path, hours, reference):
+    folder = ROOT / "models" / path
+    if (folder / "interface.json").exists():
+        interface = json.loads((folder / "interface.json").read_text())
+        states = [s["id"] for s in interface["states"]]
+    else:
+        doc = ET.parse(folder / "model.xml")
+        states = [s.get("id") for s in doc.findall(".//{*}species")
+                  if s.get("boundaryCondition") == "false"]
+        states += [s.get("variable") for s in doc.findall(".//{*}rateRule")]
+    selections = ["time", *states]
+    antimony.clearPreviousLoads()
+    if antimony.loadAntimonyFile(str(folder / "model.ant")) < 0:
+        raise RuntimeError(antimony.getLastError())
+    converted = antimony.getSBMLString(antimony.getMainModuleName())
+    ant = simulate(converted, hours, selections)
+    sbml = simulate(str(folder / "model.xml"), hours, selections)
+    error = float(np.max(np.abs(ant - sbml) / (1 + np.abs(sbml))))
+    passed = bool(np.isfinite(error) and error <= 1e-7)
+    result = {"model_id": path, "states": len(states), "horizon_hours": hours,
+              "samples": len(sbml), "max_scaled_format_difference": error, "tolerance": 1e-7,
+              "sha256": {name: hashlib.sha256((folder / name).read_bytes()).hexdigest()
+                         for name in ("model.ant", "model.xml")}}
+    if reference:
+        baseline = reference / "models" / path / "model.xml"
+        before = simulate(str(baseline), hours, selections)
+        difference = float(np.max(np.abs(sbml - before) / (1 + np.abs(before))))
+        result["max_scaled_rate_rule_difference"] = difference
+        result["rate_rule_sha256"] = hashlib.sha256(baseline.read_bytes()).hexdigest()
+        passed = passed and np.isfinite(difference) and difference <= 1e-6
+    result["status"] = "pass" if passed else "fail"
+    print(path, result["status"], error, result.get("max_scaled_rate_rule_difference"), flush=True)
+    return result
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--reference", type=Path, help="Original rate-rule checkout")
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
-    results = []
-    for entry in json.loads((ROOT / "catalog.json").read_text())["models"]:
-        if entry["states"] > 32:
-            continue
-        folder = ROOT / entry["path"]
-        interface = json.loads((folder / "interface.json").read_text())
-        selections = ["time"] + [s["id"] for s in interface["states"]]
-        antimony.clearPreviousLoads()
-        if antimony.loadAntimonyFile(str(folder / "model.ant")) < 0:
-            raise RuntimeError(antimony.getLastError())
-        converted = antimony.getSBMLString(antimony.getMainModuleName())
-        traces = []
-        for source in (converted, str(folder / "model.xml")):
-            r = roadrunner.RoadRunner(source)
-            r.integrator.relative_tolerance = 1e-9
-            r.integrator.absolute_tolerance = 1e-11
-            traces.append(np.asarray(r.simulate(0, 24, 97, selections=selections)))
-        a, b = traces
-        error = float(np.max(np.abs(a - b) / (1 + np.abs(b))))
-        passed = bool(np.isfinite(a).all() and np.isfinite(b).all() and error <= 1e-7)
-        results.append({"model_id": entry["id"], "status": "pass" if passed else "fail", "states": entry["states"], "horizon_hours": 24, "samples": 97, "max_scaled_format_difference": error, "tolerance": 1e-7, "sha256": {name: hashlib.sha256((folder / name).read_bytes()).hexdigest() for name in ("model.ant", "model.xml")}})
-        print(entry["id"], results[-1]["status"], error, flush=True)
-    report = {"check": "short_all_state_format_smoke", "status": "pass" if results and all(r["status"] == "pass" for r in results) else "fail", "passed": sum(r["status"] == "pass" for r in results), "total": len(results), "scope": "Same CVODE engine, 24 hours, all states of canonical modules with <=32 states. This checks file-format agreement, not independent-solver or biological validation.", "excluded": "Li2022, Li2023 and Li2024 full network trajectories; see their dedicated evidence and limitations.", "models": results}
+    models = json.loads((ROOT / "catalog.json").read_text())["models"]
+    cases = [(m["id"], 24) for m in models if m["states"] <= 32] + list(VARIANTS.items())
+    results = [check(path, hours, args.reference) for path, hours in cases]
+    passed = sum(item["status"] == "pass" for item in results)
+    report = {"check": "all_state_trajectory_comparison",
+              "scope": "CVODE at 15-minute intervals for seven default models and five event protocols",
+              "status": "pass" if passed == len(results) else "fail",
+              "passed": passed, "total": len(results), "models": results}
+    if args.reference:
+        report.update(rate_rule_reference=REFERENCE, rate_rule_tolerance=1e-6)
     args.output.parent.mkdir(parents=True, exist_ok=True)
-    args.output.write_text(json.dumps(report, indent=2) + "\n")
+    args.output.write_text(json.dumps(report, indent=2, allow_nan=False) + "\n")
     return 0 if report["status"] == "pass" else 1
 
 

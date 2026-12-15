@@ -1,10 +1,13 @@
 {
-  "scope": "Fixed-graph Li2022 author-equation baseline; portability, not full paper reproduction",
-  "full_population_simulation": "not executed; full equations checked without expensive full JIT compilation",
-  "date": "2026-12-11",
+  "scope": "Li2022 fixed network, reaction balances and reduced-network trajectories",
+  "full_population_simulation": "not executed",
+  "date": "2026-12-15",
   "full": {
     "states": 6407,
     "sbml_errors": 0,
+    "reactions": 16014,
+    "rate_rules": 0,
+    "antimony_sbml_reactions_match": true,
     "sbml_warnings": 0,
     "libsbml_check": "internal consistency",
     "global_consistency_check": "not run; graph expansion makes global checks expensive",
@@ -18,6 +21,9 @@
   "small": {
     "states": 71,
     "sbml_errors": 0,
+    "reactions": 174,
+    "rate_rules": 0,
+    "antimony_sbml_reactions_match": true,
     "sbml_warnings": 0,
     "libsbml_check": "all consistency categories",
     "global_consistency_check": "passed; all categories",
@@ -38,8 +44,8 @@
       36,
       48
     ],
-    "max_absolute_error": 3.031671980124884e-08,
-    "max_normalized_error": 1.6660066574800822e-08,
+    "max_absolute_error": 3.031665229968894e-08,
+    "max_normalized_error": 1.6660053932523488e-08,
     "relative_tolerance": 2e-06,
     "absolute_tolerance": 2e-08,
     "reference_solver": "SciPy DOP853 segmented at light transitions",
@@ -53,9 +59,9 @@
     "numpy": "2.5.5"
   },
   "files": {
-    "models/li_2022_scn_hpa/model.ant": "55cb4d796395217eb7877bddfc987a5aa2e97a61171dff139f0b9bd9c3382d20",
-    "models/li_2022_scn_hpa/model.xml": "042adf9071e8d8b58d60ab186df206b2d33fb90d509ac9806ac77a5aa5ce0b24",
-    "models/li_2022_scn_hpa/examples/small.ant": "9c556444679c2c03daa902a0a3dfdd68c1a2f08eab86d7c7bc37023973f58670",
-    "models/li_2022_scn_hpa/examples/small.xml": "df861bb6e7997b1988b4eecf327072865b9c98d316650bf12bf4d08071047843"
+    "models/li_2022_scn_hpa/model.ant": "c72271fd2e5c9e890ef79c1b2aaf8a5c372d0a132101e1fb452060d9c2270019",
+    "models/li_2022_scn_hpa/model.xml": "af91001a027c950721843b3f5b581c44372c9bb2da01946bd2bed274881bfd99",
+    "models/li_2022_scn_hpa/examples/small.ant": "d0141066c0167c801dae1e2544c96b186d6117903782ca9b23f156bcca4e3b35",
+    "models/li_2022_scn_hpa/examples/small.xml": "bf2053b3518a34c86b7e3bdb48ebc47917f1cd8ee4b9cb3a64299d25e07ff0f7"
   }
 }

@@ -13,6 +13,7 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "reference" / "li2022"))
 from reference import load_inputs
+from convert_processes import compile_sbml, process_source, update_provenance
 
 CLOCK = ("PerCry_mRNA", "PERCRY", "nucPERCRY", "Bmal1_mRNA", "BMAL1", "nucBMAL1", "CLOCKBMAL1")
 HPA = ("CRH", "ACTH", "CORT", "GR_mRNA", "GR", "DR", "DRN")
@@ -95,34 +96,14 @@ def antimony_source(network, model_id):
               "light=piecewise(0,is_day>0,light_intensity), "
               "next_switch=next_switch+piecewise(period-photoperiod,is_day>0,photoperiod), "
               "is_day=1-is_day;", "end"]
-    return "\n".join(lines) + "\n"
+    return process_source("li_2022_scn_hpa", "\n".join(lines) + "\n")
 
 
 def export(size):
-    import antimony
-    import libsbml
     network = load_inputs(size)
     model_id = "li2022_scn_hpa_fixed_ld12" + ("_small" if size == "small" else "")
     source = antimony_source(network, model_id)
-    antimony.clearPreviousLoads()
-    if antimony.loadAntimonyString(source) < 0:
-        raise ValueError(antimony.getLastError())
-    document = libsbml.readSBMLFromString(antimony.getSBMLString(model_id))
-    model = document.getModel()
-    model.setTimeUnits("hour")
-    model.setSubstanceUnits("dimensionless")
-    model.setExtentUnits("dimensionless")
-    def annotate(node):
-        if node.isNumber():
-            node.setUnits("dimensionless")
-        for index in range(node.getNumChildren()):
-            annotate(node.getChild(index))
-    for rule in model.getListOfRules():
-        annotate(rule.getMath())
-    for event in model.getListOfEvents():
-        annotate(event.getTrigger().getMath())
-        for assignment in event.getListOfEventAssignments():
-            annotate(assignment.getMath())
+    xml = compile_sbml(source, annotate_units=True)
     destination = ROOT / "models" / "li_2022_scn_hpa"
     stem = "model"
     if size == "small":
@@ -130,7 +111,7 @@ def export(size):
         stem = "small"
     destination.mkdir(parents=True, exist_ok=True)
     (destination / (stem + ".ant")).write_text(source)
-    (destination / (stem + ".xml")).write_text(libsbml.writeSBMLToString(document))
+    (destination / (stem + ".xml")).write_text(xml)
     print(f"Exported {network.state_count} states to {destination / stem}", flush=True)
 
 
@@ -140,3 +121,4 @@ if __name__ == "__main__":
     args = parser.parse_args()
     for size in (("small", "full") if args.size == "both" else (args.size,)):
         export(size)
+    update_provenance(ROOT / "models" / "li_2022_scn_hpa")

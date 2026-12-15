@@ -3,15 +3,14 @@
   "model_id": "li_2022_scn_hpa",
   "source_workspace": "INFLECT_Mechanistic_Model_Replication",
   "generated_from_reference": true,
-  "copied_without_equation_changes": false,
   "canonical_variant": "fixed800_baseline",
   "canonical_scope": "Full 6407-state, 200-core/600-shell author-equation branch; frozen graph and heterogeneity; LD12; all-one initials. No topology rewiring or physiological concentration calibration.",
   "verified_protocol_horizon_hours": null,
   "verification_scope": "Full equations and paired serialization verified; independent 49-hour trajectory check applies only to the 71-state example.",
   "exporter": {
     "path": "scripts/export_li2022.py",
-    "sha256": "f380bbb459fce078b9f05a0c632d4250b978bf957d64046644192f5d00a67290",
-    "bytes": 7200
+    "sha256": "7ee25b079c9396c513a5707f934904f69ea2404616c484ee78ce220ae84ee33c",
+    "bytes": 6540
   },
   "reference_input_manifest": {
     "path": "reference/li2022/inputs.json",
@@ -61,14 +60,14 @@
       "files": {
         "model.ant": {
           "path": "model.ant",
-          "sha256": "55cb4d796395217eb7877bddfc987a5aa2e97a61171dff139f0b9bd9c3382d20",
-          "bytes": 6821605,
+          "sha256": "c72271fd2e5c9e890ef79c1b2aaf8a5c372d0a132101e1fb452060d9c2270019",
+          "bytes": 7716111,
           "generated_from_reference": true
         },
         "model.xml": {
           "path": "model.xml",
-          "sha256": "042adf9071e8d8b58d60ab186df206b2d33fb90d509ac9806ac77a5aa5ce0b24",
-          "bytes": 35739514,
+          "sha256": "af91001a027c950721843b3f5b581c44372c9bb2da01946bd2bed274881bfd99",
+          "bytes": 41915092,
           "generated_from_reference": true
         }
       }
@@ -79,17 +78,19 @@
       "files": {
         "model.ant": {
           "path": "examples/small.ant",
-          "sha256": "9c556444679c2c03daa902a0a3dfdd68c1a2f08eab86d7c7bc37023973f58670",
-          "bytes": 18671,
+          "sha256": "d0141066c0167c801dae1e2544c96b186d6117903782ca9b23f156bcca4e3b35",
+          "bytes": 27728,
           "generated_from_reference": true
         },
         "model.xml": {
           "path": "examples/small.xml",
-          "sha256": "df861bb6e7997b1988b4eecf327072865b9c98d316650bf12bf4d08071047843",
-          "bytes": 115829,
+          "sha256": "bf2053b3518a34c86b7e3bdb48ebc47917f1cd8ee4b9cb3a64299d25e07ff0f7",
+          "bytes": 182468,
           "generated_from_reference": true
         }
       }
     }
-  ]
+  ],
+  "representation": "named reactions with protocol rules and events",
+  "rate_rule_reference_commit": "dc571b4bda1428f08ae628699222a7a0134e0bdf"
 }

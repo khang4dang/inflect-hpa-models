@@ -2,7 +2,6 @@
   "schema_version": "1.0",
   "model_id": "pierre_2017_hepato_hpa_renal",
   "source_workspace": "INFLECT_Mechanistic_Model_Replication",
-  "copied_without_equation_changes": true,
   "canonical_variant": "full32/biology",
   "canonical_scope": "Recorded 32-state reconstruction with embedded initial conditions and seasonal light protocol.",
   "verified_protocol_horizon_hours": 48,
@@ -15,19 +14,25 @@
           "path": "model.ant",
           "source_path": "results_local/pierre_2017_hepato_hpa_renal/sbml_full32_linux_20261125/biology.ant",
           "source_sha256": "d8d3bd7eee1e96ae281a5d7e191d00c361c524ef8795677fd17bea569c34f846",
-          "sha256": "d8d3bd7eee1e96ae281a5d7e191d00c361c524ef8795677fd17bea569c34f846",
-          "bytes": 6825,
-          "serialization_adjustments": []
+          "sha256": "454622815c97f821637b37f1ec5ed8592c846efa64a4e660ad85490f9bd8d167",
+          "bytes": 9744,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "model.xml",
           "source_path": "results_local/pierre_2017_hepato_hpa_renal/sbml_full32_linux_20261125/biology.xml",
           "source_sha256": "9b0809dfaeee58a3c4421509febdddf12f782d71cafe607c853104090a9779fc",
-          "sha256": "9b0809dfaeee58a3c4421509febdddf12f782d71cafe607c853104090a9779fc",
-          "bytes": 44631,
-          "serialization_adjustments": []
+          "sha256": "43ebebf3ad59eea1d7723cf68d8f1e8089ff1d7bb342af8d27b4b67b939491e2",
+          "bytes": 71369,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     }
-  ]
+  ],
+  "representation": "named reactions with protocol rules and events",
+  "rate_rule_reference_commit": "dc571b4bda1428f08ae628699222a7a0134e0bdf"
 }

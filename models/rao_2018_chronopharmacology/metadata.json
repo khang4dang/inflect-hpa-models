@@ -7,7 +7,7 @@
   "citation": "Rao RT, Scherholz ML, Androulakis IP. Modeling the Influence of Chronopharmacological Administration of Synthetic Glucocorticoids on the Hypothalamic-Pituitary-Adrenal Axis. Chronobiology International. 2018;35(12):1619–1636.",
   "doi": "10.1080/07420528.2018.1498098",
   "publication_url": "https://doi.org/10.1080/07420528.2018.1498098",
-  "snapshot_date": "2026-12-11",
+  "snapshot_date": "2026-12-15",
   "scientific_evidence_review_date": "2026-12-10",
   "model_identity": "Independent coupled HPA/PK reconstruction with explicit inherited equation hypotheses.",
   "implementation_scope": "HPA/receptor/light equations coupled to IV, fast oral or slow oral synthetic glucocorticoid delivery. Nine equation/route layouts and 27 archived portability cases are available.",
@@ -27,7 +27,7 @@
   "clinical_validation": false,
   "direct_clinical_outcome_output": false,
   "archival_numerical_evidence": "27/27 archived Antimony/libSBML/CVODE cases passed; maximum scaled error 3.9732e-9.",
-  "packaging_validation": "See package validation report; archival numerical checks are not new executions of the packaged snapshot.",
+  "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json.",
   "units": {
     "time": "hour",
     "physical_mapping": "Time is measured in hours; hormone and receptor variables use the source model’s numerical scales.",
@@ -99,5 +99,6 @@
     "archival_verified_window_hours": 72,
     "finite_schedule_horizon_hours": 72,
     "extends_schedule_automatically": false
-  }
+  },
+  "representation": "Named reactions with kinetic laws, protocol rules, and events"
 }

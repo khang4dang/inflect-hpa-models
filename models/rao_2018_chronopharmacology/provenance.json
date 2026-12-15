@@ -2,7 +2,6 @@
   "schema_version": "1.0",
   "model_id": "rao_2018_chronopharmacology",
   "source_workspace": "INFLECT_Mechanistic_Model_Replication",
-  "copied_without_equation_changes": true,
   "canonical_variant": "protocols/H3R_iv_zero",
   "canonical_scope": "H3R, IV route, zero-drug reference; other hypotheses/routes/dosing protocols are separate variants.",
   "verified_protocol_horizon_hours": 72,
@@ -15,17 +14,21 @@
           "path": "variants/protocols/H3R_fast_cessation/model.ant",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H3R_fast_cessation.ant",
           "source_sha256": "22d5c3b9814f0784b0051b69a6e127e0ca589ed37f8fca7c86997fe9fb7c503e",
-          "sha256": "22d5c3b9814f0784b0051b69a6e127e0ca589ed37f8fca7c86997fe9fb7c503e",
-          "bytes": 2573,
-          "serialization_adjustments": []
+          "sha256": "554b8576161395fdd4f3927deea79e33721337c1641ce404e1afcb6eda70d555",
+          "bytes": 3263,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/H3R_fast_cessation/model.xml",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H3R_fast_cessation.xml",
           "source_sha256": "131dba3e741d7fbd89afcdc2b97e6410a33f1f88d544a6529d14b4b5904b14e9",
-          "sha256": "131dba3e741d7fbd89afcdc2b97e6410a33f1f88d544a6529d14b4b5904b14e9",
-          "bytes": 19388,
-          "serialization_adjustments": []
+          "sha256": "2bcc40800cc4019522e822c2804260a315f1c1402ecea2f8a2c0a54221045dfd",
+          "bytes": 24568,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -37,17 +40,21 @@
           "path": "variants/protocols/H3R_fast_daily/model.ant",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H3R_fast_daily.ant",
           "source_sha256": "3999b456c3b17af71bbd1e325b3aaf2317c927055938fe199781466190f74b9b",
-          "sha256": "3999b456c3b17af71bbd1e325b3aaf2317c927055938fe199781466190f74b9b",
-          "bytes": 2664,
-          "serialization_adjustments": []
+          "sha256": "7df9b99e9246f8026e59e715972dfd6c30d1dba82e40453f98aa3b0b40c574ff",
+          "bytes": 3354,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/H3R_fast_daily/model.xml",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H3R_fast_daily.xml",
           "source_sha256": "aef3b0983f139d92a339c9011f54d53515be4ad873ddf18731c0052374c8e8a9",
-          "sha256": "aef3b0983f139d92a339c9011f54d53515be4ad873ddf18731c0052374c8e8a9",
-          "bytes": 21214,
-          "serialization_adjustments": []
+          "sha256": "94997ad21d9b985ca1caa9a96e118e7288a083e9915368cb2bec17d3187691bf",
+          "bytes": 26394,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -59,17 +66,21 @@
           "path": "variants/protocols/H3R_fast_zero/model.ant",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H3R_fast_zero.ant",
           "source_sha256": "f26c52a320f9646c797c0f7cd33b16e9c9aa7c78f31c67e9796a7b07efa71c93",
-          "sha256": "f26c52a320f9646c797c0f7cd33b16e9c9aa7c78f31c67e9796a7b07efa71c93",
-          "bytes": 2546,
-          "serialization_adjustments": []
+          "sha256": "8b39635419cd3ab5fb7f7065bbdb8d1c22427d884de67a832ed50ef0b5434ad8",
+          "bytes": 3236,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/H3R_fast_zero/model.xml",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H3R_fast_zero.xml",
           "source_sha256": "c49c1b4d8f9104d0441b4a7d83bcf15b187c70011cf118648b26e2f5f5732bf8",
-          "sha256": "c49c1b4d8f9104d0441b4a7d83bcf15b187c70011cf118648b26e2f5f5732bf8",
-          "bytes": 18782,
-          "serialization_adjustments": []
+          "sha256": "c05b845261c6a8be70c5c44022a2cd485a66b85c2a39e86fcc06b198c19829da",
+          "bytes": 23962,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -81,17 +92,21 @@
           "path": "variants/protocols/H3R_iv_cessation/model.ant",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H3R_iv_cessation.ant",
           "source_sha256": "e99d1fa7e4f9c122bf2c527956d2a132cb37a35b7645129c4e4d47c9ed1f0194",
-          "sha256": "e99d1fa7e4f9c122bf2c527956d2a132cb37a35b7645129c4e4d47c9ed1f0194",
-          "bytes": 2554,
-          "serialization_adjustments": []
+          "sha256": "5134b5bd5db317536418c01230856fb2820a8fb3edc79e91c7d8682c2403432e",
+          "bytes": 3208,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/H3R_iv_cessation/model.xml",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H3R_iv_cessation.xml",
           "source_sha256": "352fd4f4374df4c86a776e75dbb7ede47a6a0f722c7282ea47240c61ad880b40",
-          "sha256": "352fd4f4374df4c86a776e75dbb7ede47a6a0f722c7282ea47240c61ad880b40",
-          "bytes": 19047,
-          "serialization_adjustments": []
+          "sha256": "dd23a9175b9b03a71d29b605cd33c879df3ca3af05b3f31df76e3c09d327d74f",
+          "bytes": 24058,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -103,17 +118,21 @@
           "path": "variants/protocols/H3R_iv_daily/model.ant",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H3R_iv_daily.ant",
           "source_sha256": "a0dc01be7f8987c9525531e4bb6804549fb0000d8f88237b30347157d53244c6",
-          "sha256": "a0dc01be7f8987c9525531e4bb6804549fb0000d8f88237b30347157d53244c6",
-          "bytes": 2643,
-          "serialization_adjustments": []
+          "sha256": "422dd27634f7179075e81274d04c573320a94d5d479142a27347da122877b84a",
+          "bytes": 3297,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/H3R_iv_daily/model.xml",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H3R_iv_daily.xml",
           "source_sha256": "e780506a1be828082b27ee8ad72d23fe535c11c65702c45c099070583f401efd",
-          "sha256": "e780506a1be828082b27ee8ad72d23fe535c11c65702c45c099070583f401efd",
-          "bytes": 20871,
-          "serialization_adjustments": []
+          "sha256": "8e24c7a136d1aafefa2366c0602d4710d8414cd2ebe73ced244a9a588050e8be",
+          "bytes": 25882,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -125,17 +144,21 @@
           "path": "model.ant",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H3R_iv_zero.ant",
           "source_sha256": "16d364383741f084b597c042ecccf1c5c520ccbd1458962670bb1ef0380d81e2",
-          "sha256": "16d364383741f084b597c042ecccf1c5c520ccbd1458962670bb1ef0380d81e2",
-          "bytes": 2531,
-          "serialization_adjustments": []
+          "sha256": "4e8788c6fd1120d943677f7b5385db6d555873800176edb8c0130d820e5d7bd4",
+          "bytes": 3185,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "model.xml",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H3R_iv_zero.xml",
           "source_sha256": "95b1fedded34801289bcae500fb5791a08bb5ff14eec232ac1ba5976525e0e4f",
-          "sha256": "95b1fedded34801289bcae500fb5791a08bb5ff14eec232ac1ba5976525e0e4f",
-          "bytes": 18445,
-          "serialization_adjustments": []
+          "sha256": "8f0b70532c7115f9feb002d3b99ee1e42d431147a2bcc618826be28e43e38d23",
+          "bytes": 23456,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -147,17 +170,21 @@
           "path": "variants/protocols/H3R_slow_cessation/model.ant",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H3R_slow_cessation.ant",
           "source_sha256": "5f8d243ff9b328a7465c1014fe5bfd1aede6ab36ebfc6e3262981b6f1db5e3f3",
-          "sha256": "5f8d243ff9b328a7465c1014fe5bfd1aede6ab36ebfc6e3262981b6f1db5e3f3",
-          "bytes": 2643,
-          "serialization_adjustments": []
+          "sha256": "e2cd8d4f83d2ee92669b1bbba7d5bf67432b97252b765e3ffef015f1400674ad",
+          "bytes": 3622,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/H3R_slow_cessation/model.xml",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H3R_slow_cessation.xml",
           "source_sha256": "5097a1e16e43760251c39656d0d60e599132015dd0d33a40e2b81d89cdb8278d",
-          "sha256": "5097a1e16e43760251c39656d0d60e599132015dd0d33a40e2b81d89cdb8278d",
-          "bytes": 20243,
-          "serialization_adjustments": []
+          "sha256": "2936e85e5511d32fe062c0f5ddd025ebd79575e3af995f1d68f45ece5d26ba96",
+          "bytes": 27974,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -169,17 +196,21 @@
           "path": "variants/protocols/H3R_slow_daily/model.ant",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H3R_slow_daily.ant",
           "source_sha256": "7024775c43279e892a127c0f341cccb12f0a9330b7b8f7b1ec0b6d4b38713fe0",
-          "sha256": "7024775c43279e892a127c0f341cccb12f0a9330b7b8f7b1ec0b6d4b38713fe0",
-          "bytes": 2734,
-          "serialization_adjustments": []
+          "sha256": "4ff55bca9ac4d05ff4d7b84ae943538c258666ab534ae0e4472dab49aa134113",
+          "bytes": 3713,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/H3R_slow_daily/model.xml",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H3R_slow_daily.xml",
           "source_sha256": "57825426d7ed491d2040adc393b2d251b1a0df38136fe2d27c12562fbdd1faa9",
-          "sha256": "57825426d7ed491d2040adc393b2d251b1a0df38136fe2d27c12562fbdd1faa9",
-          "bytes": 22069,
-          "serialization_adjustments": []
+          "sha256": "7977752f446d8704876f58b3dac01353e463064b317e391b121385eebbbd32a4",
+          "bytes": 29800,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -191,17 +222,21 @@
           "path": "variants/protocols/H3R_slow_zero/model.ant",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H3R_slow_zero.ant",
           "source_sha256": "f9b0a7e36b396fc7a4d3a6a066f28f462842753865d7e309292911fb9ee6cff5",
-          "sha256": "f9b0a7e36b396fc7a4d3a6a066f28f462842753865d7e309292911fb9ee6cff5",
-          "bytes": 2616,
-          "serialization_adjustments": []
+          "sha256": "6fc9b7eb394bc14e69cf2716afd0e06c370387bad2e783acd65fcdc3a8b48761",
+          "bytes": 3595,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/H3R_slow_zero/model.xml",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H3R_slow_zero.xml",
           "source_sha256": "d02c476c3a0c813d5443cfdd77ba91089e9dd5fbaea464da0f7ffc83c8f958e6",
-          "sha256": "d02c476c3a0c813d5443cfdd77ba91089e9dd5fbaea464da0f7ffc83c8f958e6",
-          "bytes": 19637,
-          "serialization_adjustments": []
+          "sha256": "0bfc2cf92c81aa72a2fe2cab1e306d17eb6bc36952d5bcfe2413945073c8cd4b",
+          "bytes": 27368,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -213,17 +248,21 @@
           "path": "variants/protocols/H4A_fast_cessation/model.ant",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4A_fast_cessation.ant",
           "source_sha256": "929ecabb6300f35184f02a0ae485321bf6c2234100de3722d8dff3b0b8a10af1",
-          "sha256": "929ecabb6300f35184f02a0ae485321bf6c2234100de3722d8dff3b0b8a10af1",
-          "bytes": 2670,
-          "serialization_adjustments": []
+          "sha256": "aedeb530707ca39a4e24c440bb6c9c0e2d4564dc757af09f323655c3153ddedc",
+          "bytes": 3423,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/H4A_fast_cessation/model.xml",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4A_fast_cessation.xml",
           "source_sha256": "4c12333c70f13ffd1e0849a55d0d95dd9389f5c16413a195a4da1175a5040b80",
-          "sha256": "4c12333c70f13ffd1e0849a55d0d95dd9389f5c16413a195a4da1175a5040b80",
-          "bytes": 20162,
-          "serialization_adjustments": []
+          "sha256": "20729307afe9f03a879e6206d84b7c7a14ad38015040b07e434d69228103f7ef",
+          "bytes": 25980,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -235,17 +274,21 @@
           "path": "variants/protocols/H4A_fast_daily/model.ant",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4A_fast_daily.ant",
           "source_sha256": "08222430e32479f3d84cba858b3e6f3270f99aa74415ecf17ab8ebcfed74b946",
-          "sha256": "08222430e32479f3d84cba858b3e6f3270f99aa74415ecf17ab8ebcfed74b946",
-          "bytes": 2761,
-          "serialization_adjustments": []
+          "sha256": "88250120c9f14914f7e7531d22b701d51100949c9967f03be90a8d0a0b80ac25",
+          "bytes": 3514,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/H4A_fast_daily/model.xml",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4A_fast_daily.xml",
           "source_sha256": "fa44884b40b5ae8b5ee03de9dc6e1e3b89e4120a1396d65b916c13c0ffd91aed",
-          "sha256": "fa44884b40b5ae8b5ee03de9dc6e1e3b89e4120a1396d65b916c13c0ffd91aed",
-          "bytes": 21988,
-          "serialization_adjustments": []
+          "sha256": "aee268de75b16fc3cf76586a6a4152602b657964da38f2d3742f6776fe6f2670",
+          "bytes": 27806,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -257,17 +300,21 @@
           "path": "variants/protocols/H4A_fast_zero/model.ant",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4A_fast_zero.ant",
           "source_sha256": "3da37833a97b35214da4539c6b31ad7f1e884524ec82b4dab3a0af32ef09c351",
-          "sha256": "3da37833a97b35214da4539c6b31ad7f1e884524ec82b4dab3a0af32ef09c351",
-          "bytes": 2643,
-          "serialization_adjustments": []
+          "sha256": "c63e7615ff61443fd51a680a3896f3a76a919c1652ed6ec9b5850bbf0e1c1b16",
+          "bytes": 3396,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/H4A_fast_zero/model.xml",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4A_fast_zero.xml",
           "source_sha256": "93b7ff8c214b83f9e912c9933023e4e4aff40c4e522c6e57c807c09db64e3325",
-          "sha256": "93b7ff8c214b83f9e912c9933023e4e4aff40c4e522c6e57c807c09db64e3325",
-          "bytes": 19556,
-          "serialization_adjustments": []
+          "sha256": "7ce8caf56297302db1751179af2d58a562cf1f2c0a071de819fba45d7d92abdd",
+          "bytes": 25374,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -279,17 +326,21 @@
           "path": "variants/protocols/H4A_iv_cessation/model.ant",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4A_iv_cessation.ant",
           "source_sha256": "9aef7d7f6d419d9cb63aa105bcf98fbc25117c28cef0d05c9bcab3c7c6a31a78",
-          "sha256": "9aef7d7f6d419d9cb63aa105bcf98fbc25117c28cef0d05c9bcab3c7c6a31a78",
-          "bytes": 2651,
-          "serialization_adjustments": []
+          "sha256": "9476e282c02b5aeba4a577dfe1e8fc939e37c2017c4332753f96a31d032cbe43",
+          "bytes": 3368,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/H4A_iv_cessation/model.xml",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4A_iv_cessation.xml",
           "source_sha256": "1016ee244e634f578a52dceb0e9ac3f710ea17639eec5d389eae5a1298af7580",
-          "sha256": "1016ee244e634f578a52dceb0e9ac3f710ea17639eec5d389eae5a1298af7580",
-          "bytes": 19821,
-          "serialization_adjustments": []
+          "sha256": "49953359b792ef31c6a32962a19537c2b2866f2754cfa77df8706651e9218008",
+          "bytes": 25470,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -301,17 +352,21 @@
           "path": "variants/protocols/H4A_iv_daily/model.ant",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4A_iv_daily.ant",
           "source_sha256": "f31385817e61be1a23946f16048f3fe17dc280086dfa2c0709b1a33955d27d71",
-          "sha256": "f31385817e61be1a23946f16048f3fe17dc280086dfa2c0709b1a33955d27d71",
-          "bytes": 2740,
-          "serialization_adjustments": []
+          "sha256": "071370b7b780497cf26ea15578cf4ffe1df47caf8f3ed3880602c5fb3c3a4b99",
+          "bytes": 3457,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/H4A_iv_daily/model.xml",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4A_iv_daily.xml",
           "source_sha256": "5e90319ca88cd892b3247a46bac332a4dd8b2e29e09d256c0cb0a3040e891eae",
-          "sha256": "5e90319ca88cd892b3247a46bac332a4dd8b2e29e09d256c0cb0a3040e891eae",
-          "bytes": 21645,
-          "serialization_adjustments": []
+          "sha256": "bc7453a058d6b5d6a43e058ae8bfe5f96a8912a243cc0b27d03bc3ada00b1ae5",
+          "bytes": 27294,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -323,17 +378,21 @@
           "path": "variants/protocols/H4A_iv_zero/model.ant",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4A_iv_zero.ant",
           "source_sha256": "1ca9312b61b5f19e21e84950270fb36a852a8fe2b7474d29970c30c2b50515da",
-          "sha256": "1ca9312b61b5f19e21e84950270fb36a852a8fe2b7474d29970c30c2b50515da",
-          "bytes": 2628,
-          "serialization_adjustments": []
+          "sha256": "8570617aa63b8e824a21f208f74422730ff101fd6544e6e517492880c183accc",
+          "bytes": 3345,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/H4A_iv_zero/model.xml",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4A_iv_zero.xml",
           "source_sha256": "f534e1ea1a770649a0b2bc615d648c84f0398ae50e70f8046cebbe39db99f0e8",
-          "sha256": "f534e1ea1a770649a0b2bc615d648c84f0398ae50e70f8046cebbe39db99f0e8",
-          "bytes": 19219,
-          "serialization_adjustments": []
+          "sha256": "f90cbc9130f88ca40436b23824704e713363be74b61c9ce56f1cbc51a6964f0d",
+          "bytes": 24868,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -345,17 +404,21 @@
           "path": "variants/protocols/H4A_slow_cessation/model.ant",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4A_slow_cessation.ant",
           "source_sha256": "68a3ca46a758871973e99d13cd6bc0e370af0d6a77135ed66ca649c2a4e8e8fd",
-          "sha256": "68a3ca46a758871973e99d13cd6bc0e370af0d6a77135ed66ca649c2a4e8e8fd",
-          "bytes": 2740,
-          "serialization_adjustments": []
+          "sha256": "41fe48fab21f984611adec4d0b428a2f9fc332b81888ee065913e81847e2036f",
+          "bytes": 3782,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/H4A_slow_cessation/model.xml",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4A_slow_cessation.xml",
           "source_sha256": "23b59ab2a0b934a29b229192e63fba30a1a294ff39541d5387da66130648dd02",
-          "sha256": "23b59ab2a0b934a29b229192e63fba30a1a294ff39541d5387da66130648dd02",
-          "bytes": 21017,
-          "serialization_adjustments": []
+          "sha256": "a15c109ce514cb2ecf8ddd591f2afa13fc787cc6eb181adb74e3042b4d0feee1",
+          "bytes": 29386,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -367,17 +430,21 @@
           "path": "variants/protocols/H4A_slow_daily/model.ant",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4A_slow_daily.ant",
           "source_sha256": "a20c0c93d28388aaf3a3835cac2200a8f4ebd1f1f43f0edf78e1fff5a8bdab37",
-          "sha256": "a20c0c93d28388aaf3a3835cac2200a8f4ebd1f1f43f0edf78e1fff5a8bdab37",
-          "bytes": 2831,
-          "serialization_adjustments": []
+          "sha256": "a252b1f006f5d415e851471c88310ef06da13ffbdad377d3dd4306adf679560c",
+          "bytes": 3873,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/H4A_slow_daily/model.xml",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4A_slow_daily.xml",
           "source_sha256": "e21732f7051f07b0cca0a99fbbf35308c0bb59d71473e59132c069fbca761e2a",
-          "sha256": "e21732f7051f07b0cca0a99fbbf35308c0bb59d71473e59132c069fbca761e2a",
-          "bytes": 22843,
-          "serialization_adjustments": []
+          "sha256": "880dfdd6281c679088f5926f7a377b18674f009f8fc553408e697e94704a9f81",
+          "bytes": 31212,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -389,17 +456,21 @@
           "path": "variants/protocols/H4A_slow_zero/model.ant",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4A_slow_zero.ant",
           "source_sha256": "44476997dbe2d28df789c4cddb1afb9667978a19685b660b05d0b892d272af81",
-          "sha256": "44476997dbe2d28df789c4cddb1afb9667978a19685b660b05d0b892d272af81",
-          "bytes": 2713,
-          "serialization_adjustments": []
+          "sha256": "153ffa5a372553c55a747132f7c882690ecede11eeb183d99504fb836a844625",
+          "bytes": 3755,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/H4A_slow_zero/model.xml",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4A_slow_zero.xml",
           "source_sha256": "a5ddced6e3404ddb806da25c3666fb0b2e3bb367f1262bbb6197a282a90b9830",
-          "sha256": "a5ddced6e3404ddb806da25c3666fb0b2e3bb367f1262bbb6197a282a90b9830",
-          "bytes": 20411,
-          "serialization_adjustments": []
+          "sha256": "86274b5727fc20910a90cdc5231a8c7d371676efbafb02f6d446fb8cb468111c",
+          "bytes": 28780,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -411,17 +482,21 @@
           "path": "variants/protocols/H4R_fast_cessation/model.ant",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4R_fast_cessation.ant",
           "source_sha256": "076263adc905688c1882b7bdd1eff0aa90b06a411c24c90d39a79e0d2fa8c47b",
-          "sha256": "076263adc905688c1882b7bdd1eff0aa90b06a411c24c90d39a79e0d2fa8c47b",
-          "bytes": 2673,
-          "serialization_adjustments": []
+          "sha256": "139944c5cd58da1067efdbad213ff73c5549e9bb0d657529384f9037f27b95d5",
+          "bytes": 3363,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/H4R_fast_cessation/model.xml",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4R_fast_cessation.xml",
           "source_sha256": "1d672bab7726ba70ca2bdc2a13de466f568ffee438a0bd46bab261a6aae664a9",
-          "sha256": "1d672bab7726ba70ca2bdc2a13de466f568ffee438a0bd46bab261a6aae664a9",
-          "bytes": 20190,
-          "serialization_adjustments": []
+          "sha256": "ff3cd62ab2dd34fede266d9898e53ac8a8288edaf559a0925f48e28cf0eaabf4",
+          "bytes": 25370,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -433,17 +508,21 @@
           "path": "variants/protocols/H4R_fast_daily/model.ant",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4R_fast_daily.ant",
           "source_sha256": "b188728bcd26d9e4677ccf20f53228ab156538e6222aeb737c7fbd94f4b23e6e",
-          "sha256": "b188728bcd26d9e4677ccf20f53228ab156538e6222aeb737c7fbd94f4b23e6e",
-          "bytes": 2764,
-          "serialization_adjustments": []
+          "sha256": "1e269fdf231b8f39c227a9a1cad606f47fc151597af0d5d92161aa958ee9f76b",
+          "bytes": 3454,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/H4R_fast_daily/model.xml",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4R_fast_daily.xml",
           "source_sha256": "4a2af4b698a9adadafb84743a1cd687b8aa06cef604ab865a5c50af0f1f01520",
-          "sha256": "4a2af4b698a9adadafb84743a1cd687b8aa06cef604ab865a5c50af0f1f01520",
-          "bytes": 22016,
-          "serialization_adjustments": []
+          "sha256": "76ccbeea5a4767c7ef8521a379de8a59cb759c78905e251b6632db4576bdb59e",
+          "bytes": 27196,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -455,17 +534,21 @@
           "path": "variants/protocols/H4R_fast_zero/model.ant",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4R_fast_zero.ant",
           "source_sha256": "f45c2923cd80e80902c3e826d7ca33be9f1629903349794a03660586043d4490",
-          "sha256": "f45c2923cd80e80902c3e826d7ca33be9f1629903349794a03660586043d4490",
-          "bytes": 2646,
-          "serialization_adjustments": []
+          "sha256": "d9735bc108c56bb7a9c3bccb42e3e0391e9b6048f35197366578b5d5ffec274d",
+          "bytes": 3336,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/H4R_fast_zero/model.xml",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4R_fast_zero.xml",
           "source_sha256": "04658ad87ec540931c273fcd2d415a07e4b2ede5407f4b3c075b70da1ed9faae",
-          "sha256": "04658ad87ec540931c273fcd2d415a07e4b2ede5407f4b3c075b70da1ed9faae",
-          "bytes": 19584,
-          "serialization_adjustments": []
+          "sha256": "87c34e4b4772d83669e47d0945c6deb8fbe826982a4efd4815b44db4ddbfc080",
+          "bytes": 24764,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -477,17 +560,21 @@
           "path": "variants/protocols/H4R_iv_cessation/model.ant",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4R_iv_cessation.ant",
           "source_sha256": "d2866bb0ce25a05116e56c7b8689e0914dc1f81f340dfd640df20fb6201b6414",
-          "sha256": "d2866bb0ce25a05116e56c7b8689e0914dc1f81f340dfd640df20fb6201b6414",
-          "bytes": 2654,
-          "serialization_adjustments": []
+          "sha256": "415a942b89221bfda8424f898d826bc304e7b1bbcabb7f02bd2cbfabf8aa0fca",
+          "bytes": 3308,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/H4R_iv_cessation/model.xml",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4R_iv_cessation.xml",
           "source_sha256": "6ae2f79905a7e8223e34df28cc3d98fd112be34ddf72e8008ad0ed1c12f8036a",
-          "sha256": "6ae2f79905a7e8223e34df28cc3d98fd112be34ddf72e8008ad0ed1c12f8036a",
-          "bytes": 19849,
-          "serialization_adjustments": []
+          "sha256": "aa8a440092b396af0f51c2bd6234172a57321083b52c55a532804b4d0bc0d5ca",
+          "bytes": 24860,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -499,17 +586,21 @@
           "path": "variants/protocols/H4R_iv_daily/model.ant",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4R_iv_daily.ant",
           "source_sha256": "6823ebb0bdb76874736f9648624529e32910cbfe5d3adbcf15c740d470f58710",
-          "sha256": "6823ebb0bdb76874736f9648624529e32910cbfe5d3adbcf15c740d470f58710",
-          "bytes": 2743,
-          "serialization_adjustments": []
+          "sha256": "af0f39c7bfb470bb24c53296433498ba0f1bdbb984d9f3337413bce73c890420",
+          "bytes": 3397,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/H4R_iv_daily/model.xml",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4R_iv_daily.xml",
           "source_sha256": "1a8e7d1a9778843d174c2ae7ccfd75916d30b9dcc0598a04fd990d15503a58ed",
-          "sha256": "1a8e7d1a9778843d174c2ae7ccfd75916d30b9dcc0598a04fd990d15503a58ed",
-          "bytes": 21673,
-          "serialization_adjustments": []
+          "sha256": "742fab820605f4305bd630f57b9382545a543ded8216af889835f7748a19b08c",
+          "bytes": 26684,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -521,17 +612,21 @@
           "path": "variants/protocols/H4R_iv_zero/model.ant",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4R_iv_zero.ant",
           "source_sha256": "694023a37716c561a0ed027ed6d38b9941c93cb782e3d563fc4dc20a13f86565",
-          "sha256": "694023a37716c561a0ed027ed6d38b9941c93cb782e3d563fc4dc20a13f86565",
-          "bytes": 2631,
-          "serialization_adjustments": []
+          "sha256": "a22a55b0f101e96752eb16306faf8a1d52335b1e585a7a71bbff40448c92621c",
+          "bytes": 3285,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/H4R_iv_zero/model.xml",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4R_iv_zero.xml",
           "source_sha256": "6907204526390b761cd9cb36e291024061caae5a556e9c85678ac1e0e7fd3c1d",
-          "sha256": "6907204526390b761cd9cb36e291024061caae5a556e9c85678ac1e0e7fd3c1d",
-          "bytes": 19247,
-          "serialization_adjustments": []
+          "sha256": "5ffe30a440374aa81b4dde24c3ae94a687734161a562349a3a01ad30a0d921a3",
+          "bytes": 24258,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -543,17 +638,21 @@
           "path": "variants/protocols/H4R_slow_cessation/model.ant",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4R_slow_cessation.ant",
           "source_sha256": "90d30f8d9c48a3aa2d6045065c41481382aa9c276aeeb1013c596a66c5d3aac9",
-          "sha256": "90d30f8d9c48a3aa2d6045065c41481382aa9c276aeeb1013c596a66c5d3aac9",
-          "bytes": 2743,
-          "serialization_adjustments": []
+          "sha256": "b1e37fbddd64ad49a5827eb4ef5e9e4f922922104050a314e16d0f9c382ddd82",
+          "bytes": 3722,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/H4R_slow_cessation/model.xml",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4R_slow_cessation.xml",
           "source_sha256": "0d420760d35ea53670d047e97b7ff0f76125a0532c836874c5489002b4f41d61",
-          "sha256": "0d420760d35ea53670d047e97b7ff0f76125a0532c836874c5489002b4f41d61",
-          "bytes": 21045,
-          "serialization_adjustments": []
+          "sha256": "d2493f293ba871c000dc7de27213c4c600559c37dc4ae8b3ec0b3cad6dc3bf79",
+          "bytes": 28776,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -565,17 +664,21 @@
           "path": "variants/protocols/H4R_slow_daily/model.ant",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4R_slow_daily.ant",
           "source_sha256": "573e22422f78369cde7ee0d32233b59dfdeacbdba997501cdefb98860702dac0",
-          "sha256": "573e22422f78369cde7ee0d32233b59dfdeacbdba997501cdefb98860702dac0",
-          "bytes": 2834,
-          "serialization_adjustments": []
+          "sha256": "da84fa6ae9d85f46b4cbbe426121446b8abc0b63737278d8932b1f9624a23fdd",
+          "bytes": 3813,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/H4R_slow_daily/model.xml",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4R_slow_daily.xml",
           "source_sha256": "cf3af62e12815c58f22e17176d5d34d4753c5a2047badc5d41abdd0101956782",
-          "sha256": "cf3af62e12815c58f22e17176d5d34d4753c5a2047badc5d41abdd0101956782",
-          "bytes": 22871,
-          "serialization_adjustments": []
+          "sha256": "6ec80e83eba3d46f4ebd49870d122a3a777483d7a4649b0d2fd43d56abb22e41",
+          "bytes": 30602,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     },
@@ -587,19 +690,25 @@
           "path": "variants/protocols/H4R_slow_zero/model.ant",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_preparation_20261124/H4R_slow_zero.ant",
           "source_sha256": "eed511b3d27051f2cf0aa2709cf83e6c2e5abbec353fa4794bb48b40f98bacec",
-          "sha256": "eed511b3d27051f2cf0aa2709cf83e6c2e5abbec353fa4794bb48b40f98bacec",
-          "bytes": 2716,
-          "serialization_adjustments": []
+          "sha256": "80c2b32526ca4d8f0672ab0e8f8dd06001cbb6cd0c1946487f104d1bb21c16d8",
+          "bytes": 3695,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         },
         "model.xml": {
           "path": "variants/protocols/H4R_slow_zero/model.xml",
           "source_path": "results_local/rao_2018_chronopharmacology/antimony_validation_linux_20261125/H4R_slow_zero.xml",
           "source_sha256": "ecfa4a18dbf4bbd6ded21e7d0e386ed82867886bdddbd4e3f43e9b9f682d8467",
-          "sha256": "ecfa4a18dbf4bbd6ded21e7d0e386ed82867886bdddbd4e3f43e9b9f682d8467",
-          "bytes": 20439,
-          "serialization_adjustments": []
+          "sha256": "a556e76ac2c830272d7ced8b084df09a2c4288bc3a60c48572c4771b4177407e",
+          "bytes": 28170,
+          "serialization_adjustments": [
+            "Biological rates mapped to named reactions. SBML generated from process Antimony."
+          ]
         }
       }
     }
-  ]
+  ],
+  "representation": "named reactions with protocol rules and events",
+  "rate_rule_reference_commit": "dc571b4bda1428f08ae628699222a7a0134e0bdf"
 }

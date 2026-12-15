@@ -9,70 +9,104 @@
   "states": [
     {
       "id": "CRH",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "CRH",
-        "value": "1.8921212635597411",
+        "compartment": "system",
+        "initialConcentration": "1.89212126355974",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "ACTH",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "ACTH",
-        "value": "1.0698430508945702",
+        "compartment": "system",
+        "initialConcentration": "1.06984305089457",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "CORT",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "CORT",
-        "value": "0.72913803426253543",
+        "compartment": "system",
+        "initialConcentration": "0.729138034262535",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "GRmRNA",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "GRmRNA",
-        "value": "22.843313945176003",
+        "compartment": "system",
+        "initialConcentration": "22.843313945176",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "GR",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "GR",
-        "value": "483.49551109524515",
+        "compartment": "system",
+        "initialConcentration": "483.495511095245",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "GRbound",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "GRbound",
-        "value": "2.3046492263746057",
+        "compartment": "system",
+        "initialConcentration": "2.30464922637461",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
     },
     {
       "id": "GRboundN",
-      "sbml_type": "parameter",
+      "sbml_type": "species",
       "attributes": {
         "id": "GRboundN",
-        "value": "5.1968676483783449",
+        "compartment": "system",
+        "initialConcentration": "5.19686764837834",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "GC",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "GC",
+        "compartment": "system",
+        "initialConcentration": "0",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
         "constant": "false"
       },
       "event_managed": false
@@ -82,7 +116,7 @@
       "sbml_type": "parameter",
       "attributes": {
         "id": "light1",
-        "value": "0.063291607102144098",
+        "value": "0.0632916071021441",
         "constant": "false"
       },
       "event_managed": false
@@ -92,7 +126,7 @@
       "sbml_type": "parameter",
       "attributes": {
         "id": "light2",
-        "value": "0.23797436539096584",
+        "value": "0.237974365390966",
         "constant": "false"
       },
       "event_managed": false
@@ -102,7 +136,7 @@
       "sbml_type": "parameter",
       "attributes": {
         "id": "light3",
-        "value": "0.4790203299871123",
+        "value": "0.479020329987112",
         "constant": "false"
       },
       "event_managed": false
@@ -112,7 +146,7 @@
       "sbml_type": "parameter",
       "attributes": {
         "id": "dark1",
-        "value": "0.9367083928978559",
+        "value": "0.936708392897856",
         "constant": "false"
       },
       "event_managed": false
@@ -122,7 +156,7 @@
       "sbml_type": "parameter",
       "attributes": {
         "id": "dark2",
-        "value": "0.76202563460903361",
+        "value": "0.762025634609034",
         "constant": "false"
       },
       "event_managed": false
@@ -132,7 +166,7 @@
       "sbml_type": "parameter",
       "attributes": {
         "id": "dark3",
-        "value": "0.52097967001288692",
+        "value": "0.520979670012887",
         "constant": "false"
       },
       "event_managed": false
@@ -142,17 +176,7 @@
       "sbml_type": "parameter",
       "attributes": {
         "id": "light_effect",
-        "value": "0.080177311492941272",
-        "constant": "false"
-      },
-      "event_managed": false
-    },
-    {
-      "id": "GC",
-      "sbml_type": "parameter",
-      "attributes": {
-        "id": "GC",
-        "value": "0",
+        "value": "0.0801773114929413",
         "constant": "false"
       },
       "event_managed": false
@@ -489,6 +513,17 @@
         "constant": "false"
       },
       "event_managed": true
+    },
+    {
+      "id": "system",
+      "sbml_type": "compartment",
+      "attributes": {
+        "id": "system",
+        "spatialDimensions": "3",
+        "size": "1",
+        "constant": "true"
+      },
+      "event_managed": false
     }
   ],
   "event_targets": [
@@ -497,5 +532,15 @@
     "next_on"
   ],
   "event_count": 2,
-  "units_note": "SBML attributes and initial values are preserved for the exported protocol, using the source model’s numerical scales."
+  "units_note": "SBML attributes and initial values are preserved for the exported protocol, using the source model’s numerical scales.",
+  "reaction_count": 15,
+  "rate_rule_targets": [
+    "light1",
+    "light2",
+    "light3",
+    "dark1",
+    "dark2",
+    "dark3",
+    "light_effect"
+  ]
 }
