@@ -19,8 +19,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6426,
-      "sha256": "3babfdea3b48c62d632d3037477f41faa4115b89e161c06f85b4265adb1c3e59"
+      "bytes": 8693,
+      "sha256": "0f97f0d51f66b5d51d0fedd67d3eafecee41a9ba9e193f34008ce40147289912"
     },
     {
       "path": "catalog.json",
@@ -59,8 +59,8 @@
     },
     {
       "path": "models/li_2021_scn_hpa/MODEL_CARD.md",
-      "bytes": 2349,
-      "sha256": "214005474092ef13861e90d3e233ee985cec50520f31e785ea0576ee46cd5b59"
+      "bytes": 10337,
+      "sha256": "5e0f731bb41449e5d2355933ac510c12db352113302d2f5b4e2435c0846b49f8"
     },
     {
       "path": "models/li_2021_scn_hpa/interface.json",
@@ -94,8 +94,8 @@
     },
     {
       "path": "models/li_2022_scn_hpa/MODEL_CARD.md",
-      "bytes": 2477,
-      "sha256": "6c065825cc671e094de555bd7ec5a13dd5e2d54eefd1b623c17dfb2870350c2d"
+      "bytes": 12456,
+      "sha256": "f56cd1b93ae1d4a96783a4a1444dffcfb226a6e7cc1a382a16dc36e6a667333c"
     },
     {
       "path": "models/li_2022_scn_hpa/examples/small.ant",
@@ -111,6 +111,26 @@
       "path": "models/li_2022_scn_hpa/interface.json",
       "bytes": 2846524,
       "sha256": "cba360acb6e5b4fda1d0dd526f223698f8a285843f89ab1646528553c7514ade"
+    },
+    {
+      "path": "models/li_2022_scn_hpa/inventory/core-0-199.md",
+      "bytes": 159879,
+      "sha256": "8720e4e53dab44d7da78e280cf3f38cf4a530cbc6b7ccc0ba45e8801c1e1177a"
+    },
+    {
+      "path": "models/li_2022_scn_hpa/inventory/shell-0-199.md",
+      "bytes": 166880,
+      "sha256": "1a5571e32c6e08cdeb43c6e4212c72a7987ff078185aa91ad1072ad8a2f00f7f"
+    },
+    {
+      "path": "models/li_2022_scn_hpa/inventory/shell-200-399.md",
+      "bytes": 170072,
+      "sha256": "556f08b4b7d9ab3dd1f6e5f0bd6bbc5d9dcba41a8273df3fc62cc60f2382e41e"
+    },
+    {
+      "path": "models/li_2022_scn_hpa/inventory/shell-400-599.md",
+      "bytes": 170072,
+      "sha256": "b20c34b13ed0474308dbb6a8c589bc4113694afc5263c1849088d180fa457b3f"
     },
     {
       "path": "models/li_2022_scn_hpa/metadata.json",
@@ -144,13 +164,58 @@
     },
     {
       "path": "models/li_2023_scn_hpa_periphery/MODEL_CARD.md",
-      "bytes": 2213,
-      "sha256": "35f0724c89c210c58f556834c1412c14da191c8edff4190f3f4131300a634351"
+      "bytes": 15632,
+      "sha256": "119907c5e673eadf75cae8a1a452f2d3cfa27e512d7c679241d60e977670ba0a"
     },
     {
       "path": "models/li_2023_scn_hpa_periphery/interface.json",
       "bytes": 5666137,
       "sha256": "e5d6a94a61c98fcf5aa93b2f2150da6777b7ae2146f31e4dcc6863306e12a268"
+    },
+    {
+      "path": "models/li_2023_scn_hpa_periphery/inventory/core-0-199.md",
+      "bytes": 158279,
+      "sha256": "ed8548d69bfef4d53e0132b5c99ea6c54be3ed144c5ee98b5c206d6ccca34bb6"
+    },
+    {
+      "path": "models/li_2023_scn_hpa_periphery/inventory/peripheral-0-199.md",
+      "bytes": 169328,
+      "sha256": "c8fa157cdd2beed8763950da7817b3bc910707b236b9c2f68ddfb00488e1cf1b"
+    },
+    {
+      "path": "models/li_2023_scn_hpa_periphery/inventory/peripheral-200-399.md",
+      "bytes": 172080,
+      "sha256": "8b0c0ae01094aa06875acae0b2a3703c3115b52719921c079c1b8cc9ece1b99d"
+    },
+    {
+      "path": "models/li_2023_scn_hpa_periphery/inventory/peripheral-400-599.md",
+      "bytes": 172080,
+      "sha256": "15997ee2eff5d7afc04293103f0384e3baecd90bb76286a9836524e656d9825b"
+    },
+    {
+      "path": "models/li_2023_scn_hpa_periphery/inventory/peripheral-600-799.md",
+      "bytes": 172080,
+      "sha256": "512fac5d05e7f90def21425d09138ef46be6a17dbceb1e4c5600eea935458630"
+    },
+    {
+      "path": "models/li_2023_scn_hpa_periphery/inventory/peripheral-800-999.md",
+      "bytes": 172080,
+      "sha256": "1c9bbd830e626f986f670436d5d4d670d2194e61a146668a41342d3da6ca5092"
+    },
+    {
+      "path": "models/li_2023_scn_hpa_periphery/inventory/shell-0-199.md",
+      "bytes": 165280,
+      "sha256": "37ef84860e2702d483ab1b5c096c22337407f6096b0fd1016b8e9746a3073aa1"
+    },
+    {
+      "path": "models/li_2023_scn_hpa_periphery/inventory/shell-200-399.md",
+      "bytes": 168472,
+      "sha256": "152c3bdd68589ae6ab061a72f836f70256821ba06c0cd208cf259243a3bb77c3"
+    },
+    {
+      "path": "models/li_2023_scn_hpa_periphery/inventory/shell-400-599.md",
+      "bytes": 168472,
+      "sha256": "4d81641f48b741f4c91654f38ab48139b495ae394ac6420d9d7329297be311dc"
     },
     {
       "path": "models/li_2023_scn_hpa_periphery/metadata.json",
@@ -209,13 +274,28 @@
     },
     {
       "path": "models/li_2024_gcn2_hpa/MODEL_CARD.md",
-      "bytes": 2703,
-      "sha256": "dcf0591fb9d321bdab4d78302d7c11ca42e0ce3af8632f7f3b2dcbdbf1cfeb5b"
+      "bytes": 13895,
+      "sha256": "43fc6a6176a48f00a6ba24a62f3297acf0fc6a43199ebb69b43dd8fa4b421158"
     },
     {
       "path": "models/li_2024_gcn2_hpa/interface.json",
       "bytes": 6248538,
       "sha256": "bda014eda99c06bce9148db1be2f575a52fca56f843dbd8ab6175fbc638d4818"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/inventory/cell-0-199.md",
+      "bytes": 203488,
+      "sha256": "01d18b423a0543fdab1869991f1098ec4b19c9235e8e4158ad9ae5ed584556a3"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/inventory/cell-200-399.md",
+      "bytes": 207670,
+      "sha256": "4b379598e6f023778208636a15cae81904d41a3cd583eefd5c6868388a10c9a3"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/inventory/cell-400-499.md",
+      "bytes": 103970,
+      "sha256": "3dcdc31c25bd84ccdaeb7d4d51c35374542b1ebbb1abfbc5adf8ab1efafe3c9c"
     },
     {
       "path": "models/li_2024_gcn2_hpa/metadata.json",
@@ -474,8 +554,8 @@
     },
     {
       "path": "models/lu_2024_temperature_circadian/MODEL_CARD.md",
-      "bytes": 1946,
-      "sha256": "0c10633552b3cb1a972a1f1d9fa844da4abf76accc05f97f600fae2f58fa4b7a"
+      "bytes": 7074,
+      "sha256": "021a915ccb5741e860fa077d1b896d082ac41908f1dfc54ecc65b746878a7a25"
     },
     {
       "path": "models/lu_2024_temperature_circadian/interface.json",
@@ -509,8 +589,8 @@
     },
     {
       "path": "models/pierre_2017_hepato_hpa_renal/MODEL_CARD.md",
-      "bytes": 2312,
-      "sha256": "8224ae31bbc7a56c611f0e5b7fbe86c2db8053de0c35bec1fbda9eb0839b793d"
+      "bytes": 10725,
+      "sha256": "068bb5e3530aefd7c541ba832dcf6c514a2347c888872c50e680a8f05be51fe2"
     },
     {
       "path": "models/pierre_2017_hepato_hpa_renal/interface.json",
@@ -544,8 +624,8 @@
     },
     {
       "path": "models/rao_2017_hpa_variability/MODEL_CARD.md",
-      "bytes": 2311,
-      "sha256": "7ca147f3ffdfe7f2e993ad3c1d6c6ff7e196cdd9788208e70056d5444beb6152"
+      "bytes": 7960,
+      "sha256": "333d2e2a4f2274348304361ba85351768df342fd661c91cbcc3a071d8c634bf6"
     },
     {
       "path": "models/rao_2017_hpa_variability/interface.json",
@@ -589,8 +669,8 @@
     },
     {
       "path": "models/rao_2018_chronopharmacology/MODEL_CARD.md",
-      "bytes": 2480,
-      "sha256": "b5927670b5f175a975531164dd966599cd23813bf9fc6f0dfae04235c1068fbd"
+      "bytes": 12141,
+      "sha256": "2158aeb65bf79c1dfaab7ad035faf4e8e79ea160ea41fab4f37105aa4f7eef5e"
     },
     {
       "path": "models/rao_2018_chronopharmacology/interface.json",
@@ -884,8 +964,8 @@
     },
     {
       "path": "models/rao_2019_allostatic_hpa/MODEL_CARD.md",
-      "bytes": 2303,
-      "sha256": "bd2bb0790ec762eed6cc7587f9e57355885ec4f6655051e68e03007bced1a7e9"
+      "bytes": 13016,
+      "sha256": "47b9fe6b77b43b59f5f3ba3527159ba6e271a019eeb0da17cb0cc2acdbfba04b"
     },
     {
       "path": "models/rao_2019_allostatic_hpa/interface.json",
@@ -1349,8 +1429,8 @@
     },
     {
       "path": "models/scherholz_2020_sex_chronopharm/MODEL_CARD.md",
-      "bytes": 2421,
-      "sha256": "07e062cd1ec11abaf6bb0ecdedb3617358da7474360bce7481df3cd9e3bd70b8"
+      "bytes": 10402,
+      "sha256": "54ed94bc533f0ffb55a5b9a1c222dff1432f710021e5ddcad6a22eb447f2ff76"
     },
     {
       "path": "models/scherholz_2020_sex_chronopharm/interface.json",
@@ -1601,6 +1681,11 @@
       "path": "scripts/build_interfaces.py",
       "bytes": 6645,
       "sha256": "63af15a0904a317d079ddbf683bb092ad8476f8181a7efa7619f7972a69967ea"
+    },
+    {
+      "path": "scripts/build_model_cards.py",
+      "bytes": 17665,
+      "sha256": "893d58488f6ff12033ab534bdd4368d79d058e73eac7090a114c7976ce6e5b0e"
     },
     {
       "path": "scripts/build_release.py",

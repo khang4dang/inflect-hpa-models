@@ -6,6 +6,8 @@ Scherholz ML, Rao RT, Androulakis IP. Modeling inter-sex and inter-individual va
 
 [Metadata and implementation notes](metadata.json) · [Provenance and checksums](provenance.json)
 
+[States](#states) · [Reactions](#reactions) · [Rate rules](#rate-rules) · [Verification](#verification) · [Remaining checks](#remaining-checks)
+
 ## Model and protocol
 
 The default B3/IV model is a zero-drug reference with a recorded equilibrated state. Light events repeat daily from hour 7 to 21, and dose events follow the selected protocol. The paired files preserve full initial-value precision. The inherited parameter candidates are `IC50 = 26.2` and `KM = 0.1`. B3 and B4 protocols are distinguished from the F3 equation interpretation.
@@ -23,10 +25,149 @@ The [Antimony](model.ant) and [SBML](model.xml) files describe the same reaction
 - Rodent corticosterone and HPA/receptor trajectories
 - Normalized drug delivery and exposure states
 
+<!-- begin generated inventory -->
+
+## Default model inventory
+
+| States | Reaction species | Reactions | Rate rules | Assignment rules | Events |
+| --- | --- | --- | --- | --- | --- |
+| 15 | 8 | 15 | 7 | 0 | 2 |
+
+Each state is counted once. Rate-rule targets are included in the state count. Assignment rules compute derived quantities, and events apply scheduled changes.
+
+### States
+
+| State ID | Initial value | Updated by |
+| --- | --- | --- |
+| `CRH` | 1.89212126355974 | Reactions |
+| `ACTH` | 1.06984305089457 | Reactions |
+| `CORT` | 0.729138034262535 | Reactions |
+| `GRmRNA` | 22.843313945176 | Reactions |
+| `GR` | 483.495511095245 | Reactions |
+| `GRbound` | 2.30464922637461 | Reactions |
+| `GRboundN` | 5.19686764837834 | Reactions |
+| `GC` | 0 | Reactions |
+| `light1` | 0.0632916071021441 | Rate rule |
+| `light2` | 0.237974365390966 | Rate rule |
+| `light3` | 0.479020329987112 | Rate rule |
+| `dark1` | 0.936708392897856 | Rate rule |
+| `dark2` | 0.762025634609034 | Rate rule |
+| `dark3` | 0.520979670012887 | Rate rule |
+| `light_effect` | 0.0801773114929413 | Rate rule |
+
+### Reactions
+
+A dash marks an empty role. Modifiers influence the rate without being consumed. Kinetic laws are listed by reaction ID in [model.ant](model.ant).
+
+| Reaction ID | Reactant | Product | SBML modifiers |
+| --- | --- | --- | --- |
+| `CRH_production` | — | `CRH` | `GRboundN` |
+| `CRH_clearance` | `CRH` | — | — |
+| `ACTH_production` | — | `ACTH` | `CRH`, `GRboundN` |
+| `ACTH_clearance` | `ACTH` | — | — |
+| `CORT_production` | — | `CORT` | `ACTH` |
+| `CORT_clearance` | `CORT` | — | — |
+| `GR_transcription` | — | `GRmRNA` | `GRboundN` |
+| `GR_mRNA_degradation` | `GRmRNA` | — | — |
+| `GR_translation` | — | `GR` | `GRmRNA` |
+| `GR_degradation` | `GR` | — | — |
+| `GR_CORT_binding` | `GR` | `GRbound` | `CORT` |
+| `GR_GC_binding` | `GR` | `GRbound` | `GC` |
+| `GR_nuclear_translocation` | `GRbound` | `GRboundN` | — |
+| `GR_recycling` | `GRboundN` | `GR` | — |
+| `GC_elimination` | `GC` | — | — |
+
+### Rate rules
+
+| State ID | Derivative per hour |
+| --- | --- |
+| `light1` | `kt*(light_input-light1)` |
+| `light2` | `kt*(light1-light2)` |
+| `light3` | `kt*(light2-light3)` |
+| `dark1` | `kt*(1-light_input-dark1)` |
+| `dark2` | `kt*(dark1-dark2)` |
+| `dark3` | `kt*(dark2-dark3)` |
+| `light_effect` | `kus*light3^n/(KM^n+light3^n)-kdeg_effect*light_effect*(1+keff*dark3)` |
+
+### Other protocols
+
+<details>
+
+<summary>Show protocol files and inventory differences</summary>
+
+Counts are per file. Protocols with the same state IDs, reaction IDs and rate-rule targets are grouped. Each link opens the corresponding Antimony file for the exact rate laws, inputs and events.
+
+**16 states · 16 reactions · 7 rate rules**
+
+Added states `GC_GIT`. Added reactions `GC_absorption`.
+
+[protocols/B3_fast_boundary](variants/protocols/B3_fast_boundary/model.ant) · [protocols/B3_fast_daily4](variants/protocols/B3_fast_daily4/model.ant) · [protocols/B3_fast_zero](variants/protocols/B3_fast_zero/model.ant)
+
+**15 states · 15 reactions · 7 rate rules**
+
+Identifiers match the default model.
+
+[protocols/B3_iv_boundary](variants/protocols/B3_iv_boundary/model.ant) · [protocols/B3_iv_daily4](variants/protocols/B3_iv_daily4/model.ant)
+
+**21 states · 23 reactions · 7 rate rules**
+
+Added states `GC_GIT`, `TC1`, `TC2`, `TC3`, `TC4`, `TC5`. Added reactions `GC_delayed_absorption`, `GC_gut_depletion`, `GC_transit_exit`, `GC_transit_to_TC1`, `GC_transit_to_TC2`, `GC_transit_to_TC3`, `GC_transit_to_TC4`, `GC_transit_to_TC5`.
+
+[protocols/B3_slow_boundary](variants/protocols/B3_slow_boundary/model.ant) · [protocols/B3_slow_daily4](variants/protocols/B3_slow_daily4/model.ant) · [protocols/B3_slow_zero](variants/protocols/B3_slow_zero/model.ant)
+
+**18 states · 16 reactions · 9 rate rules**
+
+Added states `GC_GIT`, `dark4`, `light4`. Added reactions `GC_absorption`. Added rule targets `dark4`, `light4`.
+
+[protocols/B4_fast_boundary](variants/protocols/B4_fast_boundary/model.ant) · [protocols/B4_fast_daily4](variants/protocols/B4_fast_daily4/model.ant) · [protocols/B4_fast_zero](variants/protocols/B4_fast_zero/model.ant)
+
+**17 states · 15 reactions · 9 rate rules**
+
+Added states `dark4`, `light4`. Added rule targets `dark4`, `light4`.
+
+[protocols/B4_iv_boundary](variants/protocols/B4_iv_boundary/model.ant) · [protocols/B4_iv_daily4](variants/protocols/B4_iv_daily4/model.ant) · [protocols/B4_iv_zero](variants/protocols/B4_iv_zero/model.ant)
+
+**23 states · 23 reactions · 9 rate rules**
+
+Added states `GC_GIT`, `TC1`, `TC2`, `TC3`, `TC4`, `TC5`, `dark4`, `light4`. Added reactions `GC_delayed_absorption`, `GC_gut_depletion`, `GC_transit_exit`, `GC_transit_to_TC1`, `GC_transit_to_TC2`, `GC_transit_to_TC3`, `GC_transit_to_TC4`, `GC_transit_to_TC5`. Added rule targets `dark4`, `light4`.
+
+[protocols/B4_slow_boundary](variants/protocols/B4_slow_boundary/model.ant) · [protocols/B4_slow_daily4](variants/protocols/B4_slow_daily4/model.ant) · [protocols/B4_slow_zero](variants/protocols/B4_slow_zero/model.ant)
+
+</details>
+
 ## Verification
 
-The [export report](../../docs/validation_report.json) covers the Antimony and SBML representations, initial values, identifiers, and events.
+### Current reaction files
+
+**Format checks passed for all 18 pairs.** Antimony was compiled and compared with the paired SBML. The [export report](../../docs/validation_report.json) covers species, reaction participants, modifiers, kinetic laws, initial values, rules and events. No errors or warnings were recorded in these checks.
+
+**All 1,320 derivative comparisons passed.** Reaction balances were compared with the [original rate rules](https://github.com/khang4dang/inflect-hpa-models/tree/dc571b4bda1428f08ae628699222a7a0134e0bdf/models/scherholz_2020_sex_chronopharm) at the initial state and three seeded test states. The [balance report](../../docs/process_comparison.json) uses the absolute difference divided by one plus the absolute reference value.
+
+| Scope | Comparisons | Largest scaled difference | Tolerance |
+| --- | --- | --- | --- |
+| Default model | 60 | 2.178e-16 | 1e-11 |
+| Default and 17 additional exports | 1,320 | 1.523e-15 | 1e-11 |
+
+**Trajectory comparisons passed.** All states were sampled every 15 minutes in CVODE. The [trajectory report](../../docs/smoke_report.json) records the largest scaled differences between formats (tolerance 1e-7) and against the original rate-rule trajectories (tolerance 1e-6).
+
+| Protocol | States | Hours | Samples | Between formats | Against original |
+| --- | --- | --- | --- | --- | --- |
+| Default model | 15 | 24 | 97 | 0 | 1.163e-13 |
+| [B3_slow_daily4](variants/protocols/B3_slow_daily4/model.ant) | 21 | 48 | 193 | 0 | 3.129e-13 |
+
+<!-- end generated inventory -->
 
 ### Archived numerical checks
 
 All 18 archived B3/B4 SBML/CVODE/Radau/roundtrip comparisons passed after the initial-value serialization correction, with maximum scaled error 2.385e-9. The verification window was 48 hours. F3 has derivative-level checks.
+
+### Remaining checks
+
+| Check | Why it remains open and what would resolve it |
+|---|---|
+| Remaining drug-delivery trajectories | The default and one slow oral protocol were simulated in the current trajectory check. The other 16 exports have balance and format checks. Their time courses across doses and boundary events remain to be compared. |
+| Confirm receptor translocation and initial conditions | Equation 7 leaves `R` undefined. B3 and B4 use bound receptor. All six tests of the free-receptor F3 interpretation failed dynamically. The intended symbol, `IC50`, `KM`, and complete starting state need to be confirmed from the original implementation. |
+| Recover the nominal and chronic cohorts | The original parameter arrays and cohort sizes are missing. The primary amplitude convention yielded no female-band candidates among 32,768 candidates. Parameter bounds and the amplitude convention are needed for the sex-specific comparisons. |
+| Resolve responses that did not repeat daily | Of 882 archived treatments, 39 initially failed the 24-hour repeatability check. Longer runs resolved 21, leaving 18 non-daily responses. The original settling criterion and treatment of these cases in population summaries need to be established. |
+
+Study-specific assumptions and original source records are listed in [metadata.json](metadata.json).

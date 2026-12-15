@@ -6,6 +6,8 @@ Li Y, Androulakis IP. Light entrainment of the SCN circadian clock and implicati
 
 [Metadata and implementation notes](metadata.json) · [Provenance and checksums](provenance.json)
 
+[States](#states) · [Reactions](#reactions) · [Rate rules](#rate-rules) · [Verification](#verification) · [Remaining checks](#remaining-checks)
+
 ## Model and protocol
 
 This 23-state model combines an eight-state core oscillator, an eight-state shell oscillator, and seven HPA and receptor states. All states start at one. The defaults are `light_intensity = 0.04`, `period = 24` hours, and `photoperiod = 12` hours. The recurring light event first switches off at hour 12. Jet-lag, shift-work, and staged coupling studies use explicit protocol schedules.
@@ -23,10 +25,145 @@ The [Antimony](model.ant) and [SBML](model.xml) files describe the same reaction
 - Clock transcripts/proteins, VIP and AVP
 - CRH, ACTH, rodent corticosterone and receptor states
 
+<!-- begin generated inventory -->
+
+## Default model inventory
+
+| States | Reaction species | Reactions | Rate rules | Assignment rules | Events |
+| --- | --- | --- | --- | --- | --- |
+| 23 | 23 | 59 | 0 | 0 | 1 |
+
+Each state is counted once. Rate-rule targets are included in the state count. Assignment rules compute derived quantities, and events apply scheduled changes.
+
+### States
+
+| State ID | Initial value | Updated by |
+| --- | --- | --- |
+| `PerCry_mRNA_core` | 1 | Reactions |
+| `PER_CRY_core` | 1 | Reactions |
+| `nucPER_CRY_core` | 1 | Reactions |
+| `Bmal1_mRNA_core` | 1 | Reactions |
+| `BMAL1_core` | 1 | Reactions |
+| `nucBMAL1_core` | 1 | Reactions |
+| `CLOCK_BMAL1_core` | 1 | Reactions |
+| `VIP` | 1 | Reactions |
+| `PerCry_mRNA_shell` | 1 | Reactions |
+| `PER_CRY_shell` | 1 | Reactions |
+| `nucPER_CRY_shell` | 1 | Reactions |
+| `Bmal1_mRNA_shell` | 1 | Reactions |
+| `BMAL1_shell` | 1 | Reactions |
+| `nucBMAL1_shell` | 1 | Reactions |
+| `CLOCK_BMAL1_shell` | 1 | Reactions |
+| `AVP` | 1 | Reactions |
+| `CRH` | 1 | Reactions |
+| `ACTH` | 1 | Reactions |
+| `CORT` | 1 | Reactions |
+| `GRmRNA` | 1 | Reactions |
+| `GR` | 1 | Reactions |
+| `DR` | 1 | Reactions |
+| `DRN` | 1 | Reactions |
+
+### Reactions
+
+A dash marks an empty role. Modifiers influence the rate without being consumed. Kinetic laws are listed by reaction ID in [model.ant](model.ant).
+
+| Reaction ID | Reactant | Product | SBML modifiers |
+| --- | --- | --- | --- |
+| `PerCry_mRNA_core_light_induction` | — | `PerCry_mRNA_core` | — |
+| `PerCry_mRNA_core_transcription` | — | `PerCry_mRNA_core` | `CLOCK_BMAL1_core`, `VIP`, `nucPER_CRY_core` |
+| `PerCry_mRNA_core_decay` | `PerCry_mRNA_core` | — | — |
+| `Bmal1_mRNA_core_transcription` | — | `Bmal1_mRNA_core` | `nucPER_CRY_core` |
+| `Bmal1_mRNA_core_decay` | `Bmal1_mRNA_core` | — | — |
+| `PER_CRY_core_translation` | — | `PER_CRY_core` | `PerCry_mRNA_core` |
+| `PER_CRY_core_nuclear_import` | `PER_CRY_core` | `nucPER_CRY_core` | — |
+| `PER_CRY_core_nuclear_export` | `nucPER_CRY_core` | `PER_CRY_core` | — |
+| `BMAL1_core_translation` | — | `BMAL1_core` | `Bmal1_mRNA_core` |
+| `BMAL1_core_nuclear_import` | `BMAL1_core` | `nucBMAL1_core` | — |
+| `BMAL1_core_nuclear_export` | `nucBMAL1_core` | `BMAL1_core` | — |
+| `CLOCK_BMAL1_core_formation` | `nucBMAL1_core` | `CLOCK_BMAL1_core` | — |
+| `CLOCK_BMAL1_core_dissociation` | `CLOCK_BMAL1_core` | `nucBMAL1_core` | — |
+| `PER_CRY_core_degradation` | `PER_CRY_core` | — | — |
+| `nucPER_CRY_core_degradation` | `nucPER_CRY_core` | — | — |
+| `BMAL1_core_degradation` | `BMAL1_core` | — | — |
+| `nucBMAL1_core_degradation` | `nucBMAL1_core` | — | — |
+| `CLOCK_BMAL1_core_degradation` | `CLOCK_BMAL1_core` | — | — |
+| `PerCry_mRNA_shell_transcription` | — | `PerCry_mRNA_shell` | `CLOCK_BMAL1_shell`, `VIP`, `nucPER_CRY_shell` |
+| `PerCry_mRNA_shell_decay` | `PerCry_mRNA_shell` | — | — |
+| `Bmal1_mRNA_shell_transcription` | — | `Bmal1_mRNA_shell` | `nucPER_CRY_shell` |
+| `Bmal1_mRNA_shell_decay` | `Bmal1_mRNA_shell` | — | — |
+| `PER_CRY_shell_translation` | — | `PER_CRY_shell` | `PerCry_mRNA_shell` |
+| `PER_CRY_shell_nuclear_import_loss` | `PER_CRY_shell` | — | — |
+| `PER_CRY_shell_nuclear_import_gain` | — | `nucPER_CRY_shell` | `PER_CRY_shell` |
+| `PER_CRY_shell_nuclear_export_loss` | `nucPER_CRY_shell` | — | — |
+| `PER_CRY_shell_nuclear_export_gain` | — | `PER_CRY_shell` | `nucPER_CRY_shell` |
+| `BMAL1_shell_translation` | — | `BMAL1_shell` | `Bmal1_mRNA_shell` |
+| `BMAL1_shell_nuclear_import_loss` | `BMAL1_shell` | — | — |
+| `BMAL1_shell_nuclear_import_gain` | — | `nucBMAL1_shell` | `BMAL1_shell` |
+| `BMAL1_shell_nuclear_export_loss` | `nucBMAL1_shell` | — | — |
+| `BMAL1_shell_nuclear_export_gain` | — | `BMAL1_shell` | `nucBMAL1_shell` |
+| `CLOCK_BMAL1_shell_formation_loss` | `nucBMAL1_shell` | — | — |
+| `CLOCK_BMAL1_shell_formation_gain` | — | `CLOCK_BMAL1_shell` | `nucBMAL1_shell` |
+| `CLOCK_BMAL1_shell_dissociation_loss` | `CLOCK_BMAL1_shell` | — | — |
+| `CLOCK_BMAL1_shell_dissociation_gain` | — | `nucBMAL1_shell` | `CLOCK_BMAL1_shell` |
+| `PER_CRY_shell_degradation` | `PER_CRY_shell` | — | — |
+| `nucPER_CRY_shell_degradation` | `nucPER_CRY_shell` | — | — |
+| `BMAL1_shell_degradation` | `BMAL1_shell` | — | — |
+| `nucBMAL1_shell_degradation` | `nucBMAL1_shell` | — | — |
+| `CLOCK_BMAL1_shell_degradation` | `CLOCK_BMAL1_shell` | — | — |
+| `VIP_production` | — | `VIP` | `PER_CRY_core` |
+| `VIP_clearance` | `VIP` | — | — |
+| `AVP_production` | — | `AVP` | `PER_CRY_shell` |
+| `AVP_clearance` | `AVP` | — | — |
+| `CRH_production` | — | `CRH` | `DRN` |
+| `CRH_clearance` | `CRH` | — | `AVP` |
+| `ACTH_production` | — | `ACTH` | `CRH`, `DRN` |
+| `ACTH_clearance` | `ACTH` | — | — |
+| `CORT_production` | — | `CORT` | `ACTH` |
+| `CORT_clearance` | `CORT` | — | — |
+| `GRmRNA_transcription` | — | `GRmRNA` | `DRN` |
+| `GRmRNA_decay` | `GRmRNA` | — | — |
+| `GR_translation` | — | `GR` | `GRmRNA` |
+| `GR_corticosterone_binding` | `GR` | `DR` | `CORT` |
+| `GR_degradation` | `GR` | — | — |
+| `DR_nuclear_import` | `DR` | `DRN` | — |
+| `GR_recycling` | `DRN` | `GR` | — |
+| `DRN_turnover` | `DRN` | — | — |
+
+### Rate rules
+
+None. All state derivatives are determined by reaction stoichiometry and kinetic laws.
+
 ## Verification
 
-The [export report](../../docs/validation_report.json) covers the Antimony and SBML representations, initial values, identifiers, and events.
+### Current reaction files
+
+**Format checks passed for the default pair.** Antimony was compiled and compared with the paired SBML. The [export report](../../docs/validation_report.json) covers species, reaction participants, modifiers, kinetic laws, initial values, rules and events. No errors or warnings were recorded in these checks.
+
+**All 92 derivative comparisons passed.** Reaction balances were compared with the [original rate rules](https://github.com/khang4dang/inflect-hpa-models/tree/dc571b4bda1428f08ae628699222a7a0134e0bdf/models/li_2021_scn_hpa) at the initial state and three seeded test states. The [balance report](../../docs/process_comparison.json) uses the absolute difference divided by one plus the absolute reference value.
+
+| Scope | Comparisons | Largest scaled difference | Tolerance |
+| --- | --- | --- | --- |
+| Default model | 92 | 1.634e-16 | 1e-11 |
+
+**Trajectory comparisons passed.** All states were sampled every 15 minutes in CVODE. The [trajectory report](../../docs/smoke_report.json) records the largest scaled differences between formats (tolerance 1e-7) and against the original rate-rule trajectories (tolerance 1e-6).
+
+| Protocol | States | Hours | Samples | Between formats | Against original |
+| --- | --- | --- | --- | --- | --- |
+| Default model | 23 | 24 | 97 | 0 | 2.512e-14 |
+
+<!-- end generated inventory -->
 
 ### Archived numerical checks
 
 The archived implementation passed 60 derivative fixtures, with maximum scaled error 8.338e-16. The nominal DOP853/Radau comparison had maximum scaled error 4.1095e-8. Nominal Antimony/SBML transport was also executed.
+
+### Remaining checks
+
+| Check | Why it remains open and what would resolve it |
+|---|---|
+| Shift-work and jet-lag trajectories | The 24-hour comparison covers the recurring baseline. Light shifts and recovery over several days require explicit changes to the light schedule and a separate comparison with the reference solver. |
+| Equation versions | The binding coefficient is 0.03 in the printed table and 0.00329 in the recovered code. The transcription denominator and nuclear receptor loss also differ. Each figure needs to be matched to the equations used to generate it. |
+| Figures 4 and 7 | The Figure 4 traces could represent peptides or transcripts. The Figure 7 time axis and light-shift onset also need confirmation. The plotting variables and original time arrays are needed to compare the same quantities. |
+| Population recovery after light shifts | The archived source replay recovered all 2,404 recovery values. Only 421 independent estimates agreed within 0.1 day. Phase wrapping, missing crossings and the required duration of recovery need to be fixed before the refined trajectories are rescored. |
+
+Study-specific assumptions and original source records are listed in [metadata.json](metadata.json).
