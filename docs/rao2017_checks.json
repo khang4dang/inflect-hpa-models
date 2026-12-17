@@ -1,8 +1,8 @@
 {
   "status": "pass",
   "sha256": {
-    "model.ant": "59a7ae7ae56a3f299b40d65b5b8e720ecaad2e8b68ca398dc7f13beec24ebbdb",
-    "model.xml": "2b6bd409cdb1a7bf348522ed888885e9b14ca9518f6bcd74c129d6bccc58083e"
+    "model.ant": "0b7d0376b5b139cfb40e0a3a03df4d68af901dc78597045be0463234107fb7c1",
+    "model.xml": "9d891a6b25254ce4435890e67909688f31fd9b2651c45fcf78aab87c0d278dfc"
   },
   "reference": "Independent LSODA balances with exact switch and pulse segmentation",
   "test": "CVODE for Antimony converted to SBML and for packaged SBML",
@@ -35,8 +35,8 @@
         },
         "stress": {
           "pre_event_max_scaled_error": 0.0,
-          "response_max_scaled_error": 2.7929471029653427e-09,
-          "delta_auc_abs_error": 1.238453783969362e-10
+          "response_max_scaled_error": 2.7882095581115532e-09,
+          "delta_auc_abs_error": 2.6663338204002685e-11
         }
       },
       "sbml": {
@@ -49,8 +49,8 @@
         },
         "stress": {
           "pre_event_max_scaled_error": 0.0,
-          "response_max_scaled_error": 2.7929471029653427e-09,
-          "delta_auc_abs_error": 1.238453783969362e-10
+          "response_max_scaled_error": 2.7882095581115532e-09,
+          "delta_auc_abs_error": 2.6663338204002685e-11
         }
       },
       "ACTH_reference_delta_auc": 0.9156357578459513,
@@ -78,8 +78,8 @@
         },
         "stress": {
           "pre_event_max_scaled_error": 0.0,
-          "response_max_scaled_error": 2.2660058310138086e-09,
-          "delta_auc_abs_error": 1.19234444539984e-09
+          "response_max_scaled_error": 2.2469027839868428e-09,
+          "delta_auc_abs_error": 1.4247436563863403e-09
         }
       },
       "sbml": {
@@ -92,8 +92,8 @@
         },
         "stress": {
           "pre_event_max_scaled_error": 0.0,
-          "response_max_scaled_error": 2.2660058310138086e-09,
-          "delta_auc_abs_error": 1.19234444539984e-09
+          "response_max_scaled_error": 2.2469027839868428e-09,
+          "delta_auc_abs_error": 1.4247436563863403e-09
         }
       },
       "ACTH_reference_delta_auc": 1.003549401015916,
@@ -121,8 +121,8 @@
         },
         "stress": {
           "pre_event_max_scaled_error": 0.0,
-          "response_max_scaled_error": 1.3177615039948653e-09,
-          "delta_auc_abs_error": 7.443698990527992e-10
+          "response_max_scaled_error": 1.295676271553321e-09,
+          "delta_auc_abs_error": 3.707074647252284e-10
         }
       },
       "sbml": {
@@ -135,8 +135,8 @@
         },
         "stress": {
           "pre_event_max_scaled_error": 0.0,
-          "response_max_scaled_error": 1.3177615039948653e-09,
-          "delta_auc_abs_error": 7.443698990527992e-10
+          "response_max_scaled_error": 1.295676271553321e-09,
+          "delta_auc_abs_error": 3.707074647252284e-10
         }
       },
       "ACTH_reference_delta_auc": 1.163721988667241,
@@ -164,8 +164,8 @@
         },
         "stress": {
           "pre_event_max_scaled_error": 0.0,
-          "response_max_scaled_error": 2.6742742480725258e-08,
-          "delta_auc_abs_error": 1.0702747132995682e-08
+          "response_max_scaled_error": 2.669877348951462e-08,
+          "delta_auc_abs_error": 1.0369509029217738e-08
         }
       },
       "sbml": {
@@ -178,8 +178,8 @@
         },
         "stress": {
           "pre_event_max_scaled_error": 0.0,
-          "response_max_scaled_error": 2.6742742480725258e-08,
-          "delta_auc_abs_error": 1.0702747132995682e-08
+          "response_max_scaled_error": 2.669877348951462e-08,
+          "delta_auc_abs_error": 1.0369509029217738e-08
         }
       },
       "ACTH_reference_delta_auc": 1.5019810796007773,
@@ -207,8 +207,8 @@
         },
         "stress": {
           "pre_event_max_scaled_error": 0.0,
-          "response_max_scaled_error": 2.6986816354722677e-08,
-          "delta_auc_abs_error": 1.0422729790349194e-08
+          "response_max_scaled_error": 2.6995432475990618e-08,
+          "delta_auc_abs_error": 1.027838569811479e-08
         }
       },
       "sbml": {
@@ -221,8 +221,8 @@
         },
         "stress": {
           "pre_event_max_scaled_error": 0.0,
-          "response_max_scaled_error": 2.6986816354722677e-08,
-          "delta_auc_abs_error": 1.0422729790349194e-08
+          "response_max_scaled_error": 2.6995432475990618e-08,
+          "delta_auc_abs_error": 1.027838569811479e-08
         }
       },
       "ACTH_reference_delta_auc": 1.5407493125881686,
@@ -250,8 +250,8 @@
         },
         "stress": {
           "pre_event_max_scaled_error": 0.0,
-          "response_max_scaled_error": 2.288572686945103e-09,
-          "delta_auc_abs_error": 5.721005891246023e-10
+          "response_max_scaled_error": 2.3528891204301616e-09,
+          "delta_auc_abs_error": 2.074735938606409e-10
         }
       },
       "sbml": {
@@ -264,8 +264,8 @@
         },
         "stress": {
           "pre_event_max_scaled_error": 0.0,
-          "response_max_scaled_error": 2.288572686945103e-09,
-          "delta_auc_abs_error": 5.721005891246023e-10
+          "response_max_scaled_error": 2.3528891204301616e-09,
+          "delta_auc_abs_error": 2.074735938606409e-10
         }
       },
       "ACTH_reference_delta_auc": 2.7953354719203043,

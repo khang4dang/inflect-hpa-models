@@ -35,7 +35,9 @@ CVODE trajectories were sampled every 15 minutes. All 120 default and variant fi
 
 The archived example uses four effective light and dark stages, a squared dark term and full nuclear exit. Of the receptor leaving the nucleus, 49% returns to the free pool. Both earlier paper interpretations are retained as comparison variants. All three pairs passed 196 instantaneous rate comparisons. [Six individual examples](rao2017_checks.json) were also run through hour 4,824 in both formats with untreated, ACTH and acute stress protocols.
 
-**Population replay.** The archived coefficients and saved Figure 10 coordinates were used for an independent RK4 replay. The updated reaction SBML was checked over the final 48 hours for [all 37,372 cases](rao2017_population.json) using hour-4,776 starting states. The day beginning at 4,800 hours was compared with the published results. No response scale was fitted.
+**Acute stress.** The February 2017 equations give an initial signal of 40 in `1 + u`. In the supplementary notation `u = 40 × stressor`, so a pulse of 1 gives a 41-fold increase in synthesis at onset. The ongoing and acute [CRH production reactions](../models/rao_2017_hpa_variability/MODEL_CARD.md#crh-production-during-acute-stress) share nuclear feedback and the same chronic drive. Summing them recovers Eq. 15. The [tests](../tests/test_reaction_semantics.py) cover increments of 1 and 0.1 at all three chronic drives in each format.
+
+**Population replay.** The archived coefficients and saved Figure 10 coordinates were used for an independent RK4 replay. Both reaction formats were checked over the final 48 hours for [all 37,372 cases](rao2017_population.json) using hour-4,776 starting states. The day beginning at 4,800 hours was compared with the published results. No response scale was fitted.
 
 | Result | Male | Female |
 |---|---:|---:|
@@ -47,9 +49,13 @@ The archived example uses four effective light and dark stages, a squared dark t
 | Figure 9 noon ACTH response / replay | 0.8340 / 0.9010 | 1.9213 / 1.9481 |
 | Figure 13 noon stress response / replay | 1.2730 / 1.3702 | 1.8919 / 1.9287 |
 
-The replay used equal weights for distinct plotted coordinates. The saved female parameter matrices contain repeated points and omit other vertices. Figure 12 uses a subset of baseline males and different stressed female populations. Its noon response classifications were therefore compared on its own coordinates. A common stress jump of 1 with a matched chronic control reproduced 15,378 of 15,433 classifications. The baseline means in Figure 4 agree with Table S1. Their difference from Figure 7 remains unresolved.
+The replay used equal weights for distinct plotted coordinates. The saved female parameter matrices contain repeated points and omit other vertices. The baseline means in Figure 4 agree with Table S1. Their difference from Figure 7 remains unresolved.
 
-Figure 10 surface areas declined under both the original axes and scaling by the published Table 1 widths. Neither calculation recovered the caption values. The [model card](../models/rao_2017_hpa_variability/MODEL_CARD.md) distinguishes the recorded equations, challenge assumptions and remaining questions.
+**Individual responses and fitted surfaces.** For stressed females, [least squares fits](../scripts/check_rao2017_surfaces.py) of `kp3` to the 836 and 1,530 Figure 12 points predicted the corresponding 3,956 and 8,546 Figure 10 points. With `x` and `y` denoting standardized `Kp1` and `Kp2`, the basis was `1, x, y, x², xy, y², x²y, xy², y³`. Standardization used only each Figure 12 group. The maximum absolute [prediction error](rao2017_surfaces.json) was below 2 × 10⁻¹⁴. Cyclically shifting the `kp3` values before fitting increased that error to 0.332 and 0.533. The regression describes surface geometry and is separate from the hormone dynamics.
+
+The Figure 12 groups best reproduced the [female rhythms and variability in S1 and S2](../models/rao_2017_hpa_variability/MODEL_CARD.md#female-populations-under-chronic-stress). The [paired simulation check](rao2017_cohorts.json) compared both reaction formats with an independent numerical replay for all 2,366 individuals. Across the 24 stressed responses in Figure 11, using Figure 12 coordinates reduced the root mean square error of the means from 0.02671 to 0.01231 and of the bar half-widths from 0.03719 to 0.00469. A common stress jump of 1 with a matched chronic control reproduced 15,378 of 15,433 Figure 12 noon classifications across the full comparison.
+
+Figure 10 surface areas declined on the original axes and after scaling by the Table 1 widths. Development records describe removing long edges after triangulation. The final scaling and retained faces remain unresolved, as do the [baseline population and male noon response differences](../models/rao_2017_hpa_variability/MODEL_CARD.md#remaining-checks).
 
 ## Rao2018
 
@@ -107,7 +113,7 @@ All 11,894 rates across both 500-cell files and 22 smaller protocols passed unde
 
 ## Reproduce the checks
 
-Use the [Python environment and reference checkout](../README.md#verification). For Rao2019 the published [MATLAB workspace](https://github.com/AndroulakisGrp/RR_Allostasis_HPA) or its repository ZIP is read locally. Without `--archive`, Rao2019 is explicitly marked as skipped. The other checks use the bundled model files and numerical inputs.
+Use the [Python environment and reference checkout](../README.md#verification). For Rao2019 the published [MATLAB workspace](https://github.com/AndroulakisGrp/RR_Allostasis_HPA) or its repository ZIP is read locally. Without `--archive`, Rao2019 is explicitly marked as skipped. The six Rao2017 examples use the bundled files. The separate population checks below require the corresponding arrays.
 
 ```bash
 .venv/bin/python scripts/check_rao2017.py
@@ -115,4 +121,12 @@ Use the [Python environment and reference checkout](../README.md#verification). 
 .venv/bin/python scripts/check_clock_balances.py
 .venv/bin/python scripts/check_network_balances.py --output network_results.json
 .venv/bin/python scripts/check_protocols.py --reference ../hpa-reference --output protocol_results.json
+```
+
+The [Figure 10 replay](../scripts/check_rao2017_population.py), [Figure 12 replay](../scripts/check_rao2017_cohorts.py) and [surface comparison](../scripts/check_rao2017_surfaces.py) describe the required external arrays in their headers. With those inputs under `$DATA`, run the following from the repository root.
+
+```bash
+.venv/bin/python scripts/check_rao2017_population.py --series "$DATA/series" --figure7 "$DATA/figure7.csv"
+.venv/bin/python scripts/check_rao2017_cohorts.py --s1 "$DATA/S1.npz" --s2 "$DATA/S2.npz"
+.venv/bin/python scripts/check_rao2017_surfaces.py --figure10 "$DATA/figure10.npz" --figure12 "$DATA/figure12.npz"
 ```

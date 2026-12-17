@@ -3,24 +3,24 @@
   "model_id": "rao_2017_hpa_variability",
   "source_workspace": "INFLECT_Mechanistic_Model_Replication",
   "canonical_variant": "hpa/archive_four_stage",
-  "canonical_scope": "Four effective stages per light and dark pathway, full nuclear exit, partial receptor recycling and optional ACTH and acute stress challenges.",
+  "canonical_scope": "Ongoing and acute CRH synthesis, four-stage light and dark transit, partial receptor recycling and optional ACTH and stress challenges.",
   "verified_protocol_horizon_hours": 4824,
   "variants": [
     {
       "id": "hpa/archive_four_stage",
       "canonical": true,
-      "source": "Rao and Androulakis (2017), supplemental equations, archived example and saved figure coordinates. Original reaction implementation.",
+      "source": "Rao and Androulakis (2017), supplementary equations, development reports, archived example and saved figure coordinates. The two CRH production reactions sum to the rate in Eq. 15.",
       "files": {
         "model.ant": {
           "path": "model.ant",
-          "sha256": "59a7ae7ae56a3f299b40d65b5b8e720ecaad2e8b68ca398dc7f13beec24ebbdb",
-          "bytes": 3712
+          "sha256": "0b7d0376b5b139cfb40e0a3a03df4d68af901dc78597045be0463234107fb7c1",
+          "bytes": 4157
         },
         "model.xml": {
           "path": "model.xml",
           "generated_from": "model.ant",
-          "sha256": "2b6bd409cdb1a7bf348522ed888885e9b14ca9518f6bcd74c129d6bccc58083e",
-          "bytes": 28569
+          "sha256": "9d891a6b25254ce4435890e67909688f31fd9b2651c45fcf78aab87c0d278dfc",
+          "bytes": 29164
         }
       }
     },

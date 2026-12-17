@@ -70,6 +70,32 @@
           <speciesReference species="CRH" stoichiometry="1" constant="true"/>
         </listOfProducts>
         <listOfModifiers>
+          <modifierSpeciesReference species="DRN"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <divide/>
+              <apply>
+                <times/>
+                <ci> kp1 </ci>
+                <ci> chronic_factor </ci>
+                <ci> Kp1 </ci>
+              </apply>
+              <apply>
+                <plus/>
+                <ci> Kp1 </ci>
+                <ci> DRN </ci>
+              </apply>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="CRH_stress_production" reversible="false">
+        <listOfProducts>
+          <speciesReference species="CRH" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <listOfModifiers>
           <modifierSpeciesReference species="stressor"/>
           <modifierSpeciesReference species="DRN"/>
         </listOfModifiers>
@@ -81,15 +107,8 @@
                 <times/>
                 <ci> kp1 </ci>
                 <ci> chronic_factor </ci>
-                <apply>
-                  <plus/>
-                  <cn type="integer"> 1 </cn>
-                  <apply>
-                    <times/>
-                    <ci> ks </ci>
-                    <ci> stressor </ci>
-                  </apply>
-                </apply>
+                <ci> ks </ci>
+                <ci> stressor </ci>
                 <ci> Kp1 </ci>
               </apply>
               <apply>

@@ -10,8 +10,8 @@
     "metadata": "metadata.json"
   },
   "sha256": {
-    "model.ant": "59a7ae7ae56a3f299b40d65b5b8e720ecaad2e8b68ca398dc7f13beec24ebbdb",
-    "model.xml": "2b6bd409cdb1a7bf348522ed888885e9b14ca9518f6bcd74c129d6bccc58083e"
+    "model.ant": "0b7d0376b5b139cfb40e0a3a03df4d68af901dc78597045be0463234107fb7c1",
+    "model.xml": "9d891a6b25254ce4435890e67909688f31fd9b2651c45fcf78aab87c0d278dfc"
   },
   "sbml": {
     "level": 3,
@@ -48,12 +48,12 @@
     "max_supported_time_hours": null,
     "note": "The runner checks requested duration against finite event schedules. Simulation test durations are recorded in the verification reports."
   },
-  "scope": "Four effective stages per light and dark pathway, full nuclear exit, partial receptor recycling and optional ACTH and acute stress challenges.",
+  "scope": "Ongoing and acute CRH synthesis, four-stage light and dark transit, partial receptor recycling and optional ACTH and stress challenges.",
   "units_note": "Time is measured in hours; hormone and receptor variables use the source model’s numerical scales.",
   "status": {
     "full_paper_replication": false,
     "clinical_validation": false,
-    "scientific_status": "Individual baseline CORT values and challenge responses were compared with the saved figures. The population sampling and Figure 10 area calculation remain open.",
+    "scientific_status": "The unit stress pulse was reconciled with the development equations. Figure 12 individuals reproduce stressed female CORT variability in S1 and S2. Baseline population selection and Figure 10 areas remain open.",
     "packaging_validation": "See ../../docs/validation_report.json and model-specific validation.json where present."
   },
   "composition": {
@@ -62,7 +62,7 @@
     "namespace": "rao_2017_hpa_variability",
     "note": "Modules retain original internal identifiers. Use separate simulator instances; explicit unit, hormone-identity and feedback mappings are required before composition."
   },
-  "reaction_count": 27,
+  "reaction_count": 28,
   "reaction_species_count": 17,
   "rate_rule_count": 0
 }

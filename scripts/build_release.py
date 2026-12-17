@@ -102,9 +102,19 @@ def check_modules():
         if rao["sha256"][name] != sha(ROOT / "models" / rao_id / name):
             raise ValueError(f"Stale Rao2017 verification for {name}")
     population = json.loads((ROOT / "docs/rao2017_population.json").read_text())
-    if (population["status"] != "pass" or population["model_xml_sha256"] != rao["sha256"]["model.xml"]
+    if (population["status"] != "pass" or population["sha256"] != rao["sha256"]
             or sum(row["n"] for row in population["groups"]) != 37372):
         raise ValueError("Missing or stale Rao2017 population comparison")
+    cohorts = json.loads((ROOT / "docs/rao2017_cohorts.json").read_text())
+    surfaces = json.loads((ROOT / "docs/rao2017_surfaces.json").read_text())
+    if (cohorts["status"] != "pass" or cohorts["sha256"] != rao["sha256"]
+            or [(g["chronic_factor"], g["individuals"]) for g in cohorts["groups"]]
+            != [(1.5, 836), (2, 1530)]):
+        raise ValueError("Missing or stale Rao2017 Figure 12 comparison")
+    if (surfaces["status"] != "pass"
+            or [(g["chronic_factor"], g["figure12_count"], g["figure10_count"]) for g in surfaces["groups"]]
+            != [(1.5, 836, 3956), (2, 1530, 8546)]):
+        raise ValueError("Missing Rao2017 Figure 12 to Figure 10 surface check")
     li2022 = json.loads((ROOT / "models/li_2022_scn_hpa/validation.json").read_text())
     for name, expected in li2022["files"].items():
         if sha(ROOT / name) != expected:

@@ -30,12 +30,17 @@ model rao2017_hpa()
   // Photoperiod and challenges. Trigger times are absolute simulation hours.
   kt = 0.92; kus = 1; KM = 0.1; hill = 2; kdeg_effect = 0.92; keff = 25;
   light_signal = 0; next_on = 7; next_off = 21;
+  // A pulse u(0) = 40 in 1 + u corresponds to a unit stressor increment.
+  // The gain ks converts the normalized pulse to excess CRH drive.
   ks = 40; kstress_out = 6.79;
   ACTH_time1 = 1e9; ACTH_time2 = 1e9; ACTH_amount = 0.5;
   stress_time1 = 1e9; stress_time2 = 1e9; stress_amount = 1;
 
   // Hormone synthesis and clearance. DRN mediates negative feedback.
-  CRH_production: => CRH; kp1*chronic_factor*(1+ks*stressor)*Kp1/(Kp1+DRN);
+  // Eq. 15: total synthesis is the sum of the ongoing and acute contributions.
+  // Both experience the same chronic drive and nuclear receptor feedback.
+  CRH_production: => CRH; kp1*chronic_factor*Kp1/(Kp1+DRN);
+  CRH_stress_production: => CRH; kp1*chronic_factor*ks*stressor*Kp1/(Kp1+DRN);
   CRH_clearance: CRH =>; Vd1*CRH*(1+light_effect/(1+light_effect))/(Kd1+CRH);
   ACTH_production: => ACTH; kp2*Kp2*CRH/(Kp2+DRN);
   ACTH_clearance: ACTH =>; Vd2*ACTH/(Kd2+ACTH);
@@ -69,6 +74,7 @@ model rao2017_hpa()
 
   light_on: at(time>=next_on): light_signal=1, next_on=next_on+24;
   light_off: at(time>=next_off): light_signal=0, next_off=next_off+24;
+  // Each independent challenge is compared with a pulse-free run at the same drive.
   ACTH_pulse1: at(time>=ACTH_time1): ACTH=ACTH+ACTH_amount;
   ACTH_pulse2: at(time>=ACTH_time2): ACTH=ACTH+ACTH_amount;
   stress_pulse1: at(time>=stress_time1): stressor=stressor+stress_amount;

@@ -1,0 +1,37 @@
+{
+  "status": "pass",
+  "population": "Female under chronic stress",
+  "protocol": "Fit kp3 by least squares on Figure 12 and predict Figure 10. Standardize Kp1 and Kp2 with Figure 12 means and population SDs separately at each drive.",
+  "basis": [
+    "1",
+    "x",
+    "y",
+    "x^2",
+    "xy",
+    "y^2",
+    "x^2 y",
+    "x y^2",
+    "y^3"
+  ],
+  "control": "Shift Figure 12 kp3 down one row cyclically and refit.",
+  "max_error_threshold": 1e-10,
+  "min_control_error": 0.001,
+  "groups": [
+    {
+      "chronic_factor": 1.5,
+      "figure12_count": 836,
+      "figure10_count": 3956,
+      "shared_predictor_pairs": 0,
+      "max_abs_kp3_error": 5.88418203051333e-15,
+      "shifted_kp3_control_max_abs_error": 0.3322823600467778
+    },
+    {
+      "chronic_factor": 2.0,
+      "figure12_count": 1530,
+      "figure10_count": 8546,
+      "shared_predictor_pairs": 0,
+      "max_abs_kp3_error": 3.774758283725532e-15,
+      "shifted_kp3_control_max_abs_error": 0.5333955315786574
+    }
+  ]
+}

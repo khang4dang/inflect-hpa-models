@@ -13,8 +13,8 @@
       "max_scaled_format_difference": 0.0,
       "tolerance": 1e-07,
       "sha256": {
-        "model.ant": "59a7ae7ae56a3f299b40d65b5b8e720ecaad2e8b68ca398dc7f13beec24ebbdb",
-        "model.xml": "2b6bd409cdb1a7bf348522ed888885e9b14ca9518f6bcd74c129d6bccc58083e"
+        "model.ant": "0b7d0376b5b139cfb40e0a3a03df4d68af901dc78597045be0463234107fb7c1",
+        "model.xml": "9d891a6b25254ce4435890e67909688f31fd9b2651c45fcf78aab87c0d278dfc"
       },
       "reference": "scripts/check_rao2017.py",
       "max_scaled_reference_difference": 2.434750004114355e-08,

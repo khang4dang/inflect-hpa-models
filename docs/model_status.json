@@ -12,12 +12,12 @@
       "short_name": "Rao2017",
       "doi": "10.1210/en.2017-00544",
       "model_identity": "Rao and Androulakis (2017) HPA pathways reconstructed from the article, supplementary methods, archived example and figure data.",
-      "implementation_scope": "17 reaction species, 27 reactions and 6 events. Four light and four dark transit stages drive CRH clearance. Nuclear receptor exit is split into recycling and loss.",
+      "implementation_scope": "17 reaction species, 28 reactions, 0 rate rules and 6 events. Ongoing CRH synthesis and its acute increase share chronic drive and nuclear feedback.",
       "formats": [
         "Antimony",
         "SBML"
       ],
-      "scientific_status": "Individual baseline CORT values and challenge responses were compared with the saved figures. The population sampling and Figure 10 area calculation remain open.",
+      "scientific_status": "The unit stress pulse was reconciled with the development equations. Figure 12 individuals reproduce stressed female CORT variability in S1 and S2. Baseline population selection and Figure 10 areas remain open.",
       "complete_paper_replication": false,
       "clinical_validation": false,
       "packaging_validation": "Paired formats, kinetic laws, event timing, source balances, daily features and four-hour responses are checked. See MODEL_CARD.md."

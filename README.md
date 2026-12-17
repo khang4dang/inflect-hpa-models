@@ -15,7 +15,7 @@ CORT_clearance: CORT =>; Vd3*CORT/(Kd3+CORT);
 
 In the [SBML file](models/rao_2017_hpa_variability/model.xml), ACTH is a modifier of production and CORT is its product. The free receptor is converted to a bound receptor by `GR_CORT_binding`, followed by nuclear translocation and recycling. Each process can be inspected or changed independently.
 
-The simulator combines the reaction rates using their stoichiometry. In Rao2017, light and dark transit, light effects and stress clearance are also reactions. Other modules use rate rules for selected signals and integrated outputs. Scheduled changes such as drug doses and light switches are represented by events.
+The simulator combines the reaction rates using their stoichiometry. In Rao2017, [ongoing and stress-induced CRH synthesis](models/rao_2017_hpa_variability/MODEL_CARD.md#crh-production-during-acute-stress) are separate reactions. Their sum gives total CRH production. Light and dark transit, light effects and stress clearance are also reactions. Other modules use rate rules for selected signals and integrated outputs. Scheduled changes such as drug doses and light switches are represented by events.
 
 ## Models
 
@@ -23,7 +23,7 @@ Select a count to open the corresponding list. The verification section in each 
 
 | Model | States | Reactions | Rate rules | Default model and protocol |
 |---|---:|---:|---:|---|
-| [Rao2017](models/rao_2017_hpa_variability/MODEL_CARD.md) | [17](models/rao_2017_hpa_variability/MODEL_CARD.md#states) | [27](models/rao_2017_hpa_variability/MODEL_CARD.md#reactions) | [0](models/rao_2017_hpa_variability/MODEL_CARD.md#rate-rules) | Four-stage light and dark transit, partial receptor recycling and optional ACTH and stress pulses |
+| [Rao2017](models/rao_2017_hpa_variability/MODEL_CARD.md) | [17](models/rao_2017_hpa_variability/MODEL_CARD.md#states) | [28](models/rao_2017_hpa_variability/MODEL_CARD.md#reactions) | [0](models/rao_2017_hpa_variability/MODEL_CARD.md#rate-rules) | Four-stage light and dark transit, partial receptor recycling and optional ACTH and stress pulses |
 | [Rao2018](models/rao_2018_chronopharmacology/MODEL_CARD.md) | [21](models/rao_2018_chronopharmacology/MODEL_CARD.md#states) | [15](models/rao_2018_chronopharmacology/MODEL_CARD.md#reactions) | [13](models/rao_2018_chronopharmacology/MODEL_CARD.md#rate-rules) | HPA/pharmacology, H3R IV zero-drug reference with a 72-hour schedule |
 | [Rao2019](models/rao_2019_allostatic_hpa/MODEL_CARD.md) | [17](models/rao_2019_allostatic_hpa/MODEL_CARD.md#states) | [14](models/rao_2019_allostatic_hpa/MODEL_CARD.md#reactions) | [10](models/rao_2019_allostatic_hpa/MODEL_CARD.md#rate-rules) | Allostatic HPA dynamics, grid1 author-law reference with a 120-hour schedule |
 | [Scherholz2020](models/scherholz_2020_sex_chronopharm/MODEL_CARD.md) | [15](models/scherholz_2020_sex_chronopharm/MODEL_CARD.md#states) | [15](models/scherholz_2020_sex_chronopharm/MODEL_CARD.md#reactions) | [7](models/scherholz_2020_sex_chronopharm/MODEL_CARD.md#rate-rules) | HPA/pharmacology, B3 IV zero-drug reference |
@@ -74,7 +74,7 @@ The [module interface](docs/MODULE_INTERFACE.md) describes state identifiers, un
 
 The [export checks](docs/validation_report.json) compare reaction participants, modifiers, kinetic laws, initial values, rules, and events in both formats. The [balance checks](docs/process_comparison.json) use [independent equations](scripts/check_rao2017.py) for the updated Rao2017 default. The earlier Rao2017 variants and other exports are compared with the [original rate-rule implementation](https://github.com/khang4dang/inflect-hpa-models/tree/dc571b4bda1428f08ae628699222a7a0134e0bdf). The [trajectory checks](docs/smoke_report.json) compare all states of the seven smaller default models over 24 hours and five additional protocols over 48 to 72 hours.
 
-The [Rao2017 checks](docs/rao2017_checks.json) compare both formats with an independent solver for six examples, including four-hour ACTH and stress responses.
+The [Rao2017 checks](docs/rao2017_checks.json) compare both formats with an independent solver for six examples, including four-hour ACTH and stress responses. The [population checks](models/rao_2017_hpa_variability/MODEL_CARD.md#female-populations-under-chronic-stress) distinguish the 37,372 Figure 10 surface points from the 2,366 stressed female cases in Figure 12.
 
 The [Li2022 reference](reference/li2022/README.md) includes six full-network derivative fixtures and a 49-hour small-network comparison between RoadRunner and SciPy.
 

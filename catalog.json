@@ -8,13 +8,13 @@
       "path": "models/rao_2017_hpa_variability",
       "module": "models/rao_2017_hpa_variability/module.json",
       "states": 17,
-      "reactions": 27,
+      "reactions": 28,
       "rate_rules": 0,
       "formats": [
         "Antimony",
         "SBML"
       ],
-      "scope": "Four effective stages per light and dark pathway, full nuclear exit, partial receptor recycling and optional ACTH and acute stress challenges."
+      "scope": "Ongoing and acute CRH synthesis, four-stage light and dark transit, partial receptor recycling and optional ACTH and stress challenges."
     },
     {
       "id": "rao_2018_chronopharmacology",

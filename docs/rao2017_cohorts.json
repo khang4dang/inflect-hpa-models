@@ -1,0 +1,95 @@
+{
+  "status": "pass",
+  "sha256": {
+    "model.ant": "0b7d0376b5b139cfb40e0a3a03df4d68af901dc78597045be0463234107fb7c1",
+    "model.xml": "9d891a6b25254ce4435890e67909688f31fd9b2651c45fcf78aab87c0d278dfc"
+  },
+  "cohort": "Figure 12 stressed female individuals",
+  "protocol": "Continue 48 h from supplied core states at 4776 h with periodic midnight light. Use 96 quarter-hour samples for a daily cosine fit, pulse stress +1 at 4812 h and integrate CORT differences from matched controls over four hours by Simpson's rule.",
+  "reference": "Independent RK4 replay. Scale CORT and core-state errors by 1 + |reference|.",
+  "simulation": "CVODE",
+  "rtol": 1e-10,
+  "atol": 1e-12,
+  "reference_tolerance": 1e-06,
+  "format_tolerance": 1e-10,
+  "groups": [
+    {
+      "figure": "S1",
+      "chronic_factor": 1.5,
+      "individuals": 836,
+      "antimony": {
+        "pre_event_max_abs": 0.0,
+        "stress_exp_max_abs": 6.090690951587874e-09,
+        "crh_fold_change_max_abs": 1.4210854715202004e-14,
+        "cort_max_scaled": 4.145121987038487e-08,
+        "core_states_max_scaled": 4.145121987038487e-08,
+        "features_max_abs": 8.034444931581675e-08,
+        "noon_delta_auc_max_abs": 8.42028411440765e-08
+      },
+      "sbml": {
+        "pre_event_max_abs": 0.0,
+        "stress_exp_max_abs": 6.090690951587874e-09,
+        "crh_fold_change_max_abs": 1.4210854715202004e-14,
+        "cort_max_scaled": 4.145121987038487e-08,
+        "core_states_max_scaled": 4.145121987038487e-08,
+        "features_max_abs": 8.034444931581675e-08,
+        "noon_delta_auc_max_abs": 8.42028411440765e-08
+      },
+      "format_max_abs": {
+        "cort": 0.0,
+        "core": 0.0,
+        "features": 0.0,
+        "area": 0.0,
+        "response": 0.0
+      },
+      "comparison": {
+        "digitized_columns": 464,
+        "mean_curve_rmse": 0.0040029863266144725,
+        "spread_curve_rmse": 0.0012261534338761193,
+        "noon_delta_auc_mean": 2.603606327928273,
+        "noon_delta_auc_sd": 0.5362618224018578,
+        "published_noon_mean": 2.5845331488372927,
+        "published_noon_bar": 0.5340786840995004
+      }
+    },
+    {
+      "figure": "S2",
+      "chronic_factor": 2.0,
+      "individuals": 1530,
+      "antimony": {
+        "pre_event_max_abs": 0.0,
+        "stress_exp_max_abs": 6.110138395243325e-09,
+        "crh_fold_change_max_abs": 1.4210854715202004e-14,
+        "cort_max_scaled": 3.5105595181092015e-08,
+        "core_states_max_scaled": 3.054806721632145e-08,
+        "features_max_abs": 6.692216913961602e-08,
+        "noon_delta_auc_max_abs": 9.423352764770243e-08
+      },
+      "sbml": {
+        "pre_event_max_abs": 0.0,
+        "stress_exp_max_abs": 6.110138395243325e-09,
+        "crh_fold_change_max_abs": 1.4210854715202004e-14,
+        "cort_max_scaled": 3.5105595181092015e-08,
+        "core_states_max_scaled": 3.054806721632145e-08,
+        "features_max_abs": 6.692216913961602e-08,
+        "noon_delta_auc_max_abs": 9.423352764770243e-08
+      },
+      "format_max_abs": {
+        "cort": 0.0,
+        "core": 0.0,
+        "features": 0.0,
+        "area": 0.0,
+        "response": 0.0
+      },
+      "comparison": {
+        "digitized_columns": 480,
+        "mean_curve_rmse": 0.0038836026571538768,
+        "spread_curve_rmse": 0.0011519957296890545,
+        "noon_delta_auc_mean": 3.154140448599163,
+        "noon_delta_auc_sd": 0.4563036099448098,
+        "published_noon_mean": 3.1321289822131155,
+        "published_noon_bar": 0.45425988149111085
+      }
+    }
+  ]
+}

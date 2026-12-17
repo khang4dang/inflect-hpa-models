@@ -1,6 +1,6 @@
 {
   "check": "antimony_sbml_export_consistency",
-  "checked_at_utc": "2026-12-17T17:36:00.170264+00:00",
+  "checked_at_utc": "2026-12-17T19:49:33.185622+00:00",
   "status": "pass",
   "passed": 124,
   "total": 124,
@@ -775,8 +775,8 @@
       "issues": [],
       "warnings": [],
       "sha256": {
-        "antimony": "59a7ae7ae56a3f299b40d65b5b8e720ecaad2e8b68ca398dc7f13beec24ebbdb",
-        "sbml": "2b6bd409cdb1a7bf348522ed888885e9b14ca9518f6bcd74c129d6bccc58083e"
+        "antimony": "0b7d0376b5b139cfb40e0a3a03df4d68af901dc78597045be0463234107fb7c1",
+        "sbml": "9d891a6b25254ce4435890e67909688f31fd9b2651c45fcf78aab87c0d278dfc"
       },
       "sbml_diagnostics": {
         "antimony": [],
@@ -788,7 +788,7 @@
         "parameters": 38,
         "rules": 0,
         "events": 6,
-        "reactions": 27
+        "reactions": 28
       },
       "metadata_outputs_checked": [
         "CRH",
