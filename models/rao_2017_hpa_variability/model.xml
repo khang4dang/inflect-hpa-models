@@ -8,7 +8,7 @@
     <listOfSpecies>
       <species id="CRH" compartment="system" initialConcentration="0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
       <species id="ACTH" compartment="system" initialConcentration="0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
-      <species id="CORT" compartment="system" initialConcentration="0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="CORT" name="Corticosterone" compartment="system" initialConcentration="0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
       <species id="GRmRNA" compartment="system" initialConcentration="25.8" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
       <species id="GR" compartment="system" initialConcentration="540.7" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
       <species id="DR" compartment="system" initialConcentration="0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
@@ -25,7 +25,7 @@
       <species id="stressor" compartment="system" initialConcentration="0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
     </listOfSpecies>
     <listOfParameters>
-      <parameter id="kp1" value="0.381925841634067" constant="true"/>
+      <parameter id="kp1" name="Basal CRH synthesis coefficient" value="0.381925841634067" constant="true"/>
       <parameter id="Vd1" value="0.349160115657042" constant="true"/>
       <parameter id="Kd1" value="4.3875119800207" constant="true"/>
       <parameter id="kp2" value="0.456119328338128" constant="true"/>
@@ -33,10 +33,34 @@
       <parameter id="Kd2" value="0.848751479345601" constant="true"/>
       <parameter id="Vd3" value="0.724499581144526" constant="true"/>
       <parameter id="Kd3" value="0.180743285128964" constant="true"/>
-      <parameter id="Kp1" value="1.79637679761673" constant="true"/>
-      <parameter id="Kp2" value="2.58928343373777" constant="true"/>
-      <parameter id="kp3" value="0.318481853335974" constant="true"/>
-      <parameter id="chronic_factor" value="1" constant="true"/>
+      <parameter metaid="rao2017_hpa.Kp1" id="Kp1" name="Nuclear receptor feedback on CRH synthesis" value="1.79637679761673" constant="true">
+        <notes>
+          <body xmlns="http://www.w3.org/1999/xhtml">
+            <p>Set Kp1, Kp2 and kp3 together for one individual. Inferred Kp1 ranges for the Figure 10 coordinates are 0.1 to 20 for females and baseline males, 0.1 to 9 for males at 1.5-fold drive and 0.1 to 5 for males at twofold drive. </p>
+          </body>
+        </notes>
+      </parameter>
+      <parameter metaid="rao2017_hpa.Kp2" id="Kp2" name="Nuclear receptor feedback on ACTH synthesis" value="2.58928343373777" constant="true">
+        <notes>
+          <body xmlns="http://www.w3.org/1999/xhtml">
+            <p>The inferred Kp2 range is 0.1 to 6 across the Figure 10 groups. The inferred ranges describe sampling and impose no kinetic limits. </p>
+          </body>
+        </notes>
+      </parameter>
+      <parameter metaid="rao2017_hpa.kp3" id="kp3" name="Adrenal corticosterone response to ACTH" value="0.318481853335974" constant="true">
+        <notes>
+          <body xmlns="http://www.w3.org/1999/xhtml">
+            <p>Preserve the supplied adrenal coefficient with its feedback parameters. Fitted surfaces describe the plotted coordinates. The response of an individual uses its own kp3. </p>
+          </body>
+        </notes>
+      </parameter>
+      <parameter metaid="rao2017_hpa.chronic_factor" id="chronic_factor" name="Chronic multiplier of CRH synthesis" value="1" constant="true">
+        <notes>
+          <body xmlns="http://www.w3.org/1999/xhtml">
+            <p>Use 1, 1.5 or 2 with the corresponding population. Keep the same factor and parameter triple in each challenge and its untreated control. </p>
+          </body>
+        </notes>
+      </parameter>
       <parameter id="ksyn_mrna" value="2.9" constant="true"/>
       <parameter id="IC50" value="26.2" constant="true"/>
       <parameter id="kdeg_mrna" value="0.112403101" constant="true"/>
@@ -65,7 +89,7 @@
       <parameter id="stress_amount" value="1" constant="true"/>
     </listOfParameters>
     <listOfReactions>
-      <reaction id="CRH_production" reversible="false">
+      <reaction id="CRH_production" name="Ongoing CRH synthesis under nuclear feedback" reversible="false">
         <listOfProducts>
           <speciesReference species="CRH" stoichiometry="1" constant="true"/>
         </listOfProducts>
@@ -91,7 +115,7 @@
           </math>
         </kineticLaw>
       </reaction>
-      <reaction id="CRH_stress_production" reversible="false">
+      <reaction id="CRH_stress_production" name="Additional CRH synthesis during acute stress" reversible="false">
         <listOfProducts>
           <speciesReference species="CRH" stoichiometry="1" constant="true"/>
         </listOfProducts>
@@ -158,7 +182,7 @@
           </math>
         </kineticLaw>
       </reaction>
-      <reaction id="ACTH_production" reversible="false">
+      <reaction id="ACTH_production" name="CRH-stimulated ACTH synthesis under nuclear feedback" reversible="false">
         <listOfProducts>
           <speciesReference species="ACTH" stoichiometry="1" constant="true"/>
         </listOfProducts>
@@ -207,7 +231,7 @@
           </math>
         </kineticLaw>
       </reaction>
-      <reaction id="CORT_production" reversible="false">
+      <reaction id="CORT_production" name="ACTH-stimulated adrenal corticosterone synthesis" reversible="false">
         <listOfProducts>
           <speciesReference species="CORT" stoichiometry="1" constant="true"/>
         </listOfProducts>

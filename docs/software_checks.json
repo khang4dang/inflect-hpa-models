@@ -3,10 +3,10 @@
   "date": "2026-12-17",
   "unit_tests": {
     "command": "python -m unittest discover -s tests -v",
-    "tests": 13,
+    "tests": 14,
     "failures": 0,
     "errors": 0,
-    "elapsed_seconds": 107.503
+    "elapsed_seconds": 109.535
   },
   "finite_schedule_guards": [
     {
@@ -28,9 +28,9 @@
   "test_files": {
     "tests/test_li2022_export.py": "eac4fb0dc334cfd15d5b6d4e5fa70ba3a581f0e34e67018210fcd83aeb62ae81",
     "tests/test_module_validation.py": "469e1573e60996b9b046f2284e07c9c114a7f308f2306c6c349a94dd6f2e0f3f",
-    "tests/test_reaction_semantics.py": "541b94154de2dcbc39af5ed4bb9cdfe391d4b2f16ccdef9ffbf5e2efc20625bf"
+    "tests/test_reaction_semantics.py": "3e394ec72ad9f4aa2cb28c4530a722aca318fd28541e9d563a29e0143cb8ac57"
   },
-  "scope": "Reaction roles, Rao2017 acute CRH synthesis and decay across chronic conditions, export agreement, Li2022 reference fixtures and trajectories, and runner schedule guards.",
+  "scope": "Reaction roles, Rao2017 feedback and adrenal parameters, acute CRH synthesis and decay across chronic conditions, export agreement, Li2022 reference fixtures and trajectories, and runner schedule guards.",
   "rao2017_cli": {
     "duration_hours": 4824,
     "samples": 19297,

@@ -21,7 +21,7 @@
     "Antimony",
     "SBML"
   ],
-  "scientific_status": "The unit stress pulse was reconciled with the development equations. Figure 12 individuals reproduce stressed female CORT variability in S1 and S2. Baseline population selection and Figure 10 areas remain open.",
+  "scientific_status": "Both formats reproduced 100 archived untreated CORT trajectories in the later dosing study. The original 2017 sampling and population fits, Figure 10 area calculation and challenge analysis remain open.",
   "complete_paper_replication": false,
   "independent_biological_validation": false,
   "clinical_validation": false,
@@ -46,10 +46,10 @@
     "Receptor transcript, free and bound receptor, nuclear bound receptor"
   ],
   "limitations": [
-    "The stage-two design, exact bounds and Figure 4 aggregation remain unresolved.",
-    "ACTH_amount defaults to 0.5 in model coordinates. The physical dose conversion and event scripts were unavailable.",
-    "A uniform pulse across sexes and clock times and a matched chronic control are supported by response comparisons. The exact event driver remains unavailable.",
-    "Stored mesh areas decline with increasing stress on the original axes. Figure 10 caption values remain unresolved."
+    "The ordered plots support candidate Kp1 and Kp2 intervals. The original kp3 bounds, proposal and acceptance counts, and parameter sets before surface fitting remain unknown.",
+    "Under the replay protocol, reweighting Figure 10 alone cannot recover the female Figure 4 and Table S1 results together or the joint Figure 6 profiles for either sex.",
+    "A 0.5 ACTH increment and a unit acute stress pulse were tested against matched controls. The original ACTH units, challenge code and individual response arrays remain to be identified.",
+    "The Figure 10 area decline holds across tested edge cutoffs. All six caption values fall below the projected areas of the saved meshes in the original coordinates."
   ],
   "license": {
     "status": "unspecified",
@@ -75,7 +75,7 @@
     "finite_schedule_horizon_hours": null,
     "extends_schedule_automatically": true,
     "stress": "Add 1 to stressor for an isolated challenge. At gain 40 the initial acute contribution is 40 times ongoing CRH synthesis. The signal decays at 6.79 per hour.",
-    "population": "Figure 10 coordinates for geometry. Figure 12 individuals for stressed female rhythms and response comparisons. Keep the untreated control at the same chronic drive."
+    "population": "Keep Kp1, Kp2 and kp3 together at the corresponding chronic drive. Use Figure 10 for geometry and the stressed female Figure 12 groups for S1 and S2. The later dosing study has its own baseline selection and time window."
   },
   "representation": "Named reactions and scheduled events, with no rate rules.",
   "paper_review": {
@@ -89,8 +89,26 @@
       "Acute stress equations, 27 February 2017": "d4e945a49569cc95fab2da7718deae8cc82bcab02b4dd2601a2b54867ba2df95",
       "Chronic stress and triangulation, 8 March 2017": "145a6c56ebccf12edf823e801f68333bcb2ab3161ffea986374a0225301bfabc",
       "Early Sobol screening, June 2016": "5670a9bf4613849ff2d2efc993ea9ea7487b14b5fd89eb9ee58f955409ae0409",
-      "Parameter surface comparisons, September 2016": "9fd8c1875a4e1aaebd722423a82d6cdc6e3a86f681217cca1311e65c2b475147"
-    }
+      "Parameter surface comparisons, September 2016": "9fd8c1875a4e1aaebd722423a82d6cdc6e3a86f681217cca1311e65c2b475147",
+      "Later dosing study, parameter workspace": "0d98d8c20025398661b6e2e2086dcdf13ceaae04ebb4a803cff76ab95d8886c8",
+      "Later dosing study, baseline parameter plot": "6c96a541f02f21987b753aad9b2b6a9491d8d5d1af930df63fbbb92e1ec6a6ba",
+      "Later dosing study, basal CORT plot": "b961f9ff0d76ad6c69c3d84af28bc144d82bdb9927fd14f21b5bd8fdebd37b09",
+      "Later dosing study, twofold drive parameter plot": "49d276b2eaad6d21f587931089c1dc544770bbd8ee44f20b8eedfa7ba4394102",
+      "Later dosing study, plotting script": "bac5d38216a88ab07132f5dbd02247539b30b76a7693479cc7701644e5a20a66",
+      "Later dosing study, simulation driver": "0f7cfd04436cc0a4131ca56e1cfa272fa89b196309acfb65698dac0a1a1abf18"
+    },
+    "additional_comparison": {
+      "doi": "10.1080/07420528.2019.1660357",
+      "reference": "April 2019 nominal parameter and untreated CORT figures from Scherholz, Rao and Androulakis",
+      "comparison_hours": [
+        2328,
+        2351.9
+      ],
+      "step_hours": 0.1,
+      "individuals_per_sex": 50,
+      "results": "../../docs/rao2017_individuals.json"
+    },
+    "sampling_reconstruction": "../../docs/rao2017_sampling.json"
   },
   "cort_identity": "Corticosterone on the model concentration scale."
 }

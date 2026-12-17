@@ -1,10 +1,10 @@
 {
   "status": "pass",
   "sha256": {
-    "model.ant": "0b7d0376b5b139cfb40e0a3a03df4d68af901dc78597045be0463234107fb7c1",
-    "model.xml": "9d891a6b25254ce4435890e67909688f31fd9b2651c45fcf78aab87c0d278dfc"
+    "model.ant": "4a3b8f79164ee8779216dc6c7dd078d532d95d1141b0b0a01ce45f55b203b19c",
+    "model.xml": "d497e6d4ccdd763e15adaf5725bf799926d9aacc595ec00791843fbc9f4c355f"
   },
-  "model_xml_sha256": "9d891a6b25254ce4435890e67909688f31fd9b2651c45fcf78aab87c0d278dfc",
+  "model_xml_sha256": "d497e6d4ccdd763e15adaf5725bf799926d9aacc595ec00791843fbc9f4c355f",
   "protocol": "RoadRunner CVODE from supplied hour-4776 HPA states with periodic light. Compare 97 quarter-hour CORT values and 25 hourly HPA states over 4800–4824 h against independent RK4. Report the larger error across Antimony and SBML.",
   "relative_tolerance": 1e-10,
   "absolute_tolerance": 1e-12,

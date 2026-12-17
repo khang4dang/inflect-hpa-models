@@ -38,6 +38,7 @@
       "sbml_type": "species",
       "attributes": {
         "id": "CORT",
+        "name": "Corticosterone",
         "compartment": "system",
         "initialConcentration": "0",
         "hasOnlySubstanceUnits": "false",
@@ -236,6 +237,7 @@
       "sbml_type": "parameter",
       "attributes": {
         "id": "kp1",
+        "name": "Basal CRH synthesis coefficient",
         "value": "0.381925841634067",
         "constant": "true"
       },
@@ -315,7 +317,9 @@
       "id": "Kp1",
       "sbml_type": "parameter",
       "attributes": {
+        "metaid": "rao2017_hpa.Kp1",
         "id": "Kp1",
+        "name": "Nuclear receptor feedback on CRH synthesis",
         "value": "1.79637679761673",
         "constant": "true"
       },
@@ -325,7 +329,9 @@
       "id": "Kp2",
       "sbml_type": "parameter",
       "attributes": {
+        "metaid": "rao2017_hpa.Kp2",
         "id": "Kp2",
+        "name": "Nuclear receptor feedback on ACTH synthesis",
         "value": "2.58928343373777",
         "constant": "true"
       },
@@ -335,7 +341,9 @@
       "id": "kp3",
       "sbml_type": "parameter",
       "attributes": {
+        "metaid": "rao2017_hpa.kp3",
         "id": "kp3",
+        "name": "Adrenal corticosterone response to ACTH",
         "value": "0.318481853335974",
         "constant": "true"
       },
@@ -345,7 +353,9 @@
       "id": "chronic_factor",
       "sbml_type": "parameter",
       "attributes": {
+        "metaid": "rao2017_hpa.chronic_factor",
         "id": "chronic_factor",
+        "name": "Chronic multiplier of CRH synthesis",
         "value": "1",
         "constant": "true"
       },

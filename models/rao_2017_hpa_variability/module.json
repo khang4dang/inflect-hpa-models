@@ -10,8 +10,8 @@
     "metadata": "metadata.json"
   },
   "sha256": {
-    "model.ant": "0b7d0376b5b139cfb40e0a3a03df4d68af901dc78597045be0463234107fb7c1",
-    "model.xml": "9d891a6b25254ce4435890e67909688f31fd9b2651c45fcf78aab87c0d278dfc"
+    "model.ant": "4a3b8f79164ee8779216dc6c7dd078d532d95d1141b0b0a01ce45f55b203b19c",
+    "model.xml": "d497e6d4ccdd763e15adaf5725bf799926d9aacc595ec00791843fbc9f4c355f"
   },
   "sbml": {
     "level": 3,
@@ -53,7 +53,7 @@
   "status": {
     "full_paper_replication": false,
     "clinical_validation": false,
-    "scientific_status": "The unit stress pulse was reconciled with the development equations. Figure 12 individuals reproduce stressed female CORT variability in S1 and S2. Baseline population selection and Figure 10 areas remain open.",
+    "scientific_status": "Both formats reproduced 100 archived untreated CORT trajectories in the later dosing study. The original 2017 sampling and population fits, Figure 10 area calculation and challenge analysis remain open.",
     "packaging_validation": "See ../../docs/validation_report.json and model-specific validation.json where present."
   },
   "composition": {

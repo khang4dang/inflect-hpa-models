@@ -1,0 +1,49 @@
+{
+  "status": "pass",
+  "sha256": {
+    "model.ant": "4a3b8f79164ee8779216dc6c7dd078d532d95d1141b0b0a01ce45f55b203b19c",
+    "model.xml": "d497e6d4ccdd763e15adaf5725bf799926d9aacc595ec00791843fbc9f4c355f"
+  },
+  "comparison": "Archived April 2019 baseline curves for the later Scherholz et al. dosing study",
+  "study_doi": "10.1080/07420528.2019.1660357",
+  "protocol": "Simulate from the exported state at hour zero. Compare CORT at 2328.0 through 2351.9 h every 0.1 h in original plot order, without fitting, scaling or interpolation.",
+  "solver": "CVODE",
+  "rtol": 1e-10,
+  "atol": 1e-12,
+  "format_tolerance": 1e-07,
+  "group_rmse_tolerance": 0.0003,
+  "groups": [
+    {
+      "sex": "male",
+      "individuals": 50,
+      "samples": 12000,
+      "antimony": {
+        "rmse": 9.595166692429486e-06,
+        "max_abs": 3.670166453961787e-05,
+        "original_order_optimal": true
+      },
+      "sbml": {
+        "rmse": 9.595166692429486e-06,
+        "max_abs": 3.670166453961787e-05,
+        "original_order_optimal": true
+      },
+      "format_max_abs": 0.0
+    },
+    {
+      "sex": "female",
+      "individuals": 50,
+      "samples": 12000,
+      "antimony": {
+        "rmse": 4.006877446148394e-05,
+        "max_abs": 0.00014580106371564483,
+        "original_order_optimal": true
+      },
+      "sbml": {
+        "rmse": 4.006877446148394e-05,
+        "max_abs": 0.00014580106371564483,
+        "original_order_optimal": true
+      },
+      "format_max_abs": 0.0
+    }
+  ]
+}

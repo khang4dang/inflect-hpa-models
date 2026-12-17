@@ -15,12 +15,25 @@ model rao2017_hpa()
   dark1 = 0; dark2 = 1; dark3 = 1; dark4 = 1;
   light_effect = 1; stressor = 0;
 
-  // Common HPA coefficients and one male baseline example.
+  // Common HPA coefficients. The chronic multiplier acts on lowercase kp1.
   kp1 = 0.3819258416340674; Vd1 = 0.34916011565704164; Kd1 = 4.3875119800207045;
   kp2 = 0.4561193283381277; Vd2 = 1.0014944511645296; Kd2 = 0.8487514793456011;
   Vd3 = 0.7244995811445261; Kd3 = 0.1807432851289637;
+
+  // One baseline male. Preserve each fitted triple when changing individuals.
   Kp1 = 1.7963767976167269; Kp2 = 2.5892834337377693; kp3 = 0.3184818533359743;
   chronic_factor = 1;
+
+  // Population inputs. The inferred sampling intervals describe the saved plots.
+  kp1 is "Basal CRH synthesis coefficient";
+  Kp1 is "Nuclear receptor feedback on CRH synthesis";
+  Kp2 is "Nuclear receptor feedback on ACTH synthesis";
+  kp3 is "Adrenal corticosterone response to ACTH";
+  chronic_factor is "Chronic multiplier of CRH synthesis";
+  Kp1 notes "Set Kp1, Kp2 and kp3 together for one individual. Inferred Kp1 ranges for the Figure 10 coordinates are 0.1 to 20 for females and baseline males, 0.1 to 9 for males at 1.5-fold drive and 0.1 to 5 for males at twofold drive.";
+  Kp2 notes "The inferred Kp2 range is 0.1 to 6 across the Figure 10 groups. The inferred ranges describe sampling and impose no kinetic limits.";
+  kp3 notes "Preserve the supplied adrenal coefficient with its feedback parameters. Fitted surfaces describe the plotted coordinates. The response of an individual uses its own kp3.";
+  chronic_factor notes "Use 1, 1.5 or 2 with the corresponding population. Keep the same factor and parameter triple in each challenge and its untreated control.";
 
   // Receptor turnover, binding and recycling.
   ksyn_mrna = 2.9; IC50 = 26.2; kdeg_mrna = 0.112403101;
@@ -46,6 +59,12 @@ model rao2017_hpa()
   ACTH_clearance: ACTH =>; Vd2*ACTH/(Kd2+ACTH);
   CORT_production: => CORT; kp3*ACTH;
   CORT_clearance: CORT =>; Vd3*CORT/(Kd3+CORT);
+
+  CRH_production is "Ongoing CRH synthesis under nuclear feedback";
+  CRH_stress_production is "Additional CRH synthesis during acute stress";
+  ACTH_production is "CRH-stimulated ACTH synthesis under nuclear feedback";
+  CORT_production is "ACTH-stimulated adrenal corticosterone synthesis";
+  CORT is "Corticosterone";
 
   // CORT modulates binding without being removed from the circulating pool.
   GR_transcription: => GRmRNA; ksyn_mrna*IC50/(IC50+DRN);

@@ -1,8 +1,8 @@
 {
   "status": "pass",
   "sha256": {
-    "model.ant": "0b7d0376b5b139cfb40e0a3a03df4d68af901dc78597045be0463234107fb7c1",
-    "model.xml": "9d891a6b25254ce4435890e67909688f31fd9b2651c45fcf78aab87c0d278dfc"
+    "model.ant": "4a3b8f79164ee8779216dc6c7dd078d532d95d1141b0b0a01ce45f55b203b19c",
+    "model.xml": "d497e6d4ccdd763e15adaf5725bf799926d9aacc595ec00791843fbc9f4c355f"
   },
   "cohort": "Figure 12 stressed female individuals",
   "protocol": "Continue 48 h from supplied core states at 4776 h with periodic midnight light. Use 96 quarter-hour samples for a daily cosine fit, pulse stress +1 at 4812 h and integrate CORT differences from matched controls over four hours by Simpson's rule.",

@@ -38,6 +38,28 @@ class ReactionSemantics(unittest.TestCase):
         self.assertEqual(roles(m, "light_effect_clearance"), ({"light_effect"}, set(), {"dark4"}))
         self.assertEqual(roles(m, "stress_clearance"), ({"stressor"}, set(), set()))
 
+    def test_rao_individual_feedback_and_adrenal_response(self):
+        """Use synthetic triples to test the role of each input at a fixed state."""
+        folder = ROOT / "models" / "rao_2017_hpa_variability"
+        antimony.clearPreviousLoads()
+        self.assertGreaterEqual(antimony.loadAntimonyFile(str(folder / "model.ant")), 0,
+                                antimony.getLastError())
+        exported = antimony.getSBMLString(antimony.getMainModuleName())
+        for name, xml in [("antimony", exported), ("sbml", (folder / "model.xml").read_text())]:
+            rr = roadrunner.RoadRunner(xml)
+            for k1, k2, k3, drive in [(15., .8, .45, 1.), (7., 2., .6, 1.5), (3., 4., .9, 2.)]:
+                with self.subTest(format=name, triple=(k1, k2, k3), drive=drive):
+                    rr.resetToOrigin()
+                    rr["Kp1"], rr["Kp2"], rr["kp3"] = k1, k2, k3
+                    rr["chronic_factor"] = drive
+                    rr["DRN"], rr["CRH"], rr["ACTH"], rr["stressor"] = 3., 2., .7, .1
+                    ongoing = .3819258416340674 * drive * k1 / (k1 + 3.)
+                    self.assertAlmostEqual(rr["CRH_production"], ongoing, delta=1e-12)
+                    self.assertAlmostEqual(rr["CRH_stress_production"], 4*ongoing, delta=1e-12)
+                    self.assertAlmostEqual(rr["ACTH_production"],
+                                           .4561193283381277 * 2 * k2 / (k2 + 3.), delta=1e-12)
+                    self.assertAlmostEqual(rr["CORT_production"], .7*k3, delta=1e-12)
+
     def test_rao_crh_pulse_and_decay(self):
         folder = ROOT / "models" / "rao_2017_hpa_variability"
         antimony.clearPreviousLoads()

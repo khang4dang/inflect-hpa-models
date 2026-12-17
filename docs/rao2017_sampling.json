@@ -1,0 +1,198 @@
+{
+  "status": "pass",
+  "scope": "Test of candidate sampling intervals and ordered plot blocks. Position spans are conditional on the reconstructed design.",
+  "index_step": 101,
+  "index_remainder": 91,
+  "predicted_Kp2_digits": 30,
+  "rows": 39738,
+  "withheld_rows": 26490,
+  "blocks": [
+    {
+      "figure": 10,
+      "group": "male_1",
+      "first_row": 1,
+      "rows": 2523,
+      "Kp1_interval": [
+        0.1,
+        20
+      ],
+      "Kp2_interval": [
+        0.1,
+        6
+      ],
+      "withheld_rows": 1682,
+      "position_span": 199905,
+      "minimum_kp3_polynomial_degree": 2
+    },
+    {
+      "figure": 10,
+      "group": "male_1",
+      "first_row": 2524,
+      "rows": 3348,
+      "Kp1_interval": [
+        0.1,
+        20
+      ],
+      "Kp2_interval": [
+        0.1,
+        6
+      ],
+      "withheld_rows": 2232,
+      "position_span": 199965,
+      "minimum_kp3_polynomial_degree": 4
+    },
+    {
+      "figure": 10,
+      "group": "male_1",
+      "first_row": 5872,
+      "rows": 6708,
+      "Kp1_interval": [
+        0.1,
+        20
+      ],
+      "Kp2_interval": [
+        0.1,
+        6
+      ],
+      "withheld_rows": 4472,
+      "position_span": 399937,
+      "minimum_kp3_polynomial_degree": 4
+    },
+    {
+      "figure": 10,
+      "group": "male_1",
+      "first_row": 12580,
+      "rows": 3224,
+      "Kp1_interval": [
+        0.1,
+        20
+      ],
+      "Kp2_interval": [
+        0.1,
+        6
+      ],
+      "withheld_rows": 2149,
+      "position_span": 199865,
+      "minimum_kp3_polynomial_degree": 3
+    },
+    {
+      "figure": 10,
+      "group": "male_15",
+      "first_row": 1,
+      "rows": 3598,
+      "Kp1_interval": [
+        0.1,
+        9
+      ],
+      "Kp2_interval": [
+        0.1,
+        6
+      ],
+      "withheld_rows": 2398,
+      "position_span": 233945,
+      "minimum_kp3_polynomial_degree": null
+    },
+    {
+      "figure": 10,
+      "group": "male_2",
+      "first_row": 1,
+      "rows": 1029,
+      "Kp1_interval": [
+        0.1,
+        5
+      ],
+      "Kp2_interval": [
+        0.1,
+        6
+      ],
+      "withheld_rows": 686,
+      "position_span": 130073,
+      "minimum_kp3_polynomial_degree": null
+    },
+    {
+      "figure": 10,
+      "group": "female_1",
+      "first_row": 1,
+      "rows": 4440,
+      "Kp1_interval": [
+        0.1,
+        20
+      ],
+      "Kp2_interval": [
+        0.1,
+        6
+      ],
+      "withheld_rows": 2960,
+      "position_span": 186048,
+      "minimum_kp3_polynomial_degree": 3
+    },
+    {
+      "figure": 10,
+      "group": "female_15",
+      "first_row": 1,
+      "rows": 3956,
+      "Kp1_interval": [
+        0.1,
+        20
+      ],
+      "Kp2_interval": [
+        0.1,
+        6
+      ],
+      "withheld_rows": 2637,
+      "position_span": 391681,
+      "minimum_kp3_polynomial_degree": 3
+    },
+    {
+      "figure": 10,
+      "group": "female_2",
+      "first_row": 1,
+      "rows": 8546,
+      "Kp1_interval": [
+        0.1,
+        20
+      ],
+      "Kp2_interval": [
+        0.1,
+        6
+      ],
+      "withheld_rows": 5697,
+      "position_span": 1219881,
+      "minimum_kp3_polynomial_degree": 3
+    },
+    {
+      "figure": 12,
+      "group": "female_15",
+      "first_row": 1,
+      "rows": 836,
+      "Kp1_interval": [
+        0.1,
+        20
+      ],
+      "Kp2_interval": [
+        0.1,
+        6
+      ],
+      "withheld_rows": 557,
+      "position_span": 74293,
+      "minimum_kp3_polynomial_degree": null
+    },
+    {
+      "figure": 12,
+      "group": "female_2",
+      "first_row": 1,
+      "rows": 1530,
+      "Kp1_interval": [
+        0.1,
+        20
+      ],
+      "Kp2_interval": [
+        0.1,
+        6
+      ],
+      "withheld_rows": 1020,
+      "position_span": 231345,
+      "minimum_kp3_polynomial_degree": null
+    }
+  ]
+}

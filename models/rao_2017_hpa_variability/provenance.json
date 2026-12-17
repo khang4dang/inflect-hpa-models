@@ -9,18 +9,18 @@
     {
       "id": "hpa/archive_four_stage",
       "canonical": true,
-      "source": "Rao and Androulakis (2017), supplementary equations, development reports, archived example and saved figure coordinates. The two CRH production reactions sum to the rate in Eq. 15.",
+      "source": "Rao and Androulakis (2017), supplementary equations, development records, archived example and saved figure coordinates. The two CRH production reactions sum to Eq. 15. Parameter annotations describe joint use of Kp1, Kp2 and kp3 and the inferred Figure 10 coordinate ranges. All kinetic laws and default values are retained.",
       "files": {
         "model.ant": {
           "path": "model.ant",
-          "sha256": "0b7d0376b5b139cfb40e0a3a03df4d68af901dc78597045be0463234107fb7c1",
-          "bytes": 4157
+          "sha256": "4a3b8f79164ee8779216dc6c7dd078d532d95d1141b0b0a01ce45f55b203b19c",
+          "bytes": 5659
         },
         "model.xml": {
           "path": "model.xml",
           "generated_from": "model.ant",
-          "sha256": "9d891a6b25254ce4435890e67909688f31fd9b2651c45fcf78aab87c0d278dfc",
-          "bytes": 29164
+          "sha256": "d497e6d4ccdd763e15adaf5725bf799926d9aacc595ec00791843fbc9f4c355f",
+          "bytes": 30983
         }
       }
     },

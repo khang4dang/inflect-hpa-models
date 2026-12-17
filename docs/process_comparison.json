@@ -313,7 +313,7 @@
       "max_scaled_difference": 4.974331761753162e-16,
       "reference": "scripts/check_rao2017.py",
       "reference_sha256": "2bb65ad5cf3027e2771f8297ca78199adc6b9ccf95c68a6aace0ce279194262e",
-      "sha256": "9d891a6b25254ce4435890e67909688f31fd9b2651c45fcf78aab87c0d278dfc"
+      "sha256": "d497e6d4ccdd763e15adaf5725bf799926d9aacc595ec00791843fbc9f4c355f"
     },
     {
       "path": "models/rao_2017_hpa_variability/variants/hpa/four_stage_index_hypothesis/model.xml",

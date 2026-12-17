@@ -115,6 +115,15 @@ def check_modules():
             or [(g["chronic_factor"], g["figure12_count"], g["figure10_count"]) for g in surfaces["groups"]]
             != [(1.5, 836, 3956), (2, 1530, 8546)]):
         raise ValueError("Missing Rao2017 Figure 12 to Figure 10 surface check")
+    individuals = json.loads((ROOT / "docs/rao2017_individuals.json").read_text())
+    if (individuals["status"] != "pass" or individuals["sha256"] != rao["sha256"]
+            or [(g["sex"], g["individuals"], g["samples"]) for g in individuals["groups"]]
+            != [("male", 50, 12000), ("female", 50, 12000)]):
+        raise ValueError("Missing or stale Rao2017 untreated individual comparison")
+    sampling = json.loads((ROOT / "docs/rao2017_sampling.json").read_text())
+    if (sampling["status"] != "pass" or len(sampling["blocks"]) != 11
+            or sampling["rows"] != 39738 or sampling["withheld_rows"] != 26490):
+        raise ValueError("Incomplete Rao2017 sampling reconstruction")
     li2022 = json.loads((ROOT / "models/li_2022_scn_hpa/validation.json").read_text())
     for name, expected in li2022["files"].items():
         if sha(ROOT / name) != expected:

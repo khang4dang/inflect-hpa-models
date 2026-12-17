@@ -4,7 +4,7 @@ Rohit T. Rao and Ioannis P. Androulakis. [Modeling the Sex Differences and Inter
 
 [Antimony](model.ant) · [SBML Level 3 Version 2](model.xml) · [Module](module.json) · [Interface](interface.json) · [Metadata](metadata.json) · [Provenance](provenance.json)
 
-[Paper comparison](#paper-comparison) · [States](#states) · [Reactions](#reactions) · [Rate rules](#rate-rules) · [Verification](#verification) · [Remaining checks](#remaining-checks)
+[Population inputs](#population-inputs) · [Paper comparison](#paper-comparison) · [States](#states) · [Reactions](#reactions) · [Rate rules](#rate-rules) · [Verification](#verification) · [Individual trajectories](#individual-trajectories-in-the-later-dosing-study) · [Remaining checks](#remaining-checks)
 
 ## Model and protocol
 
@@ -24,6 +24,23 @@ The default is the first male baseline example in the archived simulation driver
 | `stress_amount` | 1 | Normalized acute stress increment with CRH gain 40 and clearance 6.79 per hour |
 
 The full-precision values are in [model.ant](model.ant). The ACTH event increment is set by `ACTH_amount`. The [six example parameter sets](../../docs/rao2017_checks.json) pair each chronic factor with its own feedback and adrenal parameters. Changing the multiplier alone tests the same individual at a different drive.
+
+### Population inputs
+
+**Keep each `Kp1`, `Kp2`, `kp3` triple together.** The first two parameters determine sensitivity to nuclear feedback. The third sets the adrenal response to ACTH. The lowercase `kp1` sets basal CRH synthesis. Chronic stress multiplies `kp1` through `chronic_factor`. The same reaction laws are used for both sexes.
+
+The feedback intervals below were inferred from the ordered Figure 10 coordinates. Parameter notes in both formats record this interpretation. These intervals place no limits on the reaction rates or on values supplied by the user.
+
+| Figure 10 group | CRH drive | Inferred `Kp1` | Inferred `Kp2` | Surface points |
+|---|---:|---:|---:|---:|
+| Male | 1× | 0.1–20 | 0.1–6 | 15,803 |
+| Male | 1.5× | 0.1–9 | 0.1–6 | 3,598 |
+| Male | 2× | 0.1–5 | 0.1–6 | 1,029 |
+| Female | 1× | 0.1–20 | 0.1–6 | 4,440 |
+| Female | 1.5× | 0.1–20 | 0.1–6 | 3,956 |
+| Female | 2× | 0.1–20 | 0.1–6 | 8,546 |
+
+The [sampling analysis](#sampling-and-fitted-surfaces) distinguishes plotted coordinates from individuals accepted during calibration. The original sampling interval for `kp3` remains unknown.
 
 ### Running the model
 
@@ -229,6 +246,21 @@ Each row is one example. A fixed 24-hour cosine was fitted to 96 quarter-hour CO
 
 The archived female baseline example has a fitted mean of 2.54811 and a peak at 21.60647 h. These exceed the Table 1 upper limits of 2.54 and 21.6 h. Both formats reproduce that behavior. The other five examples meet all three rhythm criteria.
 
+### Individual trajectories in the later dosing study
+
+**Both reaction formats gave identical CORT values at all 24,000 comparisons.** The April 2019 figures for the [Scherholz, Rao and Androulakis dosing study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7054177/) provided 50 untreated simulated individuals per sex. Each parameter triple was run from the exported midnight state. The plots start three days before hour 2,400, so 240 samples per individual were compared from hour 2,328 through 2,351.9 at six-minute intervals. The leading reference curve in each panel was excluded.
+
+| Group | Individuals | CORT samples | RMSE against archived curves | Maximum absolute error |
+|---|---:|---:|---:|---:|
+| Male | 50 | 12,000 | 0.00000960 | 0.0000367 |
+| Female | 50 | 12,000 | 0.0000401 | 0.000146 |
+
+Errors are in model units. The original parameter and curve order was used without fitting, interpolation or rescaling. Minimizing the total squared error over all possible pairings recovered the same order in each sex. Using the 2017 comparison day at hour 4,800 instead raised the female RMSE to 0.000211 on the same grid. Each study therefore retains its own comparison window.
+
+All six parameter arrays in the later workspace match the archived example workspace. Their rows can include repeats. For example, the female baseline array has 8,838 rows and 4,066 distinct triples, while Figure 10 contains 4,440 distinct vertices. The later comparison tests individual dynamics and leaves the membership of the 2017 baseline population open.
+
+[Individual verification script](../../scripts/check_rao2017_individuals.py) · [Results by format](../../docs/rao2017_individuals.json)
+
 ### Effect of separating the two CRH reactions
 
 The current SBML was compared with the [previous single-rate version](https://github.com/khang4dang/inflect-hpa-models/blob/071d42858e22e4e27e6dab422be52e10b27bdb15/models/rao_2017_hpa_variability/model.xml) in 24 runs. Each of the six examples was run for 48 hours under four protocols. These included a control, ACTH at hour 36, acute stress at hour 36 and two stress pulses 7.5 minutes apart starting at hour 36. The paired pulses tested event handling. Across 1,537 samples per run, the maximum scaled difference was 9.16 × 10⁻¹³ for the 17 states and 2.63 × 10⁻¹² for total CRH production. The new rates were summed for this comparison.
@@ -243,6 +275,18 @@ For each of the 37,372 Figure 10 points, both formats were restarted from the se
 | Seven HPA states at hour 4,824 | 1.86 × 10⁻⁸ | 10⁻⁶ |
 
 The [replay script](../../scripts/check_rao2017_population.py) also checks the hourly states against RK4. The [results by sex and chronic condition](../../docs/rao2017_population.json) include the Figure 7 comparison. The original parameter arrays and saved states are required to repeat this population check. The six full-length examples above can be rerun using the files in this repository.
+
+### Sampling and fitted surfaces
+
+**The 15,803 male baseline points separate into four ordered groups** of 2,523, 3,348, 6,708 and 3,224 points. Within each group, a polynomial in `Kp1` and `Kp2` predicted the plotted `kp3` to within 10⁻¹⁰ on alternating held-out rows. The lowest degrees were 2, 4, 4 and 3. Degree 3 sufficed for each female Figure 10 group. These fits describe the surfaces. Adrenal synthesis in each simulation remains `kp3 × ACTH`.
+
+Across the six Figure 10 surfaces and the two stressed female Figure 12 groups, 39,738 coordinates were consistent with **11 separately scrambled Sobol sequences**. A common step of 101 corresponds to [MATLAB `Leap = 100`](https://www.mathworks.com/help/stats/sobolset.html). A skip of 1,000 is compatible with the observed ordering. Other offsets also fit.
+
+The groups and candidate intervals were identified from the full plots. As an internal check, every third row was used to estimate the relationship between the first two coordinates. The first 30 binary digits of scaled `Kp2` were recovered for all 26,490 remaining rows. Both the printed Table 1 intervals and simply swapping their upper limits failed this check.
+
+The reconstructed sequence spans of the four male baseline groups are approximately 200,000, 200,000, 400,000 and 200,000 positions. They exclude a single 50,000-point run under this design. Only stage one has a documented count of 50,000 draws. Neither the number of stage-two proposals nor the number accepted can be read from a plot.
+
+[Sampling verification script](../../scripts/check_rao2017_sampling.py) · [Results for all 11 groups](../../docs/rao2017_sampling.json)
 
 ### Female populations under chronic stress
 
@@ -274,11 +318,28 @@ The [population comparison](../../docs/PAPER_REVIEW.md#rao2017) used a separate 
 - **Figure 9.** Adding 0.5 directly to ACTH gave an RMSE of 0.05593 over the 12 response means. Adding 0.4 gave 0.23698. Four-hour CORT areas were compared without rescaling.
 - **Figures 11–13 and S3.** Across 36 means, a common stress jump of 1 gave a root mean square error of 0.0327 in four-hour CORT area, compared with 0.8990 for a jump of 0.1. With the Figure 12 coordinates, 15,378 of 15,433 noon response categories agreed. The matched chronic control gave the smallest error among the tested references. Across 24 stressed responses in Figure 11, switching from Figure 10 to Figure 12 coordinates reduced the RMSE of the means from 0.02671 to 0.01231 and of the bar half-widths from 0.03719 to 0.00469.
 
+### Population and response discrepancies
+
+**Baseline rhythms.** Every subset of the replayed Figure 10 individuals can be represented by nonnegative weights summing to one. The female Figure 4 CORT mean and standard deviation curves and the Table S1 statistics could not be recovered together by any such weighting. This held for five fitting grids, two integration step sizes and rounding of Table S1. The male CORT-only test was inconclusive. For Figure 6, no common weighting within either sex recovered the mean and standard deviation curves for all three hormones together.
+
+**Surface area.** For both sexes, Figure 10 area declined from baseline through intermediate to high stress for every maximum edge cutoff from 0.5 through 1.0 tested on the original coordinates. Delaunay triangles were formed in the `Kp1`–`Kp2` plane and filtered by their longest three-dimensional edge. Dividing the axes by the Table 1 widths after filtering preserved the decline. Each printed area is smaller than the projected area of the saved mesh in the original units. For example, the baseline male projection is 2.21977 and the caption gives 0.3736. A three-dimensional surface covering that same footprint must have at least its projected area.
+
+**ACTH and acute stress.** Responses below are four-hour CORT area differences from matched controls at noon for baseline males. The ACTH target was digitized from Figure 9. Figure 13 repeats the baseline stress values in Figure 11.
+
+| Source | ACTH ΔAUC | Acute stress ΔAUC |
+|---|---:|---:|
+| Published responses | ≈0.8340 | 1.2730 |
+| All 15,803 Figure 10 points | 0.9010 | 1.3702 |
+| 15,109 passing Table 1 | 0.8915 | 1.3563 |
+| 4,000 Figure 12 points | 0.9044 | 1.3742 |
+
+The six clock times were tested separately for each challenge. Under this protocol, no common nonnegative weighting of the Figure 10 points within either sex matched all 12 response means. The dose and response scale were kept fixed.
+
 ### Remaining checks
 
 | Check | Why it remains open and what would resolve it |
 |---|---|
-| Second-stage sampling | The 50,000 draws apply to stage one. The 501 early workbook rows use varying common coefficients. Of the 4,440 final female baseline points, 2,694 exceed the printed `Kp1` ceiling of 6. The final sampler is needed to establish bounds, draws, accepted counts and reuse across stress levels. |
-| Figure 4 and Table S1 | The Figure 7 daily means average 1.0409 and 2.4491. Table S1 gives 1.0236 and 2.4171. The baseline membership, fitting window and weights are needed to explain the difference. |
-| Figures 9 and 13 | The baseline male noon responses are 0.9010 versus 0.8340 for ACTH and 1.3702 versus 1.2730 for acute stress. The original challenge and integration code would clarify how runs were selected and processed. The physical unit of the ACTH increment is unspecified. |
-| Figure 10 | Development records describe Delaunay triangulation and exclusion of long edges. Areas fall with stress under both raw and Table 1 axis scaling. Exact scaling, edge cutoff and retained triangles are needed to recover all six caption values. |
+| Stage-two sampling | The plotted coordinates support the inferred feedback ranges and multiple runs. The sampler and parameter triples before surface fitting would establish `kp3` bounds, counts before and after screening, and reuse across chronic conditions. |
+| Figures 4 and 6 and Table S1 | Changing membership or weights alone did not resolve the joint comparisons. The original individual parameter IDs, fitted hormone curves, fitting window and normalization would identify how the population summaries were calculated. |
+| Figure 10 | The decline with stress was reproduced. The final input points, axis transformation, retained triangles and area formula are needed to reproduce the six caption values. |
+| Figures 9, 11 and 13 | The original challenge scripts and individual response arrays would establish the ACTH unit conversion, pulse timing, control selection and four-hour integration grid used for plotting. |

@@ -55,7 +55,11 @@ The replay used equal weights for distinct plotted coordinates. The saved female
 
 The Figure 12 groups best reproduced the [female rhythms and variability in S1 and S2](../models/rao_2017_hpa_variability/MODEL_CARD.md#female-populations-under-chronic-stress). The [paired simulation check](rao2017_cohorts.json) compared both reaction formats with an independent numerical replay for all 2,366 individuals. Across the 24 stressed responses in Figure 11, using Figure 12 coordinates reduced the root mean square error of the means from 0.02671 to 0.01231 and of the bar half-widths from 0.03719 to 0.00469. A common stress jump of 1 with a matched chronic control reproduced 15,378 of 15,433 Figure 12 noon classifications across the full comparison.
 
-Figure 10 surface areas declined on the original axes and after scaling by the Table 1 widths. Development records describe removing long edges after triangulation. The final scaling and retained faces remain unresolved, as do the [baseline population and male noon response differences](../models/rao_2017_hpa_variability/MODEL_CARD.md#remaining-checks).
+**Sampling.** The [ordered-coordinate check](rao2017_sampling.json) covers 11 groups across Figures 10 and 12. The 15,803 male baseline points separate into four groups, each with a different polynomial relationship between the feedback parameters and adrenal response. The [candidate sampling intervals](../models/rao_2017_hpa_variability/MODEL_CARD.md#population-inputs) are included in the Antimony and SBML parameter notes. All reaction laws, event assignments and initial values were retained.
+
+**Later dosing study.** The [April 2019 baseline curves](../models/rao_2017_hpa_variability/MODEL_CARD.md#individual-trajectories-in-the-later-dosing-study) for [Scherholz, Rao and Androulakis](https://pmc.ncbi.nlm.nih.gov/articles/PMC7054177/) were compared with both formats over simulation hours 2,328–2,351.9. The [100 individual runs](rao2017_individuals.json) gave CORT RMSE of 0.00000960 for males and 0.0000401 for females. The 2017 population comparison uses a different day and selection.
+
+**Remaining differences.** Reweighting alone could not recover the joint hormone profiles in Figure 6 or all 12 baseline challenge means within either sex. Figure 10 areas declined across the tested edge cutoffs. All six printed areas were smaller than the corresponding projections on the original feedback axes. The [population and response comparisons](../models/rao_2017_hpa_variability/MODEL_CARD.md#population-and-response-discrepancies) identify the data and calculations still needed.
 
 ## Rao2018
 
@@ -123,10 +127,12 @@ Use the [Python environment and reference checkout](../README.md#verification). 
 .venv/bin/python scripts/check_protocols.py --reference ../hpa-reference --output protocol_results.json
 ```
 
-The [Figure 10 replay](../scripts/check_rao2017_population.py), [Figure 12 replay](../scripts/check_rao2017_cohorts.py) and [surface comparison](../scripts/check_rao2017_surfaces.py) describe the required external arrays in their headers. With those inputs under `$DATA`, run the following from the repository root.
+The [Figure 10 replay](../scripts/check_rao2017_population.py), [Figure 12 replay](../scripts/check_rao2017_cohorts.py), [surface comparison](../scripts/check_rao2017_surfaces.py), [sampling reconstruction](../scripts/check_rao2017_sampling.py) and [later individual comparison](../scripts/check_rao2017_individuals.py) describe the required external arrays in their headers. With those inputs under `$DATA`, run the following from the repository root.
 
 ```bash
 .venv/bin/python scripts/check_rao2017_population.py --series "$DATA/series" --figure7 "$DATA/figure7.csv"
 .venv/bin/python scripts/check_rao2017_cohorts.py --s1 "$DATA/S1.npz" --s2 "$DATA/S2.npz"
 .venv/bin/python scripts/check_rao2017_surfaces.py --figure10 "$DATA/figure10.npz" --figure12 "$DATA/figure12.npz"
+.venv/bin/python scripts/check_rao2017_sampling.py --figure10 "$DATA/figure10.npz" --figure12 "$DATA/figure12.npz"
+.venv/bin/python scripts/check_rao2017_individuals.py --male "$DATA/male.npz" --female "$DATA/female.npz"
 ```
