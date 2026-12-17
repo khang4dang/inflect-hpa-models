@@ -8,36 +8,37 @@
   "metric": "max(abs(test - reference) / (1 + abs(reference)))",
   "format_tolerance": 1e-07,
   "rate_rule_tolerance": 1e-06,
-  "distinct_exports": 119,
+  "distinct_exports": 120,
   "status": "pass",
-  "passed": 124,
-  "total": 124,
+  "passed": 126,
+  "total": 126,
   "models": [
     {
       "model_id": "rao_2017_hpa_variability",
-      "states": 15,
+      "states": 17,
       "horizon_hours": 48,
       "samples": 193,
       "max_scaled_format_difference": 0.0,
       "tolerance": 1e-07,
       "sha256": {
-        "model.ant": "00de2ca9babcd7a0153d68c301107c3dad9b62f2d18ba1c929b65a422a523f78",
-        "model.xml": "1d8303aa22b7d2b10e2b15b0aa48f6617557badaee8b416db36db6131d379abc"
+        "model.ant": "59a7ae7ae56a3f299b40d65b5b8e720ecaad2e8b68ca398dc7f13beec24ebbdb",
+        "model.xml": "2b6bd409cdb1a7bf348522ed888885e9b14ca9518f6bcd74c129d6bccc58083e"
       },
-      "max_scaled_rate_rule_difference": 4.395978274027545e-12,
-      "rate_rule_sha256": "b17ac4b3794334ed0a6782145b9afed0bdc943fc3939d1d55f0c6dea232118a6",
+      "reference": "scripts/check_rao2017.py",
+      "max_scaled_reference_difference": 2.4347533277141217e-08,
+      "reference_sha256": "2bb65ad5cf3027e2771f8297ca78199adc6b9ccf95c68a6aace0ce279194262e",
       "status": "pass"
     },
     {
       "model_id": "rao_2017_hpa_variability",
-      "states": 15,
+      "states": 17,
       "horizon_hours": 48,
       "samples": 193,
       "max_scaled_format_difference": 0.0,
       "tolerance": 1e-07,
       "sha256": {
-        "model.ant": "00de2ca9babcd7a0153d68c301107c3dad9b62f2d18ba1c929b65a422a523f78",
-        "model.xml": "1d8303aa22b7d2b10e2b15b0aa48f6617557badaee8b416db36db6131d379abc"
+        "model.ant": "59a7ae7ae56a3f299b40d65b5b8e720ecaad2e8b68ca398dc7f13beec24ebbdb",
+        "model.xml": "2b6bd409cdb1a7bf348522ed888885e9b14ca9518f6bcd74c129d6bccc58083e"
       },
       "overrides": {
         "ACTH_time1": 6,
@@ -45,8 +46,9 @@
         "stress_time1": 12,
         "stress_time2": 36
       },
-      "max_scaled_rate_rule_difference": 2.4435839164018646e-11,
-      "rate_rule_sha256": "b17ac4b3794334ed0a6782145b9afed0bdc943fc3939d1d55f0c6dea232118a6",
+      "reference": "scripts/check_rao2017.py",
+      "max_scaled_reference_difference": 2.436458361025817e-08,
+      "reference_sha256": "2bb65ad5cf3027e2771f8297ca78199adc6b9ccf95c68a6aace0ce279194262e",
       "status": "pass",
       "scenario": "paired ACTH and stress pulses"
     },
@@ -58,10 +60,10 @@
       "max_scaled_format_difference": 0.0,
       "tolerance": 1e-07,
       "sha256": {
-        "model.ant": "89773a2b0fe21515ffa9a12d2796326d6cd4e846f1ad31cee9e42f4118f092fd",
-        "model.xml": "38e797741c89fd9d53ee6d6663b5800f493596dee0e9eefa3c298f5832abdb58"
+        "model.ant": "c13406c21c851d0c9a5d4614ec2f438933122abdcefeb71168d63a0026993f06",
+        "model.xml": "4b0015f615dd511aab675d85ade5fa767b578c88943949a97e05af94ad058264"
       },
-      "max_scaled_rate_rule_difference": 2.3883752641091107e-12,
+      "max_scaled_rate_rule_difference": 3.486928277791014e-12,
       "rate_rule_sha256": "6d6b6db660503f9126b82251d663618f45e7dbbbc08953a06dffdd9b7fbc967a",
       "status": "pass"
     },
@@ -73,8 +75,8 @@
       "max_scaled_format_difference": 0.0,
       "tolerance": 1e-07,
       "sha256": {
-        "model.ant": "89773a2b0fe21515ffa9a12d2796326d6cd4e846f1ad31cee9e42f4118f092fd",
-        "model.xml": "38e797741c89fd9d53ee6d6663b5800f493596dee0e9eefa3c298f5832abdb58"
+        "model.ant": "c13406c21c851d0c9a5d4614ec2f438933122abdcefeb71168d63a0026993f06",
+        "model.xml": "4b0015f615dd511aab675d85ade5fa767b578c88943949a97e05af94ad058264"
       },
       "overrides": {
         "ACTH_time1": 6,
@@ -82,8 +84,45 @@
         "stress_time1": 12,
         "stress_time2": 36
       },
-      "max_scaled_rate_rule_difference": 2.8333708091090524e-12,
+      "max_scaled_rate_rule_difference": 1.3288188309882647e-12,
       "rate_rule_sha256": "6d6b6db660503f9126b82251d663618f45e7dbbbc08953a06dffdd9b7fbc967a",
+      "status": "pass",
+      "scenario": "paired ACTH and stress pulses"
+    },
+    {
+      "model_id": "rao_2017_hpa_variability/variants/hpa/source_three_stage",
+      "states": 15,
+      "horizon_hours": 48,
+      "samples": 193,
+      "max_scaled_format_difference": 0.0,
+      "tolerance": 1e-07,
+      "sha256": {
+        "model.ant": "8c115adc7a15169da92f55ab28dd9515a0b8088f44fcfdb33ad5df26d03750e6",
+        "model.xml": "d78cf850d0da1a70a6ba0d99c9198b09fb6a79b7bdc260e39013ab6427a89b7e"
+      },
+      "max_scaled_rate_rule_difference": 7.838257890956091e-11,
+      "rate_rule_sha256": "b17ac4b3794334ed0a6782145b9afed0bdc943fc3939d1d55f0c6dea232118a6",
+      "status": "pass"
+    },
+    {
+      "model_id": "rao_2017_hpa_variability/variants/hpa/source_three_stage",
+      "states": 15,
+      "horizon_hours": 48,
+      "samples": 193,
+      "max_scaled_format_difference": 0.0,
+      "tolerance": 1e-07,
+      "sha256": {
+        "model.ant": "8c115adc7a15169da92f55ab28dd9515a0b8088f44fcfdb33ad5df26d03750e6",
+        "model.xml": "d78cf850d0da1a70a6ba0d99c9198b09fb6a79b7bdc260e39013ab6427a89b7e"
+      },
+      "overrides": {
+        "ACTH_time1": 6,
+        "ACTH_time2": 30,
+        "stress_time1": 12,
+        "stress_time2": 36
+      },
+      "max_scaled_rate_rule_difference": 6.019715920659622e-10,
+      "rate_rule_sha256": "b17ac4b3794334ed0a6782145b9afed0bdc943fc3939d1d55f0c6dea232118a6",
       "status": "pass",
       "scenario": "paired ACTH and stress pulses"
     },

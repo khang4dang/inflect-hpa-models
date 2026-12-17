@@ -22,16 +22,15 @@ from scipy.optimize import minimize_scalar
 
 
 DEFAULTS = {
-    "rao_2017": "R3",
+    "rao_2017": "archive_four_stage",
     "rao_2018": "H3R_iv_zero",
     "rao_2019": "grid1_author_nominal",
     "scherholz_2020": "B3_iv_zero",
 }
-COUNTS = {"rao_2017": 2, "rao_2018": 27, "rao_2019": 44, "scherholz_2020": 18}
+COUNTS = {"rao_2017": 3, "rao_2018": 27, "rao_2019": 44, "scherholz_2020": 18}
 STATES = ("CRH ACTH CORT GRmRNA GR DR DRN light1 light2 light3 light4 "
           "light_effect dark1 dark2 dark3 dark4 dark5").split()
-# Rao2017 Tables 1–2. The three variable feedback/sensitivity coordinates
-# below are the chosen anchor within Table 1 bounds.
+# Rounded Table 2 values used by the earlier interpretations.
 HPA = dict(kp1=.3819, Vd1=.3492, Kd1=4.3875, kp2=.4561, Vd2=1.0015,
            Kd2=.8488, Vd3=.7245, Kd3=.1807)
 GR = dict(receptor0=540.7, mrna0=25.8, ksyn_mrna=2.9, rf=.49, kre=.57,
@@ -57,6 +56,18 @@ def workspace(path):
 
 
 def numbers(key, name, archive):
+    if key == "rao_2017" and name == DEFAULTS[key]:
+        # Full-precision common rates and the first male baseline example.
+        from check_rao2017 import INITIAL, STATES as species, EXAMPLES
+        return dict(**dict(zip(species, INITIAL)), **LIGHT,
+                    kp1=.3819258416340674, Vd1=.34916011565704164, Kd1=4.3875119800207045,
+                    kp2=.4561193283381277, Vd2=1.0014944511645296, Kd2=.8487514793456011,
+                    Vd3=.7244995811445261, Kd3=.1807432851289637,
+                    ksyn_mrna=2.9, kdeg_mrna=.112403101, ksyn_receptor=1.19876124,
+                    kdeg_receptor=.0572, kon=.00329, rf=.49, kre=.57, kT=.63,
+                    IC50=26.2, KM=.1, chronic_factor=1, kstress_out=6.79, ks=40,
+                    ACTH_amount=.5, stress_amount=1, light_signal=0, next_on=7, next_off=21,
+                    **dict(zip(("Kp1","Kp2","kp3"),EXAMPLES["male",1])))
     if key == "rao_2017":
         return dict(**HPA, **GR, **LIGHT, kimp=.5, kstress_out=6.79, ks=40)
     if key == "rao_2018":
@@ -83,6 +94,10 @@ def numbers(key, name, archive):
 
 def expected(key, name, p, y, light, time):
     """Reference balances under the indicated publication or archive choices."""
+    if key == "rao_2017" and name == DEFAULTS[key]:
+        from check_rao2017 import STATES as species, balances
+        return dict(zip(species, balances(time, [y[s] for s in species], light,
+                                          p["chronic_factor"], p["Kp1"], p["Kp2"], p["kp3"])))
     r19 = key == "rao_2019"
     r18 = key == "rao_2018"
     sch = key == "scherholz_2020"
@@ -222,6 +237,10 @@ def check(key, archive, rng):
             state[{"rao_2018": "GR_bound_N", "scherholz_2020": "GRboundN"}.get(key, "DRN")] *= 4
             context = {**xml, **state, "time": time, "illumination": light,
                        "light_signal": light, "light_input": light}
+            if key == "rao_2017" and name == DEFAULTS[key]:
+                # Check both chronic levels as well as baseline.
+                context["chronic_factor"] = 1 if time < 1 else (1.5 if time < 10 else 2)
+                source = dict(source, chronic_factor=context["chronic_factor"])
             rates = dict.fromkeys(ids, 0.)
             for reaction in model.getListOfReactions():
                 rate = evaluate(reaction.getKineticLaw().getMath(), context)

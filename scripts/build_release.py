@@ -88,11 +88,23 @@ def check_modules():
         raise ValueError("Incomplete protocol coverage or inconsistent reference")
     for row in extended["models"]:
         key = row["model_id"]
-        if row["status"] != "pass" or row["rate_rule_sha256"] != selected[key]["reference_sha256"]:
+        if row["status"] != "pass" or row.get("rate_rule_sha256", row.get("reference_sha256")) != selected[key]["reference_sha256"]:
             raise ValueError(f"Unverified protocol scenario for {key}")
         for name in ("model.ant", "model.xml"):
             if sha(ROOT / "models" / key / name) != row["sha256"][name]:
                 raise ValueError(f"Stale protocol evidence for {key}/{name}")
+    rao = json.loads((ROOT / "docs/rao2017_checks.json").read_text())
+    rao_id = "rao_2017_hpa_variability"
+    if (rao["status"] != "pass" or len(rao["examples"]) != 6 or
+            selected[rao_id]["reference_sha256"] != sha(ROOT / "scripts/check_rao2017.py")):
+        raise ValueError("Missing or stale Rao2017 reference checks")
+    for name in ("model.ant", "model.xml"):
+        if rao["sha256"][name] != sha(ROOT / "models" / rao_id / name):
+            raise ValueError(f"Stale Rao2017 verification for {name}")
+    population = json.loads((ROOT / "docs/rao2017_population.json").read_text())
+    if (population["status"] != "pass" or population["model_xml_sha256"] != rao["sha256"]["model.xml"]
+            or sum(row["n"] for row in population["groups"]) != 37372):
+        raise ValueError("Missing or stale Rao2017 population comparison")
     li2022 = json.loads((ROOT / "models/li_2022_scn_hpa/validation.json").read_text())
     for name, expected in li2022["files"].items():
         if sha(ROOT / name) != expected:
@@ -108,7 +120,7 @@ def main():
         parser.error("Write the archive outside the repository to avoid recursive packaging")
     check_modules()
     paths = collect()
-    manifest = {"schema_version": "1.0", "snapshot_date": "2026-12-15", "intended_repository": "khang4dang/inflect-hpa-models", "intended_initial_visibility": "public", "remote_publication_status": "not_recorded_by_local_packaging", "model_count": 10, "scope": "Ten canonical reaction-based Antimony/SBML modules plus archived protocol variants, documentation, packaging tools and reviewed synthetic Li2022 fixtures", "files": [{"path": p.relative_to(ROOT).as_posix(), "bytes": p.stat().st_size, "sha256": sha(p)} for p in paths]}
+    manifest = {"schema_version": "1.0", "snapshot_date": "2026-12-17", "intended_repository": "khang4dang/inflect-hpa-models", "intended_initial_visibility": "public", "remote_publication_status": "not_recorded_by_local_packaging", "model_count": 10, "scope": "Ten canonical reaction-based Antimony/SBML modules plus archived protocol variants, documentation, packaging tools and reviewed synthetic Li2022 fixtures", "files": [{"path": p.relative_to(ROOT).as_posix(), "bytes": p.stat().st_size, "sha256": sha(p)} for p in paths]}
     manifest_path = ROOT / "release_manifest.json"
     manifest_path.write_text(json.dumps(manifest, indent=2) + "\n")
     destination.parent.mkdir(parents=True, exist_ok=True)

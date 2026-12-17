@@ -2,10 +2,28 @@
   "schema_version": "1.0",
   "model_id": "rao_2017_hpa_variability",
   "source_workspace": "INFLECT_Mechanistic_Model_Replication",
-  "canonical_variant": "hpa/source_three_stage",
-  "canonical_scope": "Three-stage reconstruction, recorded equilibrated initial state and recurring light events; archived transport verified over 48 hours.",
-  "verified_protocol_horizon_hours": 48,
+  "canonical_variant": "hpa/archive_four_stage",
+  "canonical_scope": "Four effective stages per light and dark pathway, full nuclear exit, partial receptor recycling and optional ACTH and acute stress challenges.",
+  "verified_protocol_horizon_hours": 4824,
   "variants": [
+    {
+      "id": "hpa/archive_four_stage",
+      "canonical": true,
+      "source": "Rao and Androulakis (2017), supplemental equations, archived example and saved figure coordinates. Original reaction implementation.",
+      "files": {
+        "model.ant": {
+          "path": "model.ant",
+          "sha256": "59a7ae7ae56a3f299b40d65b5b8e720ecaad2e8b68ca398dc7f13beec24ebbdb",
+          "bytes": 3712
+        },
+        "model.xml": {
+          "path": "model.xml",
+          "generated_from": "model.ant",
+          "sha256": "2b6bd409cdb1a7bf348522ed888885e9b14ca9518f6bcd74c129d6bccc58083e",
+          "bytes": 28569
+        }
+      }
+    },
     {
       "id": "hpa/four_stage_index_hypothesis",
       "canonical": false,
@@ -14,8 +32,8 @@
           "path": "variants/hpa/four_stage_index_hypothesis/model.ant",
           "source_path": "results_local/rao_2017_hpa_variability/sbml_hpa_20261119/four_stage_index_hypothesis.ant",
           "source_sha256": "f47da34601591183565a67d6753a1e3c8db178166bc5bb79de7f6a668ff1f2eb",
-          "sha256": "89773a2b0fe21515ffa9a12d2796326d6cd4e846f1ad31cee9e42f4118f092fd",
-          "bytes": 3169,
+          "sha256": "c13406c21c851d0c9a5d4614ec2f438933122abdcefeb71168d63a0026993f06",
+          "bytes": 3673,
           "serialization_adjustments": [
             "Biological rates mapped to named reactions. SBML generated from process Antimony."
           ]
@@ -24,8 +42,8 @@
           "path": "variants/hpa/four_stage_index_hypothesis/model.xml",
           "source_path": "results_local/rao_2017_hpa_variability/sbml_hpa_20261119/four_stage_index_hypothesis.xml",
           "source_sha256": "6d6b6db660503f9126b82251d663618f45e7dbbbc08953a06dffdd9b7fbc967a",
-          "sha256": "38e797741c89fd9d53ee6d6663b5800f493596dee0e9eefa3c298f5832abdb58",
-          "bytes": 23935,
+          "sha256": "4b0015f615dd511aab675d85ade5fa767b578c88943949a97e05af94ad058264",
+          "bytes": 28424,
           "serialization_adjustments": [
             "Biological rates mapped to named reactions. SBML generated from process Antimony."
           ]
@@ -34,24 +52,24 @@
     },
     {
       "id": "hpa/source_three_stage",
-      "canonical": true,
+      "canonical": false,
       "files": {
         "model.ant": {
-          "path": "model.ant",
+          "path": "variants/hpa/source_three_stage/model.ant",
           "source_path": "results_local/rao_2017_hpa_variability/sbml_hpa_20261119/source_three_stage.ant",
           "source_sha256": "f4efb79210a9ba62a680843240560b7ec888c3969f6f095bc30ea6a03f0ef91e",
-          "sha256": "00de2ca9babcd7a0153d68c301107c3dad9b62f2d18ba1c929b65a422a523f78",
-          "bytes": 3046,
+          "sha256": "8c115adc7a15169da92f55ab28dd9515a0b8088f44fcfdb33ad5df26d03750e6",
+          "bytes": 3462,
           "serialization_adjustments": [
             "Biological rates mapped to named reactions. SBML generated from process Antimony."
           ]
         },
         "model.xml": {
-          "path": "model.xml",
+          "path": "variants/hpa/source_three_stage/model.xml",
           "source_path": "results_local/rao_2017_hpa_variability/sbml_hpa_20261119/source_three_stage.xml",
           "source_sha256": "b17ac4b3794334ed0a6782145b9afed0bdc943fc3939d1d55f0c6dea232118a6",
-          "sha256": "1d8303aa22b7d2b10e2b15b0aa48f6617557badaee8b416db36db6131d379abc",
-          "bytes": 23116,
+          "sha256": "d78cf850d0da1a70a6ba0d99c9198b09fb6a79b7bdc260e39013ab6427a89b7e",
+          "bytes": 26930,
           "serialization_adjustments": [
             "Biological rates mapped to named reactions. SBML generated from process Antimony."
           ]
@@ -59,6 +77,7 @@
       }
     }
   ],
-  "representation": "named reactions with protocol rules and events",
-  "rate_rule_reference_commit": "dc571b4bda1428f08ae628699222a7a0134e0bdf"
+  "representation": "Named reactions and scheduled events",
+  "rate_rule_reference_commit": "dc571b4bda1428f08ae628699222a7a0134e0bdf",
+  "rate_rule_reference_scope": "Earlier three-stage and four-stage paper interpretations only"
 }

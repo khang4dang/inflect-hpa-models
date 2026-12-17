@@ -27,9 +27,27 @@ class ReactionSemantics(unittest.TestCase):
         self.assertEqual(roles(m, "GR_CORT_binding"), ({"GR"}, {"DR"}, {"CORT"}))
         self.assertEqual(roles(m, "GR_nuclear_translocation"), ({"DR"}, {"DRN"}, set()))
         self.assertEqual(roles(m, "GR_recycling"), ({"DRN"}, {"GR"}, set()))
-        delays = {r.get("variable") for r in m.findall("listOfRules/rateRule")}
-        self.assertIn("light1", delays)
-        self.assertTrue(delays.isdisjoint({"ACTH", "CORT", "GR", "DR", "DRN"}))
+        self.assertEqual(roles(m, "GR_unrecycled_loss"), ({"DRN"}, set(), set()))
+        self.assertEqual(roles(m, "CRH_production"), (set(), {"CRH"}, {"stressor", "DRN"}))
+        self.assertEqual(roles(m, "light_effect_production"), (set(), {"light_effect"}, {"light4"}))
+        self.assertEqual(roles(m, "light_effect_clearance"), ({"light_effect"}, set(), {"dark4"}))
+        self.assertEqual(roles(m, "stress_clearance"), ({"stressor"}, set(), set()))
+
+    def test_rao_transit_and_protocols(self):
+        folder = ROOT / "models" / "rao_2017_hpa_variability"
+        for path in folder.rglob("model.xml"):
+            with self.subTest(path=path.relative_to(folder)):
+                model = model_data(path.parent)
+                self.assertFalse(model.findall("listOfRules/rateRule"))
+                self.assertEqual(len(model.findall("listOfEvents/event")), 6)
+                n = 3 if path.parent.name == "source_three_stage" else 4
+                for signal in ("light", "dark"):
+                    for i in range(1, n):
+                        self.assertEqual(roles(model, f"{signal}_transit_{i}{i+1}"),
+                                         ({f"{signal}{i}"}, {f"{signal}{i+1}"}, set()))
+                if path.parent == folder:
+                    self.assertEqual(len(model.findall("listOfSpecies/species")), 17)
+                    self.assertEqual(len(model.findall("listOfReactions/reaction")), 27)
 
     def test_pierre_enzyme_modifiers_and_opposing_transfers(self):
         m = model_data("pierre_2017_hepato_hpa_renal")

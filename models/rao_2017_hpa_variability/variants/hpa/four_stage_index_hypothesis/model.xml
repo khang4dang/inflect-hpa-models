@@ -13,18 +13,18 @@
       <species id="GR" compartment="system" initialConcentration="483.13162513503" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
       <species id="DR" compartment="system" initialConcentration="2.59129587416919" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
       <species id="DRN" compartment="system" initialConcentration="5.0420646073043" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="light1" compartment="system" initialConcentration="0.0632916070759623" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="dark1" compartment="system" initialConcentration="0.936708392924038" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="light2" compartment="system" initialConcentration="0.237974365421776" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="dark2" compartment="system" initialConcentration="0.762025634578224" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="light3" compartment="system" initialConcentration="0.479020330016665" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="dark3" compartment="system" initialConcentration="0.520979669983335" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="light4" compartment="system" initialConcentration="0.700697956594699" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="dark4" compartment="system" initialConcentration="0.299302043405301" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="light_effect" compartment="system" initialConcentration="0.139358727355397" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="stressor" compartment="system" initialConcentration="0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
     </listOfSpecies>
     <listOfParameters>
-      <parameter id="light1" value="0.0632916070759623" constant="false"/>
-      <parameter id="light2" value="0.237974365421776" constant="false"/>
-      <parameter id="light3" value="0.479020330016665" constant="false"/>
-      <parameter id="light4" value="0.700697956594699" constant="false"/>
-      <parameter id="dark1" value="0.936708392924038" constant="false"/>
-      <parameter id="dark2" value="0.762025634578224" constant="false"/>
-      <parameter id="dark3" value="0.520979669983335" constant="false"/>
-      <parameter id="dark4" value="0.299302043405301" constant="false"/>
-      <parameter id="light_effect" value="0.139358727355397" constant="false"/>
-      <parameter id="stressor" value="0" constant="false"/>
       <parameter id="kp1" value="0.3819" constant="true"/>
       <parameter id="Vd1" value="0.3492" constant="true"/>
       <parameter id="Kd1" value="4.3875" constant="true"/>
@@ -64,174 +64,6 @@
       <parameter id="stress_time2" value="1000000000" constant="true"/>
       <parameter id="stress_amount" value="1" constant="true"/>
     </listOfParameters>
-    <listOfRules>
-      <rateRule variable="light1">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <times/>
-            <ci> kt </ci>
-            <apply>
-              <minus/>
-              <ci> light_signal </ci>
-              <ci> light1 </ci>
-            </apply>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="light2">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <times/>
-            <ci> kt </ci>
-            <apply>
-              <minus/>
-              <ci> light1 </ci>
-              <ci> light2 </ci>
-            </apply>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="light3">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <times/>
-            <ci> kt </ci>
-            <apply>
-              <minus/>
-              <ci> light2 </ci>
-              <ci> light3 </ci>
-            </apply>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="light4">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <times/>
-            <ci> kt </ci>
-            <apply>
-              <minus/>
-              <ci> light3 </ci>
-              <ci> light4 </ci>
-            </apply>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="dark1">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <times/>
-            <ci> kt </ci>
-            <apply>
-              <minus/>
-              <apply>
-                <minus/>
-                <cn type="integer"> 1 </cn>
-                <ci> light_signal </ci>
-              </apply>
-              <ci> dark1 </ci>
-            </apply>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="dark2">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <times/>
-            <ci> kt </ci>
-            <apply>
-              <minus/>
-              <ci> dark1 </ci>
-              <ci> dark2 </ci>
-            </apply>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="dark3">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <times/>
-            <ci> kt </ci>
-            <apply>
-              <minus/>
-              <ci> dark2 </ci>
-              <ci> dark3 </ci>
-            </apply>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="dark4">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <times/>
-            <ci> kt </ci>
-            <apply>
-              <minus/>
-              <ci> dark3 </ci>
-              <ci> dark4 </ci>
-            </apply>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="light_effect">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus/>
-            <apply>
-              <divide/>
-              <apply>
-                <times/>
-                <ci> kus </ci>
-                <apply>
-                  <power/>
-                  <ci> light4 </ci>
-                  <ci> hill </ci>
-                </apply>
-              </apply>
-              <apply>
-                <plus/>
-                <apply>
-                  <power/>
-                  <ci> KM </ci>
-                  <ci> hill </ci>
-                </apply>
-                <apply>
-                  <power/>
-                  <ci> light4 </ci>
-                  <ci> hill </ci>
-                </apply>
-              </apply>
-            </apply>
-            <apply>
-              <times/>
-              <ci> kdeg_effect </ci>
-              <ci> light_effect </ci>
-              <apply>
-                <plus/>
-                <cn type="integer"> 1 </cn>
-                <apply>
-                  <times/>
-                  <ci> keff </ci>
-                  <ci> dark4 </ci>
-                </apply>
-              </apply>
-            </apply>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="stressor">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <times/>
-            <apply>
-              <minus/>
-              <ci> kstress_out </ci>
-            </apply>
-            <ci> stressor </ci>
-          </apply>
-        </math>
-      </rateRule>
-    </listOfRules>
     <listOfReactions>
       <reaction id="CRH_production" reversible="false">
         <listOfProducts>
@@ -239,6 +71,7 @@
         </listOfProducts>
         <listOfModifiers>
           <modifierSpeciesReference species="DRN"/>
+          <modifierSpeciesReference species="stressor"/>
         </listOfModifiers>
         <kineticLaw>
           <math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -274,6 +107,9 @@
         <listOfReactants>
           <speciesReference species="CRH" stoichiometry="1" constant="true"/>
         </listOfReactants>
+        <listOfModifiers>
+          <modifierSpeciesReference species="light_effect"/>
+        </listOfModifiers>
         <kineticLaw>
           <math xmlns="http://www.w3.org/1998/Math/MathML">
             <apply>
@@ -531,6 +367,245 @@
               <ci> rf </ci>
               <ci> kre </ci>
               <ci> DRN </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="light_input" reversible="false">
+        <listOfProducts>
+          <speciesReference species="light1" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> kt </ci>
+              <ci> light_signal </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="light_transit_12" reversible="false">
+        <listOfReactants>
+          <speciesReference species="light1" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="light2" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> kt </ci>
+              <ci> light1 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="light_transit_23" reversible="false">
+        <listOfReactants>
+          <speciesReference species="light2" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="light3" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> kt </ci>
+              <ci> light2 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="light_transit_34" reversible="false">
+        <listOfReactants>
+          <speciesReference species="light3" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="light4" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> kt </ci>
+              <ci> light3 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="light_exit" reversible="false">
+        <listOfReactants>
+          <speciesReference species="light4" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> kt </ci>
+              <ci> light4 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="dark_input" reversible="false">
+        <listOfProducts>
+          <speciesReference species="dark1" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> kt </ci>
+              <apply>
+                <minus/>
+                <cn type="integer"> 1 </cn>
+                <ci> light_signal </ci>
+              </apply>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="dark_transit_12" reversible="false">
+        <listOfReactants>
+          <speciesReference species="dark1" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="dark2" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> kt </ci>
+              <ci> dark1 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="dark_transit_23" reversible="false">
+        <listOfReactants>
+          <speciesReference species="dark2" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="dark3" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> kt </ci>
+              <ci> dark2 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="dark_transit_34" reversible="false">
+        <listOfReactants>
+          <speciesReference species="dark3" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="dark4" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> kt </ci>
+              <ci> dark3 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="dark_exit" reversible="false">
+        <listOfReactants>
+          <speciesReference species="dark4" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> kt </ci>
+              <ci> dark4 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="light_effect_production" reversible="false">
+        <listOfProducts>
+          <speciesReference species="light_effect" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference species="light4"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <divide/>
+              <apply>
+                <times/>
+                <ci> kus </ci>
+                <apply>
+                  <power/>
+                  <ci> light4 </ci>
+                  <ci> hill </ci>
+                </apply>
+              </apply>
+              <apply>
+                <plus/>
+                <apply>
+                  <power/>
+                  <ci> KM </ci>
+                  <ci> hill </ci>
+                </apply>
+                <apply>
+                  <power/>
+                  <ci> light4 </ci>
+                  <ci> hill </ci>
+                </apply>
+              </apply>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="light_effect_clearance" reversible="false">
+        <listOfReactants>
+          <speciesReference species="light_effect" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfModifiers>
+          <modifierSpeciesReference species="dark4"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> kdeg_effect </ci>
+              <ci> light_effect </ci>
+              <apply>
+                <plus/>
+                <cn type="integer"> 1 </cn>
+                <apply>
+                  <times/>
+                  <ci> keff </ci>
+                  <ci> dark4 </ci>
+                </apply>
+              </apply>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="stress_clearance" reversible="false">
+        <listOfReactants>
+          <speciesReference species="stressor" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> kstress_out </ci>
+              <ci> stressor </ci>
             </apply>
           </math>
         </kineticLaw>

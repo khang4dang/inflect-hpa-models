@@ -1,11 +1,11 @@
 {
   "check": "antimony_sbml_export_consistency",
-  "checked_at_utc": "2026-12-15T07:18:59.073941+00:00",
+  "checked_at_utc": "2026-12-17T17:36:00.170264+00:00",
   "status": "pass",
-  "passed": 123,
-  "total": 123,
+  "passed": 124,
+  "total": 124,
   "canonical_modules": 10,
-  "variants_checked": 113,
+  "variants_checked": 114,
   "versions": {
     "antimony": "3.3.0",
     "libsbml": "5.21.2"
@@ -775,20 +775,20 @@
       "issues": [],
       "warnings": [],
       "sha256": {
-        "antimony": "00de2ca9babcd7a0153d68c301107c3dad9b62f2d18ba1c929b65a422a523f78",
-        "sbml": "1d8303aa22b7d2b10e2b15b0aa48f6617557badaee8b416db36db6131d379abc"
+        "antimony": "59a7ae7ae56a3f299b40d65b5b8e720ecaad2e8b68ca398dc7f13beec24ebbdb",
+        "sbml": "2b6bd409cdb1a7bf348522ed888885e9b14ca9518f6bcd74c129d6bccc58083e"
       },
       "sbml_diagnostics": {
         "antimony": [],
         "sbml": []
       },
-      "model_id": "rao2017_3",
+      "model_id": "rao2017_hpa",
       "counts": {
-        "species": 7,
-        "parameters": 46,
-        "rules": 8,
+        "species": 17,
+        "parameters": 38,
+        "rules": 0,
         "events": 6,
-        "reactions": 13
+        "reactions": 27
       },
       "metadata_outputs_checked": [
         "CRH",
@@ -803,8 +803,8 @@
       "issues": [],
       "warnings": [],
       "sha256": {
-        "antimony": "89773a2b0fe21515ffa9a12d2796326d6cd4e846f1ad31cee9e42f4118f092fd",
-        "sbml": "38e797741c89fd9d53ee6d6663b5800f493596dee0e9eefa3c298f5832abdb58"
+        "antimony": "c13406c21c851d0c9a5d4614ec2f438933122abdcefeb71168d63a0026993f06",
+        "sbml": "4b0015f615dd511aab675d85ade5fa767b578c88943949a97e05af94ad058264"
       },
       "sbml_diagnostics": {
         "antimony": [],
@@ -812,11 +812,33 @@
       },
       "model_id": "rao2017_4",
       "counts": {
-        "species": 7,
-        "parameters": 48,
-        "rules": 10,
+        "species": 17,
+        "parameters": 38,
+        "rules": 0,
         "events": 6,
-        "reactions": 13
+        "reactions": 26
+      }
+    },
+    {
+      "module": "rao_2017_hpa_variability/variants/hpa/source_three_stage",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "8c115adc7a15169da92f55ab28dd9515a0b8088f44fcfdb33ad5df26d03750e6",
+        "sbml": "d78cf850d0da1a70a6ba0d99c9198b09fb6a79b7bdc260e39013ab6427a89b7e"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "rao2017_3",
+      "counts": {
+        "species": 15,
+        "parameters": 38,
+        "rules": 0,
+        "events": 6,
+        "reactions": 24
       }
     },
     {

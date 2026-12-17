@@ -222,6 +222,47 @@ def variants(folder, rows, default):
     return lines + ["</details>"]
 
 
+def reference_error(record):
+    key = "max_scaled_reference_difference" if "reference" in record else "max_scaled_rate_rule_difference"
+    return record[key]
+
+
+def rao2017_examples(folder):
+    report = read(DOCS / "rao2017_checks.json")
+    if report["status"] != "pass" or len(report["examples"]) != 6:
+        raise ValueError("Missing Rao2017 example checks")
+    for name in ("model.ant", "model.xml"):
+        verify_hash(folder / name, report["sha256"][name])
+    rows = []
+    scores = []
+    for case in report["examples"]:
+        curve = case["reference_cort"]
+        rows.append([case["sex"].title(), f"{case['chronic_factor']}×",
+                     *(f"{curve[k]:.5f}" for k in ("mean", "A", "peak_h")),
+                     "Yes" if case["within_table_1"] else "No",
+                     *(f"{case[k+'_reference_delta_auc']:.5f}" for k in ("ACTH", "stress"))])
+        scores.extend([case["antimony"], case["sbml"]])
+    metrics = [
+        ("Untreated trajectory", "Scaled", max(x["baseline_max_scaled_error"] for x in scores)),
+        ("Fitted CORT features", "Absolute", max(x["feature_max_abs_error"] for x in scores)),
+        ("Pre-pulse agreement with control", "Scaled", max(x[k]["pre_event_max_scaled_error"] for x in scores for k in ("ACTH", "stress"))),
+        ("Post-pulse trajectory", "Scaled", max(x[k]["response_max_scaled_error"] for x in scores for k in ("ACTH", "stress"))),
+        ("Four-hour CORT ΔAUC", "Absolute", max(x[k]["delta_auc_abs_error"] for x in scores for k in ("ACTH", "stress")))]
+    if any(value > report["tolerance"] for _, _, value in metrics):
+        raise ValueError("Rao2017 comparison outside tolerance")
+    return ["### Long-run and challenge checks",
+            "The first archived example for each sex and chronic condition was run in both formats. "
+            "For each example, an untreated run and two independent noon challenges were simulated through hour 4,824. "
+            "All 36 CVODE runs agreed with [independent LSODA calculations](../../scripts/check_rao2017.py) "
+            "within the 1e-6 tolerance. [Inputs and per-run errors](../../docs/rao2017_checks.json)",
+            table(["Comparison", "Error measure", "Maximum difference"],
+                  [[name, metric, f"{v:.4g}"] for name, metric, v in metrics]),
+            "Each row is one example. A fixed 24-hour cosine was fitted to 96 quarter-hour CORT samples "
+            "starting at hour 4,800. The table shows the reference values. The Table 1 column tests "
+            "the three rhythm criteria. The last two columns give the four-hour CORT response to each pulse.",
+            table(["Sex", "CRH factor", "Mean", "A", "Peak (h)", "Table 1", "ACTH ΔAUC", "Stress ΔAUC"], rows)]
+
+
 def check_text(folder, entries, balances, smoke, reference, tolerance, protocols):
     """Publish only checks that match the files currently in the collection."""
     for row in entries:
@@ -245,6 +286,14 @@ def check_text(folder, entries, balances, smoke, reference, tolerance, protocols
              f"[original rate rules](https://github.com/khang4dang/inflect-hpa-models/tree/{reference}/models/{folder.name}) "
              "at the initial state and three seeded test states. The [balance report](../../docs/process_comparison.json) "
              "uses the absolute difference divided by one plus the absolute reference value."]
+    archive = folder.name == "rao_2017_hpa_variability"
+    if archive:
+        verify_hash(ROOT / default["reference"], default["reference_sha256"])
+        parts[-1] = (f"**All {count:,} derivative comparisons passed.** The default was checked against "
+                     "[independent balances](../../scripts/check_rao2017.py). Both earlier formulations were "
+                     f"checked against their [original rate rules](https://github.com/khang4dang/inflect-hpa-models/tree/{reference}/models/{folder.name}). "
+                     "The initial state and three seeded states were tested. The [balance report](../../docs/process_comparison.json) "
+                     "scales each absolute difference by one plus the absolute reference value.")
     metrics = [["Default model", default["states"] * 4, default["max_scaled_difference"]]]
     if len(balances) > 1:
         metrics.append([f"Default and {len(balances)-1} additional " + ("export" if len(balances) == 2 else "exports"), count, maximum])
@@ -260,24 +309,27 @@ def check_text(folder, entries, balances, smoke, reference, tolerance, protocols
                 raise ValueError(f"Review trajectory evidence for {path}")
             label = "Default model" if path == Path(".") else f"[{path.name}]({path}/model.ant)"
             rows.append([label, item["states"], item["horizon_hours"], item["samples"],
-                         f"{item['max_scaled_format_difference']:.4g}", f"{item['max_scaled_rate_rule_difference']:.4g}"])
+                         f"{item['max_scaled_format_difference']:.4g}", f"{reference_error(item):.4g}"])
+        source = "independent LSODA" if archive else "original rate-rule"
         parts += ["**Trajectory comparisons passed.** All states were sampled every 15 minutes in CVODE. "
                   "The [trajectory report](../../docs/smoke_report.json) records the largest scaled differences "
-                  "between formats (tolerance 1e-7) and against the original rate-rule trajectories (tolerance 1e-6).",
-                  table(["Protocol", "States", "Hours", "Samples", "Between formats", "Against original"], rows)]
+                  f"between formats (tolerance 1e-7) and against the {source} trajectories (tolerance 1e-6).",
+                  table(["Protocol", "States", "Hours", "Samples", "Between formats", "Against reference" if archive else "Against original"], rows)]
     if protocols:
         unique = {row["model_id"] for row in protocols}
         for row in protocols:
             for name, digest in row["sha256"].items():
                 verify_hash(ROOT / "models" / row["model_id"] / name, digest)
         fmt = max(r["max_scaled_format_difference"] for r in protocols)
-        original = max(r["max_scaled_rate_rule_difference"] for r in protocols)
+        original = max(reference_error(r) for r in protocols)
         hours = ", ".join(f"{h:,}" for h in sorted({r["horizon_hours"] for r in protocols}))
         parts.extend(["### Extended protocol checks",
                       "The [extended comparison](../../docs/protocol_checks.json) used the same sampling "
                       "interval and tolerances. Each scenario includes all dynamic states.",
-                      table(["Exports", "Scenarios", "Duration (h)", "Between formats", "Against original"],
+                      table(["Exports", "Scenarios", "Duration (h)", "Between formats", "Against reference" if archive else "Against original"],
                             [[len(unique), len(protocols), hours, f"{fmt:.4g}", f"{original:.4g}"]])])
+    if archive:
+        parts.extend(rao2017_examples(folder))
     if (folder / "validation.json").exists():
         evidence = read(folder / "validation.json")
         for path, digest in evidence["files"].items():

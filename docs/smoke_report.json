@@ -7,17 +7,18 @@
   "models": [
     {
       "model_id": "rao_2017_hpa_variability",
-      "states": 15,
+      "states": 17,
       "horizon_hours": 24,
       "samples": 97,
       "max_scaled_format_difference": 0.0,
       "tolerance": 1e-07,
       "sha256": {
-        "model.ant": "00de2ca9babcd7a0153d68c301107c3dad9b62f2d18ba1c929b65a422a523f78",
-        "model.xml": "1d8303aa22b7d2b10e2b15b0aa48f6617557badaee8b416db36db6131d379abc"
+        "model.ant": "59a7ae7ae56a3f299b40d65b5b8e720ecaad2e8b68ca398dc7f13beec24ebbdb",
+        "model.xml": "2b6bd409cdb1a7bf348522ed888885e9b14ca9518f6bcd74c129d6bccc58083e"
       },
-      "max_scaled_rate_rule_difference": 4.395978274027545e-12,
-      "rate_rule_sha256": "b17ac4b3794334ed0a6782145b9afed0bdc943fc3939d1d55f0c6dea232118a6",
+      "reference": "scripts/check_rao2017.py",
+      "max_scaled_reference_difference": 2.434750004114355e-08,
+      "reference_sha256": "2bb65ad5cf3027e2771f8297ca78199adc6b9ccf95c68a6aace0ce279194262e",
       "status": "pass"
     },
     {

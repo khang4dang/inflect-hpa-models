@@ -10,7 +10,7 @@ import antimony
 import numpy as np
 import roadrunner
 
-from convert_processes import REFERENCE, ROOT
+from convert_processes import REFERENCE, ROOT, RAO17, reference_path
 
 # Exercise protocol transitions that are absent from the baseline runs.
 VARIANTS = {
@@ -70,14 +70,22 @@ def check(path, hours, reference, parameters=None, verify=None, signals=()):
     if parameters:
         result["overrides"] = parameters
     if reference:
-        baseline = reference / "models" / path / "model.xml"
-        before = run(str(baseline))
+        if path == RAO17:
+            import check_rao2017 as ref
+            baseline = Path(ref.__file__)
+            before = ref.reference_trace(hours, selections, parameters)
+            result["reference"] = "scripts/check_rao2017.py"
+            metric, digest = "max_scaled_reference_difference", "reference_sha256"
+        else:
+            baseline = reference / "models" / reference_path(path) / "model.xml"
+            before = run(str(baseline))
+            metric, digest = "max_scaled_rate_rule_difference", "rate_rule_sha256"
         difference = float(np.max(np.abs(sbml - before) / (1 + np.abs(before))))
-        result["max_scaled_rate_rule_difference"] = difference
-        result["rate_rule_sha256"] = hashlib.sha256(baseline.read_bytes()).hexdigest()
+        result[metric] = difference
+        result[digest] = hashlib.sha256(baseline.read_bytes()).hexdigest()
         passed = passed and np.isfinite(difference) and difference <= 1e-6
     result["status"] = "pass" if passed else "fail"
-    print(path, result["status"], error, result.get("max_scaled_rate_rule_difference"), flush=True)
+    print(path, result["status"], error, result.get("max_scaled_rate_rule_difference", result.get("max_scaled_reference_difference")), flush=True)
     return result
 
 

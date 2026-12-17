@@ -1,0 +1,275 @@
+{
+  "status": "pass",
+  "sha256": {
+    "model.ant": "59a7ae7ae56a3f299b40d65b5b8e720ecaad2e8b68ca398dc7f13beec24ebbdb",
+    "model.xml": "2b6bd409cdb1a7bf348522ed888885e9b14ca9518f6bcd74c129d6bccc58083e"
+  },
+  "reference": "Independent LSODA balances with exact switch and pulse segmentation",
+  "test": "CVODE for Antimony converted to SBML and for packaged SBML",
+  "states": 17,
+  "rtol": 1e-10,
+  "atol": 1e-12,
+  "tolerance": 1e-06,
+  "scaled_error": "abs(test-reference)/(1+abs(reference))",
+  "protocol": "0 to 4824 h. 96 quarter-hour CORT samples starting at 4800 h. Independent ACTH +0.5 and stress +1 at 4812 h. Matched 4 h delta AUC by Simpson integration at 128 intervals per hour.",
+  "examples": [
+    {
+      "sex": "male",
+      "Kp1": 1.7963767976167269,
+      "Kp2": 2.5892834337377693,
+      "kp3": 0.3184818533359743,
+      "chronic_factor": 1,
+      "reference_cort": {
+        "mean": 1.1289417472918046,
+        "A": 1.1615150447134923,
+        "peak_h": 21.109939518004385
+      },
+      "within_table_1": true,
+      "antimony": {
+        "baseline_max_scaled_error": 3.1755855200014667e-09,
+        "feature_max_abs_error": 7.781359556702228e-09,
+        "ACTH": {
+          "pre_event_max_scaled_error": 0.0,
+          "response_max_scaled_error": 1.424183581157808e-09,
+          "delta_auc_abs_error": 3.66717656241633e-09
+        },
+        "stress": {
+          "pre_event_max_scaled_error": 0.0,
+          "response_max_scaled_error": 2.7929471029653427e-09,
+          "delta_auc_abs_error": 1.238453783969362e-10
+        }
+      },
+      "sbml": {
+        "baseline_max_scaled_error": 3.1755855200014667e-09,
+        "feature_max_abs_error": 7.781359556702228e-09,
+        "ACTH": {
+          "pre_event_max_scaled_error": 0.0,
+          "response_max_scaled_error": 1.424183581157808e-09,
+          "delta_auc_abs_error": 3.66717656241633e-09
+        },
+        "stress": {
+          "pre_event_max_scaled_error": 0.0,
+          "response_max_scaled_error": 2.7929471029653427e-09,
+          "delta_auc_abs_error": 1.238453783969362e-10
+        }
+      },
+      "ACTH_reference_delta_auc": 0.9156357578459513,
+      "stress_reference_delta_auc": 1.4440865328089092
+    },
+    {
+      "sex": "male",
+      "Kp1": 0.6318464664783997,
+      "Kp2": 3.50421262227421,
+      "kp3": 0.38903657106482115,
+      "chronic_factor": 1.5,
+      "reference_cort": {
+        "mean": 1.0325150095314586,
+        "A": 1.086579674086312,
+        "peak_h": 21.357510643848123
+      },
+      "within_table_1": true,
+      "antimony": {
+        "baseline_max_scaled_error": 3.1667166230704053e-09,
+        "feature_max_abs_error": 7.58237561626629e-09,
+        "ACTH": {
+          "pre_event_max_scaled_error": 0.0,
+          "response_max_scaled_error": 1.0233626189940336e-09,
+          "delta_auc_abs_error": 3.145307125862473e-09
+        },
+        "stress": {
+          "pre_event_max_scaled_error": 0.0,
+          "response_max_scaled_error": 2.2660058310138086e-09,
+          "delta_auc_abs_error": 1.19234444539984e-09
+        }
+      },
+      "sbml": {
+        "baseline_max_scaled_error": 3.1667166230704053e-09,
+        "feature_max_abs_error": 7.58237561626629e-09,
+        "ACTH": {
+          "pre_event_max_scaled_error": 0.0,
+          "response_max_scaled_error": 1.0233626189940336e-09,
+          "delta_auc_abs_error": 3.145307125862473e-09
+        },
+        "stress": {
+          "pre_event_max_scaled_error": 0.0,
+          "response_max_scaled_error": 2.2660058310138086e-09,
+          "delta_auc_abs_error": 1.19234444539984e-09
+        }
+      },
+      "ACTH_reference_delta_auc": 1.003549401015916,
+      "stress_reference_delta_auc": 1.9019186531933738
+    },
+    {
+      "sex": "male",
+      "Kp1": 0.32544169686819713,
+      "Kp2": 5.205644613359467,
+      "kp3": 0.4865351619107514,
+      "chronic_factor": 2,
+      "reference_cort": {
+        "mean": 0.943045362162221,
+        "A": 0.9720766819658037,
+        "peak_h": 21.414602851543794
+      },
+      "within_table_1": true,
+      "antimony": {
+        "baseline_max_scaled_error": 6.469552875724708e-09,
+        "feature_max_abs_error": 4.384506979704383e-09,
+        "ACTH": {
+          "pre_event_max_scaled_error": 0.0,
+          "response_max_scaled_error": 1.879246803065254e-09,
+          "delta_auc_abs_error": 2.8314472988455464e-09
+        },
+        "stress": {
+          "pre_event_max_scaled_error": 0.0,
+          "response_max_scaled_error": 1.3177615039948653e-09,
+          "delta_auc_abs_error": 7.443698990527992e-10
+        }
+      },
+      "sbml": {
+        "baseline_max_scaled_error": 6.469552875724708e-09,
+        "feature_max_abs_error": 4.384506979704383e-09,
+        "ACTH": {
+          "pre_event_max_scaled_error": 0.0,
+          "response_max_scaled_error": 1.879246803065254e-09,
+          "delta_auc_abs_error": 2.8314472988455464e-09
+        },
+        "stress": {
+          "pre_event_max_scaled_error": 0.0,
+          "response_max_scaled_error": 1.3177615039948653e-09,
+          "delta_auc_abs_error": 7.443698990527992e-10
+        }
+      },
+      "ACTH_reference_delta_auc": 1.163721988667241,
+      "stress_reference_delta_auc": 2.164650558710374
+    },
+    {
+      "sex": "female",
+      "Kp1": 11.548079902617612,
+      "Kp2": 0.8173074359033992,
+      "kp3": 0.5129300186880926,
+      "chronic_factor": 1,
+      "reference_cort": {
+        "mean": 2.5481065022587197,
+        "A": 2.4867266517551214,
+        "peak_h": 21.6064686215873
+      },
+      "within_table_1": false,
+      "antimony": {
+        "baseline_max_scaled_error": 3.146717635902496e-08,
+        "feature_max_abs_error": 8.82619346498359e-08,
+        "ACTH": {
+          "pre_event_max_scaled_error": 0.0,
+          "response_max_scaled_error": 2.5887930026977927e-08,
+          "delta_auc_abs_error": 8.15861755931735e-09
+        },
+        "stress": {
+          "pre_event_max_scaled_error": 0.0,
+          "response_max_scaled_error": 2.6742742480725258e-08,
+          "delta_auc_abs_error": 1.0702747132995682e-08
+        }
+      },
+      "sbml": {
+        "baseline_max_scaled_error": 3.146717635902496e-08,
+        "feature_max_abs_error": 8.82619346498359e-08,
+        "ACTH": {
+          "pre_event_max_scaled_error": 0.0,
+          "response_max_scaled_error": 2.5887930026977927e-08,
+          "delta_auc_abs_error": 8.15861755931735e-09
+        },
+        "stress": {
+          "pre_event_max_scaled_error": 0.0,
+          "response_max_scaled_error": 2.6742742480725258e-08,
+          "delta_auc_abs_error": 1.0702747132995682e-08
+        }
+      },
+      "ACTH_reference_delta_auc": 1.5019810796007773,
+      "stress_reference_delta_auc": 1.4867390993886627
+    },
+    {
+      "sex": "female",
+      "Kp1": 3.3032522024862305,
+      "Kp2": 0.8259947273741403,
+      "kp3": 0.4758167568816674,
+      "chronic_factor": 1.5,
+      "reference_cort": {
+        "mean": 2.3620315615264857,
+        "A": 2.437634369329888,
+        "peak_h": 20.560379064545575
+      },
+      "within_table_1": true,
+      "antimony": {
+        "baseline_max_scaled_error": 2.9365505534079083e-08,
+        "feature_max_abs_error": 8.444958510267497e-08,
+        "ACTH": {
+          "pre_event_max_scaled_error": 0.0,
+          "response_max_scaled_error": 2.6632096083379628e-08,
+          "delta_auc_abs_error": 8.35276359190118e-09
+        },
+        "stress": {
+          "pre_event_max_scaled_error": 0.0,
+          "response_max_scaled_error": 2.6986816354722677e-08,
+          "delta_auc_abs_error": 1.0422729790349194e-08
+        }
+      },
+      "sbml": {
+        "baseline_max_scaled_error": 2.9365505534079083e-08,
+        "feature_max_abs_error": 8.444958510267497e-08,
+        "ACTH": {
+          "pre_event_max_scaled_error": 0.0,
+          "response_max_scaled_error": 2.6632096083379628e-08,
+          "delta_auc_abs_error": 8.35276359190118e-09
+        },
+        "stress": {
+          "pre_event_max_scaled_error": 0.0,
+          "response_max_scaled_error": 2.6986816354722677e-08,
+          "delta_auc_abs_error": 1.0422729790349194e-08
+        }
+      },
+      "ACTH_reference_delta_auc": 1.5407493125881686,
+      "stress_reference_delta_auc": 2.0253831526029797
+    },
+    {
+      "sex": "female",
+      "Kp1": 1.4177969667973251,
+      "Kp2": 2.032884513303194,
+      "kp3": 0.9559713475215621,
+      "chronic_factor": 2,
+      "reference_cort": {
+        "mean": 2.511716827900089,
+        "A": 2.1023141020891454,
+        "peak_h": 20.72578970674857
+      },
+      "within_table_1": true,
+      "antimony": {
+        "baseline_max_scaled_error": 3.4937964868388167e-09,
+        "feature_max_abs_error": 1.0232064084902959e-08,
+        "ACTH": {
+          "pre_event_max_scaled_error": 0.0,
+          "response_max_scaled_error": 2.2594023752014315e-09,
+          "delta_auc_abs_error": 4.0812477841711825e-09
+        },
+        "stress": {
+          "pre_event_max_scaled_error": 0.0,
+          "response_max_scaled_error": 2.288572686945103e-09,
+          "delta_auc_abs_error": 5.721005891246023e-10
+        }
+      },
+      "sbml": {
+        "baseline_max_scaled_error": 3.4937964868388167e-09,
+        "feature_max_abs_error": 1.0232064084902959e-08,
+        "ACTH": {
+          "pre_event_max_scaled_error": 0.0,
+          "response_max_scaled_error": 2.2594023752014315e-09,
+          "delta_auc_abs_error": 4.0812477841711825e-09
+        },
+        "stress": {
+          "pre_event_max_scaled_error": 0.0,
+          "response_max_scaled_error": 2.288572686945103e-09,
+          "delta_auc_abs_error": 5.721005891246023e-10
+        }
+      },
+      "ACTH_reference_delta_auc": 2.7953354719203043,
+      "stress_reference_delta_auc": 3.3238018638383435
+    }
+  ]
+}

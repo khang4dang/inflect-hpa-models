@@ -10,6 +10,15 @@ import antimony
 
 ROOT = Path(__file__).resolve().parents[1]
 REFERENCE = "dc571b4bda1428f08ae628699222a7a0134e0bdf"
+RAO17 = "rao_2017_hpa_variability"
+EARLIER_RAO17 = RAO17 + "/variants/hpa/source_three_stage"
+
+
+def reference_path(path):
+    """Map the former Rao2017 default to its original location in the pinned checkout."""
+    return RAO17 if path == EARLIER_RAO17 else path
+
+
 RATE = re.compile(r"^\s*(\w+)'\s*=\s*(.+?)\s*;\s*$")
 
 
@@ -75,6 +84,8 @@ def process_source(model_id, source):
             output.append("\n  // Signal dynamics and inactive protocol states")
             output.extend(f"  {name}' = {rhs};" for name, rhs in rates.items() if name in retained)
         output.append("")
+    if model_id == RAO17:
+        output[0] = "// Earlier paper interpretation. See MODEL_CARD.md in the Rao2017 module."
     return "\n".join(output) + "\n"
 
 
@@ -124,7 +135,8 @@ def file_info(path):
 def update_provenance(folder):
     p = folder / "provenance.json"
     data = json.loads(p.read_text())
-    data["representation"] = "named reactions with protocol rules and events"
+    if folder.name != RAO17:
+        data["representation"] = "named reactions with protocol rules and events"
     data["rate_rule_reference_commit"] = REFERENCE
     data.pop("copied_without_equation_changes", None)
     if "exporter" in data:
@@ -144,8 +156,14 @@ def convert(reference, model_id):
     dest = ROOT / "models" / model_id
     if not src.is_dir() or src.resolve() == dest.resolve():
         raise ValueError("Provide a separate checkout of the reference revision")
+    if model_id == RAO17:
+        # The updated default has a different biological reference from the two paper variants.
+        canonical = dest / "model.ant"
+        canonical.with_suffix(".xml").write_text(compile_sbml(canonical.read_text()))
     for ant in sorted(src.rglob("*.ant")):
         output = dest / ant.relative_to(src)
+        if model_id == RAO17 and ant.parent == src:
+            output = ROOT / "models" / EARLIER_RAO17 / "model.ant"
         source = process_source(model_id, ant.read_text())
         xml = compile_sbml(source, model_id.startswith(("li_2022", "li_2023")))
         output.parent.mkdir(parents=True, exist_ok=True)

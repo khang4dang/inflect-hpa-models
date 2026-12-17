@@ -15,7 +15,7 @@ CORT_clearance: CORT =>; Vd3*CORT/(Kd3+CORT);
 
 In the [SBML file](models/rao_2017_hpa_variability/model.xml), ACTH is a modifier of production and CORT is its product. The free receptor is converted to a bound receptor by `GR_CORT_binding`, followed by nuclear translocation and recycling. Each process can be inspected or changed independently.
 
-The simulator combines the reaction rates using their stoichiometry. Light delays, mathematical signals, and integrated outputs are retained as rate rules. Scheduled changes such as drug doses and light switches are represented by events.
+The simulator combines the reaction rates using their stoichiometry. In Rao2017, light and dark transit, light effects and stress clearance are also reactions. Other modules use rate rules for selected signals and integrated outputs. Scheduled changes such as drug doses and light switches are represented by events.
 
 ## Models
 
@@ -23,7 +23,7 @@ Select a count to open the corresponding list. The verification section in each 
 
 | Model | States | Reactions | Rate rules | Default model and protocol |
 |---|---:|---:|---:|---|
-| [Rao2017](models/rao_2017_hpa_variability/MODEL_CARD.md) | [15](models/rao_2017_hpa_variability/MODEL_CARD.md#states) | [13](models/rao_2017_hpa_variability/MODEL_CARD.md#reactions) | [8](models/rao_2017_hpa_variability/MODEL_CARD.md#rate-rules) | HPA dynamics with three-stage light transit and recurring daily light |
+| [Rao2017](models/rao_2017_hpa_variability/MODEL_CARD.md) | [17](models/rao_2017_hpa_variability/MODEL_CARD.md#states) | [27](models/rao_2017_hpa_variability/MODEL_CARD.md#reactions) | [0](models/rao_2017_hpa_variability/MODEL_CARD.md#rate-rules) | Four-stage light and dark transit, partial receptor recycling and optional ACTH and stress pulses |
 | [Rao2018](models/rao_2018_chronopharmacology/MODEL_CARD.md) | [21](models/rao_2018_chronopharmacology/MODEL_CARD.md#states) | [15](models/rao_2018_chronopharmacology/MODEL_CARD.md#reactions) | [13](models/rao_2018_chronopharmacology/MODEL_CARD.md#rate-rules) | HPA/pharmacology, H3R IV zero-drug reference with a 72-hour schedule |
 | [Rao2019](models/rao_2019_allostatic_hpa/MODEL_CARD.md) | [17](models/rao_2019_allostatic_hpa/MODEL_CARD.md#states) | [14](models/rao_2019_allostatic_hpa/MODEL_CARD.md#reactions) | [10](models/rao_2019_allostatic_hpa/MODEL_CARD.md#rate-rules) | Allostatic HPA dynamics, grid1 author-law reference with a 120-hour schedule |
 | [Scherholz2020](models/scherholz_2020_sex_chronopharm/MODEL_CARD.md) | [15](models/scherholz_2020_sex_chronopharm/MODEL_CARD.md#states) | [15](models/scherholz_2020_sex_chronopharm/MODEL_CARD.md#reactions) | [7](models/scherholz_2020_sex_chronopharm/MODEL_CARD.md#rate-rules) | HPA/pharmacology, B3 IV zero-drug reference |
@@ -34,7 +34,7 @@ Select a count to open the corresponding list. The verification section in each 
 | [Lu2024](models/lu_2024_temperature_circadian/MODEL_CARD.md) | [11](models/lu_2024_temperature_circadian/MODEL_CARD.md#states) | [21](models/lu_2024_temperature_circadian/MODEL_CARD.md#reactions) | [2](models/lu_2024_temperature_circadian/MODEL_CARD.md#rate-rules) | Single-cell temperature, heat-shock, and circadian dynamics |
 | [Li2024](models/li_2024_gcn2_hpa/MODEL_CARD.md) | [5,507](models/li_2024_gcn2_hpa/MODEL_CARD.md#states) | [13,013](models/li_2024_gcn2_hpa/MODEL_CARD.md#reactions) | [0](models/li_2024_gcn2_hpa/MODEL_CARD.md#rate-rules) | 500-cell GCN2/HPA intervention test with a powered denominator. [Supplementary Eq. 12 variant](models/li_2024_gcn2_hpa/MODEL_CARD.md#paper-comparison) |
 
-The collection contains 123 paired Antimony/SBML exports across the ten default models and their protocol variants. Li2022 also includes a small-network example.
+The collection contains 124 paired Antimony/SBML exports across the ten default models and their protocol variants. Li2022 also includes a small-network example.
 
 ## Files
 
@@ -55,7 +55,7 @@ The [catalog](catalog.json) lists each module’s state and reaction counts. Ant
 
 ## Run a model
 
-The following commands run Rao2017 in both formats using Python 3.12.
+The following commands run the first 24 hours of Rao2017 in both formats using Python 3.12. The model starts before equilibration. See the [Rao2017 protocol](models/rao_2017_hpa_variability/MODEL_CARD.md#running-the-model) for the comparison day at hours 4,800–4,824.
 
 ```bash
 python3.12 -m venv .venv
@@ -70,9 +70,11 @@ The [module interface](docs/MODULE_INTERFACE.md) describes state identifiers, un
 
 ## Verification
 
-[Independent rate checks](docs/PAPER_REVIEW.md#numerical-evidence) cover all ten models. The [extended simulations](docs/protocol_checks.json) cover 124 scenarios across 119 default and variant exports. Full-size network checks cover instantaneous rates, with time courses tested on reduced networks.
+[Independent rate checks](docs/PAPER_REVIEW.md#numerical-evidence) cover all ten models. The [extended simulations](docs/protocol_checks.json) cover 126 scenarios across 120 default and variant exports. Full-size network checks cover instantaneous rates, with time courses tested on reduced networks.
 
-The [export checks](docs/validation_report.json) compare reaction participants, modifiers, kinetic laws, initial values, rules, and events in both formats. The [balance checks](docs/process_comparison.json) compare each state derivative with the [original rate-rule implementation](https://github.com/khang4dang/inflect-hpa-models/tree/dc571b4bda1428f08ae628699222a7a0134e0bdf). The [trajectory checks](docs/smoke_report.json) compare all states of the seven smaller default models over 24 hours and five additional protocols over 48 to 72 hours.
+The [export checks](docs/validation_report.json) compare reaction participants, modifiers, kinetic laws, initial values, rules, and events in both formats. The [balance checks](docs/process_comparison.json) use [independent equations](scripts/check_rao2017.py) for the updated Rao2017 default. The earlier Rao2017 variants and other exports are compared with the [original rate-rule implementation](https://github.com/khang4dang/inflect-hpa-models/tree/dc571b4bda1428f08ae628699222a7a0134e0bdf). The [trajectory checks](docs/smoke_report.json) compare all states of the seven smaller default models over 24 hours and five additional protocols over 48 to 72 hours.
+
+The [Rao2017 checks](docs/rao2017_checks.json) compare both formats with an independent solver for six examples, including four-hour ACTH and stress responses.
 
 The [Li2022 reference](reference/li2022/README.md) includes six full-network derivative fixtures and a 49-hour small-network comparison between RoadRunner and SciPy.
 
@@ -81,6 +83,7 @@ To repeat the checks from a Git checkout, the original revision can be opened in
 ```bash
 git worktree add --detach ../hpa-reference dc571b4bda1428f08ae628699222a7a0134e0bdf
 .venv/bin/python scripts/validate_modules.py --all-variants --output docs/validation_report.json
+.venv/bin/python scripts/check_rao2017.py > docs/rao2017_checks.json
 .venv/bin/python scripts/compare_processes.py --reference ../hpa-reference --output docs/process_comparison.json
 .venv/bin/python scripts/smoke_models.py --reference ../hpa-reference --output docs/smoke_report.json
 .venv/bin/python scripts/check_protocols.py --reference ../hpa-reference --output docs/protocol_checks.json
@@ -89,7 +92,7 @@ git worktree add --detach ../hpa-reference dc571b4bda1428f08ae628699222a7a0134e0
 
 ## Regeneration
 
-The reaction files can be regenerated with `.venv/bin/python scripts/convert_processes.py --reference ../hpa-reference`. The mappings for hormone and drug processes, clock models, and neuronal networks are defined in [hpa_processes.py](scripts/hpa_processes.py), [clock_processes.py](scripts/clock_processes.py), and [network_processes.py](scripts/network_processes.py). The Li2022 network can also be generated from the included inputs with `scripts/export_li2022.py`. After regeneration, `scripts/build_interfaces.py` updates the catalog and module descriptions.
+The Rao2017 default is maintained directly in Antimony. Its SBML and the reaction files for earlier formulations can be regenerated with `.venv/bin/python scripts/convert_processes.py --reference ../hpa-reference`. The mappings for hormone and drug processes, clock models, and neuronal networks are defined in [hpa_processes.py](scripts/hpa_processes.py), [clock_processes.py](scripts/clock_processes.py), and [network_processes.py](scripts/network_processes.py). The Li2022 network can also be generated from the included inputs with `scripts/export_li2022.py`. After regeneration, `scripts/build_interfaces.py` updates the catalog and module descriptions.
 
 Once the verification reports are current, run `.venv/bin/python scripts/build_model_cards.py` to refresh the model inventories and result tables. The archived checks and open questions are maintained separately in each card.
 

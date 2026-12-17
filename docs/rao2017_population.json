@@ -1,0 +1,56 @@
+{
+  "status": "pass",
+  "model_xml_sha256": "2b6bd409cdb1a7bf348522ed888885e9b14ca9518f6bcd74c129d6bccc58083e",
+  "protocol": "RoadRunner CVODE from saved hour-4776 HPA states with periodic light. Compare 97 quarter-hour CORT values at 4800–4824 h, and the seven final HPA states, with independent RK4 replay. Each plotted Figure 10 triple receives equal weight within its group.",
+  "relative_tolerance": 1e-10,
+  "absolute_tolerance": 1e-12,
+  "scaled_error": "abs(test - reference) / (1 + abs(reference))",
+  "scaled_tolerance": 1e-06,
+  "figure7_comparison": "Direct comparison of the CORT mean at 96 quarter-hour samples in the half-open day with the stored individual CORT AUC divided by 24.",
+  "groups": [
+    {
+      "sex": "male",
+      "chronic_factor": 1,
+      "n": 15803,
+      "daily_cort_max_scaled": 3.228975348313162e-08,
+      "end_states_max_scaled": 3.7224266840616152e-09,
+      "figure7_daily_mean_max_abs": 0.0004388106737553965
+    },
+    {
+      "sex": "male",
+      "chronic_factor": 1.5,
+      "n": 3598,
+      "daily_cort_max_scaled": 4.103131644432343e-08,
+      "end_states_max_scaled": 3.912867261322368e-09
+    },
+    {
+      "sex": "male",
+      "chronic_factor": 2,
+      "n": 1029,
+      "daily_cort_max_scaled": 4.223844663276832e-08,
+      "end_states_max_scaled": 3.757253268537258e-09
+    },
+    {
+      "sex": "female",
+      "chronic_factor": 1,
+      "n": 4440,
+      "daily_cort_max_scaled": 2.2592253230160513e-08,
+      "end_states_max_scaled": 1.295612486470755e-08,
+      "figure7_daily_mean_max_abs": 0.0007331290884908803
+    },
+    {
+      "sex": "female",
+      "chronic_factor": 1.5,
+      "n": 3956,
+      "daily_cort_max_scaled": 3.3966887810923545e-08,
+      "end_states_max_scaled": 1.8571763767598753e-08
+    },
+    {
+      "sex": "female",
+      "chronic_factor": 2,
+      "n": 8546,
+      "daily_cort_max_scaled": 3.0583178848190776e-08,
+      "end_states_max_scaled": 1.5871121581104987e-08
+    }
+  ]
+}

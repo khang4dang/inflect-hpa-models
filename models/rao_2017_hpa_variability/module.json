@@ -10,15 +10,15 @@
     "metadata": "metadata.json"
   },
   "sha256": {
-    "model.ant": "00de2ca9babcd7a0153d68c301107c3dad9b62f2d18ba1c929b65a422a523f78",
-    "model.xml": "1d8303aa22b7d2b10e2b15b0aa48f6617557badaee8b416db36db6131d379abc"
+    "model.ant": "59a7ae7ae56a3f299b40d65b5b8e720ecaad2e8b68ca398dc7f13beec24ebbdb",
+    "model.xml": "2b6bd409cdb1a7bf348522ed888885e9b14ca9518f6bcd74c129d6bccc58083e"
   },
   "sbml": {
     "level": 3,
     "version": 2,
-    "model_id": "rao2017_3"
+    "model_id": "rao2017_hpa"
   },
-  "state_count": 15,
+  "state_count": 17,
   "time_unit": "hour",
   "outputs": [
     {
@@ -48,12 +48,12 @@
     "max_supported_time_hours": null,
     "note": "The runner checks requested duration against finite event schedules. Simulation test durations are recorded in the verification reports."
   },
-  "scope": "Three-stage reconstruction, recorded equilibrated initial state and recurring light events; archived transport verified over 48 hours.",
+  "scope": "Four effective stages per light and dark pathway, full nuclear exit, partial receptor recycling and optional ACTH and acute stress challenges.",
   "units_note": "Time is measured in hours; hormone and receptor variables use the source model’s numerical scales.",
   "status": {
     "full_paper_replication": false,
     "clinical_validation": false,
-    "scientific_status": "Executable reconstruction; original male/female populations and complete published results remain unreproduced.",
+    "scientific_status": "Individual baseline CORT values and challenge responses were compared with the saved figures. The population sampling and Figure 10 area calculation remain open.",
     "packaging_validation": "See ../../docs/validation_report.json and model-specific validation.json where present."
   },
   "composition": {
@@ -62,7 +62,7 @@
     "namespace": "rao_2017_hpa_variability",
     "note": "Modules retain original internal identifiers. Use separate simulator instances; explicit unit, hormone-identity and feedback mappings are required before composition."
   },
-  "reaction_count": 13,
-  "reaction_species_count": 7,
-  "rate_rule_count": 8
+  "reaction_count": 27,
+  "reaction_species_count": 17,
+  "rate_rule_count": 0
 }

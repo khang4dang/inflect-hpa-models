@@ -1,26 +1,26 @@
 {
   "schema_version": "1.0",
-  "snapshot_date": "2026-12-15",
-  "scientific_evidence_review_date": "2026-12-15",
+  "snapshot_date": "2026-12-17",
+  "scientific_evidence_review_date": "2026-12-17",
   "model_count": 10,
   "licensing_status": "unspecified",
   "clinical_validation": false,
-  "note": "Ten modules in reaction-based Antimony and SBML. Biological processes are represented by named reactions. Mathematical signals retain rate or assignment rules. Protocol switches and dosing are encoded as events.",
+  "note": "Ten modules in reaction-based Antimony and SBML. Biological processes are represented by named reactions. Some modules retain rate or assignment rules for mathematical signals. Protocol switches and dosing are encoded as events.",
   "models": [
     {
       "id": "rao_2017_hpa_variability",
       "short_name": "Rao2017",
       "doi": "10.1210/en.2017-00544",
-      "model_identity": "Independent source reconstruction with three-stage and four-stage light-transit interpretations.",
-      "implementation_scope": "Coupled CRH–ACTH–corticosterone, glucocorticoid receptor, light-transit and stress states; 15 states in the primary three-stage interpretation and 17 in the alternative, including the stress bookkeeping state.",
+      "model_identity": "Rao and Androulakis (2017) HPA pathways reconstructed from the article, supplementary methods, archived example and figure data.",
+      "implementation_scope": "17 reaction species, 27 reactions and 6 events. Four light and four dark transit stages drive CRH clearance. Nuclear receptor exit is split into recycling and loss.",
       "formats": [
         "Antimony",
         "SBML"
       ],
-      "scientific_status": "Executable reconstruction; original male/female populations and complete published results remain unreproduced.",
+      "scientific_status": "Individual baseline CORT values and challenge responses were compared with the saved figures. The population sampling and Figure 10 area calculation remain open.",
       "complete_paper_replication": false,
       "clinical_validation": false,
-      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json."
+      "packaging_validation": "Paired formats, kinetic laws, event timing, source balances, daily features and four-hour responses are checked. See MODEL_CARD.md."
     },
     {
       "id": "rao_2018_chronopharmacology",

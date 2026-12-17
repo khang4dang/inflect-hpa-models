@@ -1,4 +1,4 @@
-// Recovered Rao2017 equations; unresolved inputs documented in sidecar.
+// Earlier paper interpretation. See MODEL_CARD.md in the Rao2017 module.
 model rao2017_4()
   compartment system = 1;
   species CRH in system;
@@ -8,6 +8,16 @@ model rao2017_4()
   species GR in system;
   species DR in system;
   species DRN in system;
+  species light1 in system;
+  species dark1 in system;
+  species light2 in system;
+  species dark2 in system;
+  species light3 in system;
+  species dark3 in system;
+  species light4 in system;
+  species dark4 in system;
+  species light_effect in system;
+  species stressor in system;
   CRH = 1.9697457010312931;
   ACTH = 1.2759261606682311;
   CORT = 0.94053305696957734;
@@ -72,18 +82,19 @@ model rao2017_4()
   GR_CORT_binding: GR => DR; kon*CORT*GR;
   GR_nuclear_translocation: DR => DRN; kT*DR;
   GR_recycling: DRN => GR; rf*kre*DRN;
-
-  // Signal dynamics and inactive protocol states
-  light1' = kt*(light_signal-light1);
-  dark1' = kt*(1-light_signal-dark1);
-  light2' = kt*(light1-light2);
-  dark2' = kt*(dark1-dark2);
-  light3' = kt*(light2-light3);
-  dark3' = kt*(dark2-dark3);
-  light4' = kt*(light3-light4);
-  dark4' = kt*(dark3-dark4);
-  light_effect' = kus*light4^hill/(KM^hill+light4^hill)-kdeg_effect*light_effect*(1+keff*dark4);
-  stressor' = -kstress_out*stressor;
+  light_input: => light1; kt*(light_signal);
+  light_transit_12: light1 => light2; kt*light1;
+  light_transit_23: light2 => light3; kt*light2;
+  light_transit_34: light3 => light4; kt*light3;
+  light_exit: light4 =>; kt*light4;
+  dark_input: => dark1; kt*(1-light_signal);
+  dark_transit_12: dark1 => dark2; kt*dark1;
+  dark_transit_23: dark2 => dark3; kt*dark2;
+  dark_transit_34: dark3 => dark4; kt*dark3;
+  dark_exit: dark4 =>; kt*dark4;
+  light_effect_production: => light_effect; kus*light4^hill/(KM^hill+light4^hill);
+  light_effect_clearance: light_effect =>; kdeg_effect*light_effect*(1+keff*dark4);
+  stress_clearance: stressor =>; kstress_out*stressor;
 
   light_on: at(time>=next_on):light_signal=1,next_on=next_on+24;
   light_off: at(time>=next_off):light_signal=0,next_off=next_off+24;

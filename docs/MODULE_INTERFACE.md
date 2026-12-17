@@ -15,7 +15,7 @@ Each `module.json.outputs[]` entry contains an SBML `id`, its native unit attrib
 
 A single transfer connects two species when their loss and gain terms match. Separately scaled loss and gain terms are recorded as distinct reactions. For example, Li2021 uses independent shell rate multipliers. Hormones that regulate receptor binding without a corresponding hormone loss are represented as modifiers. Regulatory inputs may also be mediated by assignment rules, such as mean AVP in the SCN network.
 
-The remaining rate rules describe light and dark delays, stress decay, integrated exposure, temperature signals, and inactive route placeholders. Scheduled doses and switches are applied as SBML events.
+In Rao2017, all continuous states are reaction species. The module ID remains `rao_2017_hpa_variability`. The SBML model ID of the default is now `rao2017_hpa`. The former default, `rao2017_3`, is available as a [comparison variant](../models/rao_2017_hpa_variability/variants/hpa/source_three_stage/model.ant). The new default begins at midnight before equilibration. The [challenge protocol](../models/rao_2017_hpa_variability/MODEL_CARD.md#independent-challenges) uses matched controls and independent runs. In other models, rate rules can describe delays, integrated exposure, temperature signals and inactive route placeholders. Scheduled doses and switches are applied as SBML events.
 
 `schedule.max_supported_time_hours` gives the end of a finite event schedule; recurring or static schedules use `null`. The default Rao2018, Rao2019, and Li2024 schedules cover 72, 120, and 48 hours. Simulation test durations are recorded separately in the verification reports. Variants carry their own event schedules.
 

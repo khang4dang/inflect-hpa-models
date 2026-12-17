@@ -16,12 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 # (source Antimony directory, source SBML directory, variant group)
 SELECTION = {
-    "rao_2017_hpa_variability": {
-        "canonical": "hpa/source_three_stage",
-        "scope": "Three-stage reconstruction, recorded equilibrated initial state and recurring light events; archived transport verified over 48 hours.",
-        "horizon_hours": 48,
-        "groups": [("results_local/rao_2017_hpa_variability/sbml_hpa_20261119", None, "hpa")],
-    },
+    # Rao2017 now has a directly maintained default. Rebuild it with convert_processes.py.
     "rao_2018_chronopharmacology": {
         "canonical": "protocols/H3R_iv_zero",
         "scope": "H3R, IV route, zero-drug reference; other hypotheses/routes/dosing protocols are separate variants.",

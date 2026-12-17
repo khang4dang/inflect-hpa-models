@@ -79,7 +79,7 @@ def main():
     hashes = {row["path"]: row["reference_sha256"] for row in baseline["models"]}
     for row in results:
         key = "models/" + row["model_id"] + "/model.xml"
-        if row["rate_rule_sha256"] != hashes[key]:
+        if row.get("rate_rule_sha256", row.get("reference_sha256")) != hashes[key]:
             raise ValueError("Mismatched reference for " + key)
     passed = sum(row["status"] == "pass" for row in results)
     report = {"check": "extended_protocol_comparison", "reference_commit": REFERENCE,

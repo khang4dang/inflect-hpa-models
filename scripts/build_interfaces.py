@@ -77,5 +77,5 @@ if __name__ == "__main__":
             print("Pending export:", model_id)
             continue
         modules.append(build_one(folder))
-    write_json(ROOT / "catalog.json", {"schema_version": "1.0", "snapshot_date": "2026-12-15", "models": modules})
+    write_json(ROOT / "catalog.json", {"schema_version": "1.0", "snapshot_date": "2026-12-17", "models": modules})
     print(f"Built interfaces for {len(modules)} modules")

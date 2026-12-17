@@ -1,9 +1,9 @@
 {
   "status": "pass",
   "reference_commit": "dc571b4bda1428f08ae628699222a7a0134e0bdf",
-  "pairs_including_example": 124,
+  "pairs_including_example": 125,
   "probes": "Initial state and three seeded positive state vectors at varying times",
-  "balances_checked": 135144,
+  "balances_checked": 135212,
   "tolerance": 1e-11,
   "metric": "abs(reaction balance - reference) / (1 + abs(reference))",
   "max_scaled_difference": 1.5231184689889997e-15,
@@ -307,21 +307,31 @@
     },
     {
       "path": "models/rao_2017_hpa_variability/model.xml",
-      "states": 15,
-      "reactions": 13,
-      "retained_rate_rules": 8,
-      "max_scaled_difference": 8.747208326939394e-16,
-      "reference_sha256": "b17ac4b3794334ed0a6782145b9afed0bdc943fc3939d1d55f0c6dea232118a6",
-      "sha256": "1d8303aa22b7d2b10e2b15b0aa48f6617557badaee8b416db36db6131d379abc"
+      "states": 17,
+      "reactions": 27,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 4.2888182739525933e-16,
+      "reference": "scripts/check_rao2017.py",
+      "reference_sha256": "2bb65ad5cf3027e2771f8297ca78199adc6b9ccf95c68a6aace0ce279194262e",
+      "sha256": "2b6bd409cdb1a7bf348522ed888885e9b14ca9518f6bcd74c129d6bccc58083e"
     },
     {
       "path": "models/rao_2017_hpa_variability/variants/hpa/four_stage_index_hypothesis/model.xml",
       "states": 17,
-      "reactions": 13,
-      "retained_rate_rules": 10,
+      "reactions": 26,
+      "retained_rate_rules": 0,
       "max_scaled_difference": 9.974214289480188e-16,
       "reference_sha256": "6d6b6db660503f9126b82251d663618f45e7dbbbc08953a06dffdd9b7fbc967a",
-      "sha256": "38e797741c89fd9d53ee6d6663b5800f493596dee0e9eefa3c298f5832abdb58"
+      "sha256": "4b0015f615dd511aab675d85ade5fa767b578c88943949a97e05af94ad058264"
+    },
+    {
+      "path": "models/rao_2017_hpa_variability/variants/hpa/source_three_stage/model.xml",
+      "states": 15,
+      "reactions": 24,
+      "retained_rate_rules": 0,
+      "max_scaled_difference": 8.747208326939394e-16,
+      "reference_sha256": "b17ac4b3794334ed0a6782145b9afed0bdc943fc3939d1d55f0c6dea232118a6",
+      "sha256": "d78cf850d0da1a70a6ba0d99c9198b09fb6a79b7bdc260e39013ab6427a89b7e"
     },
     {
       "path": "models/rao_2018_chronopharmacology/model.xml",

@@ -1,10 +1,10 @@
 # Comparison with the ten papers
 
-**15 December 2026** · [Model index](../README.md#models) · [Reproduce the checks](#reproduce-the-checks)
+**17 December 2026** · [Model index](../README.md#models) · [Reproduce the checks](#reproduce-the-checks)
 
 The printed equations, available supplements and author implementations were compared with the ten HPA-related modules. Each model card identifies the source used for the exported rates, protocol differences and outstanding figure comparisons. Source file checksums are recorded under `paper_review` in each module’s metadata.
 
-**All 124 SBML files passed 46,207 instantaneous rate comparisons** against separate calculations using the interpretations identified below. These files comprise 10 defaults, 113 variants and the small Li2022 example. A successful check means that the stated interpretation was implemented correctly at the tested states. Several papers and author implementations specify different equations.
+**All 125 SBML files passed 46,275 instantaneous rate comparisons** against separate calculations using the interpretations identified below. These files comprise 10 defaults, 114 variants and the small Li2022 example. A successful check means that the stated interpretation was implemented correctly at the tested states. Several papers and author implementations specify different equations.
 
 ## Which files to use
 
@@ -16,24 +16,40 @@ The printed equations, available supplements and author implementations were com
 
 | Comparison | Coverage | Largest difference | Criterion |
 |---|---:|---:|---:|
-| [HPA and pharmacology balances](hpa_balances.json) | 6,596 values, 91 SBML files | 2.13e-14 absolute | 1e-10 |
+| [HPA and pharmacology balances](hpa_balances.json) | 6,664 values, 92 SBML files | 1.78e-14 absolute | 1e-10 |
 | [Single-cell and coupled clock balances](../scripts/check_clock_balances.py) | 7,540 values per format, 3 models | 5.05e-14 scaled | 1e-11 |
 | [Network balances](network_balances.json) | 32,071 values, 30 SBML files | 1.14e-13 absolute | 1e-12 |
-| [Reactions against previous rate rules](process_comparison.json) | 135,144 values, 124 files | 1.52e-15 scaled | 1e-11 |
-| [Antimony against SBML trajectories](protocol_checks.json) | 124 scenarios, 119 exports | 0 scaled | 1e-7 |
-| [Reaction trajectories against previous rate rules](protocol_checks.json) | Same 124 scenarios | 2.43e-9 scaled | 1e-6 |
+| [Reactions against reference balances](process_comparison.json) | 135,212 values, 125 files | 1.52e-15 scaled | 1e-11 |
+| [Antimony against SBML trajectories](protocol_checks.json) | 126 scenarios, 120 exports | 0 scaled | 1e-7 |
+| [Reaction trajectories against reference solutions](protocol_checks.json) | Same 126 scenarios | 2.44e-8 scaled | 1e-6 |
 
-Scaled differences divide the absolute difference by one plus the absolute reference value. The first three rows compare rates with separately implemented equations. The last three rows check the reaction conversion and file formats. The [format report](validation_report.json) covers all 123 default and variant pairs. The [Li2022 example](../models/li_2022_scn_hpa/validation.json) has its own format, derivative and trajectory checks.
+Scaled differences divide the absolute difference by one plus the absolute reference value. The first three rows compare rates with separately implemented equations. The last three rows check reaction balances and file formats. The updated Rao2017 default uses independent equations and LSODA trajectories. Other exports use the earlier rate-rule reference. The [format report](validation_report.json) covers all 124 default and variant pairs. The [Li2022 example](../models/li_2022_scn_hpa/validation.json) has its own format, derivative and trajectory checks.
 
-For the HPA and pharmacology models, four synthetic states per file were tested at different times under light and dark input. A total of 4,788 parameter and initial-value occurrences were also checked in each format, including repeats across protocols. For the three smaller clock models, initial values and twelve perturbed states were evaluated for each combination of inputs. For the networks, every derivative was checked at one seeded positive state vector per file under the initial inputs.
+For the HPA and pharmacology models, four synthetic states per file were tested at different times under light and dark input. A total of 4,839 parameter and initial-value occurrences were also checked in each format, including repeats across protocols. For the three smaller clock models, initial values and twelve perturbed states were evaluated for each combination of inputs. For the networks, every derivative was checked at one seeded positive state vector per file under the initial inputs.
 
-CVODE trajectories were sampled every 15 minutes. All 119 default and variant files with fewer than 100 states were included. Two additional Rao2017 challenge tests and three additional Pierre2017 seasons brought the total to 124 scenarios. The four larger files received full-state derivative checks. Simulations of the current reaction files for these networks used reduced versions. Published figure and cohort comparisons are recorded separately in the model cards.
+CVODE trajectories were sampled every 15 minutes. All 120 default and variant files with fewer than 100 states were included. Three additional Rao2017 challenge tests and three additional Pierre2017 seasons brought the total to 126 scenarios. The four larger files received full-state derivative checks. Simulations of the current reaction files for these networks used reduced versions. Published figure and cohort comparisons are recorded separately in the model cards.
 
 ## Rao2017
 
 [Equations and inputs](../models/rao_2017_hpa_variability/MODEL_CARD.md#paper-comparison) · [Remaining checks](../models/rao_2017_hpa_variability/MODEL_CARD.md#remaining-checks)
 
-Both delay lengths passed 128 rate comparisons in total. Daily light and paired ACTH and stress pulses were tested over 48 hours. Table 2 supplies the ACTH impulse strength. The separate supplemental rhythm table, original cohort and physical scaling remain unresolved.
+The archived example uses four effective light and dark stages, a squared dark term and full nuclear exit. Of the receptor leaving the nucleus, 49% returns to the free pool. Both earlier paper interpretations are retained as comparison variants. All three pairs passed 196 instantaneous rate comparisons. [Six individual examples](rao2017_checks.json) were also run through hour 4,824 in both formats with untreated, ACTH and acute stress protocols.
+
+**Population replay.** The archived coefficients and saved Figure 10 coordinates were used for an independent RK4 replay. The updated reaction SBML was checked over the final 48 hours for [all 37,372 cases](rao2017_population.json) using hour-4,776 starting states. The day beginning at 4,800 hours was compared with the published results. No response scale was fitted.
+
+| Result | Male | Female |
+|---|---:|---:|
+| Baseline coordinates in Figures 3, 5 and 10 | 15,803 | 4,440 |
+| Within all three Table 1 rhythm bands using A | 15,109 | 3,674 |
+| Figure 7 CORT area divided by 24, population mean | 1.04090 | 2.44908 |
+| Replayed mean CORT | 1.04116 | 2.44961 |
+| Table S1 mean CORT | 1.0236 | 2.4171 |
+| Figure 9 noon ACTH response / replay | 0.8340 / 0.9010 | 1.9213 / 1.9481 |
+| Figure 13 noon stress response / replay | 1.2730 / 1.3702 | 1.8919 / 1.9287 |
+
+The replay used equal weights for distinct plotted coordinates. The saved female parameter matrices contain repeated points and omit other vertices. Figure 12 uses a subset of baseline males and different stressed female populations. Its noon response classifications were therefore compared on its own coordinates. A common stress jump of 1 with a matched chronic control reproduced 15,378 of 15,433 classifications. The baseline means in Figure 4 agree with Table S1. Their difference from Figure 7 remains unresolved.
+
+Figure 10 surface areas declined under both the original axes and scaling by the published Table 1 widths. Neither calculation recovered the caption values. The [model card](../models/rao_2017_hpa_variability/MODEL_CARD.md) distinguishes the recorded equations, challenge assumptions and remaining questions.
 
 ## Rao2018
 
@@ -94,6 +110,7 @@ All 11,894 rates across both 500-cell files and 22 smaller protocols passed unde
 Use the [Python environment and reference checkout](../README.md#verification). For Rao2019 the published [MATLAB workspace](https://github.com/AndroulakisGrp/RR_Allostasis_HPA) or its repository ZIP is read locally. Without `--archive`, Rao2019 is explicitly marked as skipped. The other checks use the bundled model files and numerical inputs.
 
 ```bash
+.venv/bin/python scripts/check_rao2017.py
 .venv/bin/python scripts/check_rao_sources.py --archive ../RR_Allostasis_minimal_workspace.mat
 .venv/bin/python scripts/check_clock_balances.py
 .venv/bin/python scripts/check_network_balances.py --output network_results.json

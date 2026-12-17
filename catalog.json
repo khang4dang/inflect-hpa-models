@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-17",
   "models": [
     {
       "id": "rao_2017_hpa_variability",
       "name": "Rao2017",
       "path": "models/rao_2017_hpa_variability",
       "module": "models/rao_2017_hpa_variability/module.json",
-      "states": 15,
-      "reactions": 13,
-      "rate_rules": 8,
+      "states": 17,
+      "reactions": 27,
+      "rate_rules": 0,
       "formats": [
         "Antimony",
         "SBML"
       ],
-      "scope": "Three-stage reconstruction, recorded equilibrated initial state and recurring light events; archived transport verified over 48 hours."
+      "scope": "Four effective stages per light and dark pathway, full nuclear exit, partial receptor recycling and optional ACTH and acute stress challenges."
     },
     {
       "id": "rao_2018_chronopharmacology",

@@ -1,12 +1,12 @@
 {
   "status": "pass",
-  "date": "2026-12-15",
+  "date": "2026-12-17",
   "unit_tests": {
     "command": "python -m unittest discover -s tests -v",
-    "tests": 11,
+    "tests": 12,
     "failures": 0,
     "errors": 0,
-    "elapsed_seconds": 108.453
+    "elapsed_seconds": 109.915
   },
   "finite_schedule_guards": [
     {
@@ -28,7 +28,7 @@
   "test_files": {
     "tests/test_li2022_export.py": "eac4fb0dc334cfd15d5b6d4e5fa70ba3a581f0e34e67018210fcd83aeb62ae81",
     "tests/test_module_validation.py": "469e1573e60996b9b046f2284e07c9c114a7f308f2306c6c349a94dd6f2e0f3f",
-    "tests/test_reaction_semantics.py": "28b31717d789c4bf30bde3164c6f66638c46758d91f9aecb216c90306446bdad"
+    "tests/test_reaction_semantics.py": "e25ece2d47b361d759c31fed9f5f1f6351e26f14b23da08437bace4d89ef386e"
   },
   "scope": "Reaction roles, export agreement, Li2022 reference fixtures and trajectories, and runner schedule guards."
 }

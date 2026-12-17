@@ -1,7 +1,7 @@
 """Process maps for the Rao and Scherholz HPA and pharmacokinetic models.
 
-Light and dark delay chains, stress inputs, integrated exposure and inactive
-route placeholders retain their original rules. Drug and hormone concentrations
+In Rao2017, light and dark transit and stress decay are reactions. Other
+models retain the original signal, exposure and inactive route rules. Drug and hormone concentrations
 act as modifiers of receptor binding because the source balances remove only
 free receptor and produce bound receptor in that step.
 """
@@ -106,6 +106,26 @@ def processes(model_id, rates):
         if recycling != f"{fraction}*{nuclear_exit}":
             raise ValueError("Unexpected nuclear receptor recycling fraction")
         reactions.append(("GR_unrecycled_loss", nuclear, "", f"(1-{fraction})*{nuclear_exit}"))
+    if model_id == "rao_2017_hpa_variability":
+        # Historical paper interpretations. The current default is authored directly in Antimony.
+        n = 4 if "light4" in rates else 3
+        for signal, drive in (("light", "light_signal"), ("dark", "1-light_signal")):
+            first = signal + "1"
+            if rates[first] != f"kt*({drive}-{first})":
+                raise ValueError("Unexpected signal input")
+            reactions.append((signal + "_input", "", first, "kt*(" + drive + ")"))
+            for i in range(1, n):
+                left, right = f"{signal}{i}", f"{signal}{i+1}"
+                if rates[right] != f"kt*({left}-{right})":
+                    raise ValueError("Unexpected signal transit")
+                reactions.append((f"{signal}_transit_{i}{i+1}", left, right, "kt*" + left))
+            reactions.append((signal + "_exit", signal + str(n), "", f"kt*{signal}{n}"))
+        synthesis, decay = _terms(rates["light_effect"], "+-")
+        if rates["stressor"] != "-kstress_out*stressor":
+            raise ValueError("Unexpected stress clearance")
+        reactions.extend([("light_effect_production", "", "light_effect", synthesis),
+                          ("light_effect_clearance", "light_effect", "", decay),
+                          ("stress_clearance", "stressor", "", "kstress_out*stressor")])
     if "GC" in rates:
         reactions.extend(_drug_processes(rates))
     return reactions

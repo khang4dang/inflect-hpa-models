@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compare exported SBML reaction balances against the pinned rate-rule models."""
+"""Check SBML against pinned equations or the independent Rao2017 balances."""
 import argparse
 import hashlib
 import json
@@ -8,7 +8,7 @@ from pathlib import Path
 import random
 import xml.etree.ElementTree as ET
 
-from convert_processes import ROOT, REFERENCE
+from convert_processes import ROOT, REFERENCE, EARLIER_RAO17, RAO17
 
 TOLERANCE = 1e-11
 TIMES = (0., 4.25, 11.5, 18.75)
@@ -163,6 +163,42 @@ def compare(old_file, new_file):
             "sha256": hashlib.sha256(new_file.read_bytes()).hexdigest()}
 
 
+def archive_comparison(path):
+    """The new default differs intentionally from both paper interpretations."""
+    import check_rao2017 as ref
+    model = read(path)
+    initial = values(model)
+    species = [s.get("id") for s in model.findall("listOfSpecies/species")]
+    if set(species) != set(ref.STATES) or defined(model, "rateRule"):
+        raise ValueError("Unexpected Rao2017 species or rules")
+    reactions = model.findall("listOfReactions/reaction")
+    rng = random.Random(20261215)
+    worst = 0.
+    for t in TIMES:
+        env = dict(initial, time=t)
+        if t:
+            env.update({name: rng.uniform(.15, 1.25) for name in species})
+        env["light_signal"] = int(7 <= t < 21)
+        expected = ref.balances(t, [env[k] for k in ref.STATES], env["light_signal"],
+                                1, *ref.EXAMPLES["male", 1])
+        actual = dict.fromkeys(species, 0.)
+        for reaction in reactions:
+            rate = evaluate(reaction.find("kineticLaw/math"), env)
+            for group, sign in (("listOfReactants", -1), ("listOfProducts", 1)):
+                for part in reaction.findall(group + "/speciesReference"):
+                    actual[part.get("species")] += sign * rate * float(part.get("stoichiometry"))
+        for key, base in zip(ref.STATES, expected):
+            gap = abs(actual[key] - base) / (1 + abs(base))
+            if not math.isfinite(gap) or gap > TOLERANCE:
+                raise ValueError(f"Rao2017 balance mismatch for {key} at {t}")
+            worst = max(worst, gap)
+    return {"path": str(path.relative_to(ROOT)), "states": len(species),
+            "reactions": len(reactions), "retained_rate_rules": 0, "max_scaled_difference": worst,
+            "reference": "scripts/check_rao2017.py",
+            "reference_sha256": hashlib.sha256(Path(ref.__file__).read_bytes()).hexdigest(),
+            "sha256": hashlib.sha256(path.read_bytes()).hexdigest()}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--reference", required=True, type=Path)
@@ -171,16 +207,20 @@ def main():
     reference = args.reference.resolve()
     before = sorted(p.relative_to(reference) for p in (reference / "models").rglob("*.xml"))
     after = sorted(p.relative_to(ROOT) for p in (ROOT / "models").rglob("*.xml"))
-    if before != after or not before:
+    current = Path("models") / RAO17 / "model.xml"
+    earlier = Path("models") / EARLIER_RAO17 / "model.xml"
+    if sorted([earlier, *before]) != after or current not in before:
         raise ValueError("Different export sets")
-    results = []
+    results = [archive_comparison(ROOT / current)]
     for path in before:
-        results.append(compare(reference / path, ROOT / path))
+        results.append(compare(reference / path, ROOT / (earlier if path == current else path)))
         print(path, results[-1]["max_scaled_difference"], flush=True)
     write_report(results, args.output)
 
 
 def write_report(results, output):
+    # Use repository path order for reproducible variant tables on every platform.
+    results = sorted(results, key=lambda row: row["path"])
     report = {"status": "pass", "reference_commit": REFERENCE, "pairs_including_example": len(results),
               "probes": "Initial state and three seeded positive state vectors at varying times",
               "balances_checked": sum(m["states"] for m in results) * len(TIMES),
