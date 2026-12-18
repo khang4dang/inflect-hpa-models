@@ -56,7 +56,7 @@ def panels(n):
 
 
 def save(k):
-    plt.savefig(folder / f'fig{k}.png', dpi=150)
+    plt.savefig(folder / f'simulation_fig{k}.png', dpi=150)
     plt.close()
 
 

@@ -18,7 +18,7 @@ def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-RAO_PANELS = {"models/rao_2017_hpa_variability/comparison/fig" + str(n) + ".png"
+RAO_PANELS = {"models/rao_2017_hpa_variability/comparison/simulation_fig" + str(n) + ".png"
               for n in (*range(3, 14), "S1", "S2", "S3")}
 RAO_PANELS.add("models/rao_2017_hpa_variability/comparison/rk4.c")
 

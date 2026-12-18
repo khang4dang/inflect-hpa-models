@@ -29,7 +29,7 @@ The daily CORT peaks were reproduced within 0.03 h of the reported average for b
 
 | [Figure 3 · Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC5695828/#F3) | Replication |
 |---|---|
-| ![Original Figure 3](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/94f85dfee440/en.2017-00544f3.jpg) | ![Simulation for Figure 3](comparison/fig3.png) |
+| ![Original Figure 3](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/94f85dfee440/en.2017-00544f3.jpg) | ![Simulation for Figure 3](comparison/simulation_fig3.png) |
 
 ## Figure 4
 
@@ -37,7 +37,7 @@ The daily CORT peaks were reproduced within 0.03 h of the reported average for b
 
 | [Figure 4 · Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC5695828/#F4) | Replication |
 |---|---|
-| ![Original Figure 4](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/27abd9a1f3fc/en.2017-00544f4.jpg) | ![Simulation for Figure 4](comparison/fig4.png) |
+| ![Original Figure 4](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/27abd9a1f3fc/en.2017-00544f4.jpg) | ![Simulation for Figure 4](comparison/simulation_fig4.png) |
 
 ## Figure 5
 
@@ -45,7 +45,7 @@ The daily CORT peaks were reproduced within 0.03 h of the reported average for b
 
 | [Figure 5 · Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC5695828/#F5) | Replication |
 |---|---|
-| ![Original Figure 5](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/75408973c929/en.2017-00544f5.jpg) | ![Simulation for Figure 5](comparison/fig5.png) |
+| ![Original Figure 5](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/75408973c929/en.2017-00544f5.jpg) | ![Simulation for Figure 5](comparison/simulation_fig5.png) |
 
 ## Figure 6
 
@@ -53,23 +53,23 @@ The daily CORT peaks were reproduced within 0.03 h of the reported average for b
 
 | [Figure 6 · Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC5695828/#F6) | Replication |
 |---|---|
-| ![Original Figure 6](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/764eb9c1fd00/en.2017-00544f6.jpg) | ![Simulation for Figure 6](comparison/fig6.png) |
+| ![Original Figure 6](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/764eb9c1fd00/en.2017-00544f6.jpg) | ![Simulation for Figure 6](comparison/simulation_fig6.png) |
 
 ## Figure 7
 
-**Daily hormone exposure.** Each replication bar gives the percentage of individuals in a simulated AUC interval. The archived ACTH panels contain the same arrays as the CRH panels for both sexes. The repetition is preserved on the left. On the right, each hormone was integrated separately using 96 quarter-hour samples. The original ACTH distribution remains unresolved.
+**Daily hormone exposure.** Each replication bar gives the percentage of individuals in a simulated AUC interval. The archived ACTH panels contain the same arrays as the CRH panels for both sexes. On the right, each hormone was integrated separately using 96 quarter-hour samples. The original ACTH distribution remains unresolved.
 
 | [Figure 7 · Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC5695828/#F7) | Replication |
 |---|---|
-| ![Original Figure 7](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/2770d2366d45/en.2017-00544f7.jpg) | ![Simulation for Figure 7](comparison/fig7.png) |
+| ![Original Figure 7](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/2770d2366d45/en.2017-00544f7.jpg) | ![Simulation for Figure 7](comparison/simulation_fig7.png) |
 
 ## Figure 8
 
-**Nuclear CORT–GR complexes.** Both groups reach a minimum near midday. The paper bands were estimated from the colored envelopes in the final figure. The simulated bands were computed from individual DR(N) cosine fits.
+**Nuclear CORT–GR complexes.** Both groups reach a minimum near midday. The simulated bands were computed from individual DR(N) cosine fits.
 
 | [Figure 8 · Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC5695828/#F8) | Replication |
 |---|---|
-| ![Original Figure 8](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/028d0257aed7/en.2017-00544f8.jpg) | ![Simulation for Figure 8](comparison/fig8.png) |
+| ![Original Figure 8](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/028d0257aed7/en.2017-00544f8.jpg) | ![Simulation for Figure 8](comparison/simulation_fig8.png) |
 
 ## Figure 9
 
@@ -77,7 +77,7 @@ The daily CORT peaks were reproduced within 0.03 h of the reported average for b
 
 | [Figure 9 · Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC5695828/#F9) | Replication |
 |---|---|
-| ![Original Figure 9](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/263ad912ec09/en.2017-00544f9.jpg) | ![Simulation for Figure 9](comparison/fig9.png) |
+| ![Original Figure 9](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/263ad912ec09/en.2017-00544f9.jpg) | ![Simulation for Figure 9](comparison/simulation_fig9.png) |
 
 ## Figure 10
 
@@ -85,7 +85,7 @@ The daily CORT peaks were reproduced within 0.03 h of the reported average for b
 
 | [Figure 10 · Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC5695828/#F10) | Replication |
 |---|---|
-| ![Original Figure 10](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/f939f21c5fa1/en.2017-00544f10.jpg) | ![Simulation for Figure 10](comparison/fig10.png) |
+| ![Original Figure 10](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/f939f21c5fa1/en.2017-00544f10.jpg) | ![Simulation for Figure 10](comparison/simulation_fig10.png) |
 
 | Group | Paper area (a.u.) | Simulated area | Simulated individuals |
 |---|---:|---:|---:|
@@ -104,7 +104,7 @@ Delaunay triangles were formed in the `Kp1`–`Kp2` plane. Their three-dimension
 
 | [Figure 11 · Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC5695828/#F11) | Replication |
 |---|---|
-| ![Original Figure 11](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/d0cd27b6f6b0/en.2017-00544f11.jpg) | ![Simulation for Figure 11](comparison/fig11.png) |
+| ![Original Figure 11](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/d0cd27b6f6b0/en.2017-00544f11.jpg) | ![Simulation for Figure 11](comparison/simulation_fig11.png) |
 
 | Noon ΔAUC | Paper, approximately | Simulated |
 |---|---:|---:|
@@ -117,11 +117,11 @@ Delaunay triangles were formed in the `Kp1`–`Kp2` plane. Their three-dimension
 
 ## Figure 12
 
-**Response to a noon pulse.** The archived categories are shown on the left. Simulated four-hour responses were standardized across the three drives within each sex. The 20th, 40th, 60th and 80th percentiles of a standard normal distribution define five classes from purple (lowest) to yellow (highest). The independent cohorts have different coordinates, so individual points cannot be paired.
+**Response to a noon pulse.** The paper shows the original categories in grayscale. Simulated four-hour responses were standardized across the three drives within each sex. The 20th, 40th, 60th and 80th percentiles of a standard normal distribution define five classes from purple (lowest) to yellow (highest). The independent cohorts have different coordinates, so individual points cannot be paired.
 
 | [Figure 12 · Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC5695828/#F12) | Replication |
 |---|---|
-| ![Original Figure 12](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/19058db86174/en.2017-00544f12.jpg) | ![Simulation for Figure 12](comparison/fig12.png) |
+| ![Original Figure 12](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/19058db86174/en.2017-00544f12.jpg) | ![Simulation for Figure 12](comparison/simulation_fig12.png) |
 
 ## Figure 13
 
@@ -129,7 +129,7 @@ Delaunay triangles were formed in the `Kp1`–`Kp2` plane. Their three-dimension
 
 | [Figure 13 · Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC5695828/#F13) | Replication |
 |---|---|
-| ![Original Figure 13](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/5a80102eaa46/en.2017-00544f13.jpg) | ![Simulation for Figure 13](comparison/fig13.png) |
+| ![Original Figure 13](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/5a80102eaa46/en.2017-00544f13.jpg) | ![Simulation for Figure 13](comparison/simulation_fig13.png) |
 
 In Figures 9 and 13, the simulated sexes differed at each distinct time by the Kruskal–Wallis test (p < 0.01). In Figure 11, the three-drive test within each sex also gave p < 0.01 at each time. These tests describe the sampled populations. Hour 24 repeats midnight and was excluded from testing. [Results](comparison/results.json) include the unadjusted p-values.
 
@@ -139,7 +139,7 @@ In Figures 9 and 13, the simulated sexes differed at each distinct time by the K
 
 [Original Figure S1 in the published supplement](https://pmc.ncbi.nlm.nih.gov/articles/instance/5695828/bin/en.2017-00544.sd1.docx)
 
-![Simulation for Figure S1](comparison/figS1.png)
+![Simulation for Figure S1](comparison/simulation_figS1.png)
 
 ## Figure S2
 
@@ -147,7 +147,7 @@ In Figures 9 and 13, the simulated sexes differed at each distinct time by the K
 
 [Original Figure S2 in the published supplement](https://pmc.ncbi.nlm.nih.gov/articles/instance/5695828/bin/en.2017-00544.sd1.docx)
 
-![Simulation for Figure S2](comparison/figS2.png)
+![Simulation for Figure S2](comparison/simulation_figS2.png)
 
 ## Figure S3
 
@@ -155,7 +155,7 @@ In Figures 9 and 13, the simulated sexes differed at each distinct time by the K
 
 [Original Figure S3 in the published supplement](https://pmc.ncbi.nlm.nih.gov/articles/instance/5695828/bin/en.2017-00544.sd1.docx)
 
-![Simulation for Figure S3](comparison/figS3.png)
+![Simulation for Figure S3](comparison/simulation_figS3.png)
 
 ## Table 1
 
