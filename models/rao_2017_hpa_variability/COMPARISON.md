@@ -2,7 +2,7 @@
 
 [Article and supplement](https://doi.org/10.1210/en.2017-00544) · [Model card](MODEL_CARD.md) · [Run the replication](#run-the-replication) · [Numerical results](comparison/results.json)
 
-**Paper** — The original figures from [Rao and Androulakis (2017)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5695828/) are displayed directly from PubMed Central. Figures © 2017 Endocrine Society. Table values are transcribed from the paper and supplement.
+**Paper** — Main figures 1–13 from [Rao and Androulakis (2017)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5695828/) are displayed directly from PubMed Central. Figures S1–S3 are cropped from the authors’ final supplementary figure PDFs. The original artwork is excluded from the repository’s Apache license. Figures © 2017 Endocrine Society. Table values are transcribed from the paper and supplement.
 
 **Replication** — The [simulation code](comparison/simulate.py) generated six populations from new parameter samples. The [report script](comparison/report.py) produced the plots and numerical summaries. The two columns retain their own axes and legends. Select a panel to enlarge it.
 
@@ -137,25 +137,25 @@ In Figures 9 and 13, the simulated sexes differed at each distinct time by the K
 
 **Intermediate stress, 1.5× CRH drive.** Mean CORT remained within the target bands after reselection. The simulated female amplitude remained lower than the paper curve.
 
-[Original Figure S1 in the published supplement](https://pmc.ncbi.nlm.nih.gov/articles/instance/5695828/bin/en.2017-00544.sd1.docx)
-
-![Simulation for Figure S1](comparison/simulation_figS1.png)
+| Figure S1 · Original supplement | Replication |
+|---|---|
+| ![Original Figure S1](comparison/original_figS1.png) | ![Simulation for Figure S1](comparison/simulation_figS1.png) |
 
 ## Figure S2
 
 **High stress, 2× CRH drive.** Both groups retained the daily rhythm. Fewer combinations of the three sensitivities supported this rhythm as measured by surface area.
 
-[Original Figure S2 in the published supplement](https://pmc.ncbi.nlm.nih.gov/articles/instance/5695828/bin/en.2017-00544.sd1.docx)
-
-![Simulation for Figure S2](comparison/simulation_figS2.png)
+| Figure S2 · Original supplement | Replication |
+|---|---|
+| ![Original Figure S2](comparison/original_figS2.png) | ![Simulation for Figure S2](comparison/simulation_figS2.png) |
 
 ## Figure S3
 
 **Stress response and ongoing CRH synthesis.** The upper simulation rows show the responses from Figure 11. The lower rows separate the paper’s secondary axis for CRH synthesis. The rates were computed before the pulse as the population mean of `kp1 × chronic_factor × Kp1 / (Kp1 + DRN)`.
 
-[Original Figure S3 in the published supplement](https://pmc.ncbi.nlm.nih.gov/articles/instance/5695828/bin/en.2017-00544.sd1.docx)
-
-![Simulation for Figure S3](comparison/simulation_figS3.png)
+| Figure S3 · Original supplement | Replication |
+|---|---|
+| ![Original Figure S3](comparison/original_figS3.png) | ![Simulation for Figure S3](comparison/simulation_figS3.png) |
 
 ## Table 1
 

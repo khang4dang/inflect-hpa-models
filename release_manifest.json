@@ -674,13 +674,28 @@
     },
     {
       "path": "models/rao_2017_hpa_variability/COMPARISON.md",
-      "bytes": 15721,
-      "sha256": "012b71060578d5082076840fb9af27503ec79c0c75c4868c569844daf2b312ff"
+      "bytes": 15835,
+      "sha256": "7beed83a7ba87ea307979bfbdddebc12f31f1ecf18ea90ddcfa7245abe76a5ff"
     },
     {
       "path": "models/rao_2017_hpa_variability/MODEL_CARD.md",
       "bytes": 27669,
       "sha256": "d2203f66d0de8c9bcb698d750a7c297f803586f2857303d3ec1b470f931b7f71"
+    },
+    {
+      "path": "models/rao_2017_hpa_variability/comparison/original_figS1.png",
+      "bytes": 40826,
+      "sha256": "ab4593a0a816053e43190cbea1c5f5ef7a5e3e7f3b6e56ec2a9667daf2a913e8"
+    },
+    {
+      "path": "models/rao_2017_hpa_variability/comparison/original_figS2.png",
+      "bytes": 41307,
+      "sha256": "66fa03a4a81080719be9d3b0f11962415793f2b77e48daa70ee9f960a15e47c2"
+    },
+    {
+      "path": "models/rao_2017_hpa_variability/comparison/original_figS3.png",
+      "bytes": 38701,
+      "sha256": "1f601055a3db8bf8c1114da725bdd3fbcba7a7a9e3a8b87628043c76ec039d1a"
     },
     {
       "path": "models/rao_2017_hpa_variability/comparison/report.py",
@@ -1844,8 +1859,8 @@
     },
     {
       "path": "scripts/build_release.py",
-      "bytes": 10472,
-      "sha256": "ed489adb7b0c289750328d838309ab57eb06940283f5de8ad8e3719f60ea0d93"
+      "bytes": 10579,
+      "sha256": "d62f1d6baf460f4a8fb7cf8dc56e9aef1dc472e05b4ecd1029196b371af4b6ec"
     },
     {
       "path": "scripts/check_clock_balances.py",

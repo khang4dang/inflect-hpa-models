@@ -20,6 +20,7 @@ def sha(path):
 
 RAO_PANELS = {"models/rao_2017_hpa_variability/comparison/simulation_fig" + str(n) + ".png"
               for n in (*range(3, 14), "S1", "S2", "S3")}
+RAO_PANELS.update(f"models/rao_2017_hpa_variability/comparison/original_figS{i}.png" for i in range(1, 4))
 RAO_PANELS.add("models/rao_2017_hpa_variability/comparison/rk4.c")
 
 
