@@ -74,6 +74,8 @@ The [module interface](docs/MODULE_INTERFACE.md) describes state identifiers, un
 
 The [export checks](docs/validation_report.json) compare reaction participants, modifiers, kinetic laws, initial values, rules, and events in both formats. The [balance checks](docs/process_comparison.json) use [independent equations](scripts/check_rao2017.py) for the updated Rao2017 default. The earlier Rao2017 variants and other exports are compared with the [original rate-rule implementation](https://github.com/khang4dang/inflect-hpa-models/tree/dc571b4bda1428f08ae628699222a7a0134e0bdf). The [trajectory checks](docs/smoke_report.json) compare all states of the seven smaller default models over 24 hours and five additional protocols over 48 to 72 hours.
 
+The [Rao2017 figure and table comparison](models/rao_2017_hpa_variability/COMPARISON.md) pairs the paper results with independently simulated populations.
+
 The [Rao2017 checks](docs/rao2017_checks.json) compare both formats with an independent solver for six examples, including four-hour ACTH and stress responses. The [population checks](models/rao_2017_hpa_variability/MODEL_CARD.md#female-populations-under-chronic-stress) distinguish the 37,372 Figure 10 surface points from the 2,366 stressed female cases in Figure 12. In a [separate check of 100 untreated individuals](models/rao_2017_hpa_variability/MODEL_CARD.md#individual-trajectories-in-the-later-dosing-study) from a later dosing study, both formats produced identical CORT values across all 24,000 samples.
 
 The [Li2022 reference](reference/li2022/README.md) includes six full-network derivative fixtures and a 49-hour small-network comparison between RoadRunner and SciPy.

@@ -4,7 +4,7 @@ Rohit T. Rao and Ioannis P. Androulakis. [Modeling the Sex Differences and Inter
 
 [Antimony](model.ant) · [SBML Level 3 Version 2](model.xml) · [Module](module.json) · [Interface](interface.json) · [Metadata](metadata.json) · [Provenance](provenance.json)
 
-[Population inputs](#population-inputs) · [Paper comparison](#paper-comparison) · [States](#states) · [Reactions](#reactions) · [Rate rules](#rate-rules) · [Verification](#verification) · [Individual trajectories](#individual-trajectories-in-the-later-dosing-study) · [Remaining checks](#remaining-checks)
+[Side-by-side figures and tables](COMPARISON.md) · [Population inputs](#population-inputs) · [Paper comparison](#paper-comparison) · [States](#states) · [Reactions](#reactions) · [Rate rules](#rate-rules) · [Verification](#verification) · [Individual trajectories](#individual-trajectories-in-the-later-dosing-study) · [Remaining checks](#remaining-checks)
 
 ## Model and protocol
 
