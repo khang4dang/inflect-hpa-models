@@ -2,9 +2,9 @@
 
 [Article and supplement](https://doi.org/10.1210/en.2017-00544) · [Model card](MODEL_CARD.md) · [Run the replication](#run-the-replication) · [Numerical results](comparison/results.json)
 
-**Left** — Paper results were redrawn from the archived figure coordinates, curves and digitized plots. Published values are transcribed in the tables.
+**Paper** — The original figures from [Rao and Androulakis (2017)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5695828/) are displayed directly from PubMed Central. Figures © 2017 Endocrine Society. Table values are transcribed from the paper and supplement.
 
-**Right** — The [replication code](comparison/simulate.py) generated six populations from new parameter samples and simulated each individual. No archived parameter triples were supplied to the sampler. The dashed experimental CORT reference and gray band in Figures 4, S1 and S2 are shared across columns. Colored curves and bands show the respective population means and standard deviations.
+**Replication** — The [simulation code](comparison/simulate.py) generated six populations from new parameter samples. The [report script](comparison/report.py) produced the plots and numerical summaries. The two columns retain their own axes and legends. Select a panel to enlarge it.
 
 The daily CORT peaks were reproduced within 0.03 h of the reported average for both sexes. Female amplitude was lower by 0.1980. The area decreased with chronic stress in both sexes, although the numerical scale in [Figure 10](#figure-10) remains unresolved.
 
@@ -12,7 +12,9 @@ The daily CORT peaks were reproduced within 0.03 h of the reported average for b
 
 ## Figures 1 and 2
 
-These diagrams describe the biological hypothesis and network. The corresponding model processes are compared directly.
+| Figure 1 · Hypothesis | Figure 2 · Signaling network |
+|---|---|
+| ![Original Figure 1](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/cda1a08b081c/en.2017-00544f1.jpg) | ![Original Figure 2](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/766ddc156fa4/en.2017-00544f2.jpg) |
 
 | Paper schematic | Implementation in [Antimony](model.ant) and [SBML](model.xml) |
 |---|---|
@@ -23,51 +25,67 @@ These diagrams describe the biological hypothesis and network. The corresponding
 
 ## Figure 3
 
-**Baseline parameter spaces.** The three coordinates are shown in two projections. Blue denotes male and red denotes female. The simulated female points are more concentrated near the low end of `Kp1`.
+**Baseline parameter spaces.** In the replication, the three coordinates are shown in two projections. Blue denotes male and red denotes female. The simulated female points are more concentrated near the low end of `Kp1`.
 
-![Figure 3. Male and female parameter spaces](comparison/fig3.png)
+| [Figure 3 · Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC5695828/#F3) | Replication |
+|---|---|
+| ![Original Figure 3](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/94f85dfee440/en.2017-00544f3.jpg) | ![Simulation for Figure 3](comparison/fig3.png) |
 
 ## Figure 4
 
 **Baseline corticosterone.** A 24-hour cosine was fitted to each individual. Peak timing agrees closely. The female curve has a smaller peak-to-mean excursion in the replication. [Table S1](#table-s1) gives the fitted values.
 
-![Figure 4. CORT rhythms and experimental reference](comparison/fig4.png)
+| [Figure 4 · Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC5695828/#F4) | Replication |
+|---|---|
+| ![Original Figure 4](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/27abd9a1f3fc/en.2017-00544f4.jpg) | ![Simulation for Figure 4](comparison/fig4.png) |
 
 ## Figure 5
 
-**Mean ACTH across the baseline parameter spaces.** Each point is colored by its daily mean ACTH. Both projections are shown for each sex. Color limits are shared within each pair.
+**Mean ACTH across the baseline parameter spaces.** Each point is colored by its daily mean ACTH. In the replication, both projections are shown for each sex. Each simulation color bar indicates the ACTH range in that group.
 
-![Figure 5. Mean ACTH by parameter combination](comparison/fig5.png)
+| [Figure 5 · Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC5695828/#F5) | Replication |
+|---|---|
+| ![Original Figure 5](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/75408973c929/en.2017-00544f5.jpg) | ![Simulation for Figure 5](comparison/fig5.png) |
 
 ## Figure 6
 
 **Daily hormone rhythms.** CRH and ACTH peak before CORT. The simulated CRH and ACTH distributions are narrower, particularly in females. Selecting on CORT alone leaves differences in upstream activity.
 
-![Figure 6. Daily CRH, ACTH and CORT fits](comparison/fig6.png)
+| [Figure 6 · Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC5695828/#F6) | Replication |
+|---|---|
+| ![Original Figure 6](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/764eb9c1fd00/en.2017-00544f6.jpg) | ![Simulation for Figure 6](comparison/fig6.png) |
 
 ## Figure 7
 
-**Daily hormone exposure.** Each bar gives the percentage of individuals in a common AUC interval. The archived ACTH panels contain the same arrays as the CRH panels for both sexes. The repetition is preserved on the left. On the right, each hormone was integrated separately using 96 quarter-hour samples. The original ACTH distribution remains unresolved.
+**Daily hormone exposure.** Each replication bar gives the percentage of individuals in a simulated AUC interval. The archived ACTH panels contain the same arrays as the CRH panels for both sexes. The repetition is preserved on the left. On the right, each hormone was integrated separately using 96 quarter-hour samples. The original ACTH distribution remains unresolved.
 
-![Figure 7. Distributions of 24-hour areas under the curves](comparison/fig7.png)
+| [Figure 7 · Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC5695828/#F7) | Replication |
+|---|---|
+| ![Original Figure 7](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/2770d2366d45/en.2017-00544f7.jpg) | ![Simulation for Figure 7](comparison/fig7.png) |
 
 ## Figure 8
 
 **Nuclear CORT–GR complexes.** Both groups reach a minimum near midday. The paper bands were estimated from the colored envelopes in the final figure. The simulated bands were computed from individual DR(N) cosine fits.
 
-![Figure 8. Nuclear complex rhythms](comparison/fig8.png)
+| [Figure 8 · Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC5695828/#F8) | Replication |
+|---|---|
+| ![Original Figure 8](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/028d0257aed7/en.2017-00544f8.jpg) | ![Simulation for Figure 8](comparison/fig8.png) |
 
 ## Figure 9
 
-**ACTH injection.** At each clock hour, 0.5 was added to ACTH in a separate run. The untreated four-hour CORT area at the same clock time was subtracted from the treated area. Female means exceed male means at all six distinct times. The panels compare response means and error bars. The paper’s fitted guide curves are omitted.
+**ACTH injection.** At each clock hour, 0.5 was added to ACTH in a separate run. The untreated four-hour CORT area at the same clock time was subtracted from the treated area. Female means exceed male means at all six distinct times. The panels compare response means and error bars. The fitted guide curves appear only in the paper.
 
-![Figure 9. Response to an ACTH injection](comparison/fig9.png)
+| [Figure 9 · Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC5695828/#F9) | Replication |
+|---|---|
+| ![Original Figure 9](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/263ad912ec09/en.2017-00544f9.jpg) | ![Simulation for Figure 9](comparison/fig9.png) |
 
 ## Figure 10
 
 **Adaptation to chronic stress.** Basal CRH production was multiplied by 1, 1.5 or 2. Parameter combinations were reselected at each drive using the same CORT criteria. The result describes how much parameter space supports the target rhythm across populations. It does not track one individual through increasing stress.
 
-![Figure 10. Parameter spaces at three levels of chronic stress](comparison/fig10.png)
+| [Figure 10 · Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC5695828/#F10) | Replication |
+|---|---|
+| ![Original Figure 10](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/f939f21c5fa1/en.2017-00544f10.jpg) | ![Simulation for Figure 10](comparison/fig10.png) |
 
 | Group | Paper area (a.u.) | Simulated area | Simulated individuals |
 |---|---:|---:|---:|
@@ -84,7 +102,9 @@ Delaunay triangles were formed in the `Kp1`–`Kp2` plane. Their three-dimension
 
 **Acute stress after chronic adaptation.** A unit stress pulse was applied independently at each time. Within each group, the four-hour response was measured against a matched run at the same chronic drive. The largest mean response occurred at noon.
 
-![Figure 11. Response by chronic drive](comparison/fig11.png)
+| [Figure 11 · Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC5695828/#F11) | Replication |
+|---|---|
+| ![Original Figure 11](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/d0cd27b6f6b0/en.2017-00544f11.jpg) | ![Simulation for Figure 11](comparison/fig11.png) |
 
 | Noon ΔAUC | Paper, approximately | Simulated |
 |---|---:|---:|
@@ -99,13 +119,17 @@ Delaunay triangles were formed in the `Kp1`–`Kp2` plane. Their three-dimension
 
 **Response to a noon pulse.** The archived categories are shown on the left. Simulated four-hour responses were standardized across the three drives within each sex. The 20th, 40th, 60th and 80th percentiles of a standard normal distribution define five classes from purple (lowest) to yellow (highest). The independent cohorts have different coordinates, so individual points cannot be paired.
 
-![Figure 12. Noon response classes for three drives per sex](comparison/fig12.png)
+| [Figure 12 · Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC5695828/#F12) | Replication |
+|---|---|
+| ![Original Figure 12](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/19058db86174/en.2017-00544f12.jpg) | ![Simulation for Figure 12](comparison/fig12.png) |
 
 ## Figure 13
 
 **Sex differences in the baseline acute response.** The baseline groups from Figure 11 are compared directly. Both simulations peak at noon, with a larger female response. The simulated noon difference is 0.585, compared with approximately 0.619 in the paper.
 
-![Figure 13. Baseline stress response by sex](comparison/fig13.png)
+| [Figure 13 · Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC5695828/#F13) | Replication |
+|---|---|
+| ![Original Figure 13](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3791/5695828/5a80102eaa46/en.2017-00544f13.jpg) | ![Simulation for Figure 13](comparison/fig13.png) |
 
 In Figures 9 and 13, the simulated sexes differed at each distinct time by the Kruskal–Wallis test (p < 0.01). In Figure 11, the three-drive test within each sex also gave p < 0.01 at each time. These tests describe the sampled populations. Hour 24 repeats midnight and was excluded from testing. [Results](comparison/results.json) include the unadjusted p-values.
 
@@ -113,19 +137,25 @@ In Figures 9 and 13, the simulated sexes differed at each distinct time by the K
 
 **Intermediate stress, 1.5× CRH drive.** Mean CORT remained within the target bands after reselection. The simulated female amplitude remained lower than the paper curve.
 
-![Figure S1. Intermediate chronic stress](comparison/figS1.png)
+[Original Figure S1 in the published supplement](https://pmc.ncbi.nlm.nih.gov/articles/instance/5695828/bin/en.2017-00544.sd1.docx)
+
+![Simulation for Figure S1](comparison/figS1.png)
 
 ## Figure S2
 
 **High stress, 2× CRH drive.** Both groups retained the daily rhythm. Fewer combinations of the three sensitivities supported this rhythm as measured by surface area.
 
-![Figure S2. High chronic stress](comparison/figS2.png)
+[Original Figure S2 in the published supplement](https://pmc.ncbi.nlm.nih.gov/articles/instance/5695828/bin/en.2017-00544.sd1.docx)
+
+![Simulation for Figure S2](comparison/figS2.png)
 
 ## Figure S3
 
-**Stress response and ongoing CRH synthesis.** The upper rows show the response series shared with Figure 11. The lower rows separate the paper’s secondary axis for CRH synthesis. Left-hand synthesis values are approximate readings at four-hour intervals. The right-hand rates were computed before the pulse as the population mean of `kp1 × chronic_factor × Kp1 / (Kp1 + DRN)`.
+**Stress response and ongoing CRH synthesis.** The upper simulation rows show the responses from Figure 11. The lower rows separate the paper’s secondary axis for CRH synthesis. The rates were computed before the pulse as the population mean of `kp1 × chronic_factor × Kp1 / (Kp1 + DRN)`.
 
-![Figure S3. Four-hour CORT responses and ongoing CRH synthesis](comparison/figS3.png)
+[Original Figure S3 in the published supplement](https://pmc.ncbi.nlm.nih.gov/articles/instance/5695828/bin/en.2017-00544.sd1.docx)
+
+![Simulation for Figure S3](comparison/figS3.png)
 
 ## Table 1
 
@@ -188,7 +218,7 @@ Baseline mean ± sample standard deviation across individuals. Each accepted par
 
 ## Run the replication
 
-The [population sampler](comparison/simulate.py) and [RK4 integrator](comparison/rk4.c) implement the equations independently of the Antimony and SBML solvers. The [report script](comparison/report.py) produces 14 standalone simulated figures and a JSON file with group sizes, rhythm statistics, response means and standard deviations, surface areas and tests. The shared experimental overlays, common display ranges and left-hand reference panels are used only in this comparison.
+The [population sampler](comparison/simulate.py) and [RK4 integrator](comparison/rk4.c) implement the equations independently of the Antimony and SBML solvers. The [report script](comparison/report.py) produces 14 standalone simulated figures and a JSON file with group sizes, rhythm statistics, response means and standard deviations, surface areas and tests. The paper figures are displayed separately from these outputs.
 
 Run from the repository root on Linux with GCC, OpenMP, NumPy, SciPy and Matplotlib. The reference run used NumPy 2.5.5 and SciPy 1.18.1.
 

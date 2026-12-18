@@ -674,8 +674,8 @@
     },
     {
       "path": "models/rao_2017_hpa_variability/COMPARISON.md",
-      "bytes": 13099,
-      "sha256": "387a7989c44206171b957ae62cb223cf7f606b4813dcfeb4179b4c35431b802d"
+      "bytes": 15680,
+      "sha256": "044155b3d8233ace24c80efc9ac846aad83cf8f986d96686d1bc425ef41d12d9"
     },
     {
       "path": "models/rao_2017_hpa_variability/MODEL_CARD.md",
@@ -684,73 +684,73 @@
     },
     {
       "path": "models/rao_2017_hpa_variability/comparison/fig10.png",
-      "bytes": 82673,
-      "sha256": "acb3ba24bef9151b40d47075001a2409f4a6795c3f6e1b93758c9e9eadd0e1e5"
+      "bytes": 71560,
+      "sha256": "c6595560c89daf381b69deb9c576a3d80030b2829fb3c62fa68f5aa6cb49bf3c"
     },
     {
       "path": "models/rao_2017_hpa_variability/comparison/fig11.png",
-      "bytes": 42441,
-      "sha256": "9150c8ed80a86479c7815568e4d1eeb45de9fd059684fc9d0e2b68c9594322b1"
+      "bytes": 25580,
+      "sha256": "8ca4edd8a3d5d647c4a64cd42e5bdc32eb3a611d620112e2bf1e9b157edab582"
     },
     {
       "path": "models/rao_2017_hpa_variability/comparison/fig12.png",
-      "bytes": 122690,
-      "sha256": "bbcbe7a4682b107a187e98acdc9224eafa58075a3fde476f9c4159692677fc5a"
+      "bytes": 97570,
+      "sha256": "2868ff1278cf61db276ac567d128b50a33c0e612a67878f5021ae6f5c622c335"
     },
     {
       "path": "models/rao_2017_hpa_variability/comparison/fig13.png",
-      "bytes": 21887,
-      "sha256": "51789ee82e1049fdfa366ea9ee069d99995ed53e3d052c469d27cfd6e7ab05b2"
+      "bytes": 12364,
+      "sha256": "013b07b3e7585caae05695c5c02f595b08deef9d64f46b33a7fde3790eaf0d25"
     },
     {
       "path": "models/rao_2017_hpa_variability/comparison/fig3.png",
-      "bytes": 37422,
-      "sha256": "54c6e1516437a0c15cc23ad28360a87448dd1d11a386137483520b794a5b8198"
+      "bytes": 23803,
+      "sha256": "e6e0d6923bc0c5dd0a2082077c3fb73fdfe872fdc3d5b5f47f105f46e0d82037"
     },
     {
       "path": "models/rao_2017_hpa_variability/comparison/fig4.png",
-      "bytes": 62128,
-      "sha256": "f56fc1e3f044d484ef8f874d0937276bf9f926ea0cdde0508b00da4046437c16"
+      "bytes": 27103,
+      "sha256": "f57d657aa16bbddac049f485a60218f12a4dad830596e520c6b25823433f54ac"
     },
     {
       "path": "models/rao_2017_hpa_variability/comparison/fig5.png",
-      "bytes": 90483,
-      "sha256": "06446ba2ce3617835e9f422c11b1ff02073f20a48e3c54543a6c6d25c1a02536"
+      "bytes": 71922,
+      "sha256": "b451fb7ab140c426d9fff3efc89e0c3d4dfe7f61bb3f8b608c56dd2e3948b428"
     },
     {
       "path": "models/rao_2017_hpa_variability/comparison/fig6.png",
-      "bytes": 106270,
-      "sha256": "7b4205487d7d4ddeecf3a4543668775147bf80a8dd2fd2b39e5fb5ba3dd52c65"
+      "bytes": 75009,
+      "sha256": "746afc33b36d4c06c2c546dccb3454b536d68b744c81af6b5c1e897d3cac7480"
     },
     {
       "path": "models/rao_2017_hpa_variability/comparison/fig7.png",
-      "bytes": 42817,
-      "sha256": "4b194cd767d52745f6d4b1f9dd7fa5f50451e9ed2b0ff03280821deb8ea7634d"
+      "bytes": 35115,
+      "sha256": "afceb030377de2dd85ce65e8cef13b659e17773018b20f388c97d2ffa65c88f4"
     },
     {
       "path": "models/rao_2017_hpa_variability/comparison/fig8.png",
-      "bytes": 42963,
-      "sha256": "ffd953a169da6eb6de4949c364d3aee61c8b79739b8da79643a36eb7333524a4"
+      "bytes": 27072,
+      "sha256": "ff76b58aa06828ed923531043d54bf90e87045ad346df7c8f17ea335c3cc88bc"
     },
     {
       "path": "models/rao_2017_hpa_variability/comparison/fig9.png",
-      "bytes": 19747,
-      "sha256": "448fbd8d43f12ca058920b566ecf0f1b422076886df4691dde412ec8c844730f"
+      "bytes": 11574,
+      "sha256": "95b89d01048d898f260a3b40872943394e5cdec1f2a9f415df067eaceff32be1"
     },
     {
       "path": "models/rao_2017_hpa_variability/comparison/figS1.png",
-      "bytes": 61829,
-      "sha256": "f997d862602207aa54795d071bd4a83f7f50e36f2381a776ae2f1c38ab7b71b0"
+      "bytes": 26884,
+      "sha256": "f06423cb3ce95c59686e1a2f0c1a05c84a1449581930c6afaefcbe36ca967f7e"
     },
     {
       "path": "models/rao_2017_hpa_variability/comparison/figS2.png",
-      "bytes": 61956,
-      "sha256": "19dab1a1d074000f4dd44c1dbc31b787b14bfc14ec90914e6e9b3f5b626a400d"
+      "bytes": 27205,
+      "sha256": "9919d51ae173c881e7238a67ec6be67327705e0fe6b159528fb84aebaafdb897"
     },
     {
       "path": "models/rao_2017_hpa_variability/comparison/figS3.png",
-      "bytes": 78052,
-      "sha256": "c7fb36efc23a360f763f6315876383854252dc2d299d19905aab58b0344eaef6"
+      "bytes": 55045,
+      "sha256": "4f1e35cf14ed75fa455ceeeb2a2a15beae8b2aeed767efd9d201d6f0b31cdc01"
     },
     {
       "path": "models/rao_2017_hpa_variability/comparison/report.py",
