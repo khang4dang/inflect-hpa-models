@@ -50,8 +50,8 @@
     "HSD1 knockout changes k8a to zero rather than resetting all HSD1 states; complete author initialization and physical assay mappings remain unresolved."
   ],
   "license": {
-    "status": "unspecified",
-    "spdx_identifier": "NOASSERTION",
+    "status": "licensed",
+    "spdx_identifier": "Apache-2.0",
     "upstream_code_redistribution_granted": false,
     "note": "Source citations and implementation provenance are recorded per model."
   },

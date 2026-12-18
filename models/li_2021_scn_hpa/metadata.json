@@ -49,8 +49,8 @@
     "Released author code lacked a license file at inspected revision; its original source is not included in this package."
   ],
   "license": {
-    "status": "unspecified",
-    "spdx_identifier": "NOASSERTION",
+    "status": "licensed",
+    "spdx_identifier": "Apache-2.0",
     "upstream_code_redistribution_granted": false,
     "note": "Source citations and implementation provenance are recorded per model."
   },

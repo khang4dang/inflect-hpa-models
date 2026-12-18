@@ -50,8 +50,8 @@
     "Nuclear bound receptor multiplies transcriptional activation; it is not interchangeable with adding circulating cortisol directly to clock mRNA."
   ],
   "license": {
-    "status": "unspecified",
-    "spdx_identifier": "NOASSERTION",
+    "status": "licensed",
+    "spdx_identifier": "Apache-2.0",
     "upstream_code_redistribution_granted": false,
     "note": "Source citations and implementation provenance are recorded per model."
   },

@@ -50,8 +50,8 @@
     "Representative transport does not certify arbitrarily long runs, all population members or Floquet calculations in SBML."
   ],
   "license": {
-    "status": "unspecified",
-    "spdx_identifier": "NOASSERTION",
+    "status": "licensed",
+    "spdx_identifier": "Apache-2.0",
     "upstream_code_redistribution_granted": false,
     "note": "Source citations and implementation provenance are recorded per model."
   },

@@ -28,7 +28,7 @@ def collect():
             raise ValueError(f"Symlinks are not allowed in the release: {rel}")
         if not p.is_file() or p.name in {".gitkeep", "AGENTS.md", "release_manifest.json"}:
             continue
-        if p.name != ".gitignore" and p.suffix not in ALLOWED_EXTENSIONS and rel.as_posix() not in SYNTHETIC_ARRAYS:
+        if rel.as_posix() not in {".gitignore", "LICENSE"} and p.suffix not in ALLOWED_EXTENSIONS and rel.as_posix() not in SYNTHETIC_ARRAYS:
             raise ValueError(f"Unreviewed file type: {rel}")
         if SECRET_MARKERS.search(p.read_bytes()):
             raise ValueError(f"Credential marker found; inspect locally: {rel}")
@@ -37,6 +37,8 @@ def collect():
 
 
 def check_modules():
+    if not (ROOT / "LICENSE").is_file():
+        raise ValueError("Missing repository LICENSE")
     catalog = json.loads((ROOT / "catalog.json").read_text())
     if len(catalog["models"]) != 10:
         raise ValueError("Expected all ten canonical modules")

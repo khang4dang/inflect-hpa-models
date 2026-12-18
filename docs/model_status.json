@@ -3,7 +3,7 @@
   "snapshot_date": "2026-12-17",
   "scientific_evidence_review_date": "2026-12-17",
   "model_count": 10,
-  "licensing_status": "unspecified",
+  "licensing_status": "Apache-2.0",
   "clinical_validation": false,
   "note": "Ten modules in reaction-based Antimony and SBML. Biological processes are represented by named reactions. Some modules retain rate or assignment rules for mathematical signals. Protocol switches and dosing are encoded as events.",
   "models": [

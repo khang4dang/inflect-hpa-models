@@ -50,8 +50,8 @@
     "The full 6,407-state export has internal structure and equation checks, but no new full-network global consistency, RoadRunner compilation or trajectory verification."
   ],
   "license": {
-    "status": "unspecified",
-    "spdx_identifier": "NOASSERTION",
+    "status": "licensed",
+    "spdx_identifier": "Apache-2.0",
     "upstream_code_redistribution_granted": false,
     "note": "Source citations and implementation provenance are recorded per model."
   },

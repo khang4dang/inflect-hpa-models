@@ -97,3 +97,7 @@ The Rao2017 default is maintained directly in Antimony. Its SBML and the reactio
 Once the verification reports are current, run `.venv/bin/python scripts/build_model_cards.py` to refresh the model inventories and result tables. The archived checks and open questions are maintained separately in each card.
 
 Each model’s `provenance.json` records the source references, protocol, and file checksums.
+
+## License
+
+The original model implementations and documentation are licensed under the [Apache License, Version 2.0](LICENSE). Referenced publications, data and third-party code retain their respective terms.

@@ -52,8 +52,8 @@
     "The Figure 10 area decline holds across tested edge cutoffs. All six caption values fall below the projected areas of the saved meshes in the original coordinates."
   ],
   "license": {
-    "status": "unspecified",
-    "spdx_identifier": "NOASSERTION",
+    "status": "licensed",
+    "spdx_identifier": "Apache-2.0",
     "upstream_code_redistribution_granted": false,
     "note": "Source citations and implementation provenance are recorded per model."
   },
