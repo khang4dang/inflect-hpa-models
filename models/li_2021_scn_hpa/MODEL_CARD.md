@@ -1,5 +1,6 @@
 # Li2021 — Light entrainment of the SCN circadian clock and implications for personalized alterations of corticosterone rhythms in shift work and jet lag
 
+[Figure and table comparisons](COMPARISON.md)
 The SCN core and shell oscillators are coupled to the HPA axis through AVP.
 
 Li Y, Androulakis IP. Light entrainment of the SCN circadian clock and implications for personalized alterations of corticosterone rhythms in shift work and jet lag. Scientific Reports. 2021;11:17929. [DOI](https://doi.org/10.1038/s41598-021-97019-7).
@@ -14,6 +15,35 @@ This 23-state model combines an eight-state core oscillator, an eight-state shel
 
 Time is measured in hours. Hormone and receptor variables use the source model’s numerical scales.
 
+## Group records and replication
+
+## Evidence from the study records
+
+The November 2020 notes describe the two coupled compartments. The February 23, 2021 study compared temporary light inversions lasting 2, 4, 8 and 10 days. In some simulations, the accumulated advance approached a full cycle. Measuring only the shortest distance on a 24 h clock would conceal this behavior. The March 9 record confirms the expanded cohort of 2,404 parameter sets. The earlier 189 sets from a 20,000-point screen were an intermediate result.
+
+The 2023 dissertation confirms the following conventions.
+
+| Figure | Protocol or observable |
+|---|---|
+| 4 | VIP, AVP and CORT are displayed above the minimum plus 90% of the oscillation range. |
+| 7–8 | A six-hour advance begins on displayed day 200. Recovery is defined by a phase shift exceeding 5.8 h. |
+| 9 | Permanent 12 h inversion is used for CORT recovery. The phase delay index counts schedules with a rightward shift. Its reported maximum is 10. |
+| 10 | The largest separation between perturbed and untreated CORT peaks is measured following an eight-day inversion. |
+| 11 | After 75 days, two reversed days alternate with five normal days each week. The period criterion is 24 ± 0.05 h. |
+
+The notes support tracking cumulative peak shifts in Figure 10. The peak pairing rule, handling of a missed crossing and required persistence of recovery were not specified in the records reviewed.
+
+### Light schedule verification
+
+| Schedule | Reaction model | Check |
+|---|---|---|
+| 6 h advance after 100 days | [Antimony](../../docs/li21/advance.ant) · [SBML](../../docs/li21/advance.xml) | Independent DOP853 trajectory over 120 days |
+| 6 h advance after 200 days | [Antimony](../../docs/li21/day200.ant) · [SBML](../../docs/li21/day200.xml) | 300 days, with CORT peaks at 06:00 throughout the final 21 days |
+| 8 days inverted after 100 days | [Antimony](../../docs/li21/transient.ant) · [SBML](../../docs/li21/transient.xml) | Switch back to the initial schedule at hour 2,592 |
+| 2 inverted and 5 normal days per week after 75 days | [Antimony](../../docs/li21/weekly.ant) · [SBML](../../docs/li21/weekly.xml) | Inversion begins at hour 1,800 |
+
+The [schedule check](../../docs/li21/check.py) verified the light state every 15 minutes. Both formats returned identical values for all 23 states in all four protocols. Across all four DOP853 checks the largest absolute difference divided by 1 + absolute reference value was below 4.21 × 10⁻⁷. Each 120-day run used 11,521 samples and the 300-day run used 28,801. The [daily peaks](../../docs/li21/check.json) describe the nominal parameter set. These checks do not assign a recovery time to the full cohort.
+
 ## Paper comparison
 
 The 23 balances were checked against [Eqs. 1–24](https://doi.org/10.1038/s41598-021-97019-7), [Table 1](https://www.nature.com/articles/s41598-021-97019-7/tables/1) and [nominal.m, lines 86–160](https://github.com/IPAndroulakis/Light-SCN-HPA/blob/b539ebe473115ca2da0496bc691ffeb3ba133637/nominal.m#L86-L160). The default follows the MATLAB implementation.
@@ -27,7 +57,7 @@ The 23 balances were checked against [Eqs. 1–24](https://doi.org/10.1038/s4159
 | `IC50` in Eq. 21 | Omitted from Table 1 | 26.2 |
 | Total nuclear loss, Eq. 24 | `0.49 × 0.57 × DRN` | `0.57 × DRN`, with 49% recycled |
 
-The switches `printed_denominator` and `printed_nuclear_loss` affect only their respective terms. Cytoplasmic and nuclear PER/CRY have different shell rate multipliers of 1.1 and 1.05. The 72-hour baseline was checked with repeating light. The shift-work and jet-lag experiments require their own schedules.
+The switches `printed_denominator` and `printed_nuclear_loss` affect only their respective terms. Cytoplasmic and nuclear PER/CRY have different shell rate multipliers of 1.1 and 1.05. The 72-hour baseline was checked with repeating light. Four additional light schedules are linked above.
 
 [Source checks and numerical results](../../docs/PAPER_REVIEW.md#li2021)
 
@@ -186,7 +216,7 @@ The archived implementation passed 60 derivative fixtures, with maximum scaled e
 
 | Check | Why it remains open and what would resolve it |
 |---|---|
-| Shift-work and jet-lag trajectories | The 72-hour comparison covers the recurring baseline. Light shifts and recovery over several days require explicit changes to the light schedule and a separate comparison with the reference solver. |
+| Population transfer | All four nominal light schedules agreed with independent DOP853 integration. Population recovery still depends on the peak and time-origin conventions. |
 | Equation versions | The binding coefficient is 0.03 in the printed table and 0.00329 in the recovered code. The transcription denominator and nuclear receptor loss also differ. Each figure needs to be matched to the equations used to generate it. |
 | Figures 4 and 7 | Figure 4 identifies VIP, AVP and CORT. Its threshold is the minimum plus 90% of the range. The [actogram code](https://github.com/IPAndroulakis/Light-SCN-HPA/blob/b539ebe473115ca2da0496bc691ffeb3ba133637/actogram_yl.m#L20-L68) uses 90% of the maximum plus 10% of the mean. Figure 7 advances light by six hours on displayed day 200. The plotting arrays and the time origin after 1,200 hours of settling are needed to align both figures. |
 | Population recovery after light shifts | The archived source replay recovered all 2,404 recovery values. Only 421 independent estimates agreed within 0.1 day. Phase wrapping, missing crossings and the required duration of recovery need to be fixed before the refined trajectories are rescored. |
