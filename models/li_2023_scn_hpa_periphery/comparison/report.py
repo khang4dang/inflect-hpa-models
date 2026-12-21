@@ -1,4 +1,4 @@
-"""Plot the independent precursor runs. Run next to the seven result files."""
+"""Plot the independent precursor runs. Run next to the eight result files."""
 from pathlib import Path
 import json
 import numpy as np
@@ -136,3 +136,21 @@ axes[0].set(xlabel='Zeitgeber time (h)',ylabel='Per/Cry, median and 5–95%')
 axes[0].legend()
 axes[1].set(xlabel='Window midpoint (h)',ylabel='Two-hour synchrony')
 save('S3','daily spread in 1,000 cells')
+
+# One row per confirmed SCN point. Columns 2:4 are VIP/AVP ranges on
+# cycle 101 and columns 4:6 are ranges over the next complete light cycle.
+a = np.array(read('amplitudes'))
+mask = {(t,i) for t,i,locked,_ in read('locking')['SCN'] if locked}
+assert mask == set(map(tuple,a[:,:2])) and len(mask)==len(a)
+fig,axes = plt.subplots(1,2,figsize=(8.5,4.1),sharey=True)
+for j,(ax,name) in enumerate(zip(axes,['Core VIP','Shell AVP'])):
+    y = a[:,4+j]
+    scaled = y/np.max(y)
+    best = a[np.argmax(y)]
+    print(name,'largest cycle 102 range',np.max(y),'at',best[:2],
+          'median relative cycle change',np.median(abs(y/a[:,2+j]-1)))
+    im = ax.scatter(a[:,0],a[:,1],s=86,c=scaled,cmap='viridis',vmin=0,vmax=1)
+    fig.colorbar(im,ax=ax,label='Normalized amplitude')
+    ax.set(title=name,xlabel='Light cycle (h)',xlim=(19.6,26.9),ylim=(0,.34))
+axes[0].set_ylabel('Light intensity')
+save('S2','neurotransmitter amplitudes on cycle 102')

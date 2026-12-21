@@ -58,7 +58,7 @@
   "status": {
     "full_paper_replication": false,
     "clinical_validation": false,
-    "scientific_status": "Full model and substantial seasonal/population experiments execute; published waveform, population and sensitivity results remain unreproduced.",
+    "scientific_status": "All 24 seasonal checks gave the same peripheral cortisol samples between formats. The spring phase mismatch and incomplete sensitivity comparisons remain open.",
     "packaging_validation": "See ../../docs/validation_report.json and model-specific validation.json where present."
   },
   "composition": {

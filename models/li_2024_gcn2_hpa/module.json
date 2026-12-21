@@ -53,7 +53,7 @@
   "status": {
     "full_paper_replication": false,
     "clinical_validation": false,
-    "scientific_status": "Full model and main experiment families execute with scoped agreements and substantial quantitative differences. Selected long-horizon numerical problems remain.",
+    "scientific_status": "Both 5,507-state formulations passed full intervention checks. The original 500-neuron population and stress scaling remain unresolved. Both formulations missed the Figure 9 timing criterion.",
     "packaging_validation": "See ../../docs/validation_report.json and model-specific validation.json where present."
   },
   "composition": {

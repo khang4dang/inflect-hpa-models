@@ -53,7 +53,7 @@
   "status": {
     "full_paper_replication": false,
     "clinical_validation": false,
-    "scientific_status": "Source-scale implementation and all 3,360 primary experiments execute; 15/19 descriptive requirement rows are verified, with Figure 3, Figure 7 and Figure 10 requirements still open.",
+    "scientific_status": "All 6,407 states passed a fixed-network trajectory comparison with scheduled light changes. All 36 table values met tolerance under the inferred window and phase conventions. Rewiring is a separate experiment.",
     "packaging_validation": "See ../../docs/validation_report.json and model-specific validation.json where present."
   },
   "composition": {

@@ -58,7 +58,7 @@
   "status": {
     "full_paper_replication": false,
     "clinical_validation": false,
-    "scientific_status": "Executable reconstruction; printed-parameter and separately inferred-candidate results remain distinct. Several scoped curves agree, while full-paper replication remains incomplete.",
+    "scientific_status": "The recovered diurnal CRH challenge reproduced all 12 nominal Figure 9 responses with RMSE 0.0000322. The H4A fitted panels and the printed-equation variants are evaluated separately.",
     "packaging_validation": "See ../../docs/validation_report.json and model-specific validation.json where present."
   },
   "composition": {

@@ -58,7 +58,7 @@
   "status": {
     "full_paper_replication": false,
     "clinical_validation": false,
-    "scientific_status": "PK subcomparisons and conditional schedule-transfer studies are complete; original phenotype populations and complete hormone-response results remain unmatched or unavailable.",
+    "scientific_status": "The 100 baseline parameter sets were identified and 1,800 dosing trajectories were evaluated. Both mean shifts matched at 28 of 36 Figure 5 settings. The high-stress selections differ across figures.",
     "packaging_validation": "See ../../docs/validation_report.json and model-specific validation.json where present."
   },
   "composition": {

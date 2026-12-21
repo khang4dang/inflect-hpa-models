@@ -21,7 +21,7 @@
     "Antimony",
     "SBML"
   ],
-  "scientific_status": "Full model and main experiment families execute with scoped agreements and substantial quantitative differences. Selected long-horizon numerical problems remain.",
+  "scientific_status": "Both 5,507-state formulations passed full intervention checks. The original 500-neuron population and stress scaling remain unresolved. Both formulations missed the Figure 9 timing criterion.",
   "complete_paper_replication": false,
   "independent_biological_validation": false,
   "clinical_validation": false,

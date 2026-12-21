@@ -21,7 +21,7 @@
     "Antimony",
     "SBML"
   ],
-  "scientific_status": "Extensive archived-population and perturbation experiments are complete; source-equation, population, stability and figure disagreements remain.",
+  "scientific_status": "All 11,605 parameter triples matched the female Rao 2017 surfaces. The Figure 2c acute-response membership, stability measures and some figure values remain unresolved.",
   "complete_paper_replication": false,
   "independent_biological_validation": false,
   "clinical_validation": false,

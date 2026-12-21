@@ -21,7 +21,7 @@
     "Antimony",
     "SBML"
   ],
-  "scientific_status": "PK subcomparisons and conditional schedule-transfer studies are complete; original phenotype populations and complete hormone-response results remain unmatched or unavailable.",
+  "scientific_status": "The 100 baseline parameter sets were identified and 1,800 dosing trajectories were evaluated. Both mean shifts matched at 28 of 36 Figure 5 settings. The high-stress selections differ across figures.",
   "complete_paper_replication": false,
   "independent_biological_validation": false,
   "clinical_validation": false,
@@ -44,7 +44,7 @@
     "Normalized drug delivery and exposure states"
   ],
   "limitations": [
-    "IC50=26.2 and KM=0.1 are inherited candidates; complete units, original sex-specific cohorts and full initial states remain unresolved.",
+    "IC50=26.2 and KM=0.1 are inherited candidates. Units, the choice of high-stress cohort and the full original initial states remain unresolved.",
     "Of 882 original treatment protocols, 39 initially failed daily closure; extensions left 18 non-daily cases.",
     "The four-anchor schedule study concerns unclassified model anchors, not a validated sex effect or clinical dosing recommendation."
   ],

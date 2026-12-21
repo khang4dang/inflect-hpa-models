@@ -1,6 +1,6 @@
 # Li 2023 peripheral oscillator simulations
 
-[report.py](report.py) regenerates the panels and refits the regressions from seven compact JSON files with Python, NumPy, Matplotlib and Pillow. The runs use an independent implementation of the authors’ [SCN–HPA photoperiod precursor](https://github.com/IPAndroulakis/SCN_HPA_photoperiod). The 175 simulated schedules combine five initial and final light durations with seven time-zone shifts. Blank heatmap cells indicate unresolved recovery.
+[report.py](report.py) regenerates the panels and refits the regressions from eight compact JSON files with Python, NumPy, Matplotlib and Pillow. The runs use an independent implementation of the authors’ [SCN–HPA photoperiod precursor](https://github.com/IPAndroulakis/SCN_HPA_photoperiod). The 175 simulated schedules combine five initial and final light durations with seven time-zone shifts. Blank heatmap cells indicate unresolved recovery.
 
 | Figure | Comparison |
 |---|---|
@@ -13,12 +13,20 @@
 | 7 | Fifty simulated ±6 h schedules yield 100 phase and recovery values. Three recoveries remain unresolved and 31 of the 97 scored values agree with the published maps. |
 | 8 | Separate regressions use 75 advances and 75 delays for phase, 75 advances and 62 delays for confirmed recovery. All 12 slope directions and significance classifications agree. Recovery increased by 2.30 days per hour advanced and 3.92 days per hour delayed after adjusting for the two light durations. |
 | S1 | The paper switches coupling on at hour 400 and off at 1600. The simulation starts at restoration and follows sustained coupling. Restoring glucocorticoid coupling increased synchrony to 0.989 by day 60. The uncoupled control remained near 0.001. |
-| S2 | VIP and AVP ensemble amplitudes were omitted from the saved 210-condition grid. The entrainment masks in Figure 3 cannot recover these amplitudes. |
+| S2 | For the 129 conditions with locked core Per/Cry rhythms, the SCN was continued from the saved 100th cycle through two additional light cycles. The plots show the cycle 102 peak-to-trough range of each ensemble mean divided by its own maximum across the grid. |
 | S3 | For 8 and 16 h of light, final-day cell distributions and two-hour sliding synchrony were computed from all 1,000 cells. The bands span the 5th to 95th percentiles. |
 | S4 | Rolling 48 h peripheral synchrony was calculated for the four Figure 6 transitions. The advance recovers faster in the precursor, reversing the published order. The protein trajectories were unavailable. |
 | S5 | Schedule schematic. The simulation encodes advance as negative and delay as positive. This reverses the caption’s sign convention while keeping direction labels. |
 | S6 | Ten maps summarize phase and recovery after 3 h and 9 h advances and delays and all 25 crossings of 12 h. Phase displacement for a 12 h crossing is reported as the magnitude of the workbook’s negative shift, using 12 h plus the destination minus origin stationary peak time. |
 | S7 | The 175 schedules are included. Each point requires a confirmed recovery. The 12 h crossings are plotted separately and excluded from the Figure 8 directional regressions. |
+
+## Neurotransmitter amplitudes in Figure S2
+
+The entrainment test on cycles 81–100 required core period error and change between half-windows of at most 0.02 h and an unwrapped peak-phase span of at most 0.5 h. Each continuation reused all eight SCN states in each of 200 core and 600 shell cells. The precursor has no downstream feedback to the SCN, so only those 6,400 states were integrated. Light and dark each lasted half a cycle. DOP853 was restarted at each light switch with relative and absolute tolerances of 10⁻⁹ and 10⁻¹¹. Sampling used 120 equal intervals per half-cycle.
+
+[amplitudes.json](amplitudes.json) contains period, light intensity, core VIP and shell AVP ranges for cycle 101, then the two ranges for cycle 102. [report.py](report.py) applies the normalization and plots these simulated results. The choice of window and normalization is specific to this comparison.
+
+VIP reached its largest range at a 25 h cycle and intensity 0.22. AVP peaked at 23.5 h and intensity 0.12. Between cycles 101 and 102, the range changed by more than 10% in 1 VIP and 35 AVP cases. This dependence on the observation cycle is stronger in the shell. Repeating five evenly spaced grid entries with twice the sampling density and 100-fold tighter tolerances changed the final ranges by at most 0.0059%.
 
 ## How the travel simulations were scored
 

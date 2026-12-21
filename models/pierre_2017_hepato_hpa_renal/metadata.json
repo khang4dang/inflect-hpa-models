@@ -21,7 +21,7 @@
     "Antimony",
     "SBML"
   ],
-  "scientific_status": "Full model and substantial seasonal/population experiments execute; published waveform, population and sensitivity results remain unreproduced.",
+  "scientific_status": "All 24 seasonal checks gave the same peripheral cortisol samples between formats. The spring phase mismatch and incomplete sensitivity comparisons remain open.",
   "complete_paper_replication": false,
   "independent_biological_validation": false,
   "clinical_validation": false,

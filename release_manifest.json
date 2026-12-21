@@ -19,13 +19,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 11167,
-      "sha256": "0ac4839e6987e640cddd66e671cf9a8464c13b1169c6bbab7e526d6126d643ff"
+      "bytes": 11253,
+      "sha256": "c84f5cce187d157f4d2bc55ad9056154032d5cae75d1aa2fe9448ad43f6a2c7a"
     },
     {
       "path": "catalog.json",
-      "bytes": 4824,
-      "sha256": "8230ce6c9ea1078552e4ae7e739ea215351a920a9f3909c0c9310f999d883cfa"
+      "bytes": 4830,
+      "sha256": "1ae5971f735eb7350b8573de16169233dd50b3a954356ddd5cf064a7e05bde7c"
+    },
+    {
+      "path": "docs/COMPARISONS.md",
+      "bytes": 5426,
+      "sha256": "991e54ff10d7ab9f650c94c5e506ade1bf8647e9a79c2dd5e57db2b62e3680a0"
     },
     {
       "path": "docs/MODULE_INTERFACE.md",
@@ -34,8 +39,8 @@
     },
     {
       "path": "docs/PAPER_REVIEW.md",
-      "bytes": 15919,
-      "sha256": "ed462564cb8c92e850b56d42e8ec629c88b4d1b42123c20dcb393e5079f24f44"
+      "bytes": 16833,
+      "sha256": "496d5d959524a2d285798fd846c7e74ac4b78f38c577c433543dc062ef00cd67"
     },
     {
       "path": "docs/hpa_balances.json",
@@ -94,8 +99,8 @@
     },
     {
       "path": "docs/model_status.json",
-      "bytes": 10676,
-      "sha256": "8e4174841fc7d1997c839ffeadab1203525150ec8787a5f54d86922f751e8455"
+      "bytes": 10808,
+      "sha256": "ffa48ff44515ed278bf108bc9638e75b7b970728945b1fb94c794c668543f799"
     },
     {
       "path": "docs/network_balances.json",
@@ -524,8 +529,8 @@
     },
     {
       "path": "models/li_2022_scn_hpa/metadata.json",
-      "bytes": 6970,
-      "sha256": "37404ec4a8b0ffb55e3082dbdc70e976b58f317c05d62181e637c86cd11880ee"
+      "bytes": 6997,
+      "sha256": "193e1b08b7897a1f11672f08750a1dc09e4fb895e37363e67d96eb86f641f5d9"
     },
     {
       "path": "models/li_2022_scn_hpa/model.ant",
@@ -539,8 +544,8 @@
     },
     {
       "path": "models/li_2022_scn_hpa/module.json",
-      "bytes": 2756,
-      "sha256": "89defb0f44af1baa6ca53938aa1d7e0ee03dd1a6bf48c131a6d38f4f4866576e"
+      "bytes": 2783,
+      "sha256": "df017afbac74136393b191b20632dccc93028b4c46f2d0f541d716d093be412f"
     },
     {
       "path": "models/li_2022_scn_hpa/provenance.json",
@@ -554,8 +559,8 @@
     },
     {
       "path": "models/li_2023_scn_hpa_periphery/COMPARISON.md",
-      "bytes": 16280,
-      "sha256": "e4cd62b22be260e3e1d4ca84282892b87bc800f034be692dc49fbf063aaf48c8"
+      "bytes": 16451,
+      "sha256": "172072a0ffaa80c7bad3085a2fa8cb8ff9f39b82e9247feee19fd624ca796f57"
     },
     {
       "path": "models/li_2023_scn_hpa_periphery/MODEL_CARD.md",
@@ -564,8 +569,13 @@
     },
     {
       "path": "models/li_2023_scn_hpa_periphery/comparison/NOTES.md",
-      "bytes": 5100,
-      "sha256": "a381253aede80297cba87bde14f76dd37b60bd8131f961e15426346034a0d5c0"
+      "bytes": 6529,
+      "sha256": "9b4e8a9565bca38a6b166db3eae43317ba9a3a97e5a32a50e964ccadc8f45883"
+    },
+    {
+      "path": "models/li_2023_scn_hpa_periphery/comparison/amplitudes.json",
+      "bytes": 7651,
+      "sha256": "5be763cae05937f76ec8fbd38581f9dbfa72fc258cc38c5a7ded90fcff30dc07"
     },
     {
       "path": "models/li_2023_scn_hpa_periphery/comparison/audit_jetlag.py",
@@ -654,8 +664,8 @@
     },
     {
       "path": "models/li_2023_scn_hpa_periphery/comparison/report.py",
-      "bytes": 6333,
-      "sha256": "664d03b46f9b61bfc90cfffe3784ffea237f4e025e4c26ce8f356350b062e41c"
+      "bytes": 7275,
+      "sha256": "bb587337d8265d07c38c6174946669376ecc5a18c17a9e060435ebbc294a5fdb"
     },
     {
       "path": "models/li_2023_scn_hpa_periphery/comparison/restoration.json",
@@ -711,6 +721,11 @@
       "path": "models/li_2023_scn_hpa_periphery/comparison/simulation_figS1.png",
       "bytes": 11684,
       "sha256": "5c828fd05619ff4b09f6d96cf6668d4075f5ac4cc9349591addf6d49dff3b33c"
+    },
+    {
+      "path": "models/li_2023_scn_hpa_periphery/comparison/simulation_figS2.png",
+      "bytes": 41044,
+      "sha256": "28963276cabaa69fb4ea4e795baa3634251965d3a1bf273c4c362131f184a601"
     },
     {
       "path": "models/li_2023_scn_hpa_periphery/comparison/simulation_figS3.png",
@@ -794,8 +809,8 @@
     },
     {
       "path": "models/li_2023_scn_hpa_periphery/metadata.json",
-      "bytes": 6591,
-      "sha256": "9182a987840ebfa56c76ca7abfd58ba5ce13595894d95f2df2f9321f097c22dd"
+      "bytes": 6585,
+      "sha256": "0070c236285edf5bd7d10772a46e69957bfd22a88e0f0883115f3be6e0d396a9"
     },
     {
       "path": "models/li_2023_scn_hpa_periphery/model.ant",
@@ -809,8 +824,8 @@
     },
     {
       "path": "models/li_2023_scn_hpa_periphery/module.json",
-      "bytes": 2989,
-      "sha256": "8e42edd4a43a30f0d4742e7daf04f47c7f8b962f81f578c16c197cd15a52c696"
+      "bytes": 2983,
+      "sha256": "797f9864700b7d446442f413cae153d3235c841cf8c9f02350ac0864c68a4306"
     },
     {
       "path": "models/li_2023_scn_hpa_periphery/provenance.json",
@@ -964,8 +979,8 @@
     },
     {
       "path": "models/li_2024_gcn2_hpa/metadata.json",
-      "bytes": 6549,
-      "sha256": "9f44864f8e2df624fd53dfc6875b546cfff5b3f6c5d1a09353c9e616db9f41be"
+      "bytes": 6579,
+      "sha256": "7afc978187297946475e5ce351022dbe3adc50635e189aacd458e3fa8ca35975"
     },
     {
       "path": "models/li_2024_gcn2_hpa/model.ant",
@@ -979,8 +994,8 @@
     },
     {
       "path": "models/li_2024_gcn2_hpa/module.json",
-      "bytes": 2726,
-      "sha256": "e62ea1946a59467886210cc767ba1059551f2914b17ec2df75409cafd0cd6760"
+      "bytes": 2756,
+      "sha256": "2041b5c7b87f528ba5f5ddce6bc61803f70d8e537f8c415c69b8814ac85783e0"
     },
     {
       "path": "models/li_2024_gcn2_hpa/provenance.json",
@@ -1264,18 +1279,18 @@
     },
     {
       "path": "models/lu_2024_temperature_circadian/comparison/original_figS1.png",
-      "bytes": 91784,
-      "sha256": "0dedf19a60c48bdd446736ac2feb2f4e57395bf809179b36fc0156b11a60a7d3"
+      "bytes": 92300,
+      "sha256": "8ccd9dcd424f8679b3573e29eb084b7d9c6ef32f23fec3a386fa1200228501e2"
     },
     {
       "path": "models/lu_2024_temperature_circadian/comparison/original_figS2.png",
-      "bytes": 141096,
-      "sha256": "b292a8e842322ea76295eb1e6129d68169115d3a29eadadea035076c654411f8"
+      "bytes": 136457,
+      "sha256": "e684fdb964742a050a8482075674652263635019b66c3478c648791ba9424725"
     },
     {
       "path": "models/lu_2024_temperature_circadian/comparison/original_figS3.png",
-      "bytes": 176703,
-      "sha256": "e6d85a71fd1863f726996404555ecc233fcfaa31debdaecf43bf5c1551f49aa6"
+      "bytes": 184982,
+      "sha256": "9eb472130864e918bdaf7f07b8f8e9201a83aa7355c5f71cd8eb15e342e8d908"
     },
     {
       "path": "models/lu_2024_temperature_circadian/comparison/peaks_12.json",
@@ -1659,8 +1674,8 @@
     },
     {
       "path": "models/pierre_2017_hepato_hpa_renal/metadata.json",
-      "bytes": 6112,
-      "sha256": "f35529f3df255a3c99bb60549c355d811ed6398b0e568ec2cb2144f5256e550c"
+      "bytes": 6128,
+      "sha256": "f87e8381ff2410340c000f31b4965591be0f9d8f7a453760b98a561ddcd7d15c"
     },
     {
       "path": "models/pierre_2017_hepato_hpa_renal/model.ant",
@@ -1674,8 +1689,8 @@
     },
     {
       "path": "models/pierre_2017_hepato_hpa_renal/module.json",
-      "bytes": 2840,
-      "sha256": "ca81a7af45d5ce399f868011d3c11d97af2eef04e1e3d256d833c5dbadaffc0f"
+      "bytes": 2856,
+      "sha256": "4fe0e624f55c8e3c58543b1a397d23c584b9fb9d66243730316c89b1f3364e5e"
     },
     {
       "path": "models/pierre_2017_hepato_hpa_renal/provenance.json",
@@ -2019,8 +2034,8 @@
     },
     {
       "path": "models/rao_2018_chronopharmacology/metadata.json",
-      "bytes": 6191,
-      "sha256": "199ce7fd078b0dcb5eff9ae280e2ac2414a3a58f693f56ba784a0952409910ed"
+      "bytes": 6193,
+      "sha256": "a4d130f15ab26690d15691640acda2761dda809da77528ce3ce894b4477d993b"
     },
     {
       "path": "models/rao_2018_chronopharmacology/model.ant",
@@ -2034,8 +2049,8 @@
     },
     {
       "path": "models/rao_2018_chronopharmacology/module.json",
-      "bytes": 2854,
-      "sha256": "e2dde895104cf7cd9aef75828ec05d8bc3de069eb7ceca0dc4f280d50dc8671a"
+      "bytes": 2856,
+      "sha256": "5bc74e85b8dcfe4ae24b90a97be7d3ebf27f3221a2fd735b81a4b68af629fa98"
     },
     {
       "path": "models/rao_2018_chronopharmacology/provenance.json",
@@ -2414,8 +2429,8 @@
     },
     {
       "path": "models/rao_2019_allostatic_hpa/metadata.json",
-      "bytes": 6204,
-      "sha256": "93b5ac62482f8fc7408804a22406d850bf2faa4fa894338a43fe951ad6647823"
+      "bytes": 6228,
+      "sha256": "52aa308db8f03f28f5463eaccc8f622395d78b8add59bdeb12f9b17f1b7ab255"
     },
     {
       "path": "models/rao_2019_allostatic_hpa/model.ant",
@@ -2429,8 +2444,8 @@
     },
     {
       "path": "models/rao_2019_allostatic_hpa/module.json",
-      "bytes": 2602,
-      "sha256": "3a89c58fe7ee51a1eaf352e37759105d5b482d89837800a0db33d99dd5205573"
+      "bytes": 2626,
+      "sha256": "c1e8a5d3a58139e581471eb98a6fa6ddebc7bc4f8deb229da82993fd1e3c820d"
     },
     {
       "path": "models/rao_2019_allostatic_hpa/provenance.json",
@@ -3024,8 +3039,8 @@
     },
     {
       "path": "models/scherholz_2020_sex_chronopharm/metadata.json",
-      "bytes": 6026,
-      "sha256": "35ea0b2c6b8942110007e2c27248a5febd573440f61e28be9ac96fe034405763"
+      "bytes": 6057,
+      "sha256": "4c6896ce7ba383519e6678ea875406701610b519034533413495e98abdb0e0c5"
     },
     {
       "path": "models/scherholz_2020_sex_chronopharm/model.ant",
@@ -3039,8 +3054,8 @@
     },
     {
       "path": "models/scherholz_2020_sex_chronopharm/module.json",
-      "bytes": 2884,
-      "sha256": "e3d185158aeadcedfca42cfa25dad2a904267bed3f27b6fa40f09c8bd104796d"
+      "bytes": 2908,
+      "sha256": "83676a06b0f67c1d671969e1a2830cdff486f1f487ca535035e26c246ed19d3c"
     },
     {
       "path": "models/scherholz_2020_sex_chronopharm/provenance.json",
@@ -3281,6 +3296,11 @@
       "path": "scripts/check_clock_balances.py",
       "bytes": 6737,
       "sha256": "c526593781e8cb5daf4c301677facec7553b11a7a2dfa9c0dd18a7d18182acc7"
+    },
+    {
+      "path": "scripts/check_comparisons.py",
+      "bytes": 3150,
+      "sha256": "0444f69b62e53693d614a1c458be941ae9414a990216fdefd0075cee3bad6936"
     },
     {
       "path": "scripts/check_network_balances.py",

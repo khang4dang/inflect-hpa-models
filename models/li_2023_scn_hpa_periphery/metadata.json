@@ -21,7 +21,7 @@
     "Antimony",
     "SBML"
   ],
-  "scientific_status": "The expanded precursor passed a 61-hour full-network trajectory comparison. The published supplement differs in peripheral feedback and HPA kinetics. All 175 schedules were identified in Supplementary Table 2.",
+  "scientific_status": "The expanded precursor passed a 61-hour trajectory comparison. All 175 published schedules were simulated and recovery was confirmed in 158. Published feedback and HPA kinetics differ from the precursor.",
   "complete_paper_replication": false,
   "independent_biological_validation": false,
   "clinical_validation": false,

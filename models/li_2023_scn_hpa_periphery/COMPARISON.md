@@ -126,9 +126,11 @@ The paper switches coupling on at hour 400 and off at 1600. The simulation start
 
 ## Figure S2
 
+For the 129 conditions with locked core Per/Cry rhythms, the SCN was continued from the saved 100th cycle through two additional light cycles. The plots show the cycle 102 peak-to-trough range of each ensemble mean divided by its own maximum across the grid.
+
 | Paper | Replication |
 |---|---|
-| ![Original Figure S2](comparison/original_figS2.png) | VIP and AVP ensemble amplitudes were omitted from the saved 210-condition grid. The entrainment masks in Figure 3 cannot recover these amplitudes. |
+| ![Original Figure S2](comparison/original_figS2.png) | ![Replication Figure S2](comparison/simulation_figS2.png) |
 
 ## Figure S3
 
