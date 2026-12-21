@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "snapshot_date": "2026-12-20",
+  "snapshot_date": "2026-12-21",
   "intended_repository": "khang4dang/inflect-hpa-models",
   "intended_initial_visibility": "public",
   "remote_publication_status": "not_recorded_by_local_packaging",
   "model_count": 10,
-  "scope": "Ten canonical reaction-based Antimony/SBML modules plus archived protocol variants, documentation, packaging tools and reviewed synthetic Li2022 fixtures",
+  "scope": "Ten canonical reaction-based Antimony/SBML modules with protocol variants, figure and table comparisons, simulation summaries, reproducibility checks and reviewed synthetic Li2022 fixtures",
   "files": [
     {
       "path": ".gitignore",
@@ -3289,8 +3289,8 @@
     },
     {
       "path": "scripts/build_release.py",
-      "bytes": 10742,
-      "sha256": "f11548c6cacab4c1875c8ce82e57e4a9ede2365b836d45999f6ef9d074d8a933"
+      "bytes": 10829,
+      "sha256": "ba6237ac1daa6d0eeb874c9f50e302b470b61cd0a5a3c56694f98dd20b4e716a"
     },
     {
       "path": "scripts/check_clock_balances.py",
