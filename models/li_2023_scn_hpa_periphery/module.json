@@ -53,12 +53,12 @@
     "max_supported_time_hours": null,
     "note": "The runner checks requested duration against finite event schedules. Simulation test durations are recorded in the verification reports."
   },
-  "scope": "Full 13411-state adjacent author precursor, LD12; exact Li2023 source identity and full-size trajectory verification remain unresolved. Small verified networks are variants.",
+  "scope": "Full 13,411-state precursor, LD12. All states were checked over 61 hours with scheduled light switches. The final published equations differ. Small verified networks are variants.",
   "units_note": "Time is measured in hours; hormone and receptor variables use the source model’s numerical scales.",
   "status": {
     "full_paper_replication": false,
     "clinical_validation": false,
-    "scientific_status": "The precursor is implemented and numerically studied; exact Li2023 supplements and schedule spreadsheet remain unauthenticated. No whole main figure is marked source-exact complete.",
+    "scientific_status": "The expanded precursor passed a 61-hour full-network trajectory comparison. The published supplement differs in peripheral feedback and HPA kinetics. All 175 schedules were identified in Supplementary Table 2.",
     "packaging_validation": "See ../../docs/validation_report.json and model-specific validation.json where present."
   },
   "composition": {

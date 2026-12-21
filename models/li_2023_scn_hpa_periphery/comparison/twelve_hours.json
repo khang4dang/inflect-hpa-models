@@ -1,0 +1,210 @@
+[
+  {
+    "origin": 8,
+    "destination": 8,
+    "periodic_check": 9.518802203146813e-08,
+    "unconfirmed": [],
+    "minimum": 0.019243931020537664,
+    "upstream_clipped_evaluations": 0
+  },
+  {
+    "origin": 8,
+    "destination": 10,
+    "periodic_check": 7.840591713191978e-08,
+    "unconfirmed": [],
+    "minimum": 0.01898897229110462,
+    "upstream_clipped_evaluations": 0
+  },
+  {
+    "origin": 8,
+    "destination": 12,
+    "periodic_check": 3.900732903437699e-07,
+    "unconfirmed": [],
+    "minimum": 0.01925888878747264,
+    "upstream_clipped_evaluations": 0
+  },
+  {
+    "origin": 8,
+    "destination": 14,
+    "periodic_check": 5.956729629045315e-08,
+    "unconfirmed": [],
+    "minimum": 0.019548877821379006,
+    "upstream_clipped_evaluations": 0
+  },
+  {
+    "origin": 8,
+    "destination": 16,
+    "periodic_check": 1.1095661620196881e-07,
+    "unconfirmed": [],
+    "minimum": 0.019535585143230404,
+    "upstream_clipped_evaluations": 0
+  },
+  {
+    "origin": 10,
+    "destination": 8,
+    "periodic_check": 1.1852065953484159e-07,
+    "unconfirmed": [
+      "transition_final_240h_phase_drift_above_0.25h"
+    ],
+    "minimum": 0.019732228120910286,
+    "upstream_clipped_evaluations": 0
+  },
+  {
+    "origin": 10,
+    "destination": 10,
+    "periodic_check": 7.770214712503785e-08,
+    "unconfirmed": [],
+    "minimum": 0.01912212225492298,
+    "upstream_clipped_evaluations": 0
+  },
+  {
+    "origin": 10,
+    "destination": 12,
+    "periodic_check": 9.16770761175009e-08,
+    "unconfirmed": [],
+    "minimum": 0.01924939517636385,
+    "upstream_clipped_evaluations": 0
+  },
+  {
+    "origin": 10,
+    "destination": 14,
+    "periodic_check": 4.6276957296699456e-08,
+    "unconfirmed": [],
+    "minimum": 0.019601985034724975,
+    "upstream_clipped_evaluations": 0
+  },
+  {
+    "origin": 10,
+    "destination": 16,
+    "periodic_check": 1.1421149228704683e-07,
+    "unconfirmed": [],
+    "minimum": 0.0196786925488363,
+    "upstream_clipped_evaluations": 0
+  },
+  {
+    "origin": 12,
+    "destination": 8,
+    "periodic_check": 3.832572746523502e-07,
+    "unconfirmed": [
+      "transition_final_240h_phase_drift_above_0.25h"
+    ],
+    "minimum": 0.020524588799829407,
+    "upstream_clipped_evaluations": 0
+  },
+  {
+    "origin": 12,
+    "destination": 10,
+    "periodic_check": 3.5262796187433135e-08,
+    "unconfirmed": [
+      "transition_final_240h_phase_drift_above_0.25h"
+    ],
+    "minimum": 0.020550065478869686,
+    "upstream_clipped_evaluations": 0
+  },
+  {
+    "origin": 12,
+    "destination": 12,
+    "periodic_check": 1.283817517927255e-07,
+    "unconfirmed": [],
+    "minimum": 0.019281457865623748,
+    "upstream_clipped_evaluations": 0
+  },
+  {
+    "origin": 12,
+    "destination": 14,
+    "periodic_check": 1.1887219423315537e-07,
+    "unconfirmed": [],
+    "minimum": 0.019734676108336898,
+    "upstream_clipped_evaluations": 0
+  },
+  {
+    "origin": 12,
+    "destination": 16,
+    "periodic_check": 1.0487484261721693e-07,
+    "unconfirmed": [],
+    "minimum": 0.02046582260695829,
+    "upstream_clipped_evaluations": 0
+  },
+  {
+    "origin": 14,
+    "destination": 8,
+    "periodic_check": 7.516748949578288e-08,
+    "unconfirmed": [],
+    "minimum": 0.021084294970082018,
+    "upstream_clipped_evaluations": 0
+  },
+  {
+    "origin": 14,
+    "destination": 10,
+    "periodic_check": 1.6516195369462017e-08,
+    "unconfirmed": [],
+    "minimum": 0.021286740086116588,
+    "upstream_clipped_evaluations": 0
+  },
+  {
+    "origin": 14,
+    "destination": 12,
+    "periodic_check": 5.669384185685363e-08,
+    "unconfirmed": [],
+    "minimum": 0.019293292165104017,
+    "upstream_clipped_evaluations": 0
+  },
+  {
+    "origin": 14,
+    "destination": 14,
+    "periodic_check": 1.7899852864929854e-07,
+    "unconfirmed": [],
+    "minimum": 0.019871687677401034,
+    "upstream_clipped_evaluations": 0
+  },
+  {
+    "origin": 14,
+    "destination": 16,
+    "periodic_check": 1.3443647636933117e-07,
+    "unconfirmed": [],
+    "minimum": 0.020761013869755218,
+    "upstream_clipped_evaluations": 0
+  },
+  {
+    "origin": 16,
+    "destination": 8,
+    "periodic_check": 2.4298957660117543e-08,
+    "unconfirmed": [],
+    "minimum": 0.02189373043799263,
+    "upstream_clipped_evaluations": 0
+  },
+  {
+    "origin": 16,
+    "destination": 10,
+    "periodic_check": 1.1203310905672591e-07,
+    "unconfirmed": [
+      "transition_final_240h_phase_drift_above_0.25h"
+    ],
+    "minimum": 0.022093493295771236,
+    "upstream_clipped_evaluations": 0
+  },
+  {
+    "origin": 16,
+    "destination": 12,
+    "periodic_check": 6.939210815818414e-08,
+    "unconfirmed": [],
+    "minimum": 0.0197523956522774,
+    "upstream_clipped_evaluations": 0
+  },
+  {
+    "origin": 16,
+    "destination": 14,
+    "periodic_check": 8.9659622279079e-08,
+    "unconfirmed": [],
+    "minimum": 0.019856781710810116,
+    "upstream_clipped_evaluations": 0
+  },
+  {
+    "origin": 16,
+    "destination": 16,
+    "periodic_check": 1.4801166376854514e-07,
+    "unconfirmed": [],
+    "minimum": 0.02163271151473296,
+    "upstream_clipped_evaluations": 0
+  }
+]

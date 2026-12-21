@@ -10,7 +10,7 @@ The printed equations, available supplements and author implementations were com
 
 - **Human cortisol** is the meaning of `CORT` in [Rao2018](#rao2018). It denotes corticosterone in the other HPA modules that use this identifier. [Pierre2017](#pierre2017) uses separate central and peripheral cortisol variables.
 - **For Li2024 supplementary Eq. 12**, use the [Antimony](../models/li_2024_gcn2_hpa/variants/full500/literal_supplement_combined/model.ant) or [SBML](../models/li_2024_gcn2_hpa/variants/full500/literal_supplement_combined/model.xml) version with the unpowered constant. Both 500-cell versions include interventions and a feedback override.
-- **For Li2023**, the [expanded precursor](#li2023) implements the published architecture with equations from related author code. The final equation supplement and scheduling workbooks are still needed.
+- **For Li2023**, the [expanded precursor](#li2023) implements the published architecture with equations from related author code. The [supplement and both workbooks](../models/li_2023_scn_hpa_periphery/COMPARISON.md#supplementary-tables) identify differences in feedback, HPA kinetics and the original schedule grid.
 
 ## Numerical evidence
 
@@ -101,7 +101,7 @@ All 6,478 rates across the 800-neuron default and eight-neuron example passed. C
 
 [Equations and inputs](../models/li_2023_scn_hpa_periphery/MODEL_CARD.md#paper-comparison) · [Remaining checks](../models/li_2023_scn_hpa_periphery/MODEL_CARD.md#remaining-checks)
 
-The expanded network and three reduced networks passed 13,699 rate checks against the precursor interpretation. Each reduced network was tested for 61 hours. The paper reports 1,000 peripheral cells and ±3% sampling. The export uses the precursor's offset sampling interval. The exact model construction and 175 schedules could not be confirmed.
+The expanded network and three reduced networks passed 13,699 rate checks against the precursor interpretation. Each reduced network was tested for 61 hours. The paper reports 1,000 peripheral cells and ±3% sampling. The export uses the precursor's offset sampling interval. All 175 schedules were recovered. The 13,411-state reaction system and independent precursor equations agreed to within 1.71 × 10⁻¹³ over 61 h with scheduled light changes.
 
 ## Lu2024
 

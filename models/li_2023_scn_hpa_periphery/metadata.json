@@ -9,7 +9,7 @@
   "publication_url": "https://doi.org/10.1177/07487304231188541",
   "snapshot_date": "2026-12-15",
   "scientific_evidence_review_date": "2026-12-15",
-  "model_identity": "SCN–HPA–periphery network expanded from related author code. The final model supplement and two schedule workbooks were unavailable for comparison.",
+  "model_identity": "SCN–HPA–periphery network expanded from related author code. The published supplement and two workbooks were checked against this precursor.",
   "implementation_scope": "200 core cells, 600 shell cells, seven shared HPA states, four shared peripheral transport/receptor states and 1,000 seven-state peripheral clocks: 13,411 dynamic states.",
   "canonical_files": {
     "antimony": "model.ant",
@@ -21,12 +21,12 @@
     "Antimony",
     "SBML"
   ],
-  "scientific_status": "The precursor is implemented and numerically studied; exact Li2023 supplements and schedule spreadsheet remain unauthenticated. No whole main figure is marked source-exact complete.",
+  "scientific_status": "The expanded precursor passed a 61-hour full-network trajectory comparison. The published supplement differs in peripheral feedback and HPA kinetics. All 175 schedules were identified in Supplementary Table 2.",
   "complete_paper_replication": false,
   "independent_biological_validation": false,
   "clinical_validation": false,
   "direct_clinical_outcome_output": false,
-  "archival_numerical_evidence": "A 96-state complete test system passed three protocols and 2,304 scalar derivative checks. The 13,411-state export exists, but its full-size structural/numerical verification did not complete: the producer timed out and dependent audit did not run.",
+  "archival_numerical_evidence": "A 96-state complete test system passed three protocols and 2,304 scalar derivative checks. The initial full-size run timed out. The subsequent 13,411-state reaction comparison passed for 61 hours.",
   "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json.",
   "units": {
     "time": "hour",
@@ -45,8 +45,8 @@
     "Individual peripheral molecular clocks"
   ],
   "limitations": [
-    "The unavailable target supplement has not established identity between this precursor and the exact 2023 publication model.",
-    "The full network still needs a trajectory comparison across light switches.",
+    "Supplementary Eqs. 27, 29, 33 and 38 differ from the precursor equations.",
+    "Light transitions in the full trajectory check were scheduled externally.",
     "Nuclear bound receptor multiplies transcriptional activation; it is not interchangeable with adding circulating cortisol directly to clock mRNA."
   ],
   "license": {
@@ -111,5 +111,20 @@
       "Li2023 article.html": "b0fd1aedb6041fd46e8d279f05af81bba2ea8984821e7cb5b961d1be8e4e777e"
     }
   },
-  "cort_identity": "Corticosterone on the model concentration scale."
+  "cort_identity": "Corticosterone on the model concentration scale.",
+  "journal_supplements": [
+    {
+      "doi": "10.25384/sage.23826555",
+      "sha256": "f844c213e7c53f7991682f5a838fe23bb25ab7e925dc446c29c2eb109b049a8e"
+    },
+    {
+      "doi": "10.25384/sage.23826558",
+      "sha256": "3d3ce4256428a041ec6aeb49227283909eeccab93442a604d6fb7587c6a8d1ee"
+    },
+    {
+      "doi": "10.25384/sage.23826561",
+      "sha256": "2ccf5ed90f880a591cf69f0c9aeda93ebed071e4160d40345fa3bbbfca3d5756"
+    }
+  ],
+  "trajectory_check": "comparison/full.json"
 }

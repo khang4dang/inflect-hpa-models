@@ -1,0 +1,32 @@
+{
+  "advance_phase_h": {
+    "pairs": 75,
+    "mae": 0.4777695999999999,
+    "rmse": 0.6069206875748994
+  },
+  "advance_recovery_days": {
+    "pairs": 75,
+    "mae": 8.981329861333334,
+    "rmse": 15.2932003512888
+  },
+  "delay_phase_h": {
+    "pairs": 75,
+    "mae": 0.4917191013333333,
+    "rmse": 0.6183091774560593
+  },
+  "delay_recovery_days": {
+    "pairs": 62,
+    "mae": 7.661346529032259,
+    "rmse": 10.692867710678835
+  },
+  "twelve_hour_phase_h": {
+    "pairs": 25,
+    "mae": 0.47118576800000006,
+    "rmse": 0.6127016901503172
+  },
+  "twelve_hour_recovery_days": {
+    "pairs": 21,
+    "mae": 10.408158365298611,
+    "rmse": 16.562583817949
+  }
+}

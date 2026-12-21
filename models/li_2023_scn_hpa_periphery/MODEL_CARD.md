@@ -1,5 +1,6 @@
 # Li2023 — SCN–HPA–periphery precursor
 
+[Figure and table comparisons](COMPARISON.md)
 An implementation based on related author code connects the SCN and HPA axis to a population of peripheral clocks.
 
 Li Y, Androulakis IP. The SCN-HPA-Periphery Circadian Timing System: Mathematical Modeling of Clock Synchronization and the Effects of Photoperiod on Jetlag Adaptation. Journal of Biological Rhythms. 2023;38(6):601–616. [DOI](https://doi.org/10.1177/07487304231188541).
@@ -14,13 +15,40 @@ The expanded network contains 200 core cells, 600 shell cells, seven shared HPA 
 
 Time is measured in hours. Hormone and receptor variables use the source model’s numerical scales.
 
+## Group records and replication
+
+## Evidence from the study records
+
+The [journal supplement](https://journals.sagepub.com/doi/10.1177/07487304231188541#supplementary-materials) and Chapter 5 of Yannuo Li’s May 2023 dissertation were compared with the [precursor MATLAB equations](https://github.com/IPAndroulakis/SCN_HPA_photoperiod/blob/be22e68b9d5dd1272824f4ad1733937a013e483a/Probability_dependent_prob_Rsyn.m#L251-L302) and the [reaction model](model.ant).
+
+| Quantity | Supplement and dissertation | Precursor and replication |
+|---|---|---|
+| Peripheral ensemble | 1,000 independent clocks driven by glucocorticoids | Two peripheral cells in the precursor sweep, expanded to 1,000 in the full export |
+| Peripheral transcription | Coupling coefficient 1.8 nM⁻¹, constitutive activator 0.01 nM, inhibition constant 0.56 nM | All three values agree. The precursor calculates a cell-specific inhibition constant but uses the fixed 0.56 in transcription. |
+| Feedback on peripheral Per/Cry | Supplementary Eq. 38 and dissertation Eq. 1 label nuclear PER–CRY as core. Supplementary Table 1, row 99 and dissertation Table A5 specify exponent 9. | Each cell’s own nuclear PER–CRY is used with [exponent 8](https://github.com/IPAndroulakis/SCN_HPA_photoperiod/blob/be22e68b9d5dd1272824f4ad1733937a013e483a/Probability_dependent_prob_Rsyn.m#L130). |
+| Cell variability | Sobol sampling at ±3% | Multipliers range from 0.955 to 1.015, centered on 0.985. |
+| AVP effect on the HPA axis | Coefficient 8 | 8 |
+
+The stated calibration target for peripheral coupling was a liver Per/Cry peak six hours after lights-off under 12 h light and 12 h dark, equivalent to ZT18. This gives a separate phase check for the peripheral output.
+
+### Peripheral binding
+
+Supplementary Eqs. 34–37 and Table 1, rows 83–94 confirm a transport time of 0.25 h and distinct coefficients for free receptor loss (0.00329) and complex formation (1). The [precursor](https://github.com/IPAndroulakis/SCN_HPA_photoperiod/blob/be22e68b9d5dd1272824f4ad1733937a013e483a/Probability_dependent_prob_Rsyn.m#L254-L284) uses the same pair in both its glucocorticoid and mineralocorticoid receptor branches. Only the glucocorticoid branch is needed to drive the peripheral clocks. Separate reactions preserve both coefficients. The units printed for the loss coefficient in row 91 (μM h⁻¹) are inconsistent with the product of two concentrations in Eq. 35.
+
+### Timing and observables
+
+- **Figure 4.** The August 2022 notes compare schedules with fixed dawn, midday or dusk. Dissertation Figure 34 distinguishes the time references. Panel a aligns glucocorticoid profiles at dawn (ZT0). Panel b compares corticosterone amplitudes. Panels c–d hold midday fixed and compare glucocorticoid peak times and amplitudes. The amplitude normalization is unspecified.
+- **Peripheral synchrony.** Dissertation Figure 36 uses consecutive two-hour intervals to calculate the synchronization index within a day.
+- **Seasonal transitions.** Supplementary Figure S4 and dissertation Figure 37 report 18 days for 16 h to 8 h of light and 27 days for the reverse transition. These are study targets.
+- **Jet lag.** The September 12, 2022 notes describe 50 schedules, with five initial and five final photoperiods of 8, 10, 12, 14 or 16 h and either a six-hour advance or delay. This was an earlier subset of the broader study. The notes do not establish how long a recovered phase had to persist.
+
 ## Paper comparison
 
-[Methods, pp. 603–604 and Figure 1](https://journals.sagepub.com/doi/full/10.1177/07487304231188541) describe a central clock, an HPA relay and 1,000 peripheral cells. The [related author code](https://github.com/IPAndroulakis/SCN_HPA_photoperiod/blob/be22e68b9d5dd1272824f4ad1733937a013e483a/Probability_dependent_prob_Rsyn.m#L251-L302) supplies the peripheral equations used here. The [listed supplement and two workbooks](https://journals.sagepub.com/doi/10.1177/07487304231188541#supplementary-materials) were unavailable for comparison. The [repository linked by the article](https://github.com/IPAndroulakis/Photoperiod-periphery) contained no implementation at review.
+[Methods, pp. 603–604 and Figure 1](https://journals.sagepub.com/doi/full/10.1177/07487304231188541) describe a central clock, an HPA relay and 1,000 peripheral cells. The [related author code](https://github.com/IPAndroulakis/SCN_HPA_photoperiod/blob/be22e68b9d5dd1272824f4ad1733937a013e483a/Probability_dependent_prob_Rsyn.m#L251-L302) supplies the peripheral equations used here. The [equation supplement](https://doi.org/10.25384/sage.23826555), [schedule workbook](https://doi.org/10.25384/sage.23826558) and [regression workbook](https://doi.org/10.25384/sage.23826561) were compared with the replicated equations and outputs. The [repository linked by the article](https://github.com/IPAndroulakis/Photoperiod-periphery) contained no implementation at review.
 
 The [precursor experiment](https://github.com/IPAndroulakis/SCN_HPA_photoperiod/blob/be22e68b9d5dd1272824f4ad1733937a013e483a/Probability_dependent_prob_Rsyn.m#L3-L64) uses 60 core cells, 180 shell cells and two peripheral cells in a connectivity sweep. For this export the populations were expanded to 200, 600 and 1,000 cells. Four peripheral signaling states were retained from 13 additional states. The other nine do not feed back into the clocks. The connection probability was fixed at `0.01 × (16/12)^4`, about 0.0316.
 
-The precursor uses a 0.25-hour transport time, peripheral inhibition constant 0.56 and transcription multiplier `1 + 1.8 × FGRN`. Its Sobol interval is 0.955–1.015. The ±3% specified in the paper would give 0.97–1.03 around 1. The 96-state variants were tested for 61 hours under 12 hours of light per day, constant darkness and 10 hours of light in a 30-hour cycle. Figure 2 removes peripheral coupling, Figure 4 holds midday fixed across seasons and Figures 6–8 use 175 separate schedules.
+The precursor uses a 0.25-hour transport time, peripheral inhibition constant 0.56 and transcription multiplier `1 + 1.8 × FGRN`. Its Sobol interval is 0.955–1.015. The ±3% specified in the paper would give 0.97–1.03 around 1. The 96-state variants were tested for 61 hours under 12 hours of light per day, constant darkness and 10 hours of light in a 30-hour cycle. Figure 2 removes peripheral coupling, Figure 4 uses dawn for panel a and fixed midday for panels c–d and Figures 6–8 use 175 separate schedules.
 
 [Source checks and numerical results](../../docs/PAPER_REVIEW.md#li2023)
 
@@ -268,14 +296,23 @@ The [extended comparison](../../docs/protocol_checks.json) used the same samplin
 
 The archived 96-state test system passed three protocols and 2,304 scalar derivative checks. The full 13,411-state implementation is listed separately in the export report.
 
+### Full-network trajectory check
+
+The [61 h comparison](comparison/full.py) followed 13,411 states through five light switches at 245 quarter-hour samples. The SBML reaction expressions and independently evaluated precursor equations were integrated with DOP853 on the same fixed graph. Light changes were imposed at the scheduled times in both calculations. The [maximum absolute difference](comparison/full.json) was 1.71 × 10⁻¹³. This test covers the reaction dynamics. Event execution was tested separately on the reduced networks.
+
+### Travel schedules
+
+A temporary zero-shift control block in the initial grid was replaced by the 25 published 12 h crossings. The 3, 6 and 9 h advances and delays were retained. Each simulation starts from the corresponding origin rhythm, switches to the destination network and follows the peripheral population for 90 days. Phase displacement is calculated from independent stationary rhythms. Recovery is scored separately from the simulated peak times. Blank recovery cells mark cases without a confirmed recovery.
+
+[Figure 8 and schedule errors](COMPARISON.md#figure-8) · [Parameter and regression tables](COMPARISON.md#supplementary-tables)
+
 ### Remaining checks
 
-| Check | Why it remains open and what would resolve it |
+| Check | Evidence still needed |
 |---|---|
-| Full precursor trajectory | The 61-hour comparisons cover three reduced networks of 96 states each. The earlier full-size verification job timed out. A matching 13,411-state reference run and reaction-model run are still needed across light transitions. |
-| Published model identity | The equations come from an adjacent precursor. The final supplement, parameter set and generating scripts are needed to identify changes made for the 2023 paper. |
-| Peripheral receptor binding | The precursor uses coefficients of 0.00329 for free receptor loss and 1 for complex formation. Both are preserved as separate processes. A shared transfer would require confirmation of the receptor scales and units. |
-| Seasonal profiles in Figure 4 | The plotted hormone signal, phase origin and amplitude normalization need confirmation. A common definition is needed across seasons to compare the simulated peaks and amplitudes. |
-| Schedules and recovery in Figures 6–8 | The original spreadsheet is unavailable, so the 175 tested schedules include inferred zero-shift cases. Depending on the recovery rule, 161, 164 or 175 cases were confirmed. The schedule list and persistence criterion are needed to score them consistently. |
+| Published equations | Eq. 29 needs the half-saturation constant for ACTH. Eq. 38 names the core nuclear signal without a mapping to peripheral cells. The code used to generate the paper would resolve these choices, the HPA binding and clearance terms, and the exponent difference. |
+| Peripheral receptor scales | Eqs. 35–36 confirm different coefficients. The conversion between the free and bound receptor scales remains unspecified. |
+| Figure 4 | The time references were identified. Annual forcing, amplitude normalization and the remaining 0.90–1.15 h peak offset need to be reconciled. |
+| Figures 6–8 | The schedule list is confirmed. A definition of sustained recovery and the original peak detection procedure are needed to compare recovery days. The longest published transition took 114 days, beyond the 90-day test window. |
 
 Study-specific assumptions and original source records are listed in [metadata.json](metadata.json).
