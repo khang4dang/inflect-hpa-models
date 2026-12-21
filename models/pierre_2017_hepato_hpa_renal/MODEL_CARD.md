@@ -1,5 +1,6 @@
 # Pierre2017 — The Hepato-Hypothalamic-Pituitary-Adrenal-Renal Axis: Mathematical Modeling of Cortisol's Production, Metabolism, and Seasonal Variation
 
+[Figure and table comparisons](COMPARISON.md)
 The 32-state model links seasonal changes in cortisol production to metabolism, clearance, inflammation, and peripheral clocks.
 
 Pierre K, Schlesinger N, Androulakis IP. The Hepato-Hypothalamic-Pituitary-Adrenal-Renal Axis: Mathematical Modeling of Cortisol’s Production, Metabolism, and Seasonal Variation. Journal of Biological Rhythms. 2017;32(5):469–484. [DOI](https://doi.org/10.1177/0748730417729929).
@@ -13,6 +14,23 @@ Pierre K, Schlesinger N, Androulakis IP. The Hepato-Hypothalamic-Pituitary-Adren
 The default model uses numerical starting values selected for the reconstruction, the printed cytoplasmic BMAL-loss interpretation (`nuclear_loss = 0`), and numerical scales `interface_scale = signal_scale = 1`. The spring protocol sets `nseason = 1` with recurring light events at hours 6 and 18. Seasonal protocols vary photoperiod and the adrenal exponent together. The HSD1 knockout sets `k8a` to zero.
 
 Time is measured in hours. Hormone and receptor variables use the source model’s numerical scales.
+
+## Group records and replication
+
+## Population and sensitivity analysis
+
+A September 2016 sampling note used a spring cortisol peak between 08:00 and 09:00 and reported 1,288 candidates followed by 853 after knockout screening. In the July 2017 supplement, the phase criterion is relative to the earlier spring reference (±1 hour). The amplitude tolerance is ±5%. After knockout, 828 individuals were retained, with 741 assigned consistently across seasons. The earlier counts refer to a different screen.
+
+The November 2016 analysis notes specify z-scoring both enzyme amplitudes before clustering and standardizing predictors and responses before multivariate regression. Local sensitivity was evaluated from cortisone amplitude and phase after increasing and decreasing each parameter by 10%.
+
+| Selection stage | Paper | Simulation |
+|---|---:|---:|
+| Latin hypercube samples | 65,536 | 65,536 |
+| After knockout screening | 828 | 530 |
+| Same assigned cluster across seasons | 741 | 302 |
+| Separate global sensitivity period screen | 20,606 | 44,332 |
+
+All 128 local perturbations integrated successfully. Of the 64 paired sensitivity indices, 56 met the daily cycle and feature checks. The original sample vectors, initial states and knockout timing remain unresolved. The cluster comparisons use the reconstructed spring reference.
 
 ## Paper comparison
 
@@ -209,7 +227,7 @@ All six archived 32-state SBML comparisons passed, with maximum scaled error 2.5
 
 | Check | Why it remains open and what would resolve it |
 |---|---|
-| Reproduce the seasonal waveform and phase | Neither interpretation of BMAL1 loss in Equation 21 matched Figure 2. All eight autumn phase comparisons failed, with an approximately eight-hour advance. A reference state with its clock time and forcing schedule is needed to check initialization and phase. |
+| Reproduce the seasonal waveform and phase | Changing initial cortisol over a fourfold range did not move the peak. Both BMAL1 loss formulations missed the autumn phase. The reference clock time, remaining starting states and exact forcing schedule are still needed. |
 | Reconcile receptor and hormone units | The source combines µM, nM, and protein-normalized concentrations. The tested conversion did not recover the published rhythms. The original unit dictionary, protein reference, and concentration conversions are needed. |
 | Match the daily cortisol budgets | All 1,208 seasonal integrations of the fluxes converged, but none of the five Figure 4 panels matched. The source cohort, production formula, integration window, cortisol-to-cortisone ratio, and boxplot definitions are needed. |
 | Reproduce population sensitivity | The reconstructed filters accepted 44,332 of 65,536 parameter sets compared with 20,606 reported in the paper. The sampled vectors, starting states, filter order, and amplitude and phase definitions are needed to compare Figures S10 and S11. |

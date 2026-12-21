@@ -703,9 +703,259 @@
       "sha256": "74de4ae8638739f5e42b4250a435ee10f30bcde2bc56511f278520c86bf7f2c5"
     },
     {
+      "path": "models/pierre_2017_hepato_hpa_renal/COMPARISON.md",
+      "bytes": 15183,
+      "sha256": "5d1e48a46d0625da0018b2d51d9280865398b4c475645fc9da08c6e093f0f2e0"
+    },
+    {
       "path": "models/pierre_2017_hepato_hpa_renal/MODEL_CARD.md",
-      "bytes": 12226,
-      "sha256": "f41115060805f32906464edd102f7755937b5fbceb4348374914be77d803f564"
+      "bytes": 13579,
+      "sha256": "d2028c679e48704ef780a613d58ee96828ce00eb140818a4158af9251e99ceeb"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/NOTES.md",
+      "bytes": 3603,
+      "sha256": "6ac521c5b397dc97c0ff2d015f6f98e72136b8a6124a760f9cf63db9be512f0f"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/acth.json",
+      "bytes": 4362,
+      "sha256": "4969fb6373aa11147a60bd987236be06df22589ae1df3f75939fcc4977d03370"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/amplitudes.json",
+      "bytes": 23266,
+      "sha256": "cc7422875cdfaa570662a52614d6c1e658888dbc434c0be95d344da00f235966"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/fold.json",
+      "bytes": 22070,
+      "sha256": "f8301648e579f86c13fb5797dd1ff1375470517a87f1c19fddc883d94c2c9c7e"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/original_fig1.png",
+      "bytes": 102958,
+      "sha256": "68cc0d31a3a164a9a19cac2770b0b81047830a730b761881b83d9e8e493a53ec"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/original_fig2.png",
+      "bytes": 151584,
+      "sha256": "53a35102eb5b947bd908ddc70c969d02301d71dcfa02b36032634015a426e0cb"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/original_fig3.png",
+      "bytes": 131919,
+      "sha256": "b1d89c2702115191086017ebafde8008e1436b7bc790a5b3d44f108e72b05b7a"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/original_fig4.png",
+      "bytes": 65964,
+      "sha256": "16e1dbb012528daaa5478f4a4923b0abf18ba90c90c26ed81569f13a50d3a4cc"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/original_fig5.png",
+      "bytes": 179769,
+      "sha256": "f8659c0d2f972adc8b014545b8a311caef66ed854b60983e92a74c962a42a0cd"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/original_fig6.png",
+      "bytes": 89378,
+      "sha256": "a05f27139cc739baf65d7138a3618005fd02350a3152795ad383067592cba437"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/original_fig7.png",
+      "bytes": 78487,
+      "sha256": "0b0092589d52001b6a84b40f0aa532d88e61d9eb023d2debdbac1567d0ac604d"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/original_fig8.png",
+      "bytes": 63721,
+      "sha256": "8ef09a27046f0235cb8092a1e60fb3848a94ff651ff2d10f6c39bc53f086607d"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/original_figS1.png",
+      "bytes": 29984,
+      "sha256": "733b4835a70016616840b47ae77dfb15681425e6ee4cff8595875cb6456be3c4"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/original_figS10.png",
+      "bytes": 23648,
+      "sha256": "9749fe5a9f38a212c9a90b37af9139a3253a0795520e832cea2e4a8f4cb35e07"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/original_figS11.png",
+      "bytes": 23711,
+      "sha256": "1defa7533836fd0524745c08d72f48e1180e52789104bd4b2904ccf48d21c35e"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/original_figS12.png",
+      "bytes": 88442,
+      "sha256": "36f1bfc81b00dbea8d9cfeaec1871eeeabf985455c9fc8af8841c54ed024daba"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/original_figS2.png",
+      "bytes": 46359,
+      "sha256": "bd862b6e5a84752f0a3963f3237f2f31c63c6eaad0c0b8489ece5ccb030b3eda"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/original_figS3.png",
+      "bytes": 40387,
+      "sha256": "2934a2b0054be2b4fbde94e7afb4cdda9746603ec15397a7c763f7d8cbe5bd40"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/original_figS4.png",
+      "bytes": 44337,
+      "sha256": "867738b75d8a1137398334b15f9e352cc513f678fb1291bb13b9da833bb644b4"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/original_figS5.png",
+      "bytes": 40672,
+      "sha256": "40daf1ed468fc3056154db12dfa0520ff47181739b2288b0a846db44fc7efc8b"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/original_figS6.png",
+      "bytes": 37166,
+      "sha256": "375c41c097e18fac830917de46298edd4abf837517be05eaea4fd6bfd3379e95"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/original_figS7.png",
+      "bytes": 37868,
+      "sha256": "355120fbd9515b4aedbbf7e2fa509d5414d46c52e4d07ccc8143d9a250c33b68"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/original_figS8.png",
+      "bytes": 25262,
+      "sha256": "56101638f4b479aefaf026dca07b0bce6a6482a607989a6e353a5416366366ac"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/original_figS9.png",
+      "bytes": 27282,
+      "sha256": "c27714117ea7601733bcee5f66fe423bfa0e1dbf1a9603463ca921de5e3dfc14"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/population.json",
+      "bytes": 21628,
+      "sha256": "a00ac787020f44d392b0fdd40c2a3bb8bfcfaa869c94eaa35ceb39bbb3ffa03b"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/report.py",
+      "bytes": 4844,
+      "sha256": "ab1433e33d6aefb1bcd0e4050893999707045d20a4a4ed0101eec3df57280cc1"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/seasonal.json",
+      "bytes": 4958,
+      "sha256": "c9cad3fcf704cfbe42bc2effb5db49bf13df26be95bade5ee5cdeffa2bc654e8"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/seasonal.py",
+      "bytes": 1743,
+      "sha256": "1385eb75eccc34374f0c2685a16d5a10fad5ca2138bfbf94f107c3a4c1584974"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/sensitivity.json",
+      "bytes": 5139,
+      "sha256": "e420baed0d776c081aaec1a2697c08a923ecc48d2f2b2dae31c41cd9ca29bac9"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/simulated.json",
+      "bytes": 39617,
+      "sha256": "a8a482c44bc90d4807a15b429b35050e60885944142999ac12e09eefd9189db7"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/simulation_fig2.png",
+      "bytes": 76738,
+      "sha256": "79ba0b27702b298c5e92cbad505a236d8d66b598087d157fc1c5efadb45fd69e"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/simulation_fig3.png",
+      "bytes": 83003,
+      "sha256": "43f203d87c12972d84927ca76104ffab71db5e763ee66e80079d666c878c598f"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/simulation_fig4.png",
+      "bytes": 20603,
+      "sha256": "05c94fcd516fb97ddf15db5fe0c97e52c2997b93a8845c08884a1a90106c89f7"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/simulation_fig5.png",
+      "bytes": 37753,
+      "sha256": "e853799814c01573e4be546eebc682bff5cc1b57bcecea8a1dc8f473c3467432"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/simulation_fig6.png",
+      "bytes": 31564,
+      "sha256": "fd3915f417f153980fa1069ba52835f84a26a9d0cf620c1317d8b2c75b97a6da"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/simulation_fig7.png",
+      "bytes": 26689,
+      "sha256": "001a8bb88766816e816c7ffe41c8ed45b7eadc87efd10324e2620926035af8e5"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/simulation_fig8.png",
+      "bytes": 29986,
+      "sha256": "dc65c66437cdfb8b279440a552e76ffc904829743616bdac1413d9f410cac394"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/simulation_figS1.png",
+      "bytes": 11625,
+      "sha256": "56c3a3806361d5225085ce9fe60d2121858af85b4e7a34ab39bf0058eeee609c"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/simulation_figS10.png",
+      "bytes": 19572,
+      "sha256": "19344760574f57ef239c29d8b2a843ebea25fe2693286c462ce2641519ebc4a3"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/simulation_figS11.png",
+      "bytes": 17878,
+      "sha256": "5aeea08b54e509ff6583638f5df363d5be5985b3ba18f9dfeaef9dae917dcc2d"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/simulation_figS12.png",
+      "bytes": 19992,
+      "sha256": "d0e295aee4de4930812db5135f1b7411b3d1751bfe6447115568745cde3e8709"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/simulation_figS2.png",
+      "bytes": 34138,
+      "sha256": "fb1d790adb0bc74133ea1248c308ce1c622698899100b0fd89b699e48adbe277"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/simulation_figS3.png",
+      "bytes": 37065,
+      "sha256": "f49b5c8df4b561108b61604717970afc766eb1fe192f318c1b7e9e0ae9e63f00"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/simulation_figS4.png",
+      "bytes": 36585,
+      "sha256": "d64abc514fd502d39e88192942b3352787fb78b9b9c063ab37c987dfaaafc3d9"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/simulation_figS5.png",
+      "bytes": 17461,
+      "sha256": "ea3beb882f57e341233bab76bd0355795f6c239a7e29939f05eb8d40cf3240e6"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/simulation_figS6.png",
+      "bytes": 13192,
+      "sha256": "08574e4173d7403a1bdcb78bbeeb7d408eb969f3459551251435a2a29bfea436"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/simulation_figS7.png",
+      "bytes": 19814,
+      "sha256": "98c72ec27e62ccb2197ef58ecefef3cec6bd646f1215bd8300fd13447f8d25fb"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/simulation_figS8.png",
+      "bytes": 17472,
+      "sha256": "ca2b8f5e3518531f0f0d9e4d38c1aa0dbb1579d027da63d41969c1a6c6b35731"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/comparison/simulation_figS9.png",
+      "bytes": 14081,
+      "sha256": "3cc23596aa5950a597bae93bdf6fffd9cb494bd677a7a9b5f90eb1a0c1e3e637"
     },
     {
       "path": "models/pierre_2017_hepato_hpa_renal/interface.json",
