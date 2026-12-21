@@ -1,5 +1,6 @@
 # Li2022 — Light-induced synchronization of the SCN coupled oscillators and implications for entraining the HPA axis
 
+[Figure and table comparisons](COMPARISON.md)
 A fixed network of 800 SCN neurons drives the HPA axis through the mean AVP signal from the shell.
 
 Li Y, Androulakis IP. Light-induced synchronization of the SCN coupled oscillators and implications for entraining the HPA axis. Frontiers in Endocrinology. 2022;13:960351. [DOI](https://doi.org/10.3389/fendo.2022.960351).
@@ -13,6 +14,22 @@ Li Y, Androulakis IP. Light-induced synchronization of the SCN coupled oscillato
 The 6,407 states comprise eight states per neuron across 200 core and 600 shell neurons, plus seven shared HPA and receptor states. All states start at one. The default 12-hour light and 12-hour dark cycle begins at dawn with light intensity 1 and `kc = 1/150`. A smaller [example](examples/) contains two core neurons, six shell neurons, and 71 states.
 
 Time is measured in hours. Hormone and receptor variables use the source model’s numerical scales.
+
+## Group records and replication
+
+## Evidence from the study records
+
+The September 2021 prototype already used cytoplasmic PER–CRY protein to drive VIP production. In the core feedback term, the VIP signal was halved only in the numerator. Both choices were retained in the [published MATLAB equations](https://github.com/IPAndroulakis/SCN_HPA_photoperiod/blob/be22e68b9d5dd1272824f4ad1733937a013e483a/Probablity_dependent_model_properties.m#L556-L580).
+
+The prototype used ten core positions, an initial vector of eight values and a zero distance threshold. Under its strict distance test, no neighbors qualify and the average has a zero denominator. Its parameter multipliers span 0.975–1. The later 200-core and 600-shell network is supported by the dissertation and the released code. The later multiplier range of 0.955–1.015 was retained for replication.
+
+The manuscript draft defines phase relative to midnight at the 50th peak, period from the mean interpeak interval and synchrony over 50 days. The MATLAB phase calculation uses the last detected peak. These definitions can select different peaks in a free-running simulation. The study records reviewed did not establish a numerical convergence threshold or resolve the weak-coupling coefficient in Figure 7.
+
+### Full fixed-network trajectory
+
+The [49-hour trajectory check](comparison/full.py) evaluated the kinetic laws and stoichiometry of all 16,014 SBML reactions. The [MathML evaluator](../../scripts/fixed_network.py) groups reactions with matching arithmetic and applies the weighted coupling rules as a sparse matrix. The [independent NumPy model](../../reference/li2022/reference.py) was integrated on the same 12-hour light and darkness intervals. This isolates the continuous dynamics from simulator event handling.
+
+[All 6,407 states at 197 time points](comparison/full.json) agreed within 1.71 × 10⁻¹³ in absolute terms. The largest difference divided by 1 + absolute reference value was 8.26 × 10⁻¹⁵. The six derivative fixtures and the 71-state RoadRunner comparison also passed. Figure 10 changes the graph during simulation and is a separate experiment.
 
 ## Paper comparison
 
@@ -221,7 +238,7 @@ The archived Python/C implementation passed 12 MATLAB derivative fixtures and in
 
 | Check | Why it remains open and what would resolve it |
 |---|---|
-| Full-network trajectories and global SBML checks | All 6,407 derivatives were checked. Full-network RoadRunner compilation, trajectory comparison and global consistency checks remain open because the fixed graph expands into 147,515 coupling terms. The independent 49-hour simulation used the 71-state example. |
+| Full-network simulator and global SBML checks | The 6,407-state fixed-graph trajectory passed with externally scheduled light. RoadRunner compilation, built-in event handling and global consistency on the full graph remain open. |
 | Figure 3, small networks | Two shell synchrony targets still differ at core sizes of five and ten neurons. The original random draws, network geometries and per-trial results are needed to reproduce those means. |
 | Figure 7, coupling strengths | The light condition and conversion from plotted coupling labels to the interregional coefficient remain uncertain. In the archived eight-network comparison, all eight stronger-coupling curves passed and all eight weak-coupling curves differed. |
 | Figure 7, settling | The weak-coupling results change with the observation window. A fixed criterion for settling is needed before comparing the subsequent 50-day window. |

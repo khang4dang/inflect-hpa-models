@@ -388,9 +388,104 @@
       "sha256": "da4df5da9565351eea0236a2a9effc621aa8c067b3371056bf005ddc9a6d0f71"
     },
     {
+      "path": "models/li_2022_scn_hpa/COMPARISON.md",
+      "bytes": 12430,
+      "sha256": "55e53b02f7da7ea7a09f217dd22787d2621ec851759de9ea6b0753fb94d9ab92"
+    },
+    {
       "path": "models/li_2022_scn_hpa/MODEL_CARD.md",
-      "bytes": 14496,
-      "sha256": "bdbd840750d59962a5798ed164363db0ff4949e22b21fe6ea568da20666eb142"
+      "bytes": 16613,
+      "sha256": "57d9215d4918c043a01589479e229ba67ab4f936e9a92aecd92fb1a6780c2c26"
+    },
+    {
+      "path": "models/li_2022_scn_hpa/comparison/NOTES.md",
+      "bytes": 2592,
+      "sha256": "c0dce824912ea1573eeec3d611aa0c5900c7971630c389973da479332b0e5b11"
+    },
+    {
+      "path": "models/li_2022_scn_hpa/comparison/darkness.json",
+      "bytes": 14536,
+      "sha256": "e09e8da2bfce0aa28825eeae58c4aa5c23af31bf4ade6a1ddd886302eecb73b1"
+    },
+    {
+      "path": "models/li_2022_scn_hpa/comparison/full.json",
+      "bytes": 147,
+      "sha256": "5c29c61d97a319a7054a8dee193adfe35bd918269be5eb3863df543a14ce497c"
+    },
+    {
+      "path": "models/li_2022_scn_hpa/comparison/full.py",
+      "bytes": 1238,
+      "sha256": "a937e7e42f86da4b71635b6046b370a1ca8e9fdd47366db58d4d53ff73c652ef"
+    },
+    {
+      "path": "models/li_2022_scn_hpa/comparison/networks.json",
+      "bytes": 28340,
+      "sha256": "423f9a5509bc696959ce6b823fc6c4fc8128f7a9972e82c25a86faeb4809de88"
+    },
+    {
+      "path": "models/li_2022_scn_hpa/comparison/peptides.json",
+      "bytes": 12868,
+      "sha256": "a94ed992c7948d847a01aa736db5a0170490a6afcac7a31fdaa88426f022d967"
+    },
+    {
+      "path": "models/li_2022_scn_hpa/comparison/report.py",
+      "bytes": 4240,
+      "sha256": "78404e294ee156edc78163ba3c4d7ac0702d212ca6b613bcc214b0e17b4daf6b"
+    },
+    {
+      "path": "models/li_2022_scn_hpa/comparison/seasonal_profiles.json",
+      "bytes": 31707,
+      "sha256": "c5d51750b9b253aedafcc93efe09e3a832f06b6d98344955862b39c9f19be7a4"
+    },
+    {
+      "path": "models/li_2022_scn_hpa/comparison/simulated.json",
+      "bytes": 8415,
+      "sha256": "9e2077a1ade795e0f4b8c87181e32836b5125fb022b0aeda6d0b671378b002a3"
+    },
+    {
+      "path": "models/li_2022_scn_hpa/comparison/simulation_fig10.png",
+      "bytes": 33416,
+      "sha256": "8371715aed6c1a55fad327dce8c89b90e4ecd1b6da9af7959821fedfb9766f53"
+    },
+    {
+      "path": "models/li_2022_scn_hpa/comparison/simulation_fig2.png",
+      "bytes": 78541,
+      "sha256": "2624cc94221731abe08d6fdaaca0d7006bc6680687df5f8c52f99367e8b67f92"
+    },
+    {
+      "path": "models/li_2022_scn_hpa/comparison/simulation_fig3.png",
+      "bytes": 14841,
+      "sha256": "e5634ccfb6f46c9bbf1415ca9750bc7aa3fefb5fe8047ac3bdc5747eda3654a2"
+    },
+    {
+      "path": "models/li_2022_scn_hpa/comparison/simulation_fig4.png",
+      "bytes": 10872,
+      "sha256": "92e75812915a263009b92e2d8de60639d92d634453ddc6545bbb77ae17e082e0"
+    },
+    {
+      "path": "models/li_2022_scn_hpa/comparison/simulation_fig5.png",
+      "bytes": 18141,
+      "sha256": "077f75112f7e5211fddbfd9630ef3734f462f85ca230475e6ff7cc739942b3f6"
+    },
+    {
+      "path": "models/li_2022_scn_hpa/comparison/simulation_fig6.png",
+      "bytes": 108280,
+      "sha256": "9779c25911a2a16dc56a49998a4fd82e83c96fc4ca005dc917b41394ba871dd0"
+    },
+    {
+      "path": "models/li_2022_scn_hpa/comparison/simulation_fig7.png",
+      "bytes": 28402,
+      "sha256": "bc3e084b297435cfe332ee7e1fec8506e7da848dc2d5f9bc7d1fe0132d0d1310"
+    },
+    {
+      "path": "models/li_2022_scn_hpa/comparison/simulation_fig8.png",
+      "bytes": 34785,
+      "sha256": "fd169d12a9ea55d434f34fca81319626885c1ed654aa561eb0f25686953314f0"
+    },
+    {
+      "path": "models/li_2022_scn_hpa/comparison/simulation_fig9.png",
+      "bytes": 63281,
+      "sha256": "5ae7063633484cdc09f2c1d7026906b2c04a9a78695aedd1bfc0e1d84f09adf6"
     },
     {
       "path": "models/li_2022_scn_hpa/examples/small.ant",
@@ -2831,6 +2926,11 @@
       "path": "scripts/export_li2022.py",
       "bytes": 6540,
       "sha256": "7ee25b079c9396c513a5707f934904f69ea2404616c484ee78ce220ae84ee33c"
+    },
+    {
+      "path": "scripts/fixed_network.py",
+      "bytes": 3316,
+      "sha256": "bf40db7a71ad5bb2798823504e8a7e736a0cbc4ed19555a46ed2d1406d1adea4"
     },
     {
       "path": "scripts/hpa_processes.py",
