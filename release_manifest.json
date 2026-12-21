@@ -1313,9 +1313,109 @@
       "sha256": "a556e76ac2c830272d7ced8b084df09a2c4288bc3a60c48572c4771b4177407e"
     },
     {
+      "path": "models/rao_2019_allostatic_hpa/COMPARISON.md",
+      "bytes": 8334,
+      "sha256": "4e81cc99af877fefcbd6aea45bc23b76d27db67395c4854462c7e020562787f1"
+    },
+    {
       "path": "models/rao_2019_allostatic_hpa/MODEL_CARD.md",
-      "bytes": 14592,
-      "sha256": "a66776cb27614781b084f4b188903ae4427690e48866dbe6741a00b984e02822"
+      "bytes": 15304,
+      "sha256": "9fd62d6706ef7393825e379b5d16186189315f7583b41739b8dad092a90ecdb0"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/comparison/NOTES.md",
+      "bytes": 2708,
+      "sha256": "64e80aeb40bb1171dec4b3b6e3040ee001fed6a1d7444dc51e561f63ff938225"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/comparison/acute.json",
+      "bytes": 6852,
+      "sha256": "4cd650cad50bb4e65e1b898f3816039645ce31bfe59c6b983600fb19ebdaaa8b"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/comparison/forcing.py",
+      "bytes": 1330,
+      "sha256": "82863c0d892cc844c28cfeaf29296630e4d312df224bcff1578b04e16e3acca6"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/comparison/original_fig1.png",
+      "bytes": 28786,
+      "sha256": "bff79402a37f669058766ec78110f5334b0519f4223f7688632e9ec28f387e5a"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/comparison/original_fig2.png",
+      "bytes": 69570,
+      "sha256": "cb5dbcf957f6d982531d60a4d8422de19e1c202313d626133c3801de7d0796b7"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/comparison/original_fig3.png",
+      "bytes": 59693,
+      "sha256": "b3e5a1e9d8495eba18d0894e26ec5e5b800fb5518ff5da0aafacd185a255be06"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/comparison/original_fig4.png",
+      "bytes": 54457,
+      "sha256": "7f46410a1b0d0b7642a5fb4c3e05af8f0116da38a53689848914c5eafd9a1e4e"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/comparison/original_fig5.png",
+      "bytes": 89846,
+      "sha256": "ce7975caa3fb8b8ba6e9f4a24a7f45136eb96e48764a7b44653bfd0572109429"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/comparison/original_figS1.png",
+      "bytes": 16756,
+      "sha256": "09953c3438f1bfe6f51723ccecb3bb52dcd5e01b53bdb2fabfeb3d0c8ae0e811"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/comparison/original_figS2.png",
+      "bytes": 67235,
+      "sha256": "430107a8a91cb8f00db9d528a830039aa83dc9481df375fdce9e91a3e466c8cc"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/comparison/original_figS3.png",
+      "bytes": 59591,
+      "sha256": "290edfaee34299fd90a4e798bf629ed2cecc35296580b5da555ec6dc0f066e20"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/comparison/report.py",
+      "bytes": 2937,
+      "sha256": "b70b3d8d15343046d4236be81a1d53c897821063f771603fe706de7b1cca1195"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/comparison/simulated.json",
+      "bytes": 56304,
+      "sha256": "dd16d59723b927526d8c1b86155732ecf1e10f50bb74dbe2edac0cabe6f46bb3"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/comparison/simulation_fig2.png",
+      "bytes": 36954,
+      "sha256": "71e812cd63e5f5043e5e0797d51c61c7a61879307ecedfdb1dbdfcc1cd48c2b1"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/comparison/simulation_fig3.png",
+      "bytes": 23476,
+      "sha256": "514ef48bb6c9dd8303457bd3ac2360485eaad36bde58060c779cb49ad6b48ca6"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/comparison/simulation_fig4.png",
+      "bytes": 23062,
+      "sha256": "f1a90f8b171bb4c4c40066e7c245bae2822cef4494a3ac3049488c50978f7cf9"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/comparison/simulation_figS1.png",
+      "bytes": 15961,
+      "sha256": "770798e83f9a9d37f57f286f90ec43efa4e4847c7356dbbdcf0603e35d8f7e29"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/comparison/simulation_figS2.png",
+      "bytes": 14836,
+      "sha256": "9c554830ba05bd5410e36974409bcab551ed9d650b5bb004c4cde105ba88ce68"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/comparison/simulation_figS3.png",
+      "bytes": 13251,
+      "sha256": "992457130f9c81a87c63cfb27652387b4c70a2af167f785c8c47d9968ff06728"
     },
     {
       "path": "models/rao_2019_allostatic_hpa/interface.json",

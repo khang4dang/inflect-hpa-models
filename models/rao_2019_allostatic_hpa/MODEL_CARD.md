@@ -1,5 +1,6 @@
 # Rao2019 — Allostatic adaptation and personalized physiological trade-offs in the circadian regulation of the HPA axis: a mathematical modeling approach
 
+[Figure and table comparisons](COMPARISON.md)
 Light and stress protocols are used to examine circadian HPA regulation and allostatic adaptation.
 
 Rao R, Androulakis IP. Allostatic adaptation and personalized physiological trade-offs in the circadian regulation of the HPA axis: A mathematical modeling approach. Scientific Reports. 2019;9:11212. [DOI](https://doi.org/10.1038/s41598-019-47605-7).
@@ -13,6 +14,12 @@ Rao R, Androulakis IP. Allostatic adaptation and personalized physiological trad
 The default grid1 model uses the recorded parameter point, initial state, and author formulation for nuclear receptor loss. Dawn occurs at `7 + 24k` hours and dusk at `21 + 24k` hours through hour 117. A final light-off event occurs at hour 120. Variants include the printed nuclear-loss formulation and separate acute and periodic stress protocols.
 
 Time is measured in hours. Hormone and receptor variables use the source model’s numerical scales.
+
+## Group records and replication
+
+The October 2017 entrainment notes specify a time-varying input, ε × (1 + sin(2πt/τ)). They test adding it to CRH synthesis and, separately, multiplying CRH clearance by 1 + input. The March 2018 draft scales the drive to the free-running amplitude and tests eight consecutive peaks. The archived function also contains a light-mediated route. These are distinct experiments.
+
+All 11,605 archived triples were matched to the female Figure 10 surfaces in Rao 2017 within 10⁻¹² in Euclidean distance. The stressed groups had no matching triples in the corresponding 2017 Figure 12 response cohorts at that tolerance. Figure 2c was therefore checked against both population choices.
 
 ## Paper comparison
 
@@ -180,7 +187,7 @@ All 44 archived Antimony/SBML/CVODE comparisons passed, covering 20 light protoc
 |---|---|
 | Resolve differences between the archived code and the paper | The archive uses a squared darkness term and a different nuclear receptor loss law. The function and settings used for each figure are needed to select the appropriate formulation. |
 | Reproduce population selection | All 11,605 archived parameter vectors ran. Under the reconstructed archive equations, 2,109 missed at least one stated calibration band. The archived bounds also differ from Table S1. Unrounded parameters and the original selection rules are needed to explain these differences. |
-| Match stress responses and entrainment boundaries | None of six acute dose and response formulations matched the readable Figure 2c means. Only two of twelve partial entrainment comparisons passed. The original pulse size, periodic forcing expression, and amplitude convention are needed to repeat these tests. |
+| Establish exact cohorts and forcing | All 11 readable Figure 2c means passed a 0.08 tolerance with the 2017 response groups. The original 2019 membership and strength normalization remain unresolved. Two of twelve partial entrainment comparisons passed. |
 | Verify recovery after light shifts | Methods specify a 96-hour temporary inversion and a permanent 10-hour delay to 17:00. Figure 4b calls the latter an inversion. The stated threshold is a daily phase difference within three minutes between consecutive CORT peaks. Peak detection, phase wrapping and persistence need confirmation. None of the 24 archived Figure 4 surface comparisons passed. |
 
 Study-specific assumptions and original source records are listed in [metadata.json](metadata.json).
