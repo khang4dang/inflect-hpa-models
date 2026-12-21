@@ -1,6 +1,6 @@
 # Study protocols
 
-[All ten models](../README.md#models) · [Figures and tables](../docs/COMPARISONS.md) · [Verification](../docs/VERIFICATION.md)
+[All ten models](../README.md#models) · [Figures and tables](../docs/COMPARISONS.md) · [Verification](../docs/VERIFICATION.md) · [Remaining questions and checks](../docs/REMAINING_CHECKS.md)
 
 A model describes how the system works. A **protocol** sets the conditions for a particular simulation. The 27 protocols below cover ten papers by Yannis Androulakis and collaborators. Each is available in reaction-based Antimony and SBML Level 3 Version 2.
 

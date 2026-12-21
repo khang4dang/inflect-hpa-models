@@ -1,6 +1,6 @@
 # Scherholz2020 · Paper and replication
 
-[Study protocols](../../protocols/scherholz_2020_sex_chronopharm/README.md) · [All comparisons](../../docs/COMPARISONS.md)
+[Study protocols](../../protocols/scherholz_2020_sex_chronopharm/README.md) · [All comparisons](../../docs/COMPARISONS.md) · [Remaining questions and checks](REMAINING_CHECKS.md)
 
 [Model card](MODEL_CARD.md) · [Antimony](model.ant) · [SBML](model.xml) · [Simulation methods](comparison/NOTES.md)
 

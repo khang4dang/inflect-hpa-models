@@ -1,6 +1,6 @@
 # Rao2018 · Paper and replication
 
-[Study protocols](../../protocols/rao_2018_chronopharmacology/README.md) · [All comparisons](../../docs/COMPARISONS.md)
+[Study protocols](../../protocols/rao_2018_chronopharmacology/README.md) · [All comparisons](../../docs/COMPARISONS.md) · [Remaining questions and checks](REMAINING_CHECKS.md)
 
 [Model card](MODEL_CARD.md) · [Antimony](model.ant) · [SBML](model.xml) · [Simulation methods](comparison/NOTES.md)
 

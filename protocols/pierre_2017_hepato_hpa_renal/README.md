@@ -1,6 +1,6 @@
 # Pierre 2017 study protocols
 
-[Model card](../../models/pierre_2017_hepato_hpa_renal/MODEL_CARD.md) · [Figures and tables](../../models/pierre_2017_hepato_hpa_renal/COMPARISON.md) · [All protocols](../README.md)
+[Model card](../../models/pierre_2017_hepato_hpa_renal/MODEL_CARD.md) · [Figures and tables](../../models/pierre_2017_hepato_hpa_renal/COMPARISON.md) · [All protocols](../README.md) · [Remaining questions and checks](../../models/pierre_2017_hepato_hpa_renal/REMAINING_CHECKS.md)
 
 **How do the seasons and local cortisol regeneration affect the daily cortisol rhythm?**
 

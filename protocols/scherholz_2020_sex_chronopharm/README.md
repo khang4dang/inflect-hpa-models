@@ -1,6 +1,6 @@
 # Scherholz 2020 study protocols
 
-[Model card](../../models/scherholz_2020_sex_chronopharm/MODEL_CARD.md) · [Figures and tables](../../models/scherholz_2020_sex_chronopharm/COMPARISON.md) · [All protocols](../README.md)
+[Model card](../../models/scherholz_2020_sex_chronopharm/MODEL_CARD.md) · [Figures and tables](../../models/scherholz_2020_sex_chronopharm/COMPARISON.md) · [All protocols](../README.md) · [Remaining questions and checks](../../models/scherholz_2020_sex_chronopharm/REMAINING_CHECKS.md)
 
 **How do drug delivery and dosing time change the daily corticosterone rhythm?**
 

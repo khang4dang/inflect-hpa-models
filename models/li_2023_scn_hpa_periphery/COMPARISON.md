@@ -1,6 +1,6 @@
 # Li2023 · Paper and replication
 
-[Study protocols](../../protocols/li_2023_scn_hpa_periphery/README.md) · [All comparisons](../../docs/COMPARISONS.md)
+[Study protocols](../../protocols/li_2023_scn_hpa_periphery/README.md) · [All comparisons](../../docs/COMPARISONS.md) · [Remaining questions and checks](REMAINING_CHECKS.md)
 
 [Model card](MODEL_CARD.md) · [Antimony](model.ant) · [SBML](model.xml) · [Simulation methods](comparison/NOTES.md)
 
@@ -99,7 +99,7 @@ Fifty simulated ±6 h schedules yield 100 phase and recovery values. Three recov
 
 ## Figure 8
 
-Separate regressions use 75 advances and 75 delays for phase, 75 advances and 62 delays for confirmed recovery. All 12 slope directions and significance classifications agree. Recovery increased by 2.30 days per hour advanced and 3.92 days per hour delayed after adjusting for the two light durations.
+Separate regressions use 75 advances and 75 delays for phase, 75 advances and 62 delays for confirmed recovery. The simulations match 11 of 12 published slope directions and all 12 significance decisions at *p* < 0.05. For recovery after an advance, each additional hour of destination daylight gave a slope of +0.12 days in the simulations and −0.13 days in the paper. Neither estimate was statistically significant. Recovery increased by 2.30 days per hour advanced and 3.92 days per hour delayed after adjusting for the two light durations.
 
 | Paper | Replication |
 |---|---|
@@ -216,4 +216,4 @@ Four ordinary least-squares models were refitted to the values in Supplementary 
 | Advance, transition (days) | 1.21, −0.13, 2.27, 5.67 | 1.2200, −0.1167, 2.2667, 5.4000 | 0.223 | 0.2241 |
 | Delay, transition (days) | −0.21, 3.06, 1.89, −15.013 | −0.2133, 3.0633, 1.8867, −15.0133 | 0.723 | 0.7234 |
 
-All 12 predictor signs and all 12 significance decisions at *p* < 0.05 agree. Both photoperiods and crossing size predict phase shift in either direction. For transition time, the significant predictors are origin photoperiod and crossing size for advances, and destination photoperiod and crossing size for delays. The largest intercept difference is 0.27 days for advances. The published tables do not resolve why the coefficients differ.
+When the published workbook is refitted, all 12 predictor signs and all 12 significance decisions at *p* < 0.05 agree. The [independent simulations](#figure-8) match 11 of those signs. Both photoperiods and crossing size predict phase shift in either direction. For transition time, the significant predictors are origin photoperiod and crossing size for advances, and destination photoperiod and crossing size for delays. The largest intercept difference is 0.27 days for advances. The published tables do not resolve why the coefficients differ.

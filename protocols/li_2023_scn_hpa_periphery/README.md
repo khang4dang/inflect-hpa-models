@@ -1,6 +1,6 @@
 # Li 2023 study protocols
 
-[Model card](../../models/li_2023_scn_hpa_periphery/MODEL_CARD.md) · [Figures and tables](../../models/li_2023_scn_hpa_periphery/COMPARISON.md) · [All protocols](../README.md)
+[Model card](../../models/li_2023_scn_hpa_periphery/MODEL_CARD.md) · [Figures and tables](../../models/li_2023_scn_hpa_periphery/COMPARISON.md) · [All protocols](../README.md) · [Remaining questions and checks](../../models/li_2023_scn_hpa_periphery/REMAINING_CHECKS.md)
 
 **How do local clock feedback and circulating glucocorticoids affect peripheral rhythms?**
 

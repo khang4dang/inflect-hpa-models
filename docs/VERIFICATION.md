@@ -1,6 +1,6 @@
 # Verification of the HPA model collection
 
-**21 December 2026** · [Study protocols](../protocols/README.md) · [Figure and table comparisons](COMPARISONS.md) · [Equation review](PAPER_REVIEW.md)
+**21 December 2026** · [Study protocols](../protocols/README.md) · [Figure and table comparisons](COMPARISONS.md) · [Equation review](PAPER_REVIEW.md) · [Remaining questions and checks](REMAINING_CHECKS.md)
 
 ## Files checked
 

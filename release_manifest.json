@@ -20,8 +20,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 13247,
-      "sha256": "14cff0ccca2c9f753e3b4bd9b54dfb495ebece3f9a78bcda366d034f16891c90"
+      "bytes": 13422,
+      "sha256": "12ba160390393977223d6d15dabab017d99c207065f4c731d642093e57f9b699"
     },
     {
       "path": "catalog.json",
@@ -30,8 +30,8 @@
     },
     {
       "path": "docs/COMPARISONS.md",
-      "bytes": 5511,
-      "sha256": "bc6f256126e9051b5021c7f205c38cf09ce7cb1e25c1071ad9a5e1cb70a2e5b8"
+      "bytes": 5568,
+      "sha256": "1979d14d2313871e68a1cb15969fa30a764037aaa45cd010b6bcad4363938f71"
     },
     {
       "path": "docs/MODULE_INTERFACE.md",
@@ -40,13 +40,18 @@
     },
     {
       "path": "docs/PAPER_REVIEW.md",
-      "bytes": 17163,
-      "sha256": "b44cc0fc3023cfd57b978ffc55cb519a9f116b30b189605f7909877b1e913ebc"
+      "bytes": 17250,
+      "sha256": "d2111272600ae96fd83cc552c34cc410be683529caea8d8373a9a1b05e99ff8f"
+    },
+    {
+      "path": "docs/REMAINING_CHECKS.md",
+      "bytes": 8328,
+      "sha256": "4809f8988ab9ec5819e99ccac212b99861d596b11e8992b8aa64ede51824ab6e"
     },
     {
       "path": "docs/VERIFICATION.md",
-      "bytes": 6737,
-      "sha256": "18876a3a25d64bbf21fb3936a5f10f28248d7a352933ff0b74ff2043b733a4c4"
+      "bytes": 6794,
+      "sha256": "02627eb1a499d933c0fdbe5e1255dc527f133801941ff826deeb9767526a1b22"
     },
     {
       "path": "docs/example_check.json",
@@ -130,13 +135,18 @@
     },
     {
       "path": "models/li_2021_scn_hpa/COMPARISON.md",
-      "bytes": 12091,
-      "sha256": "ea8420357fe12c7a9c16352e7ab8dfc7325209ce3461fdc2ff76518ddd0ae819"
+      "bytes": 12148,
+      "sha256": "65f47ef652f03cd3d0b7fbddfc2ccb5f22e21a07bd19a3f7cf7258872ae3c66b"
     },
     {
       "path": "models/li_2021_scn_hpa/MODEL_CARD.md",
-      "bytes": 15150,
-      "sha256": "82d9c799046b6676b477798f75b2078196846f914a50e658f7e85726a71c0817"
+      "bytes": 15357,
+      "sha256": "13de0f602253138d5c764a3bd266b3e8f257653c64d6e584c5a0bb42bac62290"
+    },
+    {
+      "path": "models/li_2021_scn_hpa/REMAINING_CHECKS.md",
+      "bytes": 9024,
+      "sha256": "5b4512014d5014da3a8cbecb8040129b96d28a51b3ce3741366b3f11614ebe7f"
     },
     {
       "path": "models/li_2021_scn_hpa/comparison/NOTES.md",
@@ -285,13 +295,18 @@
     },
     {
       "path": "models/li_2022_scn_hpa/COMPARISON.md",
-      "bytes": 12540,
-      "sha256": "3cd57b5759426c85b3d47d05f7679dc4cb7a083a9ca907813c4930b193930961"
+      "bytes": 12597,
+      "sha256": "7a7d1f32c3912c19f303ceef45ba24d22895f4da855ae0a982b9dae34fa721e2"
     },
     {
       "path": "models/li_2022_scn_hpa/MODEL_CARD.md",
-      "bytes": 16730,
-      "sha256": "7a871bca0e653ba71346e191d3c6f4ac4b0de864e6c92e112aae6b5e13e83625"
+      "bytes": 16937,
+      "sha256": "02fa55a4dbc79bb1ad8334bc975faf694500c9ad93075c0d78c4839148f9a411"
+    },
+    {
+      "path": "models/li_2022_scn_hpa/REMAINING_CHECKS.md",
+      "bytes": 8672,
+      "sha256": "81ab9f8bba66ae80b142d5fe290df70284a40ea39358c2367377d9cdc107506a"
     },
     {
       "path": "models/li_2022_scn_hpa/comparison/NOTES.md",
@@ -450,18 +465,23 @@
     },
     {
       "path": "models/li_2023_scn_hpa_periphery/COMPARISON.md",
-      "bytes": 16571,
-      "sha256": "f2b034d8da0fe66c280650eade4af3440f258b0e2b75c5d2a4f719a185e5813f"
+      "bytes": 16979,
+      "sha256": "dbba2b3d083d8b68a0fd7e98ba925e36bbc7b12b587735feb58ae27287c615b9"
     },
     {
       "path": "models/li_2023_scn_hpa_periphery/MODEL_CARD.md",
-      "bytes": 22363,
-      "sha256": "41156ee5fd8008bf3e17d4aff9b5eaf6ec781ac51988a581361799340cd5e512"
+      "bytes": 22570,
+      "sha256": "2541dd5c6cb416a6e47ee37117b90d65b4a0751d254f19186b860556c4eec444"
+    },
+    {
+      "path": "models/li_2023_scn_hpa_periphery/REMAINING_CHECKS.md",
+      "bytes": 9661,
+      "sha256": "e93929f71eb3d6c1ac6da59bf94e9ca165e0fc768da93d710d545866f596f10e"
     },
     {
       "path": "models/li_2023_scn_hpa_periphery/comparison/NOTES.md",
-      "bytes": 6529,
-      "sha256": "9b4e8a9565bca38a6b166db3eae43317ba9a3a97e5a32a50e964ccadc8f45883"
+      "bytes": 6773,
+      "sha256": "f632f9463a5f66e17758b3f198298fcc3d4824ff63fd24c02c8a2f2ca6abec23"
     },
     {
       "path": "models/li_2023_scn_hpa_periphery/comparison/amplitudes.json",
@@ -755,13 +775,18 @@
     },
     {
       "path": "models/li_2024_gcn2_hpa/COMPARISON.md",
-      "bytes": 11288,
-      "sha256": "8d0176d1db4e4ab8afbc3c2cd7db052dacc740c2a7c545f65bb2a4e6a889be9a"
+      "bytes": 11345,
+      "sha256": "f8aa45b43a361ab1f5b932d8d43682c44ad02773ac9cfed2855496c74aace21b"
     },
     {
       "path": "models/li_2024_gcn2_hpa/MODEL_CARD.md",
-      "bytes": 19600,
-      "sha256": "2fe27e03608f99d5572938e79a6c3fb385e6976796a00aad43efc6ccd4e55184"
+      "bytes": 19807,
+      "sha256": "d28ad680cd13db1bc86d248bb6de97867acb999e1e353a59886d4d3df9f96e84"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/REMAINING_CHECKS.md",
+      "bytes": 13272,
+      "sha256": "87cea658f1f02e77f63185e6b8d534bc232c97b3f3a97d1d59a8fdac759bb225"
     },
     {
       "path": "models/li_2024_gcn2_hpa/comparison/NOTES.md",
@@ -1125,13 +1150,18 @@
     },
     {
       "path": "models/lu_2024_temperature_circadian/COMPARISON.md",
-      "bytes": 14999,
-      "sha256": "b30bf05e1adc1cd390cdd3f1c45e37f87448fd6f8e570ffe32608024ce3662cf"
+      "bytes": 15056,
+      "sha256": "1a2ec49903b24c2771bbeb6c5f7e366475df0b4a8210f480b0b47419d9f4e56d"
     },
     {
       "path": "models/lu_2024_temperature_circadian/MODEL_CARD.md",
-      "bytes": 14916,
-      "sha256": "323bbac639060323cb61445925867356e1a396cbcf49194bb881f9fa33aa361d"
+      "bytes": 15123,
+      "sha256": "cfe984ea8401d9ec1732d812a4b96669eb251bc105cdfc8b6d81b67d5497d55a"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/REMAINING_CHECKS.md",
+      "bytes": 12022,
+      "sha256": "605ec051ed088030b4a55f57ab5c729f48f55b30a017c2b207fe9c677981cb4c"
     },
     {
       "path": "models/lu_2024_temperature_circadian/comparison/NOTES.md",
@@ -1305,13 +1335,18 @@
     },
     {
       "path": "models/pierre_2017_hepato_hpa_renal/COMPARISON.md",
-      "bytes": 15306,
-      "sha256": "b7e9cc9fd293276ef693ec3a27f998ae0b094a6ea6b03ab64811082e7b3a92c8"
+      "bytes": 15363,
+      "sha256": "2f734910a3073d7877af009a0188228249c448eb056ea36031ac2313ba0f2f3f"
     },
     {
       "path": "models/pierre_2017_hepato_hpa_renal/MODEL_CARD.md",
-      "bytes": 13709,
-      "sha256": "ff444bd6cec32f66a8fa93aebe14a8f57b459e7ebbe699e2f312b89e5e4eece6"
+      "bytes": 13916,
+      "sha256": "e6b25781a7e7a3bb9b5264b4a85d86c609d2f80a32e1bfff18c55a82d717154d"
+    },
+    {
+      "path": "models/pierre_2017_hepato_hpa_renal/REMAINING_CHECKS.md",
+      "bytes": 11245,
+      "sha256": "a966e5e5b559bb18ec26fef9086189e58e8b0b613894f5b208c839fee40c9f8a"
     },
     {
       "path": "models/pierre_2017_hepato_hpa_renal/comparison/NOTES.md",
@@ -1590,13 +1625,18 @@
     },
     {
       "path": "models/rao_2017_hpa_variability/COMPARISON.md",
-      "bytes": 15954,
-      "sha256": "672ad50107ef181f431204fe2b700efbe7c6ed789e296b97dd12f4fafbe0c276"
+      "bytes": 16011,
+      "sha256": "9dbcf2855dfc0f2624859a0077f0dfe9903b79c47dd500354309591fc4807b6d"
     },
     {
       "path": "models/rao_2017_hpa_variability/MODEL_CARD.md",
-      "bytes": 27841,
-      "sha256": "7a847b980dd50d7b92151cebccfcc5692a95f6f6c5d46b855c84623b96173954"
+      "bytes": 28048,
+      "sha256": "3366800c24e659b064b38361c64633bbcab2762d68e7b10962a2f687975339dd"
+    },
+    {
+      "path": "models/rao_2017_hpa_variability/REMAINING_CHECKS.md",
+      "bytes": 11848,
+      "sha256": "939579abbc61caa3be20fbea61e380c48f43ad37e550aa30e85503f63e6b95ab"
     },
     {
       "path": "models/rao_2017_hpa_variability/comparison/original_figS1.png",
@@ -1755,13 +1795,18 @@
     },
     {
       "path": "models/rao_2018_chronopharmacology/COMPARISON.md",
-      "bytes": 10929,
-      "sha256": "9195882275e3cc01128a87329d4b12362d2420de774880e65b3af64b6ffedd28"
+      "bytes": 10986,
+      "sha256": "719291ecace5e7b65da35728ff5c85611e8af8f59c1427e08d90b405bd501cc2"
     },
     {
       "path": "models/rao_2018_chronopharmacology/MODEL_CARD.md",
-      "bytes": 14751,
-      "sha256": "dad158edebac4bed7bb037a15eaaaf50caa44002afb2e2f0eaabb7f58bc5317a"
+      "bytes": 14958,
+      "sha256": "3808ec498fdbb7cf98bf89d9f31c923f5db2af1cbcdec7ed5765012412535ba8"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/REMAINING_CHECKS.md",
+      "bytes": 8601,
+      "sha256": "eb6752fc741fbc7e81a98d94dc50ff18efc73e55ab9695c197d8423b4ec11d47"
     },
     {
       "path": "models/rao_2018_chronopharmacology/comparison/NOTES.md",
@@ -2225,13 +2270,18 @@
     },
     {
       "path": "models/rao_2019_allostatic_hpa/COMPARISON.md",
-      "bytes": 8479,
-      "sha256": "898abed2d5789b4f7a403f6d161ef1ab7cecd137b302df5cf7fa399d5f71e4b2"
+      "bytes": 8536,
+      "sha256": "999393400502d95811311f2e3023bff7967fd7914e3c20b021364fe24e2fdc8b"
     },
     {
       "path": "models/rao_2019_allostatic_hpa/MODEL_CARD.md",
-      "bytes": 15429,
-      "sha256": "3423de4fcc60b1e028cfa35555cb3d3471cb86cd834411fd1805c045304f2b7e"
+      "bytes": 15636,
+      "sha256": "c42c3ce78ca6b299927ade2159902fba87e9437be0da84774e49c6c9b3a8f283"
+    },
+    {
+      "path": "models/rao_2019_allostatic_hpa/REMAINING_CHECKS.md",
+      "bytes": 9760,
+      "sha256": "20207da29d11af535d1a2c801ab0458a62ed3882bb0089d067dc2993a9596b9c"
     },
     {
       "path": "models/rao_2019_allostatic_hpa/comparison/NOTES.md",
@@ -2790,13 +2840,18 @@
     },
     {
       "path": "models/scherholz_2020_sex_chronopharm/COMPARISON.md",
-      "bytes": 15536,
-      "sha256": "2e21e945b4cb5ddb1751dc7f7f8bbc886bdcad970f23f6e51d64acc7998df3a8"
+      "bytes": 15593,
+      "sha256": "ce8f2ea2ee042eb8a97d712f74cf9dc3ad2f9f029cc12d383ab39ed23f06689d"
     },
     {
       "path": "models/scherholz_2020_sex_chronopharm/MODEL_CARD.md",
-      "bytes": 14585,
-      "sha256": "7baa0083c19719848ae16b25c499ef9dda13bea1df10f7e559b49fa610faa791"
+      "bytes": 14792,
+      "sha256": "f167796029c945936ff08d835c8b8e0465086983e0f910d30bc6bd80145ba9ff"
+    },
+    {
+      "path": "models/scherholz_2020_sex_chronopharm/REMAINING_CHECKS.md",
+      "bytes": 9143,
+      "sha256": "24621d58c7ebb236385f4c35dfccf0892e8b78c435f9a02123312a77eca6ec97"
     },
     {
       "path": "models/scherholz_2020_sex_chronopharm/comparison/NOTES.md",
@@ -3140,13 +3195,13 @@
     },
     {
       "path": "protocols/README.md",
-      "bytes": 7549,
-      "sha256": "3abbedc797b173e5eafa76d2f6e89e090ddf65d2e0f657fc513aa93e3ed8ada3"
+      "bytes": 7614,
+      "sha256": "d36ec6e7627c854531ed65bb395554d5704cf2c996971fd9cc2f786c0f0423d9"
     },
     {
       "path": "protocols/li_2021_scn_hpa/README.md",
-      "bytes": 3665,
-      "sha256": "9d179faea55e19a0629a77ac801dfbb4077b172d6af36725fbf1531a6b485b96"
+      "bytes": 3751,
+      "sha256": "9aa2266779a72c206d067390ef08558d69a78bc483a1ddf6d9ab26f9d824eb7e"
     },
     {
       "path": "protocols/li_2021_scn_hpa/advance/model.ant",
@@ -3200,8 +3255,8 @@
     },
     {
       "path": "protocols/li_2022_scn_hpa/README.md",
-      "bytes": 3001,
-      "sha256": "85af21de713154ff27676b4ac26bf471fac6da6ddc1bdc6848a5cac447b2b88e"
+      "bytes": 3087,
+      "sha256": "01dce25eaccc297d2faba6a11be073d24811a24ef6950d62737d12054d7d5abc"
     },
     {
       "path": "protocols/li_2022_scn_hpa/check.py",
@@ -3240,8 +3295,8 @@
     },
     {
       "path": "protocols/li_2023_scn_hpa_periphery/README.md",
-      "bytes": 4124,
-      "sha256": "b9cf6f0a32e07f15cdcb491a87790889a3f59a9f6a39bb86450eecbc8ec8d47e"
+      "bytes": 4220,
+      "sha256": "3024a8eefd29e5e78d12afba7a5408c551f16a4530a85e8dbac1c41cbc3cc02e"
     },
     {
       "path": "protocols/li_2023_scn_hpa_periphery/check.py",
@@ -3290,8 +3345,8 @@
     },
     {
       "path": "protocols/li_2024_gcn2_hpa/README.md",
-      "bytes": 3635,
-      "sha256": "a2135d33fa7039240380f5593dacc5babe9de00285f148293d19eac2292cde40"
+      "bytes": 3722,
+      "sha256": "194b8e5d88bb15642c9a6919f19d17b90186df45ddfade2a97033809024b9ee2"
     },
     {
       "path": "protocols/li_2024_gcn2_hpa/baseline/model.ant",
@@ -3340,8 +3395,8 @@
     },
     {
       "path": "protocols/lu_2024_temperature_circadian/README.md",
-      "bytes": 3709,
-      "sha256": "28cdabcea195dfc66acefc2e2e87e478cb103584170eb681f40e539faf688ca1"
+      "bytes": 3809,
+      "sha256": "f195b841033d14060b1f39b301481d5513dcce87595e845b0120933e3e4c42d2"
     },
     {
       "path": "protocols/lu_2024_temperature_circadian/check.py",
@@ -3390,8 +3445,8 @@
     },
     {
       "path": "protocols/pierre_2017_hepato_hpa_renal/README.md",
-      "bytes": 3708,
-      "sha256": "fbd6815db9f083c26a5d10443487ba6852b7c878cfaff34ed70d5322edef9834"
+      "bytes": 3807,
+      "sha256": "31ea939a07cc4f1467f2910fc2b5cb1d04f229b5850253064a63cfdd6ce314c3"
     },
     {
       "path": "protocols/pierre_2017_hepato_hpa_renal/autumn/model.ant",
@@ -3435,8 +3490,8 @@
     },
     {
       "path": "protocols/rao_2017_hpa_variability/README.md",
-      "bytes": 5118,
-      "sha256": "3bccd78da975ba353d9b1d174f0924dbab5557481c66b6357f7c93972acc63f9"
+      "bytes": 5213,
+      "sha256": "511b42e5342cac54ebec9caa070d03a2d203ab8757b9c92e2ed4feaadd5979cd"
     },
     {
       "path": "protocols/rao_2017_hpa_variability/noon_acth/model.ant",
@@ -3460,8 +3515,8 @@
     },
     {
       "path": "protocols/rao_2018_chronopharmacology/README.md",
-      "bytes": 4028,
-      "sha256": "a19ae1c344d3e4a940499276e47a25aeab931058fdb5a642f80b17ca3f4697ea"
+      "bytes": 4126,
+      "sha256": "eb5758e50e7423f9d3cdebb2471bf66e7f16b9b4978d6b83dc52b4da4cc53c47"
     },
     {
       "path": "protocols/rao_2018_chronopharmacology/challenge.py",
@@ -3515,8 +3570,8 @@
     },
     {
       "path": "protocols/rao_2019_allostatic_hpa/README.md",
-      "bytes": 2434,
-      "sha256": "b3b457a07f41802742fb4d8095d008000625cf1ec1b508f0c11d1ff3af41b4d5"
+      "bytes": 2528,
+      "sha256": "f463bfdd985c0f8ecb2b5a21e183a07b7538dbd8c688c04c5144450c17e43779"
     },
     {
       "path": "protocols/rao_2019_allostatic_hpa/periodic_clearance/model.ant",
@@ -3530,8 +3585,8 @@
     },
     {
       "path": "protocols/scherholz_2020_sex_chronopharm/README.md",
-      "bytes": 3930,
-      "sha256": "ebdc4e1a215fac56b4713d2dd2937802948a7995c51df117b597d0f80a52567d"
+      "bytes": 4031,
+      "sha256": "314dec24f26f254a54c6a1e1ad4276f2ce30b3f1af78902ce0481f8f5319ee06"
     },
     {
       "path": "protocols/scherholz_2020_sex_chronopharm/fast/model.ant",

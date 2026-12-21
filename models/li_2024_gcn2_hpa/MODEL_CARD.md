@@ -1,6 +1,6 @@
 # Li2024 — Computational modeling of the synergistic role of GCN2 and the HPA axis in regulating the integrated stress response in the central circadian timing system
 
-[Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/li_2024_gcn2_hpa/README.md) · [Default Antimony](model.ant) · [Default SBML](model.xml)
+[Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/li_2024_gcn2_hpa/README.md) · [Default Antimony](model.ant) · [Default SBML](model.xml) · [Remaining questions and checks](REMAINING_CHECKS.md)
 
 The integrated stress response is coupled to the neuronal clock and HPA axis through GCN2 signaling.
 
@@ -228,6 +228,8 @@ The exported reaction expressions and stoichiometry were evaluated against a sep
 The 48 h protocol tests the exported interventions. The paper comparisons use the longer experiments described in the [simulation notes](comparison/NOTES.md).
 
 ### Remaining checks
+
+The [detailed review](REMAINING_CHECKS.md) explains how each discrepancy affects the paper’s main conclusions and which evidence would resolve it.
 
 | Check | Why it remains open and what would resolve it |
 |---|---|

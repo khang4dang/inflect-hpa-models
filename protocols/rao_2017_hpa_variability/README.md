@@ -1,6 +1,6 @@
 # Rao 2017 study protocols
 
-[Model card](../../models/rao_2017_hpa_variability/MODEL_CARD.md) · [Figures and tables](../../models/rao_2017_hpa_variability/COMPARISON.md) · [All protocols](../README.md)
+[Model card](../../models/rao_2017_hpa_variability/MODEL_CARD.md) · [Figures and tables](../../models/rao_2017_hpa_variability/COMPARISON.md) · [All protocols](../README.md) · [Remaining questions and checks](../../models/rao_2017_hpa_variability/REMAINING_CHECKS.md)
 
 **Does the corticosterone response depend on where the challenge enters the HPA axis?**
 

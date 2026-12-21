@@ -1,6 +1,6 @@
 # Lu 2024 study protocols
 
-[Model card](../../models/lu_2024_temperature_circadian/MODEL_CARD.md) · [Figures and tables](../../models/lu_2024_temperature_circadian/COMPARISON.md) · [All protocols](../README.md)
+[Model card](../../models/lu_2024_temperature_circadian/MODEL_CARD.md) · [Figures and tables](../../models/lu_2024_temperature_circadian/COMPARISON.md) · [All protocols](../README.md) · [Remaining questions and checks](../../models/lu_2024_temperature_circadian/REMAINING_CHECKS.md)
 
 **How does the cellular clock respond to different numbers of reversed temperature days each week?**
 

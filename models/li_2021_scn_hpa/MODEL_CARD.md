@@ -1,6 +1,6 @@
 # Li2021 — Light entrainment of the SCN circadian clock and implications for personalized alterations of corticosterone rhythms in shift work and jet lag
 
-[Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/li_2021_scn_hpa/README.md) · [Default Antimony](model.ant) · [Default SBML](model.xml)
+[Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/li_2021_scn_hpa/README.md) · [Default Antimony](model.ant) · [Default SBML](model.xml) · [Remaining questions and checks](REMAINING_CHECKS.md)
 
 The SCN core and shell oscillators are coupled to the HPA axis through AVP.
 
@@ -214,6 +214,8 @@ The [extended comparison](../../docs/protocol_checks.json) used the same samplin
 The archived implementation passed 60 derivative fixtures, with maximum scaled error 8.338e-16. The nominal DOP853/Radau comparison had maximum scaled error 4.1095e-8. Nominal Antimony/SBML transport was also executed.
 
 ### Remaining checks
+
+The [detailed review](REMAINING_CHECKS.md) explains how each discrepancy affects the paper’s main conclusions and which evidence would resolve it.
 
 | Check | Why it remains open and what would resolve it |
 |---|---|

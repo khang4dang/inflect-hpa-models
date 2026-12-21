@@ -1,6 +1,6 @@
 # Li2022 — Light-induced synchronization of the SCN coupled oscillators and implications for entraining the HPA axis
 
-[Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/li_2022_scn_hpa/README.md) · [Default Antimony](model.ant) · [Default SBML](model.xml)
+[Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/li_2022_scn_hpa/README.md) · [Default Antimony](model.ant) · [Default SBML](model.xml) · [Remaining questions and checks](REMAINING_CHECKS.md)
 
 A fixed network of 800 SCN neurons drives the HPA axis through the mean AVP signal from the shell.
 
@@ -236,6 +236,8 @@ SCN core 0–1. SCN shell 0–5. Shared IDs are retained.
 The archived Python/C implementation passed 12 MATLAB derivative fixtures and independent 24-hour SCN/HPA comparisons. A separate 6,407-state, 2,400-hour independent-solver refinement passed its recorded checks.
 
 ### Remaining checks
+
+The [detailed review](REMAINING_CHECKS.md) explains how each discrepancy affects the paper’s main conclusions and which evidence would resolve it.
 
 | Check | Why it remains open and what would resolve it |
 |---|---|

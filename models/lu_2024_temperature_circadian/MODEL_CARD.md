@@ -1,6 +1,6 @@
 # Lu2024 — Mathematical modeling of temperature-induced circadian rhythms
 
-[Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/lu_2024_temperature_circadian/README.md) · [Default Antimony](model.ant) · [Default SBML](model.xml)
+[Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/lu_2024_temperature_circadian/README.md) · [Default Antimony](model.ant) · [Default SBML](model.xml) · [Remaining questions and checks](REMAINING_CHECKS.md)
 
 The single-cell model links temperature sensing to the heat-shock response and circadian clock.
 
@@ -186,6 +186,8 @@ The [calibration observables](comparison/calibration.py) were evaluated in both 
 On a 0.01 h output grid the weighted objective was 2.11328. Coarsening to 0.05 h moved the reported peak by 0.01 h. Both grids passed the period criterion, a sum of squared deviations from 24 h no greater than 0.001 h². [All eleven states agreed between formats](comparison/calibration.json) on both grids. This evaluates the archived parameters using CVODE with uniform sampling. The original optimizer evaluated adaptive MATLAB solver output.
 
 ### Remaining checks
+
+The [detailed review](REMAINING_CHECKS.md) explains how each discrepancy affects the paper’s main conclusions and which evidence would resolve it.
 
 | Check | What remains and why |
 |---|---|

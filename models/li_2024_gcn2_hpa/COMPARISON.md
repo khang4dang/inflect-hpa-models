@@ -1,6 +1,6 @@
 # Li2024 · Paper and replication
 
-[Study protocols](../../protocols/li_2024_gcn2_hpa/README.md) · [All comparisons](../../docs/COMPARISONS.md)
+[Study protocols](../../protocols/li_2024_gcn2_hpa/README.md) · [All comparisons](../../docs/COMPARISONS.md) · [Remaining questions and checks](REMAINING_CHECKS.md)
 
 [Model card](MODEL_CARD.md) · [Antimony](model.ant) · [SBML](model.xml) · [Simulation methods](comparison/NOTES.md)
 

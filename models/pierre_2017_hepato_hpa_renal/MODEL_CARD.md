@@ -1,6 +1,6 @@
 # Pierre2017 — The Hepato-Hypothalamic-Pituitary-Adrenal-Renal Axis: Mathematical Modeling of Cortisol's Production, Metabolism, and Seasonal Variation
 
-[Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/pierre_2017_hepato_hpa_renal/README.md) · [Default Antimony](model.ant) · [Default SBML](model.xml)
+[Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/pierre_2017_hepato_hpa_renal/README.md) · [Default Antimony](model.ant) · [Default SBML](model.xml) · [Remaining questions and checks](REMAINING_CHECKS.md)
 
 The 32-state model links seasonal changes in cortisol production to metabolism, clearance, inflammation, and peripheral clocks.
 
@@ -225,6 +225,8 @@ The [extended comparison](../../docs/protocol_checks.json) used the same samplin
 All six archived 32-state SBML comparisons passed, with maximum scaled error 2.56e-8. A separate Linux check also passed all six cases. The archived comparison window was 48 hours.
 
 ### Remaining checks
+
+The [detailed review](REMAINING_CHECKS.md) explains how each discrepancy affects the paper’s main conclusions and which evidence would resolve it.
 
 | Check | Why it remains open and what would resolve it |
 |---|---|

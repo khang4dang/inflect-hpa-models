@@ -4,7 +4,7 @@ Ten HPA-related models from papers by Yannis Androulakis and collaborators are p
 
 **[Guide to all 27 study protocols](protocols/README.md) · [Original figures and replication results](docs/COMPARISONS.md) · [Verification report](docs/VERIFICATION.md)**
 
-The [paper-by-paper review](docs/PAPER_REVIEW.md) identifies which equations and parameters came from each article, supplement or author implementation. Each model card includes the comparison, tested protocols and remaining questions.
+**[Remaining questions and checks for each paper](docs/REMAINING_CHECKS.md)** explains which conclusions are supported, where the results differ and what information would resolve the most important discrepancies. The [equation review](docs/PAPER_REVIEW.md) traces model inputs to the articles, supplements and author implementations.
 
 ## How the processes are represented
 
@@ -50,6 +50,7 @@ models/<model_id>/
   MODEL_CARD.md   # model description and protocol
   provenance.json
   COMPARISON.md   # original figures, tables and replication results
+  REMAINING_CHECKS.md  # evidence for the central claims and open questions
   comparison/     # simulated results and plotting scripts
   variants/       # additional protocols, where available
   inventory/      # complete per-cell IDs for large networks

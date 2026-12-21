@@ -1,6 +1,6 @@
 # Li 2022 study protocols
 
-[Model card](../../models/li_2022_scn_hpa/MODEL_CARD.md) · [Figures and tables](../../models/li_2022_scn_hpa/COMPARISON.md) · [All protocols](../README.md)
+[Model card](../../models/li_2022_scn_hpa/MODEL_CARD.md) · [Figures and tables](../../models/li_2022_scn_hpa/COMPARISON.md) · [All protocols](../README.md) · [Remaining questions and checks](../../models/li_2022_scn_hpa/REMAINING_CHECKS.md)
 
 **What happens to the brain clock and hormone rhythms when daylight is removed?**
 

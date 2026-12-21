@@ -1,6 +1,6 @@
 # Rao 2018 study protocols
 
-[Model card](../../models/rao_2018_chronopharmacology/MODEL_CARD.md) · [Figures and tables](../../models/rao_2018_chronopharmacology/COMPARISON.md) · [All protocols](../README.md)
+[Model card](../../models/rao_2018_chronopharmacology/MODEL_CARD.md) · [Figures and tables](../../models/rao_2018_chronopharmacology/COMPARISON.md) · [All protocols](../README.md) · [Remaining questions and checks](../../models/rao_2018_chronopharmacology/REMAINING_CHECKS.md)
 
 **How do the timing of a CRH challenge and the timing of a daily drug dose affect cortisol?**
 

@@ -1,6 +1,6 @@
 # Rao2017 · Sex differences and variability in the HPA axis
 
-[Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/rao_2017_hpa_variability/README.md) · [Default Antimony](model.ant) · [Default SBML](model.xml)
+[Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/rao_2017_hpa_variability/README.md) · [Default Antimony](model.ant) · [Default SBML](model.xml) · [Remaining questions and checks](REMAINING_CHECKS.md)
 
 Rohit T. Rao and Ioannis P. Androulakis. [Modeling the Sex Differences and Interindividual Variability in the Activity of the Hypothalamic-Pituitary-Adrenal Axis](https://doi.org/10.1210/en.2017-00544). *Endocrinology* 158, 4017–4037 (2017).
 
@@ -338,6 +338,8 @@ The [population comparison](../../docs/PAPER_REVIEW.md#rao2017) used a separate 
 The six clock times were tested separately for each challenge. Under this protocol, no common nonnegative weighting of the Figure 10 points within either sex matched all 12 response means. The dose and response scale were kept fixed.
 
 ### Remaining checks
+
+The [detailed review](REMAINING_CHECKS.md) explains how each discrepancy affects the paper’s main conclusions and which evidence would resolve it.
 
 | Check | Why it remains open and what would resolve it |
 |---|---|

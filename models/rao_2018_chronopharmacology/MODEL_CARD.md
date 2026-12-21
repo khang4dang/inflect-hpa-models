@@ -1,6 +1,6 @@
 # Rao2018 — Modeling the influence of chronopharmacological administration of synthetic glucocorticoids on the hypothalamic-pituitary-adrenal axis
 
-[Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/rao_2018_chronopharmacology/README.md) · [Default Antimony](model.ant) · [Default SBML](model.xml)
+[Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/rao_2018_chronopharmacology/README.md) · [Default Antimony](model.ant) · [Default SBML](model.xml) · [Remaining questions and checks](REMAINING_CHECKS.md)
 
 The timing and delivery of synthetic glucocorticoids are modeled alongside endogenous HPA dynamics.
 
@@ -221,6 +221,8 @@ The [extended comparison](../../docs/protocol_checks.json) used the same samplin
 All 27 archived Antimony/libSBML/CVODE comparisons passed, with maximum scaled error 3.9732e-9.
 
 ### Remaining checks
+
+The [detailed review](REMAINING_CHECKS.md) explains how each discrepancy affects the paper’s main conclusions and which evidence would resolve it.
 
 | Check | Why it remains open and what would resolve it |
 |---|---|

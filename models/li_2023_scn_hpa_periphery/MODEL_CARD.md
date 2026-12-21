@@ -1,6 +1,6 @@
 # Li2023 — SCN–HPA–periphery precursor
 
-[Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/li_2023_scn_hpa_periphery/README.md) · [Default Antimony](model.ant) · [Default SBML](model.xml)
+[Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/li_2023_scn_hpa_periphery/README.md) · [Default Antimony](model.ant) · [Default SBML](model.xml) · [Remaining questions and checks](REMAINING_CHECKS.md)
 
 An implementation based on related author code connects the SCN and HPA axis to a population of peripheral clocks.
 
@@ -308,6 +308,8 @@ A temporary zero-shift control block in the initial grid was replaced by the 25 
 [Figure 8 and schedule errors](COMPARISON.md#figure-8) · [Parameter and regression tables](COMPARISON.md#supplementary-tables)
 
 ### Remaining checks
+
+The [detailed review](REMAINING_CHECKS.md) explains how each discrepancy affects the paper’s main conclusions and which evidence would resolve it.
 
 | Check | Evidence still needed |
 |---|---|

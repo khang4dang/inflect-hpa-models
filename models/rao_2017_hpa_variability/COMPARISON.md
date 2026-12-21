@@ -1,6 +1,6 @@
 # Rao and Androulakis (2017) · Paper and replication
 
-[Study protocols](../../protocols/rao_2017_hpa_variability/README.md) · [All comparisons](../../docs/COMPARISONS.md)
+[Study protocols](../../protocols/rao_2017_hpa_variability/README.md) · [All comparisons](../../docs/COMPARISONS.md) · [Remaining questions and checks](REMAINING_CHECKS.md)
 
 [Article and supplement](https://doi.org/10.1210/en.2017-00544) · [Model card](MODEL_CARD.md) · [Run the replication](#run-the-replication) · [Numerical results](comparison/results.json)
 

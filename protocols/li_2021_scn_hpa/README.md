@@ -1,6 +1,6 @@
 # Li 2021 study protocols
 
-[Model card](../../models/li_2021_scn_hpa/MODEL_CARD.md) · [Figures and tables](../../models/li_2021_scn_hpa/COMPARISON.md) · [All protocols](../README.md)
+[Model card](../../models/li_2021_scn_hpa/MODEL_CARD.md) · [Figures and tables](../../models/li_2021_scn_hpa/COMPARISON.md) · [All protocols](../README.md) · [Remaining questions and checks](../../models/li_2021_scn_hpa/REMAINING_CHECKS.md)
 
 **How quickly do the brain clock and corticosterone rhythm adjust to a change in light?**
 

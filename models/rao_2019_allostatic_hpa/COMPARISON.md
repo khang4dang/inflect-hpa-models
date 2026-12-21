@@ -1,6 +1,6 @@
 # Rao2019 · Paper and replication
 
-[Study protocols](../../protocols/rao_2019_allostatic_hpa/README.md) · [All comparisons](../../docs/COMPARISONS.md)
+[Study protocols](../../protocols/rao_2019_allostatic_hpa/README.md) · [All comparisons](../../docs/COMPARISONS.md) · [Remaining questions and checks](REMAINING_CHECKS.md)
 
 [Model card](MODEL_CARD.md) · [Antimony](model.ant) · [SBML](model.xml) · [Simulation methods](comparison/NOTES.md)
 

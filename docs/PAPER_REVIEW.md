@@ -1,6 +1,6 @@
 # Comparison with the ten papers
 
-**21 December 2026** · [Figures and tables](COMPARISONS.md) · [Model index](../README.md#models) · [Reproduce the checks](#reproduce-the-checks)
+**21 December 2026** · [Figures and tables](COMPARISONS.md) · [Model index](../README.md#models) · [Reproduce the checks](#reproduce-the-checks) · [Remaining questions and checks](REMAINING_CHECKS.md)
 
 The printed equations, available supplements and author implementations were compared with the ten HPA-related modules. Each model card identifies the source used for the exported rates, protocol differences and outstanding figure comparisons. Source file checksums are recorded under `paper_review` in each module’s metadata.
 
@@ -33,7 +33,7 @@ CVODE trajectories were sampled every 15 minutes. All 120 default and variant fi
 
 ## Rao2017
 
-[Equations and inputs](../models/rao_2017_hpa_variability/MODEL_CARD.md#paper-comparison) · [Figures and tables](../models/rao_2017_hpa_variability/COMPARISON.md) · [Remaining checks](../models/rao_2017_hpa_variability/MODEL_CARD.md#remaining-checks)
+[Equations and inputs](../models/rao_2017_hpa_variability/MODEL_CARD.md#paper-comparison) · [Figures and tables](../models/rao_2017_hpa_variability/COMPARISON.md) · [Remaining questions and checks](../models/rao_2017_hpa_variability/REMAINING_CHECKS.md)
 
 The archived example uses four effective light and dark stages, a squared dark term and full nuclear exit. Of the receptor leaving the nucleus, 49% returns to the free pool. Both earlier paper interpretations are retained as comparison variants. All three pairs passed 196 instantaneous rate comparisons. [Six individual examples](rao2017_checks.json) were also run through hour 4,824 in both formats with untreated, ACTH and acute stress protocols.
 
@@ -65,55 +65,55 @@ The Figure 12 groups best reproduced the [female rhythms and variability in S1 a
 
 ## Rao2018
 
-[Equations and inputs](../models/rao_2018_chronopharmacology/MODEL_CARD.md#paper-comparison) · [Figures and tables](../models/rao_2018_chronopharmacology/COMPARISON.md) · [Remaining checks](../models/rao_2018_chronopharmacology/MODEL_CARD.md#remaining-checks)
+[Equations and inputs](../models/rao_2018_chronopharmacology/MODEL_CARD.md#paper-comparison) · [Figures and tables](../models/rao_2018_chronopharmacology/COMPARISON.md) · [Remaining questions and checks](../models/rao_2018_chronopharmacology/REMAINING_CHECKS.md)
 
 All 27 route, equation and dose combinations were tested through 72 hours, with 2,412 additional rate comparisons. The cortisol label was corrected. Isolated oral drug peaks were slightly earlier than those reported in Figure 2. The recovered nominal CRH challenge reproduced all 12 Figure 9 responses with RMSE 0.0000322. The ACTH alternative gave 0.141 after amplitude fitting.
 
 ## Rao2019
 
-[Equations and inputs](../models/rao_2019_allostatic_hpa/MODEL_CARD.md#paper-comparison) · [Figures and tables](../models/rao_2019_allostatic_hpa/COMPARISON.md) · [Remaining checks](../models/rao_2019_allostatic_hpa/MODEL_CARD.md#remaining-checks)
+[Equations and inputs](../models/rao_2019_allostatic_hpa/MODEL_CARD.md#paper-comparison) · [Figures and tables](../models/rao_2019_allostatic_hpa/COMPARISON.md) · [Remaining questions and checks](../models/rao_2019_allostatic_hpa/REMAINING_CHECKS.md)
 
 All 44 cases passed 2,736 rate comparisons. Light and periodic cases were simulated for 120 hours. Acute responses were followed for four hours. Printed and archived delay stages, dark feedback and receptor turnover differ. The variants named `printed` change receptor loss only.
 
 ## Scherholz2020
 
-[Equations and inputs](../models/scherholz_2020_sex_chronopharm/MODEL_CARD.md#paper-comparison) · [Figures and tables](../models/scherholz_2020_sex_chronopharm/COMPARISON.md) · [Remaining checks](../models/scherholz_2020_sex_chronopharm/MODEL_CARD.md#remaining-checks)
+[Equations and inputs](../models/scherholz_2020_sex_chronopharm/MODEL_CARD.md#paper-comparison) · [Figures and tables](../models/scherholz_2020_sex_chronopharm/COMPARISON.md) · [Remaining questions and checks](../models/scherholz_2020_sex_chronopharm/REMAINING_CHECKS.md)
 
 All 18 B3/B4 cases were tested through 48 hours, with 1,320 additional rate comparisons. Both use bound receptor in Eq. 7. The later study records identify the receptor as bound receptor. The 100-member replay reproduced both mean shifts at 28 of 36 Figure 5 settings.
 
 ## Pierre2017
 
-[Equations and inputs](../models/pierre_2017_hepato_hpa_renal/MODEL_CARD.md#paper-comparison) · [Figures and tables](../models/pierre_2017_hepato_hpa_renal/COMPARISON.md) · [Remaining checks](../models/pierre_2017_hepato_hpa_renal/MODEL_CARD.md#remaining-checks)
+[Equations and inputs](../models/pierre_2017_hepato_hpa_renal/MODEL_CARD.md#paper-comparison) · [Figures and tables](../models/pierre_2017_hepato_hpa_renal/COMPARISON.md) · [Remaining questions and checks](../models/pierre_2017_hepato_hpa_renal/REMAINING_CHECKS.md)
 
 Each format passed 6,656 rate comparisons including HSD1 inhibition. Four seasonal schedules were tested for 72 hours. The default follows the cytoplasmic BMAL1 term printed in Eq. 21. The nuclear degradation description in Table S4 and the phase mismatch in Figure 2 remain important for interpretation.
 
 ## Li2021
 
-[Equations and inputs](../models/li_2021_scn_hpa/MODEL_CARD.md#paper-comparison) · [Figures and tables](../models/li_2021_scn_hpa/COMPARISON.md) · [Remaining checks](../models/li_2021_scn_hpa/MODEL_CARD.md#remaining-checks)
+[Equations and inputs](../models/li_2021_scn_hpa/MODEL_CARD.md#paper-comparison) · [Figures and tables](../models/li_2021_scn_hpa/COMPARISON.md) · [Remaining questions and checks](../models/li_2021_scn_hpa/REMAINING_CHECKS.md)
 
 Each format passed 598 rate comparisons against the nominal MATLAB equations. Daily light was tested over 72 hours. The code and printed parameter table differ on the binding rate and shell exponents. The activity threshold in the plotting code also differs from the Figure 4 caption.
 
 ## Li2022
 
-[Equations and inputs](../models/li_2022_scn_hpa/MODEL_CARD.md#paper-comparison) · [Figures and tables](../models/li_2022_scn_hpa/COMPARISON.md) · [Remaining checks](../models/li_2022_scn_hpa/MODEL_CARD.md#remaining-checks)
+[Equations and inputs](../models/li_2022_scn_hpa/MODEL_CARD.md#paper-comparison) · [Figures and tables](../models/li_2022_scn_hpa/COMPARISON.md) · [Remaining questions and checks](../models/li_2022_scn_hpa/REMAINING_CHECKS.md)
 
 All 6,478 rates across the 800-neuron default and eight-neuron example passed. Connectivity was regenerated from the seeded geometry. The full fixed network passed a 49 h trajectory check with externally scheduled light changes. Rewiring and seasonal trials in the paper require additional protocols.
 
 ## Li2023
 
-[Equations and inputs](../models/li_2023_scn_hpa_periphery/MODEL_CARD.md#paper-comparison) · [Figures and tables](../models/li_2023_scn_hpa_periphery/COMPARISON.md) · [Remaining checks](../models/li_2023_scn_hpa_periphery/MODEL_CARD.md#remaining-checks)
+[Equations and inputs](../models/li_2023_scn_hpa_periphery/MODEL_CARD.md#paper-comparison) · [Figures and tables](../models/li_2023_scn_hpa_periphery/COMPARISON.md) · [Remaining questions and checks](../models/li_2023_scn_hpa_periphery/REMAINING_CHECKS.md)
 
 The expanded network and three reduced networks passed 13,699 rate checks against the precursor interpretation. Each reduced network was tested for 61 hours. The paper reports 1,000 peripheral cells and ±3% sampling. The export uses the precursor's offset sampling interval. All 175 schedules were recovered. The 13,411-state reaction system and independent precursor equations agreed to within 1.71 × 10⁻¹³ over 61 h with scheduled light changes.
 
 ## Lu2024
 
-[Equations and inputs](../models/lu_2024_temperature_circadian/MODEL_CARD.md#paper-comparison) · [Figures and tables](../models/lu_2024_temperature_circadian/COMPARISON.md) · [Remaining checks](../models/lu_2024_temperature_circadian/MODEL_CARD.md#remaining-checks)
+[Equations and inputs](../models/lu_2024_temperature_circadian/MODEL_CARD.md#paper-comparison) · [Figures and tables](../models/lu_2024_temperature_circadian/COMPARISON.md) · [Remaining questions and checks](../models/lu_2024_temperature_circadian/REMAINING_CHECKS.md)
 
 Each format passed 286 rate comparisons. The 4,872-hour run included the settling interval and three further days. The nominal cell follows Eqs. 1–12. A [6,000 h calibration replay](../models/lu_2024_temperature_circadian/COMPARISON.md#nominal-calibration-replay) gave a 16.81 h peak. All 72 virtual individuals were recovered and 16 of 16 Table 2 coefficients met tolerance. The Figure S3 averaging window and cell selection remain open.
 
 ## Li2024
 
-[Equations and inputs](../models/li_2024_gcn2_hpa/MODEL_CARD.md#paper-comparison) · [Figures and tables](../models/li_2024_gcn2_hpa/COMPARISON.md) · [Remaining checks](../models/li_2024_gcn2_hpa/MODEL_CARD.md#remaining-checks)
+[Equations and inputs](../models/li_2024_gcn2_hpa/MODEL_CARD.md#paper-comparison) · [Figures and tables](../models/li_2024_gcn2_hpa/COMPARISON.md) · [Remaining questions and checks](../models/li_2024_gcn2_hpa/REMAINING_CHECKS.md)
 
 All 11,894 rates across both 500-cell files and 22 smaller protocols passed under their declared equations. All 22 smaller protocols were simulated for 48 hours. The [two 500-cell reaction networks](../models/li_2024_gcn2_hpa/COMPARISON.md#full-intervention-check) passed 2,213,814 state comparisons over 48 h, including eight scheduled interventions per formulation. The powered denominator is a reconstruction hypothesis. The supplement and earlier MATLAB code both use the unpowered constant. Feedback is 0.05 in the examples and zero in Table S1.
 

@@ -1,6 +1,6 @@
 # Li 2024 study protocols
 
-[Model card](../../models/li_2024_gcn2_hpa/MODEL_CARD.md) · [Figures and tables](../../models/li_2024_gcn2_hpa/COMPARISON.md) · [All protocols](../README.md)
+[Model card](../../models/li_2024_gcn2_hpa/MODEL_CARD.md) · [Figures and tables](../../models/li_2024_gcn2_hpa/COMPARISON.md) · [All protocols](../README.md) · [Remaining questions and checks](../../models/li_2024_gcn2_hpa/REMAINING_CHECKS.md)
 
 **How does a short stress signal reach the brain clock through hormonal feedback?**
 

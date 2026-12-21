@@ -1,6 +1,6 @@
 # Rao 2019 study protocols
 
-[Model card](../../models/rao_2019_allostatic_hpa/MODEL_CARD.md) · [Figures and tables](../../models/rao_2019_allostatic_hpa/COMPARISON.md) · [All protocols](../README.md)
+[Model card](../../models/rao_2019_allostatic_hpa/MODEL_CARD.md) · [Figures and tables](../../models/rao_2019_allostatic_hpa/COMPARISON.md) · [All protocols](../README.md) · [Remaining questions and checks](../../models/rao_2019_allostatic_hpa/REMAINING_CHECKS.md)
 
 **Can a daily change in CRH removal set the timing of the corticosterone rhythm?**
 

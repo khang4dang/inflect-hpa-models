@@ -1,6 +1,6 @@
 # Scherholz2020 — Modeling inter-sex and inter-individual variability in response to chronopharmacological administration of synthetic glucocorticoids
 
-[Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/scherholz_2020_sex_chronopharm/README.md) · [Default Antimony](model.ant) · [Default SBML](model.xml)
+[Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/scherholz_2020_sex_chronopharm/README.md) · [Default Antimony](model.ant) · [Default SBML](model.xml) · [Remaining questions and checks](REMAINING_CHECKS.md)
 
 The HPA response to timed synthetic glucocorticoid delivery is modeled across receptor and transit formulations.
 
@@ -207,6 +207,8 @@ The [extended comparison](../../docs/protocol_checks.json) used the same samplin
 All 18 archived B3/B4 SBML/CVODE/Radau/roundtrip comparisons passed after the initial-value serialization correction, with maximum scaled error 2.385e-9. The verification window was 48 hours. F3 has derivative-level checks.
 
 ### Remaining checks
+
+The [detailed review](REMAINING_CHECKS.md) explains how each discrepancy affects the paper’s main conclusions and which evidence would resolve it.
 
 | Check | Why it remains open and what would resolve it |
 |---|---|

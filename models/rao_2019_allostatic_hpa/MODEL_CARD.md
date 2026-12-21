@@ -1,6 +1,6 @@
 # Rao2019 — Allostatic adaptation and personalized physiological trade-offs in the circadian regulation of the HPA axis: a mathematical modeling approach
 
-[Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/rao_2019_allostatic_hpa/README.md) · [Default Antimony](model.ant) · [Default SBML](model.xml)
+[Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/rao_2019_allostatic_hpa/README.md) · [Default Antimony](model.ant) · [Default SBML](model.xml) · [Remaining questions and checks](REMAINING_CHECKS.md)
 
 Light and stress protocols are used to examine circadian HPA regulation and allostatic adaptation.
 
@@ -183,6 +183,8 @@ The [extended comparison](../../docs/protocol_checks.json) used the same samplin
 All 44 archived Antimony/SBML/CVODE comparisons passed, covering 20 light protocols and 24 acute or periodic stress protocols. Maximum scaled errors were 9.60e-9 and 1.51e-8, respectively.
 
 ### Remaining checks
+
+The [detailed review](REMAINING_CHECKS.md) explains how each discrepancy affects the paper’s main conclusions and which evidence would resolve it.
 
 | Check | Why it remains open and what would resolve it |
 |---|---|
