@@ -107,7 +107,7 @@ The expanded network and three reduced networks passed 13,699 rate checks agains
 
 [Equations and inputs](../models/lu_2024_temperature_circadian/MODEL_CARD.md#paper-comparison) · [Remaining checks](../models/lu_2024_temperature_circadian/MODEL_CARD.md#remaining-checks)
 
-Each format passed 286 rate comparisons. The 4,872-hour run included the settling interval and three further days. The nominal cell follows Eqs. 1–12. Population selection, averaging windows and phase alignment affect the later figures.
+Each format passed 286 rate comparisons. The 4,872-hour run included the settling interval and three further days. The nominal cell follows Eqs. 1–12. A [6,000 h calibration replay](../models/lu_2024_temperature_circadian/COMPARISON.md#nominal-calibration-replay) gave a 16.81 h peak. All 72 virtual individuals were recovered and 16 of 16 Table 2 coefficients met tolerance. The Figure S3 averaging window and cell selection remain open.
 
 ## Li2024
 

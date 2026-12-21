@@ -58,7 +58,7 @@
   "status": {
     "full_paper_replication": false,
     "clinical_validation": false,
-    "scientific_status": "Nominal and large population research implementations exist, but this interchange package contains the nominal single-cell export only. Figure/calibration and source-data questions remain.",
+    "scientific_status": "The nominal cell was verified in both formats for 6,000 hours. The population analysis recovered all 72 selected virtual individuals and all 16 Table 2 coefficients within tolerance.",
     "packaging_validation": "See ../../docs/validation_report.json and model-specific validation.json where present."
   },
   "composition": {

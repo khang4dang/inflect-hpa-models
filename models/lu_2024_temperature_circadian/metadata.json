@@ -21,7 +21,7 @@
     "Antimony",
     "SBML"
   ],
-  "scientific_status": "Nominal and large population research implementations exist, but this interchange package contains the nominal single-cell export only. Figure/calibration and source-data questions remain.",
+  "scientific_status": "The nominal cell was verified in both formats for 6,000 hours. The population analysis recovered all 72 selected virtual individuals and all 16 Table 2 coefficients within tolerance.",
   "complete_paper_replication": false,
   "independent_biological_validation": false,
   "clinical_validation": false,
@@ -45,7 +45,7 @@
   "limitations": [
     "Population-level Antimony/SBML transport is not included or verified by the nominal export.",
     "The model supplies thermal circadian context and has no cortisol output or HPA feedback in this standalone module.",
-    "Specific publication figures and calibration phase relationships remain unresolved; neither full-paper nor independent biological validation is claimed."
+    "Transcript peak timing, plot marker assignments and supplemental selection rules remain unresolved."
   ],
   "license": {
     "status": "licensed",

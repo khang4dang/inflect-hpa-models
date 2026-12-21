@@ -1,0 +1,84 @@
+[
+  {
+    "antimony": {
+      "step_h": 0.05,
+      "per_cry_peak_after_4800_h": 16.800000000000182,
+      "active_hsf1_midrange": 1.0185207266265948,
+      "active_hsf1_relative_range": 0.48337216865454624,
+      "weighted_objective": 2.137253417955596,
+      "hsf1_objective": 0.6972534179560328,
+      "mean_peak_intervals_h": {
+        "mPerCry": 24.0,
+        "PerCry": 24.0,
+        "nucPerCry": 24.0,
+        "mBmal1": 24.0,
+        "Bmal1": 24.0,
+        "nucBmal1": 24.0,
+        "ClockBmal1": 24.0
+      },
+      "period_penalty": 0.0,
+      "period_pass": true
+    },
+    "sbml": {
+      "step_h": 0.05,
+      "per_cry_peak_after_4800_h": 16.800000000000182,
+      "active_hsf1_midrange": 1.0185207266265948,
+      "active_hsf1_relative_range": 0.48337216865454624,
+      "weighted_objective": 2.137253417955596,
+      "hsf1_objective": 0.6972534179560328,
+      "mean_peak_intervals_h": {
+        "mPerCry": 24.0,
+        "PerCry": 24.0,
+        "nucPerCry": 24.0,
+        "mBmal1": 24.0,
+        "Bmal1": 24.0,
+        "nucBmal1": 24.0,
+        "ClockBmal1": 24.0
+      },
+      "period_penalty": 0.0,
+      "period_pass": true
+    },
+    "max_scaled_difference": 0.0
+  },
+  {
+    "antimony": {
+      "step_h": 0.01,
+      "per_cry_peak_after_4800_h": 16.8100000000004,
+      "active_hsf1_midrange": 1.0185252358602188,
+      "active_hsf1_relative_range": 0.4833788830973411,
+      "weighted_objective": 2.113283463564066,
+      "hsf1_objective": 0.6971834635650181,
+      "mean_peak_intervals_h": {
+        "mPerCry": 24.000000000000018,
+        "PerCry": 23.999999999999982,
+        "nucPerCry": 24.0,
+        "mBmal1": 24.000000000000018,
+        "Bmal1": 24.0,
+        "nucBmal1": 24.0,
+        "ClockBmal1": 24.0
+      },
+      "period_penalty": 9.466330862652142e-28,
+      "period_pass": true
+    },
+    "sbml": {
+      "step_h": 0.01,
+      "per_cry_peak_after_4800_h": 16.8100000000004,
+      "active_hsf1_midrange": 1.0185252358602188,
+      "active_hsf1_relative_range": 0.4833788830973411,
+      "weighted_objective": 2.113283463564066,
+      "hsf1_objective": 0.6971834635650181,
+      "mean_peak_intervals_h": {
+        "mPerCry": 24.000000000000018,
+        "PerCry": 23.999999999999982,
+        "nucPerCry": 24.0,
+        "mBmal1": 24.000000000000018,
+        "Bmal1": 24.0,
+        "nucBmal1": 24.0,
+        "ClockBmal1": 24.0
+      },
+      "period_penalty": 9.466330862652142e-28,
+      "period_pass": true
+    },
+    "max_scaled_difference": 0.0
+  }
+]

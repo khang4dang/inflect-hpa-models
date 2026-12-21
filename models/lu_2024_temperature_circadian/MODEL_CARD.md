@@ -1,5 +1,6 @@
 # Lu2024 — Mathematical modeling of temperature-induced circadian rhythms
 
+[Figure and table comparisons](COMPARISON.md)
 The single-cell model links temperature sensing to the heat-shock response and circadian clock.
 
 Lu L, Li Y, Schloss R, Androulakis IP. Mathematical modeling of temperature-induced circadian rhythms. Frontiers in Systems Biology. 2024;4:1256398. [DOI](https://doi.org/10.3389/fsysb.2024.1256398).
@@ -13,6 +14,55 @@ Lu L, Li Y, Schloss R, Androulakis IP. Mathematical modeling of temperature-indu
 The eleven states comprise seven molecular clock variables, active HSF1, inducible HSP, and two temperature signals. All states start at one. A recurring event switches temperature between 38.5 and 35.5 °C every 12 hours.
 
 Time is measured in hours, temperature in degrees Celsius, and cell states use the source model’s numerical scales.
+
+## Group records and replication
+
+## Evidence from the study records
+
+The [author code and data](https://github.com/IPAndroulakis/Temperature-induced-CR/tree/21dc726dc729c5bc15895d388090028aba79e4b6/Codes) were checked against the group records. The MATLAB simulation script and the 72-row selection file match the group copies. All 1,800 entries in the 300-row temperature-sensing workbook agree.
+
+### Population selection and synchrony
+
+The [selection script](https://github.com/IPAndroulakis/Temperature-induced-CR/blob/21dc726dc729c5bc15895d388090028aba79e4b6/Codes/Temp_HSF1_PCG_code.m#L873-L946) varies three temperature-sensing parameters across 300 Sobol candidates. The ranges for Table 1 rows 1, 2 and 5 are 0.05–0.5, 0.4–1 and 5–30. A candidate qualifies when the ensemble Per/Cry mRNA period differs from 24 h by less than 0.02 h and synchrony is at least 0.8. **All 72 selected individuals were recovered.** The largest absolute difference from the 72 archived synchrony values was 0.00000154.
+
+The synchrony ratio divides the temporal variance of the ensemble mean by the average temporal variance of the individual cells. The selection and [Figure 7 calculations](https://github.com/IPAndroulakis/Temperature-induced-CR/blob/21dc726dc729c5bc15895d388090028aba79e4b6/Codes/Temp_HSF1_PCG_code.m#L948-L1058) use different cells and time windows.
+
+| Calculation | Cell rows in the 1,000-cell workbook | Averaging interval |
+|---|---|---|
+| Selection | 500–1,000 inclusive, 501 cells | One ratio over hours 2,400–2,880 (20 days) |
+| Figure 7 and Table 2, nominal | 1–500 | Mean of 50 daily ratios ending after hour 1,200 through hour 2,400 |
+| Figure 7 and Table 2, alternating schedule | 1–500 | Mean of 100 daily ratios ending after hour 3,600 through hour 6,000 |
+| Figure S3A caption | Cell rows unspecified | 100 days |
+
+The November 2022 notes describe the period and synchrony filters. The January 16, 2023 comparison identifies individuals 1, 9, 10 and 18. Their four nominal values match the selection file to four decimal places. The 5:2 results below use five reversed days followed by two normal days each week.
+
+| Individual | Recorded nominal | Replicated selection | Recorded 5:2 | Replicated 5:2, final 100 days |
+|---:|---:|---:|---:|---:|
+| 1 | 0.8794 | 0.8794 | 0.3850 | 0.3789 |
+| 9 | 0.9669 | 0.9669 | 0.8935 | 0.8831 |
+| 10 | 0.9203 | 0.9203 | 0.5321 | 0.5341 |
+| 18 | 0.8435 | 0.8435 | 0.2719 | 0.2627 |
+
+Changing the cell rows alone changed synchrony by up to 0.00926 over a common 20-day interval. Extending a 20-day interval to 100 days changed it by up to 0.00366. The January record leaves the exact averaging interval for its four shifted values unspecified.
+
+### Calibration and phase
+
+The [calibration script](https://github.com/IPAndroulakis/Temperature-induced-CR/blob/21dc726dc729c5bc15895d388090028aba79e4b6/Codes/ParamEstim_Temp_HSF1_PCG_code.m) uses 20 PER2 measurements and a fitted cosine sampled at 49 half-hour time points. Six temperature-sensing rates and constants were set manually. Nine parameters were fitted using simulated annealing, constrained simplex and sequential quadratic programming, with limits of 200, 100 and 10 iterations. The archived settings recover the objective. The random starting vector, seed and search history remain unavailable.
+
+| Objective term | Target | Replication at the released parameter values | Weight |
+|---|---:|---:|---:|
+| Cytoplasmic PER/CRY peak (h) | 18.00 | 16.81 | 1 |
+| Active HSF1 amplitude divided by midrange | 0.6000 | 0.4834 | 50 |
+| Active HSF1 midrange | 1.0000 | 1.0185 | 50 |
+
+The weighted sum of squared errors was 2.11328. All seven clock periods were 24 h. The three objective terms constrain three local combinations of the nine fitted parameters. The transcript markers in Figure 2 were evaluated separately. Relative to cold onset, Per/Cry mRNA peaked at 2.11 h against 23 h in the experimental comparison, a circular difference of +3.11 h. Bmal1 mRNA peaked at 11.19 h against 12 h, a difference of −0.81 h.
+
+### Remaining figure differences
+
+- **Figures 5–6.** Nine of 594 original marker regions differed from the simulation. A second review confirmed three of these as distinct markers and left six unresolved. Separating overlapping squares exposed one additional mismatch in Figure 5D. The day-specific source coordinates would identify which observations the overlaps represent.
+- **Figure 7.** For 6, 5 and 3 reversed days per week, 40, 63 and 68 of 72 original points could be distinguished. All three sets met the coordinate tolerance. The six-day schedule fell four points short of the 44-point coverage criterion.
+- **Figure S2.** All 45 visible entrainment points were recovered, with 15 additional simulated points. The original MATLAB trajectory and plotting rules also retained a tested extra point at synchrony 0.873359. The final plotting mask remains unresolved.
+- **Figure S3.** The 72-member comparison resolved 28, 30 and 29 colors across the three panels. Restricting the comparison to the first 47 individuals gave 131 readable colors across the panels, all within 0.05. Extra points in panel A leave that subset unconfirmed. Figure 7 and Table 2 use the full 72-member selection.
 
 ## Paper comparison
 
@@ -128,13 +178,20 @@ The [extended comparison](../../docs/protocol_checks.json) used the same samplin
 
 Six nominal export tests passed. A 4,800-hour settling run followed by a 72-hour CVODE/DOP853 comparison had maximum scaled error 3.16188e-7. The checks included the 12-hour temperature events.
 
+### Nominal calibration replay
+
+The [calibration observables](comparison/calibration.py) were evaluated in both reaction exports over 6,000 h. The peak was measured from hour 4,800 up to hour 4,825, excluding the endpoint. Active HSF1 was measured from 4,806 through 4,830 h. Local maxima above the midrange were used to calculate each of the seven mean clock periods over the final 1,200 h.
+
+On a 0.01 h output grid the weighted objective was 2.11328. Coarsening to 0.05 h moved the reported peak by 0.01 h. Both grids passed the period criterion, a sum of squared deviations from 24 h no greater than 0.001 h². [All eleven states agreed between formats](comparison/calibration.json) on both grids. This evaluates the archived parameters using CVODE with uniform sampling. The original optimizer evaluated adaptive MATLAB solver output.
+
 ### Remaining checks
 
-| Check | Why it remains open and what would resolve it |
+| Check | What remains and why |
 |---|---|
-| Population simulations | The archived cell workbook and selection are available. The membership, averaging windows and temperature histories used for the final panels need to be reconciled with the captions before the population summaries can be compared. |
-| Calibration and peak timing | The three calibration observations constrain three local combinations of nine parameters. The original optimization settings and additional phase observations are needed to resolve the remaining differences in transcript peak timing. |
-| Figures 5 and 6 | Nine discrepancies remained in the original comparison of 594 isolated plot components. Overlapping markers obscure the day associated with several observations. The numerical series are needed for a day-by-day comparison. |
-| Figure 7, six days out of seven | Only 40 of 72 plotted points could be distinguished independently under this schedule, below the required 44. The original coordinates are needed to resolve overlapping points. |
+| Calibration | The calibration settings and objective were recovered. The initial random draw, seed and optimization history are needed for an exact search replay. The fitted Per/Cry mRNA peak differs from the experimental marker by 3.11 h. |
+| Figures 3–4 | The analysis script and paper describe different synchrony windows. The threshold used for the 30-day and 45-day transitions and the dispersion calculation are still unclear. |
+| Figures 5–6 | Overlapping plot symbols prevent a day-by-day assignment. The original numerical coordinates would resolve marker identity and permit a complete comparison. |
+| Figure 7 | The three schedules and 72 virtual individuals were recovered. Under six reversed days per week, only 40 of 72 points could be located independently, four below the prespecified threshold. |
+| Figures S2–S3 | Fifteen additional entrainment points appear in the simulations. The plotting mask for S2 and the selected rows and time window for S3 remain open. The full 72-member regression is supported by all 16 Table 2 coefficients. |
 
 Study-specific assumptions and original source records are listed in [metadata.json](metadata.json).

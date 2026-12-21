@@ -34,8 +34,8 @@
     },
     {
       "path": "docs/PAPER_REVIEW.md",
-      "bytes": 15717,
-      "sha256": "9a9ff946149e0ae4cab4806e5bb43df9641a773ee994456dc01ad918ba84f67b"
+      "bytes": 15919,
+      "sha256": "ed462564cb8c92e850b56d42e8ec629c88b4d1b42123c20dcb393e5079f24f44"
     },
     {
       "path": "docs/hpa_balances.json",
@@ -1218,9 +1218,154 @@
       "sha256": "d23a91caef27f33f1f56796b69f9e4ae9563c74b835a419cb45b78b90f2795a5"
     },
     {
+      "path": "models/lu_2024_temperature_circadian/COMPARISON.md",
+      "bytes": 14875,
+      "sha256": "c773446db3e37978035a1d23bca6681a357e42a2d0ade3d1ede99d3505c81a53"
+    },
+    {
       "path": "models/lu_2024_temperature_circadian/MODEL_CARD.md",
-      "bytes": 8606,
-      "sha256": "0eb14b452f7117069ae3d5b11b9805ba641299142918b2eea650565055e699dc"
+      "bytes": 14785,
+      "sha256": "a8dcec1a5eeeb4031ca7c665049cc75244a1aaf19a3da215c3bb648803c3ebcd"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/comparison/NOTES.md",
+      "bytes": 3263,
+      "sha256": "7421fc8435115b28ce1ed94b62c07e512a1d220ff9d51275d7e187fc39811a71"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/comparison/amplitude.json",
+      "bytes": 12782,
+      "sha256": "633fc5aba326b40b05821fa6ca53c0c7b68679c0fa5635899abf8955ab421b69"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/comparison/average.json",
+      "bytes": 8685,
+      "sha256": "8c2ccf59db41eedc3208250af99db331b9303a5996a256692d5cdb34696c8cc1"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/comparison/calibration.json",
+      "bytes": 2485,
+      "sha256": "314f9a8ed1e1002d11e0166f1bb42a0e0f84ead4fbf4f534a016b63b92652e2f"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/comparison/calibration.py",
+      "bytes": 2236,
+      "sha256": "4df82d6bf6fdd6838ded027739ad7c2702a0bd27341b2e97e0421731a49ee2af"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/comparison/cell.json",
+      "bytes": 17540,
+      "sha256": "0beb525fc7aada301dc8214b6c6a60079d27c6e0aab017a1475a4bc117826451"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/comparison/locking.json",
+      "bytes": 2524,
+      "sha256": "1c306bb4d06284b12bac941a6c18b7565c2988d99eff57c99f8005321c04f5b5"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/comparison/original_figS1.png",
+      "bytes": 91784,
+      "sha256": "0dedf19a60c48bdd446736ac2feb2f4e57395bf809179b36fc0156b11a60a7d3"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/comparison/original_figS2.png",
+      "bytes": 141096,
+      "sha256": "b292a8e842322ea76295eb1e6129d68169115d3a29eadadea035076c654411f8"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/comparison/original_figS3.png",
+      "bytes": 176703,
+      "sha256": "e6d85a71fd1863f726996404555ecc233fcfaa31debdaecf43bf5c1551f49aa6"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/comparison/peaks_12.json",
+      "bytes": 23791,
+      "sha256": "b8cb6651d234b7d194fa41b3f3ac98893c80c2062e76138916381266e19ed881"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/comparison/peaks_20.json",
+      "bytes": 23896,
+      "sha256": "4974400e48634268c00144c7a5f4be25a8720f9eee64f1140893d17f74dd58f9"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/comparison/peaks_3.json",
+      "bytes": 25560,
+      "sha256": "690e230308cdc18bf4b0d08fbcc06b4259952577f231586f4170dbcbe78bfa84"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/comparison/peaks_5.json",
+      "bytes": 23537,
+      "sha256": "30ec258a3e182fbb07005808a0ad21bdc196c9653cd6e59cda83869c07e29239"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/comparison/report.py",
+      "bytes": 6488,
+      "sha256": "fcd380dff5c623dc5986232a9fc0ec9039f07a2fbaa62c7ebdcc1e2a9d918cfb"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/comparison/reset.json",
+      "bytes": 33085,
+      "sha256": "84d7f3e3784999dd8f3e95788f819525900593511a2e090e039787d5a4061294"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/comparison/shifts.json",
+      "bytes": 25125,
+      "sha256": "7a8802df1b73e0756a8aad321b605cd5b4ffffb74e63f6209623e2d81454580a"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/comparison/simulation_fig2.png",
+      "bytes": 37995,
+      "sha256": "0510a61930ceb3083fb2cd6ec63b8fcc2766c915b721e09c5e4dd76aae481ff5"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/comparison/simulation_fig3.png",
+      "bytes": 74100,
+      "sha256": "db89b658acff131dd56cfe376b6bde22f3088448a60d14439eed42e63fd4450c"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/comparison/simulation_fig4.png",
+      "bytes": 34715,
+      "sha256": "a224745a9f68550bb45ee114aa964b31feae96db61c578167f0bd98ee3ca14b6"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/comparison/simulation_fig5.png",
+      "bytes": 72226,
+      "sha256": "b14ab7370db47992bfdcc1f071d3d561e71d728c5cc4548f77272ddeda7b81f3"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/comparison/simulation_fig6.png",
+      "bytes": 24009,
+      "sha256": "975af4490f2a0277de1cc66afaaa4a2854f449e21cc5f67981ed945e85dc523a"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/comparison/simulation_fig7.png",
+      "bytes": 14686,
+      "sha256": "9761b37cad8a5b982c77f05ecab083c479ce17b4b64ab59b4d7db24a563d2eb0"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/comparison/simulation_figA1.png",
+      "bytes": 10450,
+      "sha256": "25c8c408f829d25ce212a01275eeeb49ab86fe51f9dbf4eefb2dc872acc0251e"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/comparison/simulation_figS1.png",
+      "bytes": 24135,
+      "sha256": "668691090b6330f50f267d072750cce611fc311c6061f0c1f11e724a0784dac4"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/comparison/simulation_figS2.png",
+      "bytes": 31607,
+      "sha256": "607a5f792efb8fd827c7aea91bf3ee3b2de5982c14f21513e82e7251a019b904"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/comparison/simulation_figS3.png",
+      "bytes": 42156,
+      "sha256": "810dfc99b9ef209a0aebb52f2ac6b0700cd514c85e802b9d875061413c8f0368"
+    },
+    {
+      "path": "models/lu_2024_temperature_circadian/comparison/synthetic.json",
+      "bytes": 9436,
+      "sha256": "b0b0d987f885ab775d56ea647a1cfa76730843f3f69e976ab626ae37a5f624e3"
     },
     {
       "path": "models/lu_2024_temperature_circadian/interface.json",
@@ -1229,8 +1374,8 @@
     },
     {
       "path": "models/lu_2024_temperature_circadian/metadata.json",
-      "bytes": 6110,
-      "sha256": "5928a169d6caef0057ba25abb91b095d062e9a5c3872ce25bbfef22b9fa51d65"
+      "bytes": 6051,
+      "sha256": "445bf71fe90ebf83dcda11eb729780716b5d5c9fd70be1f5ae7f7e6ab5b28e56"
     },
     {
       "path": "models/lu_2024_temperature_circadian/model.ant",
@@ -1244,8 +1389,8 @@
     },
     {
       "path": "models/lu_2024_temperature_circadian/module.json",
-      "bytes": 3043,
-      "sha256": "0fb0df7ffaa309cbed78769314589b22681a4cddea5dd903b809718618380b26"
+      "bytes": 3037,
+      "sha256": "3267e567ca01e68ac7993f483c99dc96e0300958314f88c906b9ac9dbcf65d2d"
     },
     {
       "path": "models/lu_2024_temperature_circadian/provenance.json",
@@ -3129,8 +3274,8 @@
     },
     {
       "path": "scripts/build_release.py",
-      "bytes": 10739,
-      "sha256": "653a6a085316aeecc0631b0a8494072ee6bcabf26f8f3c65a41467813b248c02"
+      "bytes": 10742,
+      "sha256": "f11548c6cacab4c1875c8ce82e57e4a9ede2365b836d45999f6ef9d074d8a933"
     },
     {
       "path": "scripts/check_clock_balances.py",
