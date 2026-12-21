@@ -20,8 +20,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 13018,
-      "sha256": "3c00cf6ec425423fddbb7e6eab85f71f7fb4b830335e1b963bf935684a02c630"
+      "bytes": 13247,
+      "sha256": "14cff0ccca2c9f753e3b4bd9b54dfb495ebece3f9a78bcda366d034f16891c90"
     },
     {
       "path": "catalog.json",
@@ -3140,13 +3140,13 @@
     },
     {
       "path": "protocols/README.md",
-      "bytes": 1448,
-      "sha256": "aba39becc2f0f96666513f190b7d2b43849987460e93728edf7ecdab9f09d8e6"
+      "bytes": 7549,
+      "sha256": "3abbedc797b173e5eafa76d2f6e89e090ddf65d2e0f657fc513aa93e3ed8ada3"
     },
     {
       "path": "protocols/li_2021_scn_hpa/README.md",
-      "bytes": 1451,
-      "sha256": "ba0362c259f1c201c1d96d7250e72ddfeccf34faa26da70f57ed0f02b142c119"
+      "bytes": 3665,
+      "sha256": "9d179faea55e19a0629a77ac801dfbb4077b172d6af36725fbf1531a6b485b96"
     },
     {
       "path": "protocols/li_2021_scn_hpa/advance/model.ant",
@@ -3200,8 +3200,8 @@
     },
     {
       "path": "protocols/li_2022_scn_hpa/README.md",
-      "bytes": 1268,
-      "sha256": "a288a2cd6563ad6e16b1cc17aee83644686814079eacaf9cb4c4051b9d6708ea"
+      "bytes": 3001,
+      "sha256": "85af21de713154ff27676b4ac26bf471fac6da6ddc1bdc6848a5cac447b2b88e"
     },
     {
       "path": "protocols/li_2022_scn_hpa/check.py",
@@ -3240,8 +3240,8 @@
     },
     {
       "path": "protocols/li_2023_scn_hpa_periphery/README.md",
-      "bytes": 1909,
-      "sha256": "4d5dbb168b65888eb4d3a5456a81a5e2df16bc2a4c308c33eeb20cc8bb0f8943"
+      "bytes": 4124,
+      "sha256": "b9cf6f0a32e07f15cdcb491a87790889a3f59a9f6a39bb86450eecbc8ec8d47e"
     },
     {
       "path": "protocols/li_2023_scn_hpa_periphery/check.py",
@@ -3290,8 +3290,8 @@
     },
     {
       "path": "protocols/li_2024_gcn2_hpa/README.md",
-      "bytes": 1732,
-      "sha256": "1fb59ecae5463faf4673de5b93a43cc7ac5c2cea3c8bac54a10616c544aacd4e"
+      "bytes": 3635,
+      "sha256": "a2135d33fa7039240380f5593dacc5babe9de00285f148293d19eac2292cde40"
     },
     {
       "path": "protocols/li_2024_gcn2_hpa/baseline/model.ant",
@@ -3340,8 +3340,8 @@
     },
     {
       "path": "protocols/lu_2024_temperature_circadian/README.md",
-      "bytes": 1772,
-      "sha256": "870bec665a3af325e076471ccdb8a45687f1b810d45f7a8cf42aee1e6e3e3207"
+      "bytes": 3709,
+      "sha256": "28cdabcea195dfc66acefc2e2e87e478cb103584170eb681f40e539faf688ca1"
     },
     {
       "path": "protocols/lu_2024_temperature_circadian/check.py",
@@ -3390,8 +3390,8 @@
     },
     {
       "path": "protocols/pierre_2017_hepato_hpa_renal/README.md",
-      "bytes": 1545,
-      "sha256": "1400cf8eb5e017c6ae9be6400bc4d8e78169fbc3d9f2b1fe334a39c84a5761bd"
+      "bytes": 3708,
+      "sha256": "fbd6815db9f083c26a5d10443487ba6852b7c878cfaff34ed70d5322edef9834"
     },
     {
       "path": "protocols/pierre_2017_hepato_hpa_renal/autumn/model.ant",
@@ -3435,8 +3435,8 @@
     },
     {
       "path": "protocols/rao_2017_hpa_variability/README.md",
-      "bytes": 1120,
-      "sha256": "95782665229a188e956294dd94cd9e533e1224099f6a58e9ad8551aaa7096faf"
+      "bytes": 5118,
+      "sha256": "3bccd78da975ba353d9b1d174f0924dbab5557481c66b6357f7c93972acc63f9"
     },
     {
       "path": "protocols/rao_2017_hpa_variability/noon_acth/model.ant",
@@ -3460,8 +3460,8 @@
     },
     {
       "path": "protocols/rao_2018_chronopharmacology/README.md",
-      "bytes": 2907,
-      "sha256": "e35ffe562e2862535f05cc4e6e7ec438f9f92930e91d59ce66ed7572618fb4ae"
+      "bytes": 4028,
+      "sha256": "a19ae1c344d3e4a940499276e47a25aeab931058fdb5a642f80b17ca3f4697ea"
     },
     {
       "path": "protocols/rao_2018_chronopharmacology/challenge.py",
@@ -3515,8 +3515,8 @@
     },
     {
       "path": "protocols/rao_2019_allostatic_hpa/README.md",
-      "bytes": 1292,
-      "sha256": "b388a75e13482dbd68863e0b90944e3545f19c0b3427e0b59fb695a943763d86"
+      "bytes": 2434,
+      "sha256": "b3b457a07f41802742fb4d8095d008000625cf1ec1b508f0c11d1ff3af41b4d5"
     },
     {
       "path": "protocols/rao_2019_allostatic_hpa/periodic_clearance/model.ant",
@@ -3530,8 +3530,8 @@
     },
     {
       "path": "protocols/scherholz_2020_sex_chronopharm/README.md",
-      "bytes": 1780,
-      "sha256": "7683b20d0076044fddaadd9adce8e76dc54a56f0a97cc0b915ba9229718f31cb"
+      "bytes": 3930,
+      "sha256": "ebdc4e1a215fac56b4713d2dd2937802948a7995c51df117b597d0f80a52567d"
     },
     {
       "path": "protocols/scherholz_2020_sex_chronopharm/fast/model.ant",

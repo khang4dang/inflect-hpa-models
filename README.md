@@ -2,7 +2,7 @@
 
 Ten HPA-related models from papers by Yannis Androulakis and collaborators are provided as individual modules in Antimony and SBML Level 3 Version 2. Each module pairs a reaction network with its initial conditions, event schedules, and source references.
 
-**[Study protocols](protocols/README.md) · [Original figures and replication results](docs/COMPARISONS.md) · [Verification report](docs/VERIFICATION.md)**
+**[Guide to all 27 study protocols](protocols/README.md) · [Original figures and replication results](docs/COMPARISONS.md) · [Verification report](docs/VERIFICATION.md)**
 
 The [paper-by-paper review](docs/PAPER_REVIEW.md) identifies which equations and parameters came from each article, supplement or author implementation. Each model card includes the comparison, tested protocols and remaining questions.
 
@@ -57,7 +57,7 @@ models/<model_id>/
 
 The [catalog](catalog.json) lists each module’s state and reaction counts. Antimony files contain the editable reactions and kinetic laws. Matching SBML files can be loaded into simulation and network analysis tools. Source citations and protocol details are given in each model card.
 
-The same model IDs are used in the [study protocol folders](protocols/README.md). Each folder lists the experimental inputs and links directly to the paired files.
+The same model IDs are used in the [study protocol folders](protocols/README.md). Each study guide explains the biological question, timing, control and measured outcome for each protocol. The [Rao 2017 worked example](protocols/rao_2017_hpa_variability/README.md#worked-example-for-one-individual) shows how a four-hour corticosterone response is calculated from paired runs.
 
 ```text
 protocols/<model_id>/
