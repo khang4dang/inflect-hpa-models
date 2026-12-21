@@ -113,7 +113,7 @@ Each format passed 286 rate comparisons. The 4,872-hour run included the settlin
 
 [Equations and inputs](../models/li_2024_gcn2_hpa/MODEL_CARD.md#paper-comparison) · [Remaining checks](../models/li_2024_gcn2_hpa/MODEL_CARD.md#remaining-checks)
 
-All 11,894 rates across both 500-cell files and 22 smaller protocols passed under their declared equations. All 22 smaller protocols were simulated for 48 hours. The powered denominator is a reconstruction hypothesis. The supplement and earlier MATLAB code both use the unpowered constant. Feedback is 0.05 in the examples and zero in Table S1.
+All 11,894 rates across both 500-cell files and 22 smaller protocols passed under their declared equations. All 22 smaller protocols were simulated for 48 hours. The [two 500-cell reaction networks](../models/li_2024_gcn2_hpa/COMPARISON.md#full-intervention-check) passed 2,213,814 state comparisons over 48 h, including eight scheduled interventions per formulation. The powered denominator is a reconstruction hypothesis. The supplement and earlier MATLAB code both use the unpowered constant. Feedback is 0.05 in the examples and zero in Table S1.
 
 ## Reproduce the checks
 

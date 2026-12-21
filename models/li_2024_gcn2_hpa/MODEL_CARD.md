@@ -1,5 +1,6 @@
 # Li2024 — Computational modeling of the synergistic role of GCN2 and the HPA axis in regulating the integrated stress response in the central circadian timing system
 
+[Figure and table comparisons](COMPARISON.md)
 The integrated stress response is coupled to the neuronal clock and HPA axis through GCN2 signaling.
 
 Li Y, Lu L, Levy JL, Anthony TG, Androulakis IP. Computational modeling of the synergistic role of GCN2 and the HPA axis in regulating the integrated stress response in the central circadian timing system. Physiological Genomics. 2024;56(8):531–543. [DOI](https://doi.org/10.1152/physiolgenomics.00030.2024).
@@ -15,6 +16,21 @@ The default model contains 500 synthetic neurons with eleven states each and sev
 In both 48-hour examples, the GCN2 pool changes to 20 at hour 12. The stress input rises from 2 to 5 at hour 18 and returns to 2 at hour 21. At hour 24 the eIF2α pool changes to 7.5 and stress returns to 1. At hour 30 light and ATF4 degradation are switched off. At hour 36 neurons are uncoupled and stress returns to 2. Light and self-coupling resume at hour 42. The initial mutual coupling is not restored. Stress returns to 1 at hour 48.
 
 Time is measured in hours. Hormone and receptor variables use the source model’s numerical scales.
+
+## Group records and replication
+
+## Evidence from the study records
+
+The March 2023 notes and Chapter 4 of Yannuo Li’s May 2023 dissertation describe a single neuronal population. Core and shell neurons share the same equations, with local coupling by distance. The uncoupled, self-coupled and mutually coupled experiments differ in which transmitter signals reach each neuron. The reviewed records do not provide the final 500 neuronal positions, cell-specific parameter samples or starting states.
+
+| Question | Study records | Interpretation for replication |
+|---|---|---|
+| How much GCN2 was present? | Dissertation Table A4 gives 20 nM. The [published supplement](https://doi.org/10.6084/m9.figshare.25805098.v1) gives 10 nM in Table S1, row 2. | The nominal published pool is 10 nM. A change to 20 nM doubles it. |
+| What constitutes a knockout? | The March 10 note assigns 10% of nominal to both knockout labels. Dissertation Figure 25 distinguishes half the nominal amount from zero. | With the published pool, the half and full knockouts correspond to 5 and 0 nM. |
+| When was the pool changed? | The March 27 pilot changed the GCN2 pool on day 9 after initial settling. Dissertation Figure 26 tracks how the period changes as oscillations damp in darkness. | The pilot explains why successive peak intervals were followed. Its onset time remains specific to that experiment. |
+| Which clock constants changed? | Table A4 gives 0.30 for PER–CRY formation. Final Table S1, row 23 gives 0.33. Both tables give 2.16 nM³ for Bmal1 activation and an exponent of 3. | The model uses 0.33 before cell variation. The units support adding 2.16 directly to the cube of nuclear PER–CRY in the [published-equation variant](variants/full500/literal_supplement_combined/model.ant). |
+| How was stress scaled? | Dissertation Eq. 7 multiplies CRH production by stress and kp1. Supplementary Eq. 16 adds ks. | With Table S1 values the coefficient multiplying stress is 0.6 × 0.38 = 0.228. A conversion for the coefficient varied in the main article is unspecified. |
+| When was light advanced? | Dissertation Figure 27 describes 20 days on a 12 h light and 12 h dark cycle followed by a six-hour advance on day 21 for the actograms. The waveform panels place the shift at 1,200 h. | The two time references are recorded separately. The 48 h example checks the switching behavior. |
 
 ## Paper comparison
 
@@ -197,13 +213,25 @@ The [extended comparison](../../docs/protocol_checks.json) used the same samplin
 
 Two full 500-cell archived exports passed comparisons for all 5,507 state trajectories, with maximum scaled difference about 2.30e-9. The archived transport checks cover 24 representative full and reduced-network cases.
 
+### Full intervention check
+
+[Both 500-cell formulations](comparison/full.py) were evaluated for 48 hours with the same synthetic neuronal population. The [published equation](variants/full500/literal_supplement_combined/model.ant) uses the unpowered constant. The [default hypothesis](model.ant) raises it to the third power. Regeneration from Antimony reproduced the paired SBML in each case.
+
+The exported reaction expressions and stoichiometry were evaluated against a separate implementation of the equations with tighter integration tolerances. Eight scheduled events changed light, pools, stress, degradation or coupling. All 2,518 event assignments per formulation were included. Each trajectory was sampled every 15 minutes with eight additional pre-event measurements. The [numerical report](comparison/full.json) records the differences divided by one plus the absolute reference value.
+
+| Denominator term | States | State comparisons | Maximum scaled difference |
+|---|---:|---:|---:|
+| k4b | 5,507 | 1,106,907 | 8.80 × 10⁻⁹ |
+| k4b³ | 5,507 | 1,106,907 | 8.65 × 10⁻⁹ |
+
+The 48 h protocol tests the exported interventions. The paper comparisons use the longer experiments described in the [simulation notes](comparison/NOTES.md).
+
 ### Remaining checks
 
 | Check | Why it remains open and what would resolve it |
 |---|---|
-| Full 500-cell intervention trajectory | The current 48-hour comparisons cover all 22 reduced protocols with 40 states each. Both full 5,507-state formulations need all-state comparisons through the combined stress, pool and coupling events. The two archived full-size checks used the earlier implementation. |
 | Clock equation and stress input | The supplement specifies the unpowered constant in Eq. 12. The actual simulation files are needed to identify the form used for each figure. Supplementary Eq. 16 gives an effective coefficient of ks × kp1 = 0.6 × 0.38 = 0.228. The conversion to the single coefficient in main Eq. 12 needs confirmation for the parameter sweep. |
-| Neuronal population and waveforms | The 500-cell population is synthetic. The original neuron parameters, geometry and initial states are needed to match individual traces in Figure 2. Only one of six archived Figure 3 waveform comparisons passed. |
+| Neuronal population and waveforms | The 500-cell population is synthetic. The original neuron parameters, geometry and initial states are needed to match individual traces in Figure 2. Only the knockout under the powered equation passed the Figure 3 waveform check. None of the 300 draws per equation passed the Figure 9 timing screen. |
 | Long-term recurring stress | Of 32 archived 2,400-hour cases, nine failed numerical checks. The other 23 missed the timing target of ZT12 ± 2 hours for the final five peaks. Numerical convergence and agreement with the timing target must be assessed separately. |
 
 Study-specific assumptions and original source records are listed in [metadata.json](metadata.json).

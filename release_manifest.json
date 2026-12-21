@@ -34,8 +34,8 @@
     },
     {
       "path": "docs/PAPER_REVIEW.md",
-      "bytes": 15511,
-      "sha256": "67dcffe1703ef18ac3835d2be6da386d20b6cd3c343ca185cdd9c4eb63ca2d60"
+      "bytes": 15717,
+      "sha256": "9a9ff946149e0ae4cab4806e5bb43df9641a773ee994456dc01ad918ba84f67b"
     },
     {
       "path": "docs/hpa_balances.json",
@@ -848,9 +848,99 @@
       "sha256": "eb3c7d644900267fd0a9acd49cbc181749cadb4cbca7a48becb610f8a6828c30"
     },
     {
+      "path": "models/li_2024_gcn2_hpa/COMPARISON.md",
+      "bytes": 11177,
+      "sha256": "a268d8271e15ac19a487e6433593105242942d09ee52dd953f9cbbebf8a8f5e2"
+    },
+    {
       "path": "models/li_2024_gcn2_hpa/MODEL_CARD.md",
-      "bytes": 16020,
-      "sha256": "5cc520366868fae84fe41c75985681cd38406d5c6d3c62116457831f957c3d62"
+      "bytes": 19482,
+      "sha256": "88dbbbb9008a30f16489826b785aede7fac23289a0ef8e0c7c25782b8c5d24e3"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/comparison/NOTES.md",
+      "bytes": 2678,
+      "sha256": "c2a29ae653db7dc9e85b83514f2637a7dec7d8917f87e691096016cd8c46ccec"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/comparison/cells_inherited.json",
+      "bytes": 57949,
+      "sha256": "c2d4d1422ff883c83bf7818ebb91dad92fc0f14bda503ed981e1020e8e9aa849"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/comparison/cells_literal.json",
+      "bytes": 57984,
+      "sha256": "b9959d4c51baec32acd2222ce740a167e05c75dbc02b17fbe032f062b3750260"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/comparison/experiments.json",
+      "bytes": 38250,
+      "sha256": "248f49fe9a52d12b04e1dfc8e20fd646c540d98c8295bd89d6e314244cfe9764"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/comparison/full.json",
+      "bytes": 1882,
+      "sha256": "b7214a6923cf1af5132c3cc25541633436d354237ab807f4fddc6ccc3d45673a"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/comparison/full.py",
+      "bytes": 11572,
+      "sha256": "ba05a95692e2fd606426574dad12ff7125183723aa919f6861769e5b47c47245"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/comparison/report.py",
+      "bytes": 4880,
+      "sha256": "c23790d992d35b0179eb7cc19fffd7f2caf7073d8a38500a7bf2ec3adf5ab8f4"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/comparison/simulation_fig2.png",
+      "bytes": 45715,
+      "sha256": "02b701da1012465375712ca01496a1dbae73bbea570c90864a3eb508ade8ea26"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/comparison/simulation_fig3.png",
+      "bytes": 23955,
+      "sha256": "816cd82fd41a9d81dae40bdcc864f8b25e02eede91c3c3df503d3b63ecdeac29"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/comparison/simulation_fig4.png",
+      "bytes": 46043,
+      "sha256": "ec537eba117987a38e1a11cc5d08c43d117e4352221c87f76c017b964b451d6e"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/comparison/simulation_fig5.png",
+      "bytes": 20947,
+      "sha256": "c450ebc9de520aeda23f8e1a304e1e028775ca8322e01d803bbdff02870004b0"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/comparison/simulation_fig6.png",
+      "bytes": 64588,
+      "sha256": "e5d0cf765861a355f1eeff140357cb469713682d7b5c8706f3885e3b0e1dd6c2"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/comparison/simulation_fig7.png",
+      "bytes": 15250,
+      "sha256": "b606498ccdc990b530befabe50780be6b2231ecb9b0001240ad260e9b0be0057"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/comparison/simulation_fig8.png",
+      "bytes": 32707,
+      "sha256": "ab6db092dfb8589dada153e21a86469aa85167178c9be7b26607504b261f1d99"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/comparison/simulation_fig9.png",
+      "bytes": 75800,
+      "sha256": "aaa5056b44dfac7f284cf3e25d4bad5980a194423720d0a303b20697c85df3cf"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/comparison/timecourses_inherited.json",
+      "bytes": 29727,
+      "sha256": "74985d8ed559045c0141ef316375810a5e438c24e0dd4504c1f269454dca7dca"
+    },
+    {
+      "path": "models/li_2024_gcn2_hpa/comparison/timecourses_literal.json",
+      "bytes": 29170,
+      "sha256": "a0885db3b3e455ec7363ef841d9185a690f0039d097cd14b76504f74a16a921b"
     },
     {
       "path": "models/li_2024_gcn2_hpa/interface.json",
