@@ -1,0 +1,52 @@
+{
+  "identical_xml": true,
+  "hashes": {
+    "ant": "7cc937da4fefc91bf8dac3f2510da2bf27a20e2b4a677e114ccc8917b940b337",
+    "xml": "1134f2571a7543736eb81d648c32d57596b5179bf0758948965f4e4544f4f775"
+  },
+  "reactions": 29,
+  "species": 18,
+  "rate_rules": 1,
+  "derivatives_per_format": 1900,
+  "max_abs_derivative": 3.552713678800501e-15,
+  "independent_cases": [
+    {
+      "first_dose_h": 2432,
+      "dose": 0.0,
+      "max_scaled_error": 2.803366360828586e-09,
+      "format_max_abs": 0.0
+    },
+    {
+      "first_dose_h": 2432,
+      "dose": 0.1,
+      "max_scaled_error": 2.803366360828586e-09,
+      "format_max_abs": 0.0
+    },
+    {
+      "first_dose_h": 2432,
+      "dose": 1.0,
+      "max_scaled_error": 2.803366360828586e-09,
+      "format_max_abs": 0.0
+    },
+    {
+      "first_dose_h": 2432,
+      "dose": 40.0,
+      "max_scaled_error": 6.738682540171115e-09,
+      "format_max_abs": 0.0
+    },
+    {
+      "first_dose_h": 2400,
+      "dose": 1.0,
+      "max_scaled_error": 2.7921883129473845e-09,
+      "format_max_abs": 0.0
+    }
+  ],
+  "analytical_72h_max_abs": 1.8632650977679077e-10,
+  "first_cycle_archived_pk_rmse": 4.786922753117774e-10,
+  "archived_peak": 0.4130074573272864,
+  "sim_peak": 0.4130074574282285,
+  "simulated_peak_time": 2.7,
+  "archive_peak_time": 2.6999999999999993,
+  "exact_peak_time": 2.6795784090765347,
+  "archive_dose_abscissa": 0.10000000000000142
+}

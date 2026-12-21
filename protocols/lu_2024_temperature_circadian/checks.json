@@ -1,0 +1,40 @@
+{
+  "hours": 6000,
+  "observed_times": 40001,
+  "output_step_h": 0.15,
+  "states": 11,
+  "half_day_events": 500,
+  "onset_h": 2400,
+  "scaled_error_limit": 1e-05,
+  "scope": "Nominal single cell, absolute week, right-hand temperature at switches",
+  "weekly_6_1": {
+    "max_scaled_gap_between_formats": 0.0,
+    "max_scaled_gap_against_LSODA": 3.667467589542413e-08,
+    "max_absolute_gap_against_LSODA": 8.264765005705499e-08,
+    "temperature_mismatches": 0,
+    "event_clock_mismatches": 0,
+    "sbml_errors": 0,
+    "sbml_warnings": 25,
+    "first_normal_day_start_h": 2496
+  },
+  "weekly_5_2": {
+    "max_scaled_gap_between_formats": 0.0,
+    "max_scaled_gap_against_LSODA": 6.446120056157361e-08,
+    "max_absolute_gap_against_LSODA": 1.4540214854363853e-07,
+    "temperature_mismatches": 0,
+    "event_clock_mismatches": 0,
+    "sbml_errors": 0,
+    "sbml_warnings": 25,
+    "first_normal_day_start_h": 2472
+  },
+  "weekly_3_4": {
+    "max_scaled_gap_between_formats": 0.0,
+    "max_scaled_gap_against_LSODA": 6.847246980171499e-07,
+    "max_absolute_gap_against_LSODA": 1.5312983374649036e-06,
+    "temperature_mismatches": 0,
+    "event_clock_mismatches": 0,
+    "sbml_errors": 0,
+    "sbml_warnings": 25,
+    "first_normal_day_start_h": 2424
+  }
+}

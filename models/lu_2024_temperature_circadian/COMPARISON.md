@@ -1,5 +1,7 @@
 # Lu2024 · Paper and replication
 
+[Study protocols](../../protocols/lu_2024_temperature_circadian/README.md) · [All comparisons](../../docs/COMPARISONS.md)
+
 [Model card](MODEL_CARD.md) · [Antimony](model.ant) · [SBML](model.xml) · [Simulation methods](comparison/NOTES.md)
 
 Lu L, Li Y, Schloss R, Androulakis IP. Mathematical modeling of temperature-induced circadian rhythms. Frontiers in Systems Biology. 2024;4:1256398. [DOI](https://doi.org/10.3389/fsysb.2024.1256398).

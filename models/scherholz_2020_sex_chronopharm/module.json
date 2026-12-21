@@ -7,7 +7,9 @@
     "sbml": "model.xml",
     "interface": "interface.json",
     "model_card": "MODEL_CARD.md",
-    "metadata": "metadata.json"
+    "metadata": "metadata.json",
+    "comparison": "COMPARISON.md",
+    "study_protocols": "../../protocols/scherholz_2020_sex_chronopharm/README.md"
   },
   "sha256": {
     "model.ant": "45c025a14e5568ede1473d429ba1b6f0aedcafb401fc4e49091854413e5e291a",
@@ -67,6 +69,11 @@
     "namespace": "scherholz_2020_sex_chronopharm",
     "note": "Modules retain original internal identifiers. Use separate simulator instances; explicit unit, hormone-identity and feedback mappings are required before composition."
   },
+  "study_protocols": [
+    "fast",
+    "iv",
+    "slow"
+  ],
   "reaction_count": 15,
   "reaction_species_count": 8,
   "rate_rule_count": 7

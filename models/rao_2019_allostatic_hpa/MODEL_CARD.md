@@ -1,6 +1,7 @@
 # Rao2019 — Allostatic adaptation and personalized physiological trade-offs in the circadian regulation of the HPA axis: a mathematical modeling approach
 
-[Figure and table comparisons](COMPARISON.md)
+[Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/rao_2019_allostatic_hpa/README.md) · [Default Antimony](model.ant) · [Default SBML](model.xml)
+
 Light and stress protocols are used to examine circadian HPA regulation and allostatic adaptation.
 
 Rao R, Androulakis IP. Allostatic adaptation and personalized physiological trade-offs in the circadian regulation of the HPA axis: A mathematical modeling approach. Scientific Reports. 2019;9:11212. [DOI](https://doi.org/10.1038/s41598-019-47605-7).

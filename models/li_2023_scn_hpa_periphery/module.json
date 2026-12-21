@@ -7,7 +7,9 @@
     "sbml": "model.xml",
     "interface": "interface.json",
     "model_card": "MODEL_CARD.md",
-    "metadata": "metadata.json"
+    "metadata": "metadata.json",
+    "comparison": "COMPARISON.md",
+    "study_protocols": "../../protocols/li_2023_scn_hpa_periphery/README.md"
   },
   "sha256": {
     "model.ant": "f211d47aa7fa244eb4a2f14248753abab3fcac736ad48ac45ce000f7bd88b059",
@@ -67,6 +69,11 @@
     "namespace": "li_2023_scn_hpa_periphery",
     "note": "Modules retain original internal identifiers. Use separate simulator instances; explicit unit, hormone-identity and feedback mappings are required before composition."
   },
+  "study_protocols": [
+    "hill9",
+    "small_hill9",
+    "small_restoration"
+  ],
   "reaction_count": 33022,
   "reaction_species_count": 13411,
   "rate_rule_count": 0

@@ -1,0 +1,50 @@
+{
+  "hours": 61,
+  "interval_h": 0.25,
+  "method": "DOP853",
+  "sbml_rtol": 1e-09,
+  "direct_rtol": 1e-10,
+  "scaled_tolerance": 1e-06,
+  "small_hill9": {
+    "files": {
+      "ant": {
+        "changed_digits": 3,
+        "sha256": "b254d3831445e3812fe7a2482fe536484ac0b9df74f14c46fbda6e6a24e36c31"
+      },
+      "xml": {
+        "changed_digits": 3,
+        "sha256": "ae4a003321a7dea44f5db0eb8b22b05753e1e5bccbf2572c162e1c5d5e7df715"
+      }
+    },
+    "states": 96,
+    "samples": 245,
+    "comparisons": 23520,
+    "max_scaled_gap": 1.2826141519901769e-12,
+    "max_absolute_gap": 2.5932589409194406e-12,
+    "exponent8_vs_9_upstream_max_abs_gap": 7.389644451905042e-13,
+    "exponent8_vs_9_max_abs_ensemble_mRNA_gap": 0.5210219365590192,
+    "time_h_at_max_ensemble_gap": 40.0,
+    "cvode_max_scaled_gap": 4.237150493767465e-08,
+    "max_format_gap": 0.0
+  },
+  "hill9": {
+    "files": {
+      "ant": {
+        "changed_digits": 1000,
+        "sha256": "c61542f2d45b74396069f9b9756244fc9607afe38cf5f6cdef4e270095c48ab1"
+      },
+      "xml": {
+        "changed_digits": 1000,
+        "sha256": "7e076ac74748535167c53852595612f57c4b1f710955d1edc74ddc252347ac4e"
+      }
+    },
+    "states": 13411,
+    "samples": 245,
+    "comparisons": 3285695,
+    "max_scaled_gap": 6.674996895749445e-13,
+    "max_absolute_gap": 1.3495871087343403e-12,
+    "exponent8_vs_9_upstream_max_abs_gap": 5.115907697472721e-13,
+    "exponent8_vs_9_max_abs_ensemble_mRNA_gap": 0.6412822937317357,
+    "time_h_at_max_ensemble_gap": 39.75
+  }
+}

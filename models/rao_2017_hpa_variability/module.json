@@ -7,7 +7,9 @@
     "sbml": "model.xml",
     "interface": "interface.json",
     "model_card": "MODEL_CARD.md",
-    "metadata": "metadata.json"
+    "metadata": "metadata.json",
+    "comparison": "COMPARISON.md",
+    "study_protocols": "../../protocols/rao_2017_hpa_variability/README.md"
   },
   "sha256": {
     "model.ant": "4a3b8f79164ee8779216dc6c7dd078d532d95d1141b0b0a01ce45f55b203b19c",
@@ -62,6 +64,10 @@
     "namespace": "rao_2017_hpa_variability",
     "note": "Modules retain original internal identifiers. Use separate simulator instances; explicit unit, hormone-identity and feedback mappings are required before composition."
   },
+  "study_protocols": [
+    "noon_acth",
+    "noon_stress"
+  ],
   "reaction_count": 28,
   "reaction_species_count": 17,
   "rate_rule_count": 0

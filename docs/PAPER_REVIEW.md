@@ -4,12 +4,14 @@
 
 The printed equations, available supplements and author implementations were compared with the ten HPA-related modules. Each model card identifies the source used for the exported rates, protocol differences and outstanding figure comparisons. Source file checksums are recorded under `paper_review` in each module’s metadata.
 
-**All 125 SBML files passed 46,275 instantaneous rate comparisons** against separate calculations using the interpretations identified below. These files comprise 10 defaults, 114 variants and the small Li2022 example. A successful check means that the stated interpretation was implemented correctly at the tested states. Several papers and author implementations specify different equations.
+**The 125 original SBML files passed 46,275 instantaneous rate comparisons** against separate calculations using the interpretations identified below. These files comprise 10 defaults, 114 variants and the small Li2022 example. A successful check means that the stated interpretation was implemented correctly at the tested states. Several papers and author implementations specify different equations.
+
+The [study protocols](../protocols/README.md) add 27 paired exports across all ten studies. Their [verification report](VERIFICATION.md) records the separate full-network and direct simulator checks.
 
 ## Which files to use
 
 - **Human cortisol** is the meaning of `CORT` in [Rao2018](#rao2018). It denotes corticosterone in the other HPA modules that use this identifier. [Pierre2017](#pierre2017) uses separate central and peripheral cortisol variables.
-- **For Li2024 supplementary Eq. 12**, use the [Antimony](../models/li_2024_gcn2_hpa/variants/full500/literal_supplement_combined/model.ant) or [SBML](../models/li_2024_gcn2_hpa/variants/full500/literal_supplement_combined/model.xml) version with the unpowered constant. Both 500-cell versions include interventions and a feedback override.
+- **For Li2024 supplementary Eq. 12**, use the [Antimony](../models/li_2024_gcn2_hpa/variants/full500/literal_supplement_combined/model.ant) or [SBML](../models/li_2024_gcn2_hpa/variants/full500/literal_supplement_combined/model.xml) version with the unpowered constant. Both intervention versions include a feedback override. The [500-cell nominal baseline](../protocols/li_2024_gcn2_hpa/README.md) uses the unpowered constant and zero feedback from Table S1.
 - **For Li2023**, the [expanded precursor](#li2023) implements the published architecture with equations from related author code. The [supplement and both workbooks](../models/li_2023_scn_hpa_periphery/COMPARISON.md#supplementary-tables) identify differences in feedback, HPA kinetics and the original schedule grid.
 
 ## Numerical evidence

@@ -1,15 +1,17 @@
 # Rao2018 · Paper and replication
 
+[Study protocols](../../protocols/rao_2018_chronopharmacology/README.md) · [All comparisons](../../docs/COMPARISONS.md)
+
 [Model card](MODEL_CARD.md) · [Antimony](model.ant) · [SBML](model.xml) · [Simulation methods](comparison/NOTES.md)
 
 Rao RT, Scherholz ML, Androulakis IP. Modeling the Influence of Chronopharmacological Administration of Synthetic Glucocorticoids on the Hypothalamic-Pituitary-Adrenal Axis. Chronobiology International. 2018;35(12):1619–1636. [DOI](https://doi.org/10.1080/07420528.2018.1498098).
 
 The diurnal IV and oral functions, parameter workspace, dosing driver and final submission figures were compared with the supplement. The driver equilibrates for 2,400 h. Light is on from 06:00 to 18:00. Four stages feed each light and darkness signal. The light denominator is 0.1 + light4² and the clearance multiplier is 1 + 25 dark4². The receptor transcription IC50 is 26.2. Nuclear complexes leave at the full rate and 49% of receptors return.
 
-The [diurnal core in Antimony](../../docs/rao2018/diurnal.ant) and [SBML](../../docs/rao2018/diurnal.xml) implements this configuration with optional daily IV dosing and an independent CRH event. The printed-equation and fitted protocols remain separately identified. Both exports reproduced the 12 nominal Figure 9 responses with a four-hour cortisol area RMSE of 0.0000322. The [challenge test](../../docs/rao2018/challenge.py) also compares an ACTH pulse. Even after fitting its amplitude, the ACTH RMSE was 0.141.
+The [diurnal core in Antimony](../../protocols/rao_2018_chronopharmacology/diurnal/model.ant) and [SBML](../../protocols/rao_2018_chronopharmacology/diurnal/model.xml) implements this configuration with optional daily IV dosing and an independent CRH event. The printed-equation and fitted protocols remain separately identified. Both exports reproduced the 12 nominal Figure 9 responses with a four-hour cortisol area RMSE of 0.0000322. The [challenge test](../../protocols/rao_2018_chronopharmacology/challenge.py) also compares an ACTH pulse. Even after fitting its amplitude, the ACTH RMSE was 0.141.
 
 
-Figures 2–9 and S1–S10 show the earlier H4A fit. The additional Figure 9 panel below tests the independent diurnal configuration. [Supplementary source](https://tandf.figshare.com/articles/journal_contribution/6879830).
+Figures 2–9 and S1–S10 show the earlier H4A fit. Additional simulations use the recovered oral driver in Figures 2 and 4 and the diurnal CRH challenge in Figure 9. [Supplementary source](https://tandf.figshare.com/articles/journal_contribution/6879830).
 
 The March dosing records and the driver specify replacement of the systemic IV amount or oral depot at each dose. The baseline is the preceding dose-aligned day. Daily exposure was integrated at 0.05 h intervals on days 1, 14 and 90. The fast oral maximum at 2.68 h rounds to the 2.70 h grid point. The driver indexes one sample past the maximum, giving the reported 2.75 h. Applying the same offset to the five-stage slow route moves 8.35 to 8.40 h. This last step is inferred.
 
@@ -30,6 +32,12 @@ Fast and slow peaks at 2.68 and 8.33 h compare with 2.75 and 8.4 h reported.
 |---|---|
 | ![Original Figure 2](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0f8a/6292202/5519427d71b1/nihms-1514534-f0002.jpg) | ![Replication Figure 2](comparison/simulation_fig2.png) |
 
+### Fast oral replay from the archived dosing driver
+
+All 48,100 archived fast oral samples, including repeated timestamps, were compared with the [driver replay](../../protocols/rao_2018_chronopharmacology/oral/complete_pk.json). RMSE was 6.29 × 10⁻¹⁰. Omitting the untreated day raised it to 0.01878.
+
+![Fast oral simulation for Figure 2](comparison/simulation_fig2b.png)
+
 ## Figure 3
 
 Daily IV doses from 60 to 228 h. Only the treated and untreated cortisol curves are shown.
@@ -45,6 +53,12 @@ All six amplitude and phase curves passed the digitized comparison. Raw RMS erro
 | Paper | Replication |
 |---|---|
 | ![Original Figure 4](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0f8a/6292202/7209daa68041/nihms-1514534-f0004.jpg) | ![Replication Figure 4](comparison/simulation_fig4.png) |
+
+### Fast oral replay from the archived dosing driver
+
+For the fast oral route, the RMSE in the percentage change in cortisol amplitude was 0.000123 percentage points across [24 dosing hours](../../protocols/rao_2018_chronopharmacology/oral/figure4.json). The maximum absolute difference was 0.000380 percentage points.
+
+![Fast oral simulation for Figure 4](comparison/simulation_fig4b.png)
 
 ## Figure 5
 
@@ -88,7 +102,7 @@ The fitted CRH pulse was 0.505403 model units. Four-hour cortisol responses were
 
 ### Independent test of the nominal challenge
 
-![Diurnal model with a CRH pulse](../../docs/rao2018/nominal.png)
+![Diurnal model with a CRH pulse](comparison/simulation_fig9b.png)
 
 The saved figure uses simulation hours 2000, 2002, …, 2022. Hour 2000 corresponds to 08:00. A separate CRH increment of 0.5 was applied at each time and the matched four-hour control area was subtracted. Treating the first point as midnight increased RMSE to 0.266. The supplement labels the impulse ACTH, while the manuscript describes CRH. The numerical comparison supports CRH. This check covers the nominal series only.
 

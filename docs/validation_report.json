@@ -1,6 +1,6 @@
 {
   "check": "antimony_sbml_export_consistency",
-  "checked_at_utc": "2026-12-17T19:49:33.185622+00:00",
+  "checked_at_utc": "2026-12-21T05:43:34.341009+00:00",
   "status": "pass",
   "passed": 124,
   "total": 124,
@@ -2819,6 +2819,5 @@
         "reactions": 23
       }
     }
-  ],
-  "rao2017_rechecked_at_utc": "2026-12-17T20:25:39.428373+00:00"
+  ]
 }

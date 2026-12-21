@@ -7,7 +7,9 @@
     "sbml": "model.xml",
     "interface": "interface.json",
     "model_card": "MODEL_CARD.md",
-    "metadata": "metadata.json"
+    "metadata": "metadata.json",
+    "comparison": "COMPARISON.md",
+    "study_protocols": "../../protocols/lu_2024_temperature_circadian/README.md"
   },
   "sha256": {
     "model.ant": "7a6c0d95f90894bf2a8a0f81a33a631185bb510454bcb65f87d399c41ec19f0c",
@@ -67,6 +69,11 @@
     "namespace": "lu_2024_temperature_circadian",
     "note": "Modules retain original internal identifiers. Use separate simulator instances; explicit unit, hormone-identity and feedback mappings are required before composition."
   },
+  "study_protocols": [
+    "weekly_3_4",
+    "weekly_5_2",
+    "weekly_6_1"
+  ],
   "reaction_count": 21,
   "reaction_species_count": 9,
   "rate_rule_count": 2

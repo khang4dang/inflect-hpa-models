@@ -1,5 +1,7 @@
 # Li2024 · Paper and replication
 
+[Study protocols](../../protocols/li_2024_gcn2_hpa/README.md) · [All comparisons](../../docs/COMPARISONS.md)
+
 [Model card](MODEL_CARD.md) · [Antimony](model.ant) · [SBML](model.xml) · [Simulation methods](comparison/NOTES.md)
 
 Li Y, Lu L, Levy JL, Anthony TG, Androulakis IP. Computational modeling of the synergistic role of GCN2 and the HPA axis in regulating the integrated stress response in the central circadian timing system. Physiological Genomics. 2024;56(8):531–543. [DOI](https://doi.org/10.1152/physiolgenomics.00030.2024).

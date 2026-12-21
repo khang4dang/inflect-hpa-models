@@ -1,6 +1,7 @@
 # Lu2024 — Mathematical modeling of temperature-induced circadian rhythms
 
-[Figure and table comparisons](COMPARISON.md)
+[Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/lu_2024_temperature_circadian/README.md) · [Default Antimony](model.ant) · [Default SBML](model.xml)
+
 The single-cell model links temperature sensing to the heat-shock response and circadian clock.
 
 Lu L, Li Y, Schloss R, Androulakis IP. Mathematical modeling of temperature-induced circadian rhythms. Frontiers in Systems Biology. 2024;4:1256398. [DOI](https://doi.org/10.3389/fsysb.2024.1256398).

@@ -1,6 +1,7 @@
 # Li2022 — Light-induced synchronization of the SCN coupled oscillators and implications for entraining the HPA axis
 
-[Figure and table comparisons](COMPARISON.md)
+[Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/li_2022_scn_hpa/README.md) · [Default Antimony](model.ant) · [Default SBML](model.xml)
+
 A fixed network of 800 SCN neurons drives the HPA axis through the mean AVP signal from the shell.
 
 Li Y, Androulakis IP. Light-induced synchronization of the SCN coupled oscillators and implications for entraining the HPA axis. Frontiers in Endocrinology. 2022;13:960351. [DOI](https://doi.org/10.3389/fendo.2022.960351).

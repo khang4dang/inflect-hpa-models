@@ -1,0 +1,16 @@
+{
+  "darkness": {
+    "states": 6407,
+    "hours": 49,
+    "samples": 197,
+    "max_scaled_error": 7.912803610808126e-15,
+    "max_absolute_error": 2.2737367544323206e-13
+  },
+  "small_darkness": {
+    "states": 71,
+    "hours": 49,
+    "samples": 197,
+    "max_scaled_error": 2.474610347973637e-15,
+    "max_absolute_error": 5.684341886080802e-14
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "all_archived_samples": 48100,
+  "max_abs": 6.119234619017533e-09,
+  "rmse": 6.290006893065496e-10,
+  "undosed_24h_control_peak": 0.0,
+  "dose_count": 99,
+  "omitting_control_day_rmse": 0.018782980370914477
+}

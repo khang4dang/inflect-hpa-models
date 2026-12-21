@@ -1,6 +1,7 @@
 # Li2023 — SCN–HPA–periphery precursor
 
-[Figure and table comparisons](COMPARISON.md)
+[Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/li_2023_scn_hpa_periphery/README.md) · [Default Antimony](model.ant) · [Default SBML](model.xml)
+
 An implementation based on related author code connects the SCN and HPA axis to a population of peripheral clocks.
 
 Li Y, Androulakis IP. The SCN-HPA-Periphery Circadian Timing System: Mathematical Modeling of Clock Synchronization and the Effects of Photoperiod on Jetlag Adaptation. Journal of Biological Rhythms. 2023;38(6):601–616. [DOI](https://doi.org/10.1177/07487304231188541).

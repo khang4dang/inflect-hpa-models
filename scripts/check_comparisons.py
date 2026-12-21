@@ -33,7 +33,7 @@ def check_links(path):
 def main():
     catalog = json.loads((ROOT/'catalog.json').read_text())['models']
     index = ROOT / 'docs/COMPARISONS.md'
-    for f in (index, ROOT/'README.md', ROOT/'docs/PAPER_REVIEW.md'):
+    for f in (index, ROOT/'README.md', ROOT/'docs/PAPER_REVIEW.md', ROOT/'docs/VERIFICATION.md', ROOT/'protocols/README.md', ROOT/'docs/MODULE_INTERFACE.md'):
         check_links(f)
     if set(PAPERS) != {row['name'] for row in catalog}:
         raise ValueError('Catalog and review inventory differ')
@@ -42,7 +42,7 @@ def main():
         key = row['name']
         folder = ROOT / row['path']
         page = folder / 'COMPARISON.md'
-        for f in (page, folder/'MODEL_CARD.md', *(folder/'comparison').glob('*.md')):
+        for f in (page, folder/'MODEL_CARD.md', ROOT/'protocols'/row['id']/'README.md', *(folder/'comparison').glob('*.md')):
             check_links(f)
         if f"../{row['path']}/COMPARISON.md" not in index.read_text():
             raise ValueError(f'{key} missing from the index')

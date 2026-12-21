@@ -1,5 +1,7 @@
 # Li2022 · Paper and replication
 
+[Study protocols](../../protocols/li_2022_scn_hpa/README.md) · [All comparisons](../../docs/COMPARISONS.md)
+
 [Model card](MODEL_CARD.md) · [Antimony](model.ant) · [SBML](model.xml) · [Simulation methods](comparison/NOTES.md)
 
 Li Y, Androulakis IP. Light-induced synchronization of the SCN coupled oscillators and implications for entraining the HPA axis. Frontiers in Endocrinology. 2022;13:960351. [DOI](https://doi.org/10.3389/fendo.2022.960351).

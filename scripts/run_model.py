@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run one canonical module using the same CLI for Antimony and SBML."""
+"""Run a default model or a named study protocol using the same CLI for Antimony and SBML."""
 import argparse
 import csv
 import json
@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("model_id", help="An id in catalog.json")
+    parser.add_argument("--protocol", help="A study protocol listed for this model in catalog.json")
     parser.add_argument("--format", choices=["antimony", "sbml"], default="sbml")
     parser.add_argument("--duration", type=float, default=24, help="Hours from the exported initial state at time zero")
     parser.add_argument("--points", type=int, default=97)
@@ -25,6 +26,12 @@ def main():
     folder = ROOT / "models" / args.model_id
     module = json.loads((folder / "module.json").read_text())
     maximum = module["schedule"]["max_supported_time_hours"]
+    if args.protocol is not None:
+        if args.protocol not in module["study_protocols"]:
+            parser.error("Unknown study protocol for this model. See catalog.json")
+        folder = ROOT / "protocols" / args.model_id / args.protocol
+        # The finite intervention lists belong to the original defaults.
+        maximum = None
     if maximum is not None and args.duration > maximum:
         parser.error(f"This export supports events only through {maximum} h; regenerate its schedule first")
     import roadrunner
@@ -37,6 +44,7 @@ def main():
     else:
         source = str(folder / "model.xml")
     simulator = roadrunner.RoadRunner(source)
+    simulator.integrator.maximum_num_steps = 1000000
     simulator.integrator.relative_tolerance = 1e-8
     simulator.integrator.absolute_tolerance = 1e-10
     selections = ["time"] + [p["id"] for p in module["outputs"]]

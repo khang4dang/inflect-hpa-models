@@ -1,0 +1,106 @@
+// Rao and colleagues (2018), daily oral replacement of the depot and a single optional CRH pulse.
+model rao2018_oral()
+  unit hour = 3600 second; unit time_unit = hour;
+  compartment system = 1;
+  species light1 in system, light2 in system, light3 in system, light4 in system, dark1 in system, dark2 in system, dark3 in system, dark4 in system, light_effect in system;
+  species CRH in system;
+  species ACTH in system;
+  species CORT in system;
+  species GR_mRNA in system;
+  species GR in system;
+  species GR_bound in system;
+  species GR_bound_N in system;
+  species GC in system, GIT in system;
+  GIT = 0;
+  CRH = 0;
+  ACTH = 0;
+  CORT = 0;
+  GR_mRNA = 25.800000000000001;
+  GR = 540.70000000000005;
+  GR_bound = 0;
+  GR_bound_N = 0;
+  GC = 0;
+  light1 = 0;
+  light2 = 0;
+  light3 = 0;
+  light4 = 0;
+  dark1 = 0;
+  dark2 = 1;
+  dark3 = 1;
+  dark4 = 1;
+  light_effect = 1;
+  kp1 = 0.2864443812255506;
+  Kp1 = 1.4911431227901433;
+  Vd1 = 0.34916011565704164;
+  Kd1 = 4.3875119800207045;
+  kp2 = 0.4333133619212213;
+  Kp2 = 4.766193324758386;
+  Vd2 = 1.0014944511645296;
+  Kd2 = 0.8487514793456011;
+  kp3 = 0.556992859990151;
+  Vd3 = 0.7244995811445261;
+  Kd3 = 0.1807432851289637;
+  ksyn_mrna = 2.8999999999999999;
+  mrna0 = 25.800000000000001;
+  receptor0 = 540.70000000000005;
+  rf = 0.48999999999999999;
+  kre = 0.56999999999999995;
+  kon = 0.00329;
+  kdeg_receptor = 0.057200000000000001;
+  kT = 0.63;
+  ka = 0.41999999999999998;
+  ke = 0.33000000000000002;
+  kt_pk = 1;
+  IC50 = 26.199999999999999;
+  kt_light = 0.92000000000000004;
+  kus = 1;
+  KM = 0.31622776601683794;
+  hill = 2;
+  kdeg_effect = 0.92000000000000004;
+  keff = 25;
+  light_signal = 0;
+
+  // Biological processes
+  CRH_production: => CRH; kp1*Kp1/(Kp1+GR_bound_N);
+  CRH_clearance: CRH =>; Vd1*CRH*(1-light_effect/(1+light_effect))/(Kd1+CRH);
+  ACTH_production: => ACTH; kp2*Kp2*CRH/(Kp2+GR_bound_N);
+  ACTH_clearance: ACTH =>; Vd2*ACTH/(Kd2+ACTH);
+  CORT_production: => CORT; kp3*ACTH;
+  CORT_clearance: CORT =>; Vd3*CORT/(Kd3+CORT);
+  GR_transcription: => GR_mRNA; ksyn_mrna*(1-GR_bound_N/(IC50+GR_bound_N));
+  GR_mRNA_degradation: GR_mRNA =>; 0.112403101*GR_mRNA;
+  GR_translation: => GR; 1.19876124*GR_mRNA;
+  GR_degradation: GR =>; kdeg_receptor*GR;
+  GR_CORT_binding: GR => GR_bound; kon*CORT*GR;
+  GR_GC_binding: GR => GR_bound; kon*GC*GR;
+  GR_nuclear_translocation: GR_bound => GR_bound_N; kT*GR_bound;
+  GR_recycling: GR_bound_N => GR; rf*kre*GR_bound_N;
+  GR_unrecycled_loss: GR_bound_N =>; (1-rf)*kre*GR_bound_N;
+  GC_absorption: GIT => GC; ka*GIT;
+  GC_elimination: GC =>; ke*GC;
+
+  // Signal dynamics and inactive protocol states
+  // The fourth stage controls the light effect.
+  light_entry: => light1; kt_light*light_signal;
+  light_transfer_1_2: light1 => light2; kt_light*light1;
+  light_transfer_2_3: light2 => light3; kt_light*light2;
+  light_transfer_3_4: light3 => light4; kt_light*light3;
+  light_exit: light4 =>; kt_light*light4;
+  dark_entry: => dark1; kt_light*(1-light_signal);
+  dark_transfer_1_2: dark1 => dark2; kt_light*dark1;
+  dark_transfer_2_3: dark2 => dark3; kt_light*dark2;
+  dark_transfer_3_4: dark3 => dark4; kt_light*dark3;
+  dark_exit: dark4 =>; kt_light*dark4;
+  light_effect_production: => light_effect; kus*light4^hill/(KM^hill+light4^hill);
+  light_effect_clearance: light_effect =>; kdeg_effect*light_effect*(1+keff*dark4^2);
+
+  dose_time = 2424; dose = 1;
+  oral_dose: at(time>=dose_time): GIT=dose, dose_time=dose_time+24;
+  next_on = 6; next_off = 18;
+  pulse_hour = 1e9; pulse_amount = 0.5;
+  daylight: at(time>=next_on): light_signal=1, next_on=next_on+24;
+  night: at(time>=next_off): light_signal=0, next_off=next_off+24;
+  stimulus: at(time>=pulse_hour): CRH=CRH+pulse_amount;
+  CORT_AUC' = CORT;
+  CORT_AUC = 0;
+end

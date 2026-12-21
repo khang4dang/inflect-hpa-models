@@ -11,8 +11,8 @@ model=(source/'model.ant').read_text()
 for coupling in ('addition','clearance','constant'):
     text=model
     if coupling=='clearance':
-        text=text.replace('k2*CRH/(k3+CRH)','k2*CRH*(1+0.1*(1+sin(2*pi*time/24)))/(k3+CRH)')
-        text=text.replace('CRH_external_drive: => CRH; 0.1*(1+sin(2*pi*time/24));','')
+        pair=source.parents[4]/'protocols'/source.parents[2].name/'periodic_clearance'
+        text=(pair/'model.ant').read_text()
     elif coupling=='constant':
         text=text.replace('pi*time/24','pi*1/24')
     antimony.clearPreviousLoads()
@@ -22,6 +22,12 @@ for coupling in ('addition','clearance','constant'):
     runner.integrator.absolute_tolerance=1e-11
     result=np.asarray(runner.simulate(0,2400,120001,selections=['time','CORT']))
     assert np.isfinite(result).all()
+    if coupling=='clearance':
+        exported=roadrunner.RoadRunner(str(pair/'model.xml'))
+        exported.integrator.relative_tolerance=1e-9
+        exported.integrator.absolute_tolerance=1e-11
+        check=np.asarray(exported.simulate(0,2400,120001,selections=['time','CORT']))
+        np.testing.assert_allclose(result,check,atol=1e-9,rtol=1e-9)
     peaks=find_peaks(result[:,1],prominence=.001)[0]
     intervals=np.diff(result[peaks[-9:],0])
     passed=len(intervals)==8 and np.max(abs(intervals-24))<.05

@@ -1,0 +1,68 @@
+model lu2024_weekly_3_4()
+  unit hour = 3600 second;
+  compartment cell = 1;
+  cell has dimensionless;
+  species mPerCry in cell, PerCry in cell, nucPerCry in cell, mBmal1 in cell, Bmal1 in cell, nucBmal1 in cell, ClockBmal1 in cell, actHSF1 in cell, indHSP in cell, TS1 in cell, TS2 in cell;
+  mPerCry = 1;
+  PerCry = 1;
+  nucPerCry = 1;
+  mBmal1 = 1;
+  Bmal1 = 1;
+  nucBmal1 = 1;
+  ClockBmal1 = 1;
+  actHSF1 = 1;
+  indHSP = 1;
+  TS1 = 1;
+  TS2 = 1;
+  mPerCry has dimensionless;
+  PerCry has dimensionless;
+  nucPerCry has dimensionless;
+  mBmal1 has dimensionless;
+  Bmal1 has dimensionless;
+  nucBmal1 has dimensionless;
+  ClockBmal1 has dimensionless;
+  actHSF1 has dimensionless;
+  indHSP has dimensionless;
+  TS1 has dimensionless;
+  TS2 has dimensionless;
+
+  // Biological processes
+  mPerCry_transcription: => mPerCry; 9*(ClockBmal1+0.01)/(1+(nucPerCry/0.56)^8+ClockBmal1+0.01)*(1+39.9689*actHSF1/(1.0723+actHSF1+indHSP/ClockBmal1));
+  mPerCry_decay: mPerCry =>; 0.12*mPerCry;
+  mBmal1_transcription: => mBmal1; 3.6*nucPerCry^3/(2.16^3+nucPerCry^3);
+  mBmal1_decay: mBmal1 =>; 0.75*mBmal1;
+  PerCry_translation: => PerCry; 0.3*mPerCry^2;
+  PerCry_nuclear_import: PerCry => nucPerCry; 0.24*PerCry;
+  PerCry_nuclear_export: nucPerCry => PerCry; 0.02*nucPerCry;
+  Bmal1_translation: => Bmal1; 0.24*mBmal1;
+  Bmal1_nuclear_import: Bmal1 => nucBmal1; 0.45*Bmal1;
+  Bmal1_nuclear_export: nucBmal1 => Bmal1; 0.06*nucBmal1;
+  ClockBmal1_formation: nucBmal1 => ClockBmal1; 0.09*nucBmal1;
+  ClockBmal1_dissociation: ClockBmal1 => nucBmal1; 0.003*ClockBmal1;
+  PerCry_degradation: PerCry =>; 0.05*PerCry;
+  nucPerCry_degradation: nucPerCry =>; 0.12*nucPerCry;
+  Bmal1_degradation: Bmal1 =>; 0.06*Bmal1;
+  nucBmal1_degradation: nucBmal1 =>; 0.12*nucBmal1;
+  ClockBmal1_degradation: ClockBmal1 =>; 0.09*ClockBmal1;
+  actHSF1_activation: => actHSF1; 0.3343*(20.8923-actHSF1)*(1+27.1731*TS2/(3.6760+TS2))/indHSP;
+  actHSF1_deactivation: actHSF1 =>; 20.6516*actHSF1;
+  indHSP_synthesis: => indHSP; 8.7180*actHSF1/indHSP;
+  indHSP_degradation: indHSP =>; 2.3686*indHSP;
+
+  // Signal dynamics and inactive protocol states
+  TS1' = 0.13*37+0.65*(T-37)-0.65*TS1;
+  TS2' = 8*(TS1/20)^3/(1+(TS1/20)^3)-0.45*TS2;
+
+  var T = 38.5;
+  var next_switch = 12;
+  T has dimensionless;
+  next_switch has hour;
+  // Lu et al. 2024, Figure 7. Nominal cell, 3 reversed and 4 normal days.
+  // The week starts at hour 0. At 2,400 h the week is already two days old.
+  // Switch values are the right-hand limits of the source square waves.
+  reversed_days = 3;
+  reversed_days has dimensionless;
+  temperature_switch: at (time >= next_switch), t0=false: T = 37 + piecewise(1.5, next_switch - 24*floor(next_switch/24) < 12, -1.5) * piecewise(-1, next_switch >= 2400 && next_switch - 168*floor(next_switch/168) < 24*reversed_days, 1), next_switch = next_switch+12;
+// Match model-wide units already declared in paired SBML.
+time_unit=hour; substance=dimensionless; extent=dimensionless;
+end

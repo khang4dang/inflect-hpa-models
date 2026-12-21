@@ -1,0 +1,22 @@
+{
+  "module": "li_2022_scn_hpa/examples/small",
+  "status": "pass",
+  "issues": [],
+  "warnings": [],
+  "sha256": {
+    "antimony": "d0141066c0167c801dae1e2544c96b186d6117903782ca9b23f156bcca4e3b35",
+    "sbml": "bf2053b3518a34c86b7e3bdb48ebc47917f1cd8ee4b9cb3a64299d25e07ff0f7"
+  },
+  "sbml_diagnostics": {
+    "antimony": [],
+    "sbml": []
+  },
+  "model_id": "li2022_scn_hpa_fixed_ld12_small",
+  "counts": {
+    "species": 71,
+    "parameters": 22,
+    "rules": 15,
+    "events": 1,
+    "reactions": 174
+  }
+}

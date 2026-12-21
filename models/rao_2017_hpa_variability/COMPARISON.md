@@ -1,5 +1,7 @@
 # Rao and Androulakis (2017) · Paper and replication
 
+[Study protocols](../../protocols/rao_2017_hpa_variability/README.md) · [All comparisons](../../docs/COMPARISONS.md)
+
 [Article and supplement](https://doi.org/10.1210/en.2017-00544) · [Model card](MODEL_CARD.md) · [Run the replication](#run-the-replication) · [Numerical results](comparison/results.json)
 
 **Paper** — Main figures 1–13 from [Rao and Androulakis (2017)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5695828/) are displayed directly from PubMed Central. Figures S1–S3 are cropped from the authors’ final supplementary figure PDFs. The original artwork is excluded from the repository’s Apache license. Figures © 2017 Endocrine Society. Table values are transcribed from the paper and supplement.

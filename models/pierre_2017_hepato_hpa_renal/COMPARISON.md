@@ -1,5 +1,7 @@
 # Pierre2017 · Paper and replication
 
+[Study protocols](../../protocols/pierre_2017_hepato_hpa_renal/README.md) · [All comparisons](../../docs/COMPARISONS.md)
+
 [Model card](MODEL_CARD.md) · [Antimony](model.ant) · [SBML](model.xml) · [Simulation methods](comparison/NOTES.md)
 
 Pierre K, Schlesinger N, Androulakis IP. The Hepato-Hypothalamic-Pituitary-Adrenal-Renal Axis: Mathematical Modeling of Cortisol’s Production, Metabolism, and Seasonal Variation. Journal of Biological Rhythms. 2017;32(5):469–484. [DOI](https://doi.org/10.1177/0748730417729929).

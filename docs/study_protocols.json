@@ -1,0 +1,817 @@
+{
+  "status": "pass",
+  "pairs": 27,
+  "trajectory_tolerance": 1e-07,
+  "protocols": [
+    {
+      "module": "li_2021_scn_hpa/advance",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "929651e097d82694e103cf69a2b17257267c085ed20f90f2ce61837efcbe6975",
+        "sbml": "89c27a7a11b417b14d9908c641ea1f3020fb1f10b4bd5176968839f9851d65b3"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "li2021_scn_hpa_advance",
+      "counts": {
+        "species": 23,
+        "parameters": 23,
+        "rules": 0,
+        "events": 1,
+        "reactions": 59
+      },
+      "rate_rules": [],
+      "states": 23,
+      "trajectory": {
+        "hours": 2880,
+        "samples": 11521,
+        "max_scaled_difference": 0.0,
+        "overrides": {}
+      }
+    },
+    {
+      "module": "li_2021_scn_hpa/day200",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "ab0c459ec04f362b246c58432214eb80a638ee1bf9b459721ce6acd21f46bb26",
+        "sbml": "b7f6b5832121fe2d47835e504f21c482b1f7b020841a45c9df8e4605095b603d"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "li2021_scn_hpa_day200",
+      "counts": {
+        "species": 23,
+        "parameters": 23,
+        "rules": 0,
+        "events": 1,
+        "reactions": 59
+      },
+      "rate_rules": [],
+      "states": 23,
+      "trajectory": {
+        "hours": 7200,
+        "samples": 28801,
+        "max_scaled_difference": 0.0,
+        "overrides": {}
+      }
+    },
+    {
+      "module": "li_2021_scn_hpa/transient",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "6a50a2b26f13a425a1371f643c11446ce378ede5079ef43862487058eee9eb74",
+        "sbml": "ded5b193848f85e75290bf695bb8ef7403258b8ff1521c39acfbbb5b1a1e3f1e"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "li2021_scn_hpa_transient",
+      "counts": {
+        "species": 23,
+        "parameters": 23,
+        "rules": 0,
+        "events": 1,
+        "reactions": 59
+      },
+      "rate_rules": [],
+      "states": 23,
+      "trajectory": {
+        "hours": 2880,
+        "samples": 11521,
+        "max_scaled_difference": 0.0,
+        "overrides": {}
+      }
+    },
+    {
+      "module": "li_2021_scn_hpa/weekly",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "90354b868363463cceea01d76e3a349c58b1560c9ffef8f734a3b0ae506316b2",
+        "sbml": "e295cd399259868dcbf29f6e4a0b4e863bc6346c30ce0771931e65cf003ff7dd"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "li2021_scn_hpa_weekly",
+      "counts": {
+        "species": 23,
+        "parameters": 23,
+        "rules": 0,
+        "events": 1,
+        "reactions": 59
+      },
+      "rate_rules": [],
+      "states": 23,
+      "trajectory": {
+        "hours": 2880,
+        "samples": 11521,
+        "max_scaled_difference": 0.0,
+        "overrides": {}
+      }
+    },
+    {
+      "module": "li_2022_scn_hpa/darkness",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "b2d9f54fed600a8ed544e0e81ffcc69c895372c23bf5bd5ae90e6970ac602251",
+        "sbml": "555ab04d3744901ffdc1bd44facb74302eae7aaeef59947a0862e7f19b5d59d8"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "li2022_scn_hpa_fixed_dd",
+      "counts": {
+        "species": 6407,
+        "parameters": 1408,
+        "rules": 1401,
+        "events": 1,
+        "reactions": 16014
+      },
+      "rate_rules": [],
+      "states": 6407,
+      "full_network_check": "li_2022_scn_hpa/checks.json"
+    },
+    {
+      "module": "li_2022_scn_hpa/small_darkness",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "d7fcac2348d7abfa1bc30ad073dbf842b1c096c1c46c6cccce38e664bd1df9bc",
+        "sbml": "898f9c438cec96160c669b23d89a168ea119d3ee730bddbaaa806b5516a5206f"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "li2022_scn_hpa_fixed_dd_small",
+      "counts": {
+        "species": 71,
+        "parameters": 22,
+        "rules": 15,
+        "events": 1,
+        "reactions": 174
+      },
+      "rate_rules": [],
+      "states": 71,
+      "trajectory": {
+        "hours": 49,
+        "samples": 197,
+        "max_scaled_difference": 0.0,
+        "overrides": {}
+      }
+    },
+    {
+      "module": "li_2023_scn_hpa_periphery/hill9",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "c61542f2d45b74396069f9b9756244fc9607afe38cf5f6cdef4e270095c48ab1",
+        "sbml": "7e076ac74748535167c53852595612f57c4b1f710955d1edc74ddc252347ac4e"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "li2023_adjacent_author_precursor",
+      "counts": {
+        "species": 13411,
+        "parameters": 1408,
+        "rules": 1401,
+        "events": 1,
+        "reactions": 33022
+      },
+      "rate_rules": [],
+      "states": 13411,
+      "full_network_check": "li_2023_scn_hpa_periphery/checks.json"
+    },
+    {
+      "module": "li_2023_scn_hpa_periphery/small_hill9",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "b254d3831445e3812fe7a2482fe536484ac0b9df74f14c46fbda6e6a24e36c31",
+        "sbml": "ae4a003321a7dea44f5db0eb8b22b05753e1e5bccbf2572c162e1c5d5e7df715"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "li2023_adjacent_author_precursor",
+      "counts": {
+        "species": 96,
+        "parameters": 22,
+        "rules": 15,
+        "events": 1,
+        "reactions": 233
+      },
+      "rate_rules": [],
+      "states": 96,
+      "trajectory": {
+        "hours": 61,
+        "samples": 245,
+        "max_scaled_difference": 0.0,
+        "overrides": {}
+      }
+    },
+    {
+      "module": "li_2023_scn_hpa_periphery/small_restoration",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "bb685631e20c7ac22033c2f64e660c751900b11ad32ede36f8c2cce59f95ed2d",
+        "sbml": "ecf06be9698be9f7c4a51490e5b8de0c8ae49debaac2169bde29fd4ca9a17905"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "li2023_small_restoration",
+      "counts": {
+        "species": 96,
+        "parameters": 23,
+        "rules": 15,
+        "events": 3,
+        "reactions": 233
+      },
+      "rate_rules": [],
+      "states": 96,
+      "trajectory": {
+        "hours": 1704,
+        "samples": 6817,
+        "max_scaled_difference": 0.0,
+        "overrides": {}
+      }
+    },
+    {
+      "module": "li_2024_gcn2_hpa/baseline",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "e7cf8f5487a770fac7de9b55e32b9eab1ad864335ba4a70407fd1bb74d21d429",
+        "sbml": "873867e517a460d0f4f4d6bf8f320e8f904eca93bd38ac5596cde959810afc74"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "li2024_baseline",
+      "counts": {
+        "species": 5507,
+        "parameters": 20030,
+        "rules": 501,
+        "events": 1,
+        "reactions": 13013
+      },
+      "rate_rules": [],
+      "states": 5507,
+      "full_network_check": "li_2024_gcn2_hpa/checks.json"
+    },
+    {
+      "module": "li_2024_gcn2_hpa/dd_stress",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "70ee5457d79f8d4b9cc50f1690c3c84cf6c5ba2a3d9255ea88276c256420ae23",
+        "sbml": "fac302582f1072fb4cb858f03375c63f3c06654b61857f607127ec7637324273"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "li2024_dd_stress",
+      "counts": {
+        "species": 40,
+        "parameters": 152,
+        "rules": 4,
+        "events": 2,
+        "reactions": 91
+      },
+      "rate_rules": [],
+      "states": 40,
+      "trajectory": {
+        "hours": 48,
+        "samples": 193,
+        "max_scaled_difference": 0.0,
+        "overrides": {}
+      }
+    },
+    {
+      "module": "li_2024_gcn2_hpa/small_baseline",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "2238611f0ac26f9105de0ea2bdf9f6f14209332f1fecbe1a097d6c026b3c4de6",
+        "sbml": "0bac2a82618b7d56c6d8c489504fc129a4f52cebe35c751558886df54beab529"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "li2024_small_baseline",
+      "counts": {
+        "species": 40,
+        "parameters": 150,
+        "rules": 4,
+        "events": 1,
+        "reactions": 91
+      },
+      "rate_rules": [],
+      "states": 40,
+      "trajectory": {
+        "hours": 48,
+        "samples": 193,
+        "max_scaled_difference": 0.0,
+        "overrides": {}
+      }
+    },
+    {
+      "module": "lu_2024_temperature_circadian/weekly_3_4",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "3a7416b82c26bf580fbce96490a71c3043ca34dc252098db63265f8c8c51ab76",
+        "sbml": "7f5cd3d5c46395fdf79c7aee1227233761b2e33848c8b62eb54d2663d087566e"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "lu2024_weekly_3_4",
+      "counts": {
+        "species": 11,
+        "parameters": 3,
+        "rules": 2,
+        "events": 1,
+        "reactions": 21
+      },
+      "rate_rules": [
+        "TS1",
+        "TS2"
+      ],
+      "states": 11,
+      "trajectory": {
+        "hours": 6000,
+        "samples": 24001,
+        "max_scaled_difference": 0.0,
+        "overrides": {}
+      }
+    },
+    {
+      "module": "lu_2024_temperature_circadian/weekly_5_2",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "bed3e25584106ec342ac5aa0958be2a4716b90f52dbfbbcf182e28f0068c7d62",
+        "sbml": "19ea733bfd8944ba239653006631b4d405fa2a10c1dd2f244df5aa1be204c7c6"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "lu2024_weekly_5_2",
+      "counts": {
+        "species": 11,
+        "parameters": 3,
+        "rules": 2,
+        "events": 1,
+        "reactions": 21
+      },
+      "rate_rules": [
+        "TS1",
+        "TS2"
+      ],
+      "states": 11,
+      "trajectory": {
+        "hours": 6000,
+        "samples": 24001,
+        "max_scaled_difference": 0.0,
+        "overrides": {}
+      }
+    },
+    {
+      "module": "lu_2024_temperature_circadian/weekly_6_1",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "ecc71f1629141e02fc3086e0e8f6a5ad90a43bf3d36f17709e48b7c10c60cc6f",
+        "sbml": "f970340f178c1370871ce618ca2083d54b64cbfb9cec95086ee3bb6f1ea9efa6"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "lu2024_weekly_6_1",
+      "counts": {
+        "species": 11,
+        "parameters": 3,
+        "rules": 2,
+        "events": 1,
+        "reactions": 21
+      },
+      "rate_rules": [
+        "TS1",
+        "TS2"
+      ],
+      "states": 11,
+      "trajectory": {
+        "hours": 6000,
+        "samples": 24001,
+        "max_scaled_difference": 0.0,
+        "overrides": {}
+      }
+    },
+    {
+      "module": "pierre_2017_hepato_hpa_renal/autumn",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "bdeae19db9366a8f290e4ef11608c156a173d82c0db84fb141e1181fa382eeac",
+        "sbml": "b0e1d985c9fd62685ea84e064639131da894c9cf4f240f6217ee4edbfd9eb5d3"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "pierre2017_autumn",
+      "counts": {
+        "species": 32,
+        "parameters": 131,
+        "rules": 11,
+        "events": 2,
+        "reactions": 71
+      },
+      "rate_rules": [],
+      "states": 32,
+      "trajectory": {
+        "hours": 72,
+        "samples": 289,
+        "max_scaled_difference": 0.0,
+        "overrides": {}
+      }
+    },
+    {
+      "module": "pierre_2017_hepato_hpa_renal/spring_hsd1_off",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "f18cc70d7999a54d64160bd70671ac21d3d23757dc6e1346b5675f307d041a3c",
+        "sbml": "22e76d3bb611b5ed5ee98cfd530b171f708933c7c2e1794a3e52607d0f917136"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "pierre2017_spring_hsd1_off",
+      "counts": {
+        "species": 32,
+        "parameters": 131,
+        "rules": 11,
+        "events": 2,
+        "reactions": 71
+      },
+      "rate_rules": [],
+      "states": 32,
+      "trajectory": {
+        "hours": 72,
+        "samples": 289,
+        "max_scaled_difference": 0.0,
+        "overrides": {}
+      }
+    },
+    {
+      "module": "pierre_2017_hepato_hpa_renal/summer",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "46d1686bacf5af426e2dbb603871de480b380356b3b4313c310e69ef613f3707",
+        "sbml": "91096883ec53a549dcc34c4412f36c3633323d1250ac1ab541cfbae7248de8f9"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "pierre2017_summer",
+      "counts": {
+        "species": 32,
+        "parameters": 131,
+        "rules": 11,
+        "events": 2,
+        "reactions": 71
+      },
+      "rate_rules": [],
+      "states": 32,
+      "trajectory": {
+        "hours": 72,
+        "samples": 289,
+        "max_scaled_difference": 0.0,
+        "overrides": {}
+      }
+    },
+    {
+      "module": "pierre_2017_hepato_hpa_renal/winter",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "b22c7fa2dfd432254a980fd8a8832377c45ce36df39adb94c9619194de01b3eb",
+        "sbml": "d58cb763f32f3e1969b45065e6f4119a44aa4a0bf071e6def7adf3fff7bea0d9"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "pierre2017_winter",
+      "counts": {
+        "species": 32,
+        "parameters": 131,
+        "rules": 11,
+        "events": 2,
+        "reactions": 71
+      },
+      "rate_rules": [],
+      "states": 32,
+      "trajectory": {
+        "hours": 72,
+        "samples": 289,
+        "max_scaled_difference": 0.0,
+        "overrides": {}
+      }
+    },
+    {
+      "module": "rao_2017_hpa_variability/noon_acth",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "32eec171c644c55e9928066312a0b4115b6591379d27395f6b87a5868a3dc4c2",
+        "sbml": "30b372d80cc386f4747e8b8d6b769e87d1e768ce245ec81834d19c7dc224c542"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "rao2017_noon_acth",
+      "counts": {
+        "species": 17,
+        "parameters": 38,
+        "rules": 0,
+        "events": 6,
+        "reactions": 28
+      },
+      "rate_rules": [],
+      "states": 17,
+      "trajectory": {
+        "hours": 4824,
+        "samples": 19297,
+        "max_scaled_difference": 0.0,
+        "overrides": {}
+      }
+    },
+    {
+      "module": "rao_2017_hpa_variability/noon_stress",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "1fddfdef9853ac280dbce43731a16e33cb409e9bec38f5bcc0e0bc0bdb17be6a",
+        "sbml": "73d4ab7c9187b43619bc17e9157177bf218a2c4131c7c9a361b1968ca8f80121"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "rao2017_noon_stress",
+      "counts": {
+        "species": 17,
+        "parameters": 38,
+        "rules": 0,
+        "events": 6,
+        "reactions": 28
+      },
+      "rate_rules": [],
+      "states": 17,
+      "trajectory": {
+        "hours": 4824,
+        "samples": 19297,
+        "max_scaled_difference": 0.0,
+        "overrides": {}
+      }
+    },
+    {
+      "module": "rao_2018_chronopharmacology/diurnal",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "035ba067d75a378460ae921b25ce84e50355902a1becfe38765bd8a2cbc84f25",
+        "sbml": "1a0a28727d0944a8c850026ba1a407982830df53961a8e9628e04a01ce57eb3d"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "rao2018_diurnal",
+      "counts": {
+        "species": 17,
+        "parameters": 37,
+        "rules": 1,
+        "events": 4,
+        "reactions": 28
+      },
+      "rate_rules": [
+        "CORT_AUC"
+      ],
+      "states": 18,
+      "trajectory": {
+        "hours": 2028,
+        "samples": 8113,
+        "max_scaled_difference": 0.0,
+        "overrides": {
+          "pulse_hour": 2000
+        }
+      }
+    },
+    {
+      "module": "rao_2018_chronopharmacology/oral",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "7cc937da4fefc91bf8dac3f2510da2bf27a20e2b4a677e114ccc8917b940b337",
+        "sbml": "1134f2571a7543736eb81d648c32d57596b5179bf0758948965f4e4544f4f775"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "rao2018_oral",
+      "counts": {
+        "species": 18,
+        "parameters": 37,
+        "rules": 1,
+        "events": 4,
+        "reactions": 29
+      },
+      "rate_rules": [
+        "CORT_AUC"
+      ],
+      "states": 19,
+      "trajectory": {
+        "hours": 2472,
+        "samples": 9889,
+        "max_scaled_difference": 0.0,
+        "overrides": {}
+      }
+    },
+    {
+      "module": "rao_2019_allostatic_hpa/periodic_clearance",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "7f67dd7ae9f012206ab1bd846ae29c23fa589976f3cbe2cb95a710b68da5ec33",
+        "sbml": "01235276d96ee18678396473f4ace26ad79d39074bebd208903f99bdd0bde9d6"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "rao2019_periodic_clearance",
+      "counts": {
+        "species": 7,
+        "parameters": 71,
+        "rules": 0,
+        "events": 0,
+        "reactions": 15
+      },
+      "rate_rules": [],
+      "states": 7,
+      "trajectory": {
+        "hours": 2400,
+        "samples": 9601,
+        "max_scaled_difference": 0.0,
+        "overrides": {}
+      }
+    },
+    {
+      "module": "scherholz_2020_sex_chronopharm/fast",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "3b0fbd8cac2b4467ad6eaffe0f5eb11085d0263d29709fd3db282b70eef75664",
+        "sbml": "f6d523367a8ebf3ef56e0bc21f7687abd63e67b4796eebc0c50f531af959d4dd"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "scherholz2020_archive_fast",
+      "counts": {
+        "species": 19,
+        "parameters": 37,
+        "rules": 0,
+        "events": 3,
+        "reactions": 30
+      },
+      "rate_rules": [],
+      "states": 19,
+      "trajectory": {
+        "hours": 4800,
+        "samples": 19201,
+        "max_scaled_difference": 0.0,
+        "overrides": {}
+      }
+    },
+    {
+      "module": "scherholz_2020_sex_chronopharm/iv",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "23c197a7f92c4960c81dd1f1eab026260eedf2d3ef8454fbf5c20f06edaa675d",
+        "sbml": "222ab2c2f566203c2944ce4726022c7c4a252bbe8e92a7ec2f3ac917bea965e4"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "scherholz2020_archive_iv",
+      "counts": {
+        "species": 18,
+        "parameters": 37,
+        "rules": 0,
+        "events": 3,
+        "reactions": 29
+      },
+      "rate_rules": [],
+      "states": 18,
+      "trajectory": {
+        "hours": 4800,
+        "samples": 19201,
+        "max_scaled_difference": 0.0,
+        "overrides": {}
+      }
+    },
+    {
+      "module": "scherholz_2020_sex_chronopharm/slow",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "7d91587a81740462f46e65e61e29cdbf8b6a7dc1ffb0c06cda92de60c5e75e48",
+        "sbml": "87f350ddd518b62688b9d42b875ddc91b9622f8c3c11ccd82b31335515f0312b"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "scherholz2020_archive_slow",
+      "counts": {
+        "species": 24,
+        "parameters": 37,
+        "rules": 0,
+        "events": 3,
+        "reactions": 37
+      },
+      "rate_rules": [],
+      "states": 24,
+      "trajectory": {
+        "hours": 4800,
+        "samples": 19201,
+        "max_scaled_difference": 0.0,
+        "overrides": {}
+      }
+    }
+  ]
+}

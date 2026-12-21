@@ -1,6 +1,7 @@
 # Li2021 — Light entrainment of the SCN circadian clock and implications for personalized alterations of corticosterone rhythms in shift work and jet lag
 
-[Figure and table comparisons](COMPARISON.md)
+[Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/li_2021_scn_hpa/README.md) · [Default Antimony](model.ant) · [Default SBML](model.xml)
+
 The SCN core and shell oscillators are coupled to the HPA axis through AVP.
 
 Li Y, Androulakis IP. Light entrainment of the SCN circadian clock and implications for personalized alterations of corticosterone rhythms in shift work and jet lag. Scientific Reports. 2021;11:17929. [DOI](https://doi.org/10.1038/s41598-021-97019-7).
@@ -37,12 +38,12 @@ The notes support tracking cumulative peak shifts in Figure 10. The peak pairing
 
 | Schedule | Reaction model | Check |
 |---|---|---|
-| 6 h advance after 100 days | [Antimony](../../docs/li21/advance.ant) · [SBML](../../docs/li21/advance.xml) | Independent DOP853 trajectory over 120 days |
-| 6 h advance after 200 days | [Antimony](../../docs/li21/day200.ant) · [SBML](../../docs/li21/day200.xml) | 300 days, with CORT peaks at 06:00 throughout the final 21 days |
-| 8 days inverted after 100 days | [Antimony](../../docs/li21/transient.ant) · [SBML](../../docs/li21/transient.xml) | Switch back to the initial schedule at hour 2,592 |
-| 2 inverted and 5 normal days per week after 75 days | [Antimony](../../docs/li21/weekly.ant) · [SBML](../../docs/li21/weekly.xml) | Inversion begins at hour 1,800 |
+| 6 h advance after 100 days | [Antimony](../../protocols/li_2021_scn_hpa/advance/model.ant) · [SBML](../../protocols/li_2021_scn_hpa/advance/model.xml) | Independent DOP853 trajectory over 120 days |
+| 6 h advance after 200 days | [Antimony](../../protocols/li_2021_scn_hpa/day200/model.ant) · [SBML](../../protocols/li_2021_scn_hpa/day200/model.xml) | 300 days, with CORT peaks at 06:00 throughout the final 21 days |
+| 8 days inverted after 100 days | [Antimony](../../protocols/li_2021_scn_hpa/transient/model.ant) · [SBML](../../protocols/li_2021_scn_hpa/transient/model.xml) | Switch back to the initial schedule at hour 2,592 |
+| 2 inverted and 5 normal days per week after 75 days | [Antimony](../../protocols/li_2021_scn_hpa/weekly/model.ant) · [SBML](../../protocols/li_2021_scn_hpa/weekly/model.xml) | Inversion begins at hour 1,800 |
 
-The [schedule check](../../docs/li21/check.py) verified the light state every 15 minutes. Both formats returned identical values for all 23 states in all four protocols. Across all four DOP853 checks the largest absolute difference divided by 1 + absolute reference value was below 4.21 × 10⁻⁷. Each 120-day run used 11,521 samples and the 300-day run used 28,801. The [daily peaks](../../docs/li21/check.json) describe the nominal parameter set. These checks do not assign a recovery time to the full cohort.
+The [schedule check](../../protocols/li_2021_scn_hpa/check.py) verified the light state every 15 minutes. Both formats returned identical values for all 23 states in all four protocols. Across all four DOP853 checks the largest absolute difference divided by 1 + absolute reference value was below 4.21 × 10⁻⁷. Each 120-day run used 11,521 samples and the 300-day run used 28,801. The [daily peaks](../../protocols/li_2021_scn_hpa/check.json) describe the nominal parameter set. These checks do not assign a recovery time to the full cohort.
 
 ## Paper comparison
 

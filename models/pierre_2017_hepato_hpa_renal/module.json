@@ -7,7 +7,9 @@
     "sbml": "model.xml",
     "interface": "interface.json",
     "model_card": "MODEL_CARD.md",
-    "metadata": "metadata.json"
+    "metadata": "metadata.json",
+    "comparison": "COMPARISON.md",
+    "study_protocols": "../../protocols/pierre_2017_hepato_hpa_renal/README.md"
   },
   "sha256": {
     "model.ant": "454622815c97f821637b37f1ec5ed8592c846efa64a4e660ad85490f9bd8d167",
@@ -67,6 +69,12 @@
     "namespace": "pierre_2017_hepato_hpa_renal",
     "note": "Modules retain original internal identifiers. Use separate simulator instances; explicit unit, hormone-identity and feedback mappings are required before composition."
   },
+  "study_protocols": [
+    "autumn",
+    "spring_hsd1_off",
+    "summer",
+    "winter"
+  ],
   "reaction_count": 71,
   "reaction_species_count": 32,
   "rate_rule_count": 0

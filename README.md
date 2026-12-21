@@ -2,7 +2,7 @@
 
 Ten HPA-related models from papers by Yannis Androulakis and collaborators are provided as individual modules in Antimony and SBML Level 3 Version 2. Each module pairs a reaction network with its initial conditions, event schedules, and source references.
 
-**[Compare original figures and tables with the replication results for all ten papers](docs/COMPARISONS.md)**
+**[Study protocols](protocols/README.md) · [Original figures and replication results](docs/COMPARISONS.md) · [Verification report](docs/VERIFICATION.md)**
 
 The [paper-by-paper review](docs/PAPER_REVIEW.md) identifies which equations and parameters came from each article, supplement or author implementation. Each model card includes the comparison, tested protocols and remaining questions.
 
@@ -23,20 +23,20 @@ The simulator combines the reaction rates using their stoichiometry. In Rao2017,
 
 Select a count to open the corresponding list. The verification section in each model card records completed checks, remaining comparisons and the evidence needed to resolve them. For large networks, the cell index links to the full identifier lists.
 
-| Model | States | Reactions | Rate rules | Default model and protocol |
-|---|---:|---:|---:|---|
-| [Rao2017](models/rao_2017_hpa_variability/MODEL_CARD.md) | [17](models/rao_2017_hpa_variability/MODEL_CARD.md#states) | [28](models/rao_2017_hpa_variability/MODEL_CARD.md#reactions) | [0](models/rao_2017_hpa_variability/MODEL_CARD.md#rate-rules) | Four-stage light and dark transit, partial receptor recycling and optional ACTH and stress pulses |
-| [Rao2018](models/rao_2018_chronopharmacology/MODEL_CARD.md) | [21](models/rao_2018_chronopharmacology/MODEL_CARD.md#states) | [15](models/rao_2018_chronopharmacology/MODEL_CARD.md#reactions) | [13](models/rao_2018_chronopharmacology/MODEL_CARD.md#rate-rules) | HPA/pharmacology, H3R IV zero-drug reference with a 72-hour schedule |
-| [Rao2019](models/rao_2019_allostatic_hpa/MODEL_CARD.md) | [17](models/rao_2019_allostatic_hpa/MODEL_CARD.md#states) | [14](models/rao_2019_allostatic_hpa/MODEL_CARD.md#reactions) | [10](models/rao_2019_allostatic_hpa/MODEL_CARD.md#rate-rules) | Allostatic HPA dynamics, grid1 author-law reference with a 120-hour schedule |
-| [Scherholz2020](models/scherholz_2020_sex_chronopharm/MODEL_CARD.md) | [15](models/scherholz_2020_sex_chronopharm/MODEL_CARD.md#states) | [15](models/scherholz_2020_sex_chronopharm/MODEL_CARD.md#reactions) | [7](models/scherholz_2020_sex_chronopharm/MODEL_CARD.md#rate-rules) | HPA/pharmacology, B3 IV zero-drug reference |
-| [Pierre2017](models/pierre_2017_hepato_hpa_renal/MODEL_CARD.md) | [32](models/pierre_2017_hepato_hpa_renal/MODEL_CARD.md#states) | [71](models/pierre_2017_hepato_hpa_renal/MODEL_CARD.md#reactions) | [0](models/pierre_2017_hepato_hpa_renal/MODEL_CARD.md#rate-rules) | Hepato-HPA-renal model with spring photoperiod |
-| [Li2021](models/li_2021_scn_hpa/MODEL_CARD.md) | [23](models/li_2021_scn_hpa/MODEL_CARD.md#states) | [59](models/li_2021_scn_hpa/MODEL_CARD.md#reactions) | [0](models/li_2021_scn_hpa/MODEL_CARD.md#rate-rules) | Coupled SCN and HPA dynamics |
-| [Li2022](models/li_2022_scn_hpa/MODEL_CARD.md) | [6,407](models/li_2022_scn_hpa/MODEL_CARD.md#states) | [16,014](models/li_2022_scn_hpa/MODEL_CARD.md#reactions) | [0](models/li_2022_scn_hpa/MODEL_CARD.md#rate-rules) | Fixed 800-neuron SCN network coupled to the HPA axis |
-| [Li2023](models/li_2023_scn_hpa_periphery/MODEL_CARD.md) | [13,411](models/li_2023_scn_hpa_periphery/MODEL_CARD.md#states) | [33,022](models/li_2023_scn_hpa_periphery/MODEL_CARD.md#reactions) | [0](models/li_2023_scn_hpa_periphery/MODEL_CARD.md#rate-rules) | SCN, HPA and peripheral clocks expanded from related author code |
-| [Lu2024](models/lu_2024_temperature_circadian/MODEL_CARD.md) | [11](models/lu_2024_temperature_circadian/MODEL_CARD.md#states) | [21](models/lu_2024_temperature_circadian/MODEL_CARD.md#reactions) | [2](models/lu_2024_temperature_circadian/MODEL_CARD.md#rate-rules) | Single-cell temperature, heat-shock, and circadian dynamics |
-| [Li2024](models/li_2024_gcn2_hpa/MODEL_CARD.md) | [5,507](models/li_2024_gcn2_hpa/MODEL_CARD.md#states) | [13,013](models/li_2024_gcn2_hpa/MODEL_CARD.md#reactions) | [0](models/li_2024_gcn2_hpa/MODEL_CARD.md#rate-rules) | 500-cell GCN2/HPA intervention test with a powered denominator. [Supplementary Eq. 12 variant](models/li_2024_gcn2_hpa/MODEL_CARD.md#paper-comparison) |
+| Model | States | Reactions | Rate rules | Default model and protocol | Study protocols |
+|---|---:|---:|---:|---|---:|
+| [Rao2017](models/rao_2017_hpa_variability/MODEL_CARD.md) | [17](models/rao_2017_hpa_variability/MODEL_CARD.md#states) | [28](models/rao_2017_hpa_variability/MODEL_CARD.md#reactions) | [0](models/rao_2017_hpa_variability/MODEL_CARD.md#rate-rules) | Four-stage light and dark transit, partial receptor recycling and optional ACTH and stress pulses | [2 pairs](protocols/rao_2017_hpa_variability/README.md) |
+| [Rao2018](models/rao_2018_chronopharmacology/MODEL_CARD.md) | [21](models/rao_2018_chronopharmacology/MODEL_CARD.md#states) | [15](models/rao_2018_chronopharmacology/MODEL_CARD.md#reactions) | [13](models/rao_2018_chronopharmacology/MODEL_CARD.md#rate-rules) | HPA/pharmacology, H3R IV zero-drug reference with a 72-hour schedule | [2 pairs](protocols/rao_2018_chronopharmacology/README.md) |
+| [Rao2019](models/rao_2019_allostatic_hpa/MODEL_CARD.md) | [17](models/rao_2019_allostatic_hpa/MODEL_CARD.md#states) | [14](models/rao_2019_allostatic_hpa/MODEL_CARD.md#reactions) | [10](models/rao_2019_allostatic_hpa/MODEL_CARD.md#rate-rules) | Allostatic HPA dynamics, grid1 author-law reference with a 120-hour schedule | [1 pair](protocols/rao_2019_allostatic_hpa/README.md) |
+| [Scherholz2020](models/scherholz_2020_sex_chronopharm/MODEL_CARD.md) | [15](models/scherholz_2020_sex_chronopharm/MODEL_CARD.md#states) | [15](models/scherholz_2020_sex_chronopharm/MODEL_CARD.md#reactions) | [7](models/scherholz_2020_sex_chronopharm/MODEL_CARD.md#rate-rules) | HPA/pharmacology, B3 IV zero-drug reference | [3 pairs](protocols/scherholz_2020_sex_chronopharm/README.md) |
+| [Pierre2017](models/pierre_2017_hepato_hpa_renal/MODEL_CARD.md) | [32](models/pierre_2017_hepato_hpa_renal/MODEL_CARD.md#states) | [71](models/pierre_2017_hepato_hpa_renal/MODEL_CARD.md#reactions) | [0](models/pierre_2017_hepato_hpa_renal/MODEL_CARD.md#rate-rules) | Hepato-HPA-renal model with spring photoperiod | [4 pairs](protocols/pierre_2017_hepato_hpa_renal/README.md) |
+| [Li2021](models/li_2021_scn_hpa/MODEL_CARD.md) | [23](models/li_2021_scn_hpa/MODEL_CARD.md#states) | [59](models/li_2021_scn_hpa/MODEL_CARD.md#reactions) | [0](models/li_2021_scn_hpa/MODEL_CARD.md#rate-rules) | Coupled SCN and HPA dynamics | [4 pairs](protocols/li_2021_scn_hpa/README.md) |
+| [Li2022](models/li_2022_scn_hpa/MODEL_CARD.md) | [6,407](models/li_2022_scn_hpa/MODEL_CARD.md#states) | [16,014](models/li_2022_scn_hpa/MODEL_CARD.md#reactions) | [0](models/li_2022_scn_hpa/MODEL_CARD.md#rate-rules) | Fixed 800-neuron SCN network coupled to the HPA axis | [2 pairs](protocols/li_2022_scn_hpa/README.md) |
+| [Li2023](models/li_2023_scn_hpa_periphery/MODEL_CARD.md) | [13,411](models/li_2023_scn_hpa_periphery/MODEL_CARD.md#states) | [33,022](models/li_2023_scn_hpa_periphery/MODEL_CARD.md#reactions) | [0](models/li_2023_scn_hpa_periphery/MODEL_CARD.md#rate-rules) | SCN, HPA and peripheral clocks expanded from related author code | [3 pairs](protocols/li_2023_scn_hpa_periphery/README.md) |
+| [Lu2024](models/lu_2024_temperature_circadian/MODEL_CARD.md) | [11](models/lu_2024_temperature_circadian/MODEL_CARD.md#states) | [21](models/lu_2024_temperature_circadian/MODEL_CARD.md#reactions) | [2](models/lu_2024_temperature_circadian/MODEL_CARD.md#rate-rules) | Single-cell temperature, heat-shock, and circadian dynamics | [3 pairs](protocols/lu_2024_temperature_circadian/README.md) |
+| [Li2024](models/li_2024_gcn2_hpa/MODEL_CARD.md) | [5,507](models/li_2024_gcn2_hpa/MODEL_CARD.md#states) | [13,013](models/li_2024_gcn2_hpa/MODEL_CARD.md#reactions) | [0](models/li_2024_gcn2_hpa/MODEL_CARD.md#rate-rules) | 500-cell GCN2/HPA intervention test with a powered denominator. [Supplementary Eq. 12 variant](models/li_2024_gcn2_hpa/MODEL_CARD.md#paper-comparison) | [3 pairs](protocols/li_2024_gcn2_hpa/README.md) |
 
-The collection contains 124 paired Antimony/SBML exports across the ten default models and their protocol variants. Li2022 also includes a small-network example.
+The collection contains **152 matched Antimony and SBML pairs** across ten defaults, 114 earlier variants, the Li 2022 small-network example and 27 study protocols. The table counts describe the defaults. Each study protocol lists its own counts, inputs and verification window.
 
 ## Files
 
@@ -49,11 +49,22 @@ models/<model_id>/
   metadata.json   # citation, model details, and verification records
   MODEL_CARD.md   # model description and protocol
   provenance.json
+  COMPARISON.md   # original figures, tables and replication results
+  comparison/     # simulated results and plotting scripts
   variants/       # additional protocols, where available
   inventory/      # complete per-cell IDs for large networks
 ```
 
 The [catalog](catalog.json) lists each module’s state and reaction counts. Antimony files contain the editable reactions and kinetic laws. Matching SBML files can be loaded into simulation and network analysis tools. Source citations and protocol details are given in each model card.
+
+The same model IDs are used in the [study protocol folders](protocols/README.md). Each folder lists the experimental inputs and links directly to the paired files.
+
+```text
+protocols/<model_id>/
+  README.md
+  <protocol>/model.ant
+  <protocol>/model.xml
+```
 
 ## Run a model
 
@@ -66,13 +77,20 @@ python3.12 -m venv .venv
 .venv/bin/python scripts/run_model.py rao_2017_hpa_variability --format antimony --duration 24 --output outputs/rao2017_antimony.csv
 ```
 
+To run a study protocol, add its name as shown below. The Rao 2018 fast oral schedule begins dosing after a 2,400 h settling interval and one untreated day.
+
+```bash
+.venv/bin/python scripts/run_model.py rao_2018_chronopharmacology --protocol oral --format sbml --duration 2472 --points 9889 --output oral_sbml.csv
+.venv/bin/python scripts/run_model.py rao_2018_chronopharmacology --protocol oral --format antimony --duration 2472 --points 9889 --output oral_antimony.csv
+```
+
 The runner accepts every model ID in `catalog.json`, starts from the exported initial state at time zero, and writes the selected outputs to CSV. It checks the requested duration against finite event schedules. Large network models require more compilation time and memory than the Rao2017 example.
 
 The [module interface](docs/MODULE_INTERFACE.md) describes state identifiers, units, and coupling conventions. Time is in hours. Variables retain the numerical scales of each source model.
 
 ## Verification
 
-[Independent rate checks](docs/PAPER_REVIEW.md#numerical-evidence) cover all ten models. The [extended simulations](docs/protocol_checks.json) cover 126 scenarios across 120 default and variant exports. Full-size network checks cover instantaneous rates, with time courses tested on reduced networks.
+[Independent rate checks](docs/PAPER_REVIEW.md#numerical-evidence) cover all ten models. The [extended simulations](docs/protocol_checks.json) cover 126 scenarios across 120 default and variant exports. The [verification report](docs/VERIFICATION.md) includes the full-size network trajectories, event checks, and results for all 27 study protocols.
 
 The [export checks](docs/validation_report.json) compare reaction participants, modifiers, kinetic laws, initial values, rules, and events in both formats. The [balance checks](docs/process_comparison.json) use [independent equations](scripts/check_rao2017.py) for the updated Rao2017 default. The earlier Rao2017 variants and other exports are compared with the [original rate-rule implementation](https://github.com/khang4dang/inflect-hpa-models/tree/dc571b4bda1428f08ae628699222a7a0134e0bdf). The [trajectory checks](docs/smoke_report.json) compare all states of the seven smaller default models over 24 hours and five additional protocols over 48 to 72 hours.
 
@@ -91,6 +109,8 @@ git worktree add --detach ../hpa-reference dc571b4bda1428f08ae628699222a7a0134e0
 .venv/bin/python scripts/compare_processes.py --reference ../hpa-reference --output docs/process_comparison.json
 .venv/bin/python scripts/smoke_models.py --reference ../hpa-reference --output docs/smoke_report.json
 .venv/bin/python scripts/check_protocols.py --reference ../hpa-reference --output docs/protocol_checks.json
+.venv/bin/python scripts/check_study_protocols.py
+.venv/bin/python scripts/check_comparisons.py
 .venv/bin/python -m unittest discover -s tests -v
 ```
 

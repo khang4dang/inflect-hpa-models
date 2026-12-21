@@ -1,0 +1,149 @@
+{
+  "hours": 48,
+  "method": "DOP853",
+  "sbml_rtol": 1e-09,
+  "direct_rtol": 1e-11,
+  "output_interval_h": 0.25,
+  "scaled_tolerance": 1e-06,
+  "small_baseline": {
+    "neurons": 3,
+    "states": 40,
+    "reactions": 91,
+    "feedback": 0.0,
+    "antimony_sha256": "2238611f0ac26f9105de0ea2bdf9f6f14209332f1fecbe1a097d6c026b3c4de6",
+    "sbml_sha256": "0bac2a82618b7d56c6d8c489504fc129a4f52cebe35c751558886df54beab529",
+    "schedule_hour_light_stress": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        12,
+        0,
+        1
+      ],
+      [
+        24,
+        1,
+        1
+      ],
+      [
+        36,
+        0,
+        1
+      ],
+      [
+        48,
+        1,
+        1
+      ]
+    ],
+    "trigger_times_h": [
+      12,
+      24,
+      36,
+      48
+    ],
+    "quarter_hour_samples": 193,
+    "extra_segment_endpoints": 4,
+    "comparisons": 7880,
+    "max_absolute_gap": 5.133416136615665e-09,
+    "max_scaled_gap": 2.4984817074742625e-09,
+    "max_scaled_rate_gap": 6.456484371640614e-11,
+    "min_sample": 0.0,
+    "max_format_gap": 0.0,
+    "cvode_max_scaled_gap": 8.167159286554317e-09
+  },
+  "dd_stress": {
+    "neurons": 3,
+    "states": 40,
+    "reactions": 91,
+    "feedback": 0.05,
+    "antimony_sha256": "70ee5457d79f8d4b9cc50f1690c3c84cf6c5ba2a3d9255ea88276c256420ae23",
+    "sbml_sha256": "fac302582f1072fb4cb858f03375c63f3c06654b61857f607127ec7637324273",
+    "schedule_hour_light_stress": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        18,
+        0,
+        5
+      ],
+      [
+        21,
+        0,
+        1
+      ],
+      [
+        48,
+        0,
+        1
+      ]
+    ],
+    "trigger_times_h": [
+      18,
+      21
+    ],
+    "quarter_hour_samples": 193,
+    "extra_segment_endpoints": 3,
+    "comparisons": 7840,
+    "max_absolute_gap": 4.657636942795307e-09,
+    "max_scaled_gap": 2.2551021851799084e-09,
+    "max_scaled_rate_gap": 3.152224915913513e-11,
+    "min_sample": 0.0,
+    "max_format_gap": 0.0,
+    "cvode_max_scaled_gap": 4.164933257469934e-09
+  },
+  "baseline": {
+    "neurons": 500,
+    "states": 5507,
+    "reactions": 13013,
+    "feedback": 0.0,
+    "antimony_sha256": "e7cf8f5487a770fac7de9b55e32b9eab1ad864335ba4a70407fd1bb74d21d429",
+    "sbml_sha256": "873867e517a460d0f4f4d6bf8f320e8f904eca93bd38ac5596cde959810afc74",
+    "schedule_hour_light_stress": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        12,
+        0,
+        1
+      ],
+      [
+        24,
+        1,
+        1
+      ],
+      [
+        36,
+        0,
+        1
+      ],
+      [
+        48,
+        1,
+        1
+      ]
+    ],
+    "trigger_times_h": [
+      12,
+      24,
+      36,
+      48
+    ],
+    "quarter_hour_samples": 193,
+    "extra_segment_endpoints": 4,
+    "comparisons": 1084879,
+    "max_absolute_gap": 2.065082993496503e-09,
+    "max_scaled_gap": 1.0050837725915067e-09,
+    "max_scaled_rate_gap": 7.440506888543216e-11,
+    "min_sample": 0.0
+  }
+}

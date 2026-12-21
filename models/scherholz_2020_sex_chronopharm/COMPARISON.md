@@ -1,5 +1,7 @@
 # Scherholz2020 · Paper and replication
 
+[Study protocols](../../protocols/scherholz_2020_sex_chronopharm/README.md) · [All comparisons](../../docs/COMPARISONS.md)
+
 [Model card](MODEL_CARD.md) · [Antimony](model.ant) · [SBML](model.xml) · [Simulation methods](comparison/NOTES.md)
 
 Scherholz ML, Rao RT, Androulakis IP. Modeling inter-sex and inter-individual variability in response to chronopharmacological administration of synthetic glucocorticoids. Chronobiology International. 2020;37(2):281–296. Online 2019. [DOI](https://doi.org/10.1080/07420528.2019.1660357).
@@ -25,18 +27,18 @@ Each of the four panels in Figure 6 and four in S2 contains the same 100 paramet
 
 Receptor translocation uses the bound complex. The nuclear pool is cleared at the full recycling rate and 49% returns to the free pool. Four light stages and the fourth of five dark stages regulate clearance with a factor of 1 + 25 dark4². These settings differ from the printed-equation examples. The first-day concentrations are zero for CRH, ACTH, CORT and both complexes.
 
-The three new Antimony and SBML pairs passed at two dosing times on the example triple. For the population replay, 50 male and 50 female triples in the April and July nominal selections matched exactly as sets. The largest individual baseline RMSE across all three routes was 0.0000867 over 240 samples per individual. The full replay covers 1,800 trajectories across six administration times and three routes. At 28 of 36 settings the amplitude and peak shifts matched Figure 5 within 0.01 percentage points and 0.01 hours, respectively.
+The three new Antimony and SBML pairs passed at two dosing times on the example triple. For the population replay, 50 male and 50 female triples in the April and July nominal selections matched exactly as sets. The largest individual baseline RMSE across all three routes was 0.0000866 over 240 samples per individual. The full replay covers 1,800 trajectories across six administration times and three routes. At 28 of 36 settings the amplitude and peak shifts matched Figure 5 within 0.01 percentage points and 0.01 hours, respectively.
 
 
 ### Recovered dosing models
 
 | Daily regimen | Antimony | SBML |
 |---|---|---|
-| Bolus | [IV](../../docs/scherholz20/iv.ant) | [IV](../../docs/scherholz20/iv.xml) |
-| Immediate release | [Oral](../../docs/scherholz20/fast.ant) | [Oral](../../docs/scherholz20/fast.xml) |
-| Controlled release | [Oral](../../docs/scherholz20/slow.ant) | [Oral](../../docs/scherholz20/slow.xml) |
+| Bolus | [IV](../../protocols/scherholz_2020_sex_chronopharm/iv/model.ant) | [IV](../../protocols/scherholz_2020_sex_chronopharm/iv/model.xml) |
+| Immediate release | [Oral](../../protocols/scherholz_2020_sex_chronopharm/fast/model.ant) | [Oral](../../protocols/scherholz_2020_sex_chronopharm/fast/model.xml) |
+| Controlled release | [Oral](../../protocols/scherholz_2020_sex_chronopharm/slow/model.ant) | [Oral](../../protocols/scherholz_2020_sex_chronopharm/slow/model.xml) |
 
-The [replay script](../../docs/scherholz20/replay.py) verifies each export pair at 08:00 and 20:00. To replay the selected groups, supply a folder with male.npz and female.npz using the [baseline input layout](../../scripts/check_rao2017_individuals.py). The latest population profiles are included under Figure 5. The earlier screen is shown separately throughout. It yielded only nine nominal and six high-stress male cases under the plotted bounds.
+The [replay script](../../protocols/scherholz_2020_sex_chronopharm/replay.py) verifies each export pair at 08:00 and 20:00. To replay the selected groups, supply a folder with male.npz and female.npz using the [baseline input layout](../../scripts/check_rao2017_individuals.py). The latest population profiles are included under Figure 5. The earlier screen is shown separately throughout. It yielded only nine nominal and six high-stress male cases under the plotted bounds.
 
 
 The paper panels use original artwork. The simulation panels show results from the replication code. Original artwork retains its source licensing.
@@ -81,13 +83,13 @@ The three routes were evaluated over six clock times. One fast and one slow oral
 
 ![Daily mean CORT by route and clock](comparison/simulation_fig4b.png)
 
-[Mean profiles](../../docs/scherholz20/population.json) · [Plot code](../../docs/scherholz20/plot.py)
+[Mean profiles](../../protocols/scherholz_2020_sex_chronopharm/population.json) · [Plot code](../../protocols/scherholz_2020_sex_chronopharm/plot.py)
 
 ### Repeated dosing in the recovered population
 
 ![Mean of individual CORT responses at all six clock times](comparison/simulation_fig5b.png)
 
-The [individual analysis](../../docs/scherholz20/individual.py) used all 50 selected male and 50 selected female parameter sets. For each of the three administration routes and six clock hours, a new run was started from the same untreated initial state. The 1,800 unit-dose simulations used the recovered SBML equations. Results are available as [population summaries](../../docs/scherholz20/individual.json).
+The [individual analysis](../../protocols/scherholz_2020_sex_chronopharm/individual.py) used all 50 selected male and 50 selected female parameter sets. For each of the three administration routes and six clock hours, a new run was started from the same untreated initial state. The 1,800 unit-dose simulations used the recovered SBML equations. Results are available as [population summaries](../../protocols/scherholz_2020_sex_chronopharm/individual.json).
 
 Each pre-dose day began at hour 2,328. Each treated day began at hour 4,776. Daily CORT was sampled every 0.1 h. Relative amplitude was calculated per individual as 100 × (treated range / untreated range − 1). The change in peak clock time was wrapped to [−12, 12) h. Individual changes were averaged within each sex. Bands show one population standard deviation. Gray shading shows darkness.
 

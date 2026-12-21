@@ -14,7 +14,12 @@
         "Antimony",
         "SBML"
       ],
-      "scope": "Ongoing and acute CRH synthesis, four-stage light and dark transit, partial receptor recycling and optional ACTH and stress challenges."
+      "scope": "Ongoing and acute CRH synthesis, four-stage light and dark transit, partial receptor recycling and optional ACTH and stress challenges.",
+      "study_protocols": [
+        "noon_acth",
+        "noon_stress"
+      ],
+      "comparison": "models/rao_2017_hpa_variability/COMPARISON.md"
     },
     {
       "id": "rao_2018_chronopharmacology",
@@ -28,7 +33,12 @@
         "Antimony",
         "SBML"
       ],
-      "scope": "H3R, IV route, zero-drug reference; other hypotheses/routes/dosing protocols are separate variants."
+      "scope": "H3R, IV route, zero-drug reference; other hypotheses/routes/dosing protocols are separate variants.",
+      "study_protocols": [
+        "diurnal",
+        "oral"
+      ],
+      "comparison": "models/rao_2018_chronopharmacology/COMPARISON.md"
     },
     {
       "id": "rao_2019_allostatic_hpa",
@@ -42,7 +52,11 @@
         "Antimony",
         "SBML"
       ],
-      "scope": "Recorded grid1 author-law nominal light protocol; acute/periodic stress alternatives remain distinct variants."
+      "scope": "Recorded grid1 author-law nominal light protocol; acute/periodic stress alternatives remain distinct variants.",
+      "study_protocols": [
+        "periodic_clearance"
+      ],
+      "comparison": "models/rao_2019_allostatic_hpa/COMPARISON.md"
     },
     {
       "id": "scherholz_2020_sex_chronopharm",
@@ -56,7 +70,13 @@
         "Antimony",
         "SBML"
       ],
-      "scope": "B3 eligible reference, IV route, zero drug. Corrected precision-preserving SBML only; B3/B4 variants retained, F3 not dynamically qualified."
+      "scope": "B3 eligible reference, IV route, zero drug. Corrected precision-preserving SBML only; B3/B4 variants retained, F3 not dynamically qualified.",
+      "study_protocols": [
+        "fast",
+        "iv",
+        "slow"
+      ],
+      "comparison": "models/scherholz_2020_sex_chronopharm/COMPARISON.md"
     },
     {
       "id": "pierre_2017_hepato_hpa_renal",
@@ -70,7 +90,14 @@
         "Antimony",
         "SBML"
       ],
-      "scope": "Recorded 32-state reconstruction with embedded initial conditions and seasonal light protocol."
+      "scope": "Recorded 32-state reconstruction with embedded initial conditions and seasonal light protocol.",
+      "study_protocols": [
+        "autumn",
+        "spring_hsd1_off",
+        "summer",
+        "winter"
+      ],
+      "comparison": "models/pierre_2017_hepato_hpa_renal/COMPARISON.md"
     },
     {
       "id": "li_2021_scn_hpa",
@@ -84,7 +111,14 @@
         "Antimony",
         "SBML"
       ],
-      "scope": "Complete 23-state SCN-HPA equation implementation with the recorded export's light protocol and initial state."
+      "scope": "Complete 23-state SCN-HPA equation implementation with the recorded export's light protocol and initial state.",
+      "study_protocols": [
+        "advance",
+        "day200",
+        "transient",
+        "weekly"
+      ],
+      "comparison": "models/li_2021_scn_hpa/COMPARISON.md"
     },
     {
       "id": "li_2022_scn_hpa",
@@ -98,7 +132,12 @@
         "Antimony",
         "SBML"
       ],
-      "scope": "Full 6407-state, 200-core/600-shell author-equation branch; frozen graph and heterogeneity; LD12; all-one initials. No topology rewiring or physiological concentration calibration."
+      "scope": "Full 6407-state, 200-core/600-shell author-equation branch; frozen graph and heterogeneity; LD12; all-one initials. No topology rewiring or physiological concentration calibration.",
+      "study_protocols": [
+        "darkness",
+        "small_darkness"
+      ],
+      "comparison": "models/li_2022_scn_hpa/COMPARISON.md"
     },
     {
       "id": "li_2023_scn_hpa_periphery",
@@ -112,7 +151,13 @@
         "Antimony",
         "SBML"
       ],
-      "scope": "Full 13,411-state precursor, LD12. All states were checked over 61 hours with scheduled light switches. The final published equations differ. Small verified networks are variants."
+      "scope": "Full 13,411-state precursor, LD12. All states were checked over 61 hours with scheduled light switches. The final published equations differ. Small verified networks are variants.",
+      "study_protocols": [
+        "hill9",
+        "small_hill9",
+        "small_restoration"
+      ],
+      "comparison": "models/li_2023_scn_hpa_periphery/COMPARISON.md"
     },
     {
       "id": "lu_2024_temperature_circadian",
@@ -126,7 +171,13 @@
         "Antimony",
         "SBML"
       ],
-      "scope": "Nominal 11-state single cell with recurring 12-hour temperature switches. Does not export all population instances."
+      "scope": "Nominal 11-state single cell with recurring 12-hour temperature switches. Does not export all population instances.",
+      "study_protocols": [
+        "weekly_3_4",
+        "weekly_5_2",
+        "weekly_6_1"
+      ],
+      "comparison": "models/lu_2024_temperature_circadian/COMPARISON.md"
     },
     {
       "id": "li_2024_gcn2_hpa",
@@ -140,7 +191,13 @@
         "Antimony",
         "SBML"
       ],
-      "scope": "5507-state, 500-cell inherited-clock combined intervention verification protocol. This canonical example includes interventions, not a generic untreated baseline. Literal interpretation and small protocols are variants."
+      "scope": "5507-state, 500-cell inherited-clock combined intervention verification protocol. This canonical example includes interventions, not a generic untreated baseline. Literal interpretation and small protocols are variants.",
+      "study_protocols": [
+        "baseline",
+        "dd_stress",
+        "small_baseline"
+      ],
+      "comparison": "models/li_2024_gcn2_hpa/COMPARISON.md"
     }
   ]
 }

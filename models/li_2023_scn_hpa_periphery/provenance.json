@@ -3,7 +3,7 @@
   "model_id": "li_2023_scn_hpa_periphery",
   "source_workspace": "INFLECT_Mechanistic_Model_Replication",
   "canonical_variant": "full_precursor/LD12",
-  "canonical_scope": "Full 13411-state adjacent author precursor, LD12; exact Li2023 source identity and full-size trajectory verification remain unresolved. Small verified networks are variants.",
+  "canonical_scope": "Full 13,411-state precursor, LD12. All states were checked over 61 hours with scheduled light switches. The final published equations differ. Small verified networks are variants.",
   "verified_protocol_horizon_hours": null,
   "variants": [
     {

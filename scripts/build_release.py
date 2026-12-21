@@ -21,7 +21,6 @@ def sha(path):
 RAO_PANELS = {"models/rao_2017_hpa_variability/comparison/simulation_fig" + str(n) + ".png"
               for n in (*range(3, 14), "S1", "S2", "S3")}
 RAO_PANELS.update(f"models/rao_2017_hpa_variability/comparison/original_figS{i}.png" for i in range(1, 4))
-RAO_PANELS.add("docs/rao2018/nominal.png")
 RAO_PANELS.add("models/rao_2017_hpa_variability/comparison/rk4.c")
 
 
@@ -41,6 +40,52 @@ def collect():
             raise ValueError(f"Credential marker found; inspect locally: {rel}")
         paths.append(p)
     return paths
+
+
+def check_study_files():
+    """Require every protocol to have matching documentation and reproducible checks."""
+    from check_comparisons import main as check_comparisons
+
+    check_comparisons()
+    index = json.loads((ROOT/"catalog.json").read_text())["models"]
+    report = json.loads((ROOT/"docs/study_protocols.json").read_text())
+    checked = {r["module"]: r for r in report["protocols"]}
+    files = set()
+    for model in index:
+        folder = ROOT / model["path"]
+        module = json.loads((folder/"module.json").read_text())
+        sub = ROOT / "protocols" / model["id"]
+        if (not model["study_protocols"] or model["study_protocols"] != module["study_protocols"]
+                or not (sub/"README.md").is_file()
+                or (folder/module["files"]["study_protocols"]).resolve() != sub/"README.md"):
+            raise ValueError(f"Missing study links for {folder}")
+        for slug in model["study_protocols"]:
+            key = model["id"] + "/" + slug
+            files.add(key)
+            row = checked[key]
+            if row["status"] != "pass" or not row["counts"]["reactions"]:
+                raise ValueError(f"Unverified study protocol {key}")
+            for fmt,ext in [("antimony","ant"),("sbml","xml")]:
+                if sha(sub/slug/("model."+ext)) != row["sha256"][fmt]:
+                    raise ValueError(f"Stale study check {key}/{fmt}")
+            if "trajectory" in row:
+                if row["trajectory"]["max_scaled_difference"] > report["trajectory_tolerance"]:
+                    raise ValueError(f"Study trajectory failed {key}")
+            else:
+                stats = json.loads((ROOT/"protocols"/row["full_network_check"]).read_text())[slug]
+                error = stats.get("max_scaled_gap",stats.get("max_scaled_error"))
+                if stats["states"] != row["states"] or error is None or error > 1e-6:
+                    raise ValueError(f"Full trajectory failed {key}")
+    if report["status"] != "pass" or files != set(checked) or len(files) != report["pairs"]:
+        raise ValueError("Incomplete study protocol coverage")
+    for ext in ("ant","xml"):
+        if {str(p.parent.relative_to(ROOT/"protocols")) for p in (ROOT/"protocols").rglob("*."+ext)} != files:
+            raise ValueError(f"Unregistered study export: {ext}")
+    example = json.loads((ROOT/"docs/example_check.json").read_text())
+    for kind,ext in [("antimony","ant"),("sbml","xml")]:
+        path = ROOT/"models/li_2022_scn_hpa/examples"/("small."+ext)
+        if example["status"] != "pass" or example["sha256"][kind] != sha(path):
+            raise ValueError(f"Stale example verification: {path}")
 
 
 def check_modules():
@@ -147,8 +192,9 @@ def main():
     if ROOT == destination.parent or ROOT in destination.parents:
         parser.error("Write the archive outside the repository to avoid recursive packaging")
     check_modules()
+    check_study_files()
     paths = collect()
-    manifest = {"schema_version": "1.0", "snapshot_date": json.loads((ROOT / "catalog.json").read_text())["snapshot_date"], "intended_repository": "khang4dang/inflect-hpa-models", "intended_initial_visibility": "public", "remote_publication_status": "not_recorded_by_local_packaging", "model_count": 10, "scope": "Ten canonical reaction-based Antimony/SBML modules with protocol variants, figure and table comparisons, simulation summaries, reproducibility checks and reviewed synthetic Li2022 fixtures", "files": [{"path": p.relative_to(ROOT).as_posix(), "bytes": p.stat().st_size, "sha256": sha(p)} for p in paths]}
+    manifest = {"schema_version": "1.0", "snapshot_date": json.loads((ROOT / "catalog.json").read_text())["snapshot_date"], "intended_repository": "khang4dang/inflect-hpa-models", "intended_initial_visibility": "public", "remote_publication_status": "not_recorded_by_local_packaging", "model_count": 10, "paired_exports": len([f for f in paths if f.suffix==".ant"]), "scope": "Ten canonical reaction-based Antimony/SBML modules with protocol variants, figure and table comparisons, simulation summaries, reproducibility checks and reviewed synthetic Li2022 fixtures", "files": [{"path": p.relative_to(ROOT).as_posix(), "bytes": p.stat().st_size, "sha256": sha(p)} for p in paths]}
     manifest_path = ROOT / "release_manifest.json"
     manifest_path.write_text(json.dumps(manifest, indent=2) + "\n")
     destination.parent.mkdir(parents=True, exist_ok=True)

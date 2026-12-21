@@ -1,0 +1,34 @@
+{
+  "iv": {
+    "matched_variables": 18,
+    "states": 100,
+    "derivatives": 1800,
+    "max_abs_derivative": 2.220446049250313e-16,
+    "quarter_hour_samples": 10001,
+    "max_scaled_trajectory": 7.118302152363497e-10
+  },
+  "fast": {
+    "matched_variables": 19,
+    "states": 100,
+    "derivatives": 1900,
+    "max_abs_derivative": 2.220446049250313e-16,
+    "quarter_hour_samples": 10001,
+    "max_scaled_trajectory": 1.670251854488109e-10
+  },
+  "slow": {
+    "matched_variables": 24,
+    "states": 100,
+    "derivatives": 2400,
+    "max_abs_derivative": 2.220446049250313e-16,
+    "quarter_hour_samples": 10001,
+    "max_scaled_trajectory": 1.4188557545504423e-10
+  },
+  "diurnal": {
+    "matched_variables": 18,
+    "states": 100,
+    "derivatives": 1800,
+    "max_abs_derivative": 2.220446049250313e-16,
+    "quarter_hour_samples": 401,
+    "max_scaled_trajectory": 2.3263181582117385e-09
+  }
+}

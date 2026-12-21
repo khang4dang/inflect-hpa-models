@@ -1,6 +1,7 @@
 # Rao2018 — Modeling the influence of chronopharmacological administration of synthetic glucocorticoids on the hypothalamic-pituitary-adrenal axis
 
-[Figure and table comparisons](COMPARISON.md)
+[Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/rao_2018_chronopharmacology/README.md) · [Default Antimony](model.ant) · [Default SBML](model.xml)
+
 The timing and delivery of synthetic glucocorticoids are modeled alongside endogenous HPA dynamics.
 
 Rao RT, Scherholz ML, Androulakis IP. Modeling the Influence of Chronopharmacological Administration of Synthetic Glucocorticoids on the Hypothalamic-Pituitary-Adrenal Axis. Chronobiology International. 2018;35(12):1619–1636. [DOI](https://doi.org/10.1080/07420528.2018.1498098).
@@ -21,7 +22,7 @@ Time is measured in hours. Hormone and receptor variables use the source model�
 
 The diurnal IV and oral functions, parameter workspace, dosing driver and final submission figures were compared with the supplement. The driver equilibrates for 2,400 h. Light is on from 06:00 to 18:00. Four stages feed each light and darkness signal. The light denominator is 0.1 + light4² and the clearance multiplier is 1 + 25 dark4². The receptor transcription IC50 is 26.2. Nuclear complexes leave at the full rate and 49% of receptors return.
 
-The [diurnal core in Antimony](../../docs/rao2018/diurnal.ant) and [SBML](../../docs/rao2018/diurnal.xml) implements this configuration with optional daily IV dosing and an independent CRH event. The printed-equation and fitted protocols remain separately identified. Both exports reproduced the 12 nominal Figure 9 responses with a four-hour cortisol area RMSE of 0.0000322. The [challenge test](../../docs/rao2018/challenge.py) also compares an ACTH pulse. Even after fitting its amplitude, the ACTH RMSE was 0.141.
+The [diurnal core in Antimony](../../protocols/rao_2018_chronopharmacology/diurnal/model.ant) and [SBML](../../protocols/rao_2018_chronopharmacology/diurnal/model.xml) implements this configuration with optional daily IV dosing and an independent CRH event. The printed-equation and fitted protocols remain separately identified. Both exports reproduced the 12 nominal Figure 9 responses with a four-hour cortisol area RMSE of 0.0000322. The [challenge test](../../protocols/rao_2018_chronopharmacology/challenge.py) also compares an ACTH pulse. Even after fitting its amplitude, the ACTH RMSE was 0.141.
 
 ## Paper comparison
 

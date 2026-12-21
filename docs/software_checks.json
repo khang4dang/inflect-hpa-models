@@ -1,12 +1,12 @@
 {
   "status": "pass",
-  "date": "2026-12-17",
+  "date": "2026-12-21",
   "unit_tests": {
     "command": "python -m unittest discover -s tests -v",
     "tests": 14,
     "failures": 0,
     "errors": 0,
-    "elapsed_seconds": 109.535
+    "elapsed_seconds": 108.685
   },
   "finite_schedule_guards": [
     {
@@ -41,5 +41,11 @@
       "DRN"
     ],
     "equal_csv_bytes": true
+  },
+  "study_protocols_cli": {
+    "number_tested": 24,
+    "equal_csv_bytes": true,
+    "unknown_protocol_rejected": true,
+    "runner_sha256": "0b46ffed5a00a85387d9e9345b45a3410d1b1bdb0bbf16edc3496fd9cd6cee2a"
   }
 }

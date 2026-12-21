@@ -1,6 +1,7 @@
 # Scherholz2020 — Modeling inter-sex and inter-individual variability in response to chronopharmacological administration of synthetic glucocorticoids
 
-[Figure and table comparisons](COMPARISON.md)
+[Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/scherholz_2020_sex_chronopharm/README.md) · [Default Antimony](model.ant) · [Default SBML](model.xml)
+
 The HPA response to timed synthetic glucocorticoid delivery is modeled across receptor and transit formulations.
 
 Scherholz ML, Rao RT, Androulakis IP. Modeling inter-sex and inter-individual variability in response to chronopharmacological administration of synthetic glucocorticoids. Chronobiology International. 2020;37(2):281–296. Online 2019. [DOI](https://doi.org/10.1080/07420528.2019.1660357).
@@ -38,7 +39,7 @@ Each of the four panels in Figure 6 and four in S2 contains the same 100 paramet
 
 Receptor translocation uses the bound complex. The nuclear pool is cleared at the full recycling rate and 49% returns to the free pool. Four light stages and the fourth of five dark stages regulate clearance with a factor of 1 + 25 dark4². These settings differ from the printed-equation examples. The first-day concentrations are zero for CRH, ACTH, CORT and both complexes.
 
-The three new Antimony and SBML pairs passed at two dosing times on the example triple. For the population replay, 50 male and 50 female triples in the April and July nominal selections matched exactly as sets. The largest individual baseline RMSE across all three routes was 0.0000867 over 240 samples per individual. The full replay covers 1,800 trajectories across six administration times and three routes. At 28 of 36 settings the amplitude and peak shifts matched Figure 5 within 0.01 percentage points and 0.01 hours, respectively.
+The three new Antimony and SBML pairs passed at two dosing times on the example triple. For the population replay, 50 male and 50 female triples in the April and July nominal selections matched exactly as sets. The largest individual baseline RMSE across all three routes was 0.0000866 over 240 samples per individual. The full replay covers 1,800 trajectories across six administration times and three routes. At 28 of 36 settings the amplitude and peak shifts matched Figure 5 within 0.01 percentage points and 0.01 hours, respectively.
 
 ## Paper comparison
 
