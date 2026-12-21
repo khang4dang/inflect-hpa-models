@@ -1,5 +1,6 @@
 # Rao2018 — Modeling the influence of chronopharmacological administration of synthetic glucocorticoids on the hypothalamic-pituitary-adrenal axis
 
+[Figure and table comparisons](COMPARISON.md)
 The timing and delivery of synthetic glucocorticoids are modeled alongside endogenous HPA dynamics.
 
 Rao RT, Scherholz ML, Androulakis IP. Modeling the Influence of Chronopharmacological Administration of Synthetic Glucocorticoids on the Hypothalamic-Pituitary-Adrenal Axis. Chronobiology International. 2018;35(12):1619–1636. [DOI](https://doi.org/10.1080/07420528.2018.1498098).
@@ -16,11 +17,17 @@ The 27 protocol exports cover nine combinations of equations and routes, includi
 
 Time is measured in hours. Hormone and receptor variables use the source model’s numerical scales.
 
+## Group records and replication
+
+The diurnal IV and oral functions, parameter workspace, dosing driver and final submission figures were compared with the supplement. The driver equilibrates for 2,400 h. Light is on from 06:00 to 18:00. Four stages feed each light and darkness signal. The light denominator is 0.1 + light4² and the clearance multiplier is 1 + 25 dark4². The receptor transcription IC50 is 26.2. Nuclear complexes leave at the full rate and 49% of receptors return.
+
+The [diurnal core in Antimony](../../docs/rao2018/diurnal.ant) and [SBML](../../docs/rao2018/diurnal.xml) implements this configuration with optional daily IV dosing and an independent CRH event. The printed-equation and fitted protocols remain separately identified. Both exports reproduced the 12 nominal Figure 9 responses with a four-hour cortisol area RMSE of 0.0000322. The [challenge test](../../docs/rao2018/challenge.py) also compares an ACTH pulse. Even after fitting its amplitude, the ACTH RMSE was 0.141.
+
 ## Paper comparison
 
 **`CORT` represents endogenous cortisol in this human model.** In [Eqs. 1–21 and the model description](https://pmc.ncbi.nlm.nih.gov/articles/PMC6292202/), light reduces CRH clearance. Cortisol and the synthetic glucocorticoid compete for the same receptor. The [supplement, pp. 1–2](https://doi.org/10.6084/m9.figshare.6879830.v1) supplies the hormone coefficients, receptor baselines and absorption, elimination and transit rates of 0.42, 0.33 and 1 per hour. H3R and H4R use fractional nuclear loss. In H4A the full nuclear pool turns over and a fraction is recycled.
 
-The 27 files cover zero drug, daily dosing at hours 0, 24, 48 and 72, and cessation after doses at hours 6 and 30. The final daily dose occurs at the endpoint. The paper's hourly dosing sweep, chronic settling and challenge experiment are separate analyses. The challenge paragraph names CRH but cites Eq. 8 for ACTH. No hormone challenge event is included in these exports.
+The 27 files cover zero drug, daily dosing at hours 0, 24, 48 and 72, and cessation after doses at hours 6 and 30. The final daily dose occurs at the endpoint. The paper's hourly dosing sweep, chronic settling and challenge experiment are separate analyses. The challenge paragraph names CRH but cites Eq. 8 for ACTH. The original finite protocols omit challenges. A separate diurnal export includes the CRH pulse.
 
 With an isolated unit oral dose, the calculated fast and slow peak times were 2.68 and 8.33 hours. Figure 2 reports 2.75 and 8.4 hours. These values refer to the drug profile, separately from the endogenous cortisol response.
 
@@ -216,8 +223,8 @@ All 27 archived Antimony/libSBML/CVODE comparisons passed, with maximum scaled e
 
 | Check | Why it remains open and what would resolve it |
 |---|---|
-| Identify the challenge input | The text names CRH and refers to the ACTH equation. The injected hormone, amount and input time are needed to reproduce the challenge. |
-| Identify the equation and parameter set used in each figure | Light coefficients and `IC50` are missing from the supplement. H3R and H4R use the printed nuclear loss term, while H4A uses an alternative. The original configuration is needed to distinguish these choices from the separately fitted H4A parameters. |
+| Recheck treated challenges | The nominal Figure 9 series supports CRH +0.5. The treated responses still depend on IV timing and residual drug handling. |
+| Trace the slow route | The diurnal driver identifies the fast and IV settings. Its slow oral counterpart remains missing. |
 | Reproduce single-dose and treatment-onset responses | Both observation windows tested for the fitted candidate missed Figure 6. The starting state, equilibration duration, dose timing, and interval used to measure the hormone response are needed to repeat that comparison. |
 | Map normalized drug amounts to physical exposure | The unit checks identify a combined dose factor. Conversion to a physical dose requires the compound’s molecular weight, bioavailability, distribution volume, relative receptor potency, and concentration scale. |
 

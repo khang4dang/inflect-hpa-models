@@ -21,6 +21,7 @@ def sha(path):
 RAO_PANELS = {"models/rao_2017_hpa_variability/comparison/simulation_fig" + str(n) + ".png"
               for n in (*range(3, 14), "S1", "S2", "S3")}
 RAO_PANELS.update(f"models/rao_2017_hpa_variability/comparison/original_figS{i}.png" for i in range(1, 4))
+RAO_PANELS.add("docs/rao2018/nominal.png")
 RAO_PANELS.add("models/rao_2017_hpa_variability/comparison/rk4.c")
 
 
@@ -34,7 +35,7 @@ def collect():
             raise ValueError(f"Symlinks are not allowed in the release: {rel}")
         if not p.is_file() or p.name in {".gitkeep", "AGENTS.md", "release_manifest.json"}:
             continue
-        if rel.as_posix() not in {".gitignore", "LICENSE"} and p.suffix not in ALLOWED_EXTENSIONS and rel.as_posix() not in SYNTHETIC_ARRAYS | RAO_PANELS:
+        if rel.as_posix() not in {".gitignore", "LICENSE"} and p.suffix not in ALLOWED_EXTENSIONS and rel.as_posix() not in SYNTHETIC_ARRAYS | RAO_PANELS and not re.fullmatch(r"models/[a-z0-9_]+/comparison/(?:original|simulation)_figS?[0-9]+[a-z]?\.png", rel.as_posix()):
             raise ValueError(f"Unreviewed file type: {rel}")
         if SECRET_MARKERS.search(p.read_bytes()):
             raise ValueError(f"Credential marker found; inspect locally: {rel}")
@@ -147,7 +148,7 @@ def main():
         parser.error("Write the archive outside the repository to avoid recursive packaging")
     check_modules()
     paths = collect()
-    manifest = {"schema_version": "1.0", "snapshot_date": "2026-12-18", "intended_repository": "khang4dang/inflect-hpa-models", "intended_initial_visibility": "public", "remote_publication_status": "not_recorded_by_local_packaging", "model_count": 10, "scope": "Ten canonical reaction-based Antimony/SBML modules plus archived protocol variants, documentation, packaging tools and reviewed synthetic Li2022 fixtures", "files": [{"path": p.relative_to(ROOT).as_posix(), "bytes": p.stat().st_size, "sha256": sha(p)} for p in paths]}
+    manifest = {"schema_version": "1.0", "snapshot_date": "2026-12-20", "intended_repository": "khang4dang/inflect-hpa-models", "intended_initial_visibility": "public", "remote_publication_status": "not_recorded_by_local_packaging", "model_count": 10, "scope": "Ten canonical reaction-based Antimony/SBML modules plus archived protocol variants, documentation, packaging tools and reviewed synthetic Li2022 fixtures", "files": [{"path": p.relative_to(ROOT).as_posix(), "bytes": p.stat().st_size, "sha256": sha(p)} for p in paths]}
     manifest_path = ROOT / "release_manifest.json"
     manifest_path.write_text(json.dumps(manifest, indent=2) + "\n")
     destination.parent.mkdir(parents=True, exist_ok=True)

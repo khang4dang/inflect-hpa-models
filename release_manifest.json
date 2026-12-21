@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "snapshot_date": "2026-12-18",
+  "snapshot_date": "2026-12-20",
   "intended_repository": "khang4dang/inflect-hpa-models",
   "intended_initial_visibility": "public",
   "remote_publication_status": "not_recorded_by_local_packaging",
@@ -91,6 +91,26 @@
       "path": "docs/rao2017_surfaces.json",
       "bytes": 998,
       "sha256": "ce4a12a28354bd56605dc4051d1d23594281d410fc6d702050238b4381a2c9db"
+    },
+    {
+      "path": "docs/rao2018/challenge.py",
+      "bytes": 3838,
+      "sha256": "4d8e3f6c51b22d20c2a62fc3a6069b60e0c122b453a817d208fb623481202e07"
+    },
+    {
+      "path": "docs/rao2018/diurnal.ant",
+      "bytes": 3267,
+      "sha256": "d5b850791dfda17ac95344923b10b95aef571e3dce12c71060ef40b16e1d8748"
+    },
+    {
+      "path": "docs/rao2018/diurnal.xml",
+      "bytes": 24903,
+      "sha256": "4689224e72d9b020ea5d0e7e48ebcea5a2e7797b80395ec360803111cb22b1ed"
+    },
+    {
+      "path": "docs/rao2018/nominal.png",
+      "bytes": 40840,
+      "sha256": "aacd9059e022cc28dd6acb34aa849756dc113869174ff6c55f20631c40cf3b9b"
     },
     {
       "path": "docs/smoke_report.json",
@@ -838,9 +858,169 @@
       "sha256": "d78cf850d0da1a70a6ba0d99c9198b09fb6a79b7bdc260e39013ab6427a89b7e"
     },
     {
+      "path": "models/rao_2018_chronopharmacology/COMPARISON.md",
+      "bytes": 9913,
+      "sha256": "25712e11b123f71ae3b017c216340ca8a4258dce950fdb896888878c15f75e56"
+    },
+    {
       "path": "models/rao_2018_chronopharmacology/MODEL_CARD.md",
-      "bytes": 13647,
-      "sha256": "e94d5a72f937c491ea4a17d6198b2c2f300e465413ad164899b50bd98821f94b"
+      "bytes": 14535,
+      "sha256": "deb1112280dde40439d0e257c54fc2b5d14af27800ecdc35bad87c6c8f78fafc"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/NOTES.md",
+      "bytes": 3166,
+      "sha256": "41ba102c9fe3737d209b8e5ddf3425e769f6befcf730b64114db93b61dc61fcd"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/original_figS1.png",
+      "bytes": 226131,
+      "sha256": "0c206b8d6005f9655a1b1f438292ab6cad4c60dd8058d3bf3da50dfde69c7537"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/original_figS10.png",
+      "bytes": 51711,
+      "sha256": "67090bfda2fda88d1d7d6045f15753cc314fc1c31ce08d36b831587ad9741df6"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/original_figS2.png",
+      "bytes": 65129,
+      "sha256": "e1fcdcc7815d950e5081d4a062df7dc5020bbfd5aa81717098b847d124598b95"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/original_figS3.png",
+      "bytes": 65139,
+      "sha256": "60b2bd985ae0c25e6b75f55131b8326420550acd9fd0ba51df2604f2e7e6b2d6"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/original_figS4.png",
+      "bytes": 230028,
+      "sha256": "a34655bf8e139cd724b00afa1c0af7440b317b09af130528ef56221a1eae2cf4"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/original_figS5.png",
+      "bytes": 30286,
+      "sha256": "017b4e055170ccaa6717f5da4c7c33d0205eb6cc3717b02b83e50d7479b384e6"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/original_figS6.png",
+      "bytes": 241193,
+      "sha256": "c7c2334ce3f4a0d7a5ca3c7f630544181972c7922e3747e3779e65a39a3c0775"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/original_figS7.png",
+      "bytes": 248962,
+      "sha256": "4fae8755d2d8335686e01525284458a645d9ebe5c2379bcdfe271d83c4584e6b"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/original_figS8.png",
+      "bytes": 52948,
+      "sha256": "da6a00a3b802af58c54819d2bd527cdbaaed70bf73927987767228e3ddd90767"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/original_figS9.png",
+      "bytes": 55102,
+      "sha256": "744e6b66b558fb27e2dc064768dc8573ade2a651854a1a111d37567d556ad867"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/report.py",
+      "bytes": 4679,
+      "sha256": "66dbceb195640e9c608fe200b4e0975cb758653c6722c25831bed2eed40b81b5"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/simulated.json",
+      "bytes": 64737,
+      "sha256": "d6757e6a364d1ce3a1a8de32e91c75741df506837b6a7d9089a9a921c47974c4"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/simulation_fig2.png",
+      "bytes": 13564,
+      "sha256": "12a650c450caf3a36cf83e1da86ae76b3692888e3dc1235dd56c7106b8386b70"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/simulation_fig3.png",
+      "bytes": 34805,
+      "sha256": "c53c55167dc9fbbad2f3777bee47031f03f4805f94b832a380733c3a8fdcb4ef"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/simulation_fig4.png",
+      "bytes": 31360,
+      "sha256": "a1c5c71fd25180c663f0f68254a443329311cef8a9658f16161a7ee92d8d8cab"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/simulation_fig5.png",
+      "bytes": 19575,
+      "sha256": "2fc9c45eef9f4c716e29b7c887f9005035cd02231fbf8e9fca3e54fd5e6d1322"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/simulation_fig6.png",
+      "bytes": 15620,
+      "sha256": "35d8b99cf4515637f0db965527a7e240598020d0d813a3f49a7974dff7e855a7"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/simulation_fig7.png",
+      "bytes": 27360,
+      "sha256": "f8e50adc226d35799d0bb78afe5baba244223a264bbe5e0a0cb3fc30f904d78a"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/simulation_fig8.png",
+      "bytes": 8264,
+      "sha256": "c84e30a1c5168150163e57a5ef1ff95fb3a3fd035057bbe7573d342f35f39669"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/simulation_fig9.png",
+      "bytes": 15600,
+      "sha256": "c9b6470db65b114463fc0c92d1030c32ef2f77a596ac0a211c64ac28095c39e0"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/simulation_figS1.png",
+      "bytes": 75478,
+      "sha256": "4cc321c2e98491cc9c96c0732115323166d7573867b8a7f2174fcbca72d87776"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/simulation_figS10.png",
+      "bytes": 14135,
+      "sha256": "09e313e2f07b654c60198cacf5362a3a7229d39b009e6da6885cc1f5d06de218"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/simulation_figS2.png",
+      "bytes": 28168,
+      "sha256": "54ef8d558408fa077f7cf31180fc8f6532a6fa09a6ed6d515b4c95f8994f589c"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/simulation_figS3.png",
+      "bytes": 52206,
+      "sha256": "c0732a5d74ad4d8392f3e7d71217ffa5ea622309bde229fab2e5e7489dc0fbab"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/simulation_figS4.png",
+      "bytes": 43532,
+      "sha256": "62d1f2179d374d85c8e19e33c457e7d59dc3f06961d90663653dadc63832e4f1"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/simulation_figS5.png",
+      "bytes": 17774,
+      "sha256": "358696b32d8cd43129afe9887d91d83c0f811dccc212013ecafba7ac0b539296"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/simulation_figS6.png",
+      "bytes": 42261,
+      "sha256": "05367430948492f5cf649d7dbc694a9a135308949414dbab84a731366579dec5"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/simulation_figS7.png",
+      "bytes": 43834,
+      "sha256": "796744812ae3246211332ce838bbb65fc331a14759abc085430e9df77a3d7a2e"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/simulation_figS8.png",
+      "bytes": 15593,
+      "sha256": "9ffa07b1918e4c77475fee99d4de417f44e587eda94926167386d9c208e0d7eb"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/simulation_figS9.png",
+      "bytes": 14400,
+      "sha256": "3e39a52a5896feb044b31155ecae6046eb9a9a62f981aa6b51da96fa3f05aa73"
     },
     {
       "path": "models/rao_2018_chronopharmacology/interface.json",
@@ -1859,8 +2039,8 @@
     },
     {
       "path": "scripts/build_release.py",
-      "bytes": 10579,
-      "sha256": "d62f1d6baf460f4a8fb7cf8dc56e9aef1dc472e05b4ecd1029196b371af4b6ec"
+      "bytes": 10739,
+      "sha256": "653a6a085316aeecc0631b0a8494072ee6bcabf26f8f3c65a41467813b248c02"
     },
     {
       "path": "scripts/check_clock_balances.py",
