@@ -38,7 +38,7 @@ Each of the four panels in Figure 6 and four in S2 contains the same 100 paramet
 
 Receptor translocation uses the bound complex. The nuclear pool is cleared at the full recycling rate and 49% returns to the free pool. Four light stages and the fourth of five dark stages regulate clearance with a factor of 1 + 25 dark4². These settings differ from the printed-equation examples. The first-day concentrations are zero for CRH, ACTH, CORT and both complexes.
 
-The three new Antimony and SBML pairs passed at two dosing times on the example triple. For the population replay, 50 male and 50 female triples in the April and July nominal selections matched exactly as sets. The largest individual baseline RMSE across all three routes was 0.0000867 over 240 samples per individual. Six hundred unit-dose trajectories were simulated for the two administration times and three routes.
+The three new Antimony and SBML pairs passed at two dosing times on the example triple. For the population replay, 50 male and 50 female triples in the April and July nominal selections matched exactly as sets. The largest individual baseline RMSE across all three routes was 0.0000867 over 240 samples per individual. The full replay covers 1,800 trajectories across six administration times and three routes. At 28 of 36 settings the amplitude and peak shifts matched Figure 5 within 0.01 percentage points and 0.01 hours, respectively.
 
 ## Paper comparison
 

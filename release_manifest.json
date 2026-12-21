@@ -123,6 +123,16 @@
       "sha256": "20409dec30b272ebcaeeaa01c84c98ceaa89627faefaed618a3faf6be412086b"
     },
     {
+      "path": "docs/scherholz20/individual.json",
+      "bytes": 5278,
+      "sha256": "5939c57951b096e2b8d3445a54e49dc02b8eb52f013fe2a8a3829a3803a0ac03"
+    },
+    {
+      "path": "docs/scherholz20/individual.py",
+      "bytes": 4566,
+      "sha256": "24144e5ec6047d97c8f8c2b65dd92bd09a54ed272d242f0d43439935c735164e"
+    },
+    {
       "path": "docs/scherholz20/iv.ant",
       "bytes": 2906,
       "sha256": "bed1a808941f34667d0659dbab482ca1f549c7402f078400e79d4289bcad6c2b"
@@ -2174,13 +2184,13 @@
     },
     {
       "path": "models/scherholz_2020_sex_chronopharm/COMPARISON.md",
-      "bytes": 12383,
-      "sha256": "381d2cd8e5f790b62b666f744953c6537a240e43c1aec57be97407b76f1e70df"
+      "bytes": 15111,
+      "sha256": "6f598398e36863009374c51f38e543be53c96c332dff086f465f69016f275a65"
     },
     {
       "path": "models/scherholz_2020_sex_chronopharm/MODEL_CARD.md",
-      "bytes": 14334,
-      "sha256": "11e10fb30eaf0107088251796a740c08ccca8210d8121fbb24a0c43287f98a12"
+      "bytes": 14453,
+      "sha256": "0090f93193dc4bcc9be32e10467fc0d01ef9b93f512948a82e436223db20cbd3"
     },
     {
       "path": "models/scherholz_2020_sex_chronopharm/comparison/NOTES.md",
@@ -2261,6 +2271,11 @@
       "path": "models/scherholz_2020_sex_chronopharm/comparison/simulation_fig5.png",
       "bytes": 23285,
       "sha256": "f556c011b573a528e7e8ca83dcb5d1a99b14196965b6c93a638244019c356b34"
+    },
+    {
+      "path": "models/scherholz_2020_sex_chronopharm/comparison/simulation_fig5b.png",
+      "bytes": 59880,
+      "sha256": "ab2dca7c93afa6ab9ace50de8dee146adeb93cd6d675ea30ef8064acf2e6f3f4"
     },
     {
       "path": "models/scherholz_2020_sex_chronopharm/comparison/simulation_fig6.png",
