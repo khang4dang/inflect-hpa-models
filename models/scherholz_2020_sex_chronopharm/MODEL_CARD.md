@@ -1,5 +1,6 @@
 # Scherholz2020 — Modeling inter-sex and inter-individual variability in response to chronopharmacological administration of synthetic glucocorticoids
 
+[Figure and table comparisons](COMPARISON.md)
 The HPA response to timed synthetic glucocorticoid delivery is modeled across receptor and transit formulations.
 
 Scherholz ML, Rao RT, Androulakis IP. Modeling inter-sex and inter-individual variability in response to chronopharmacological administration of synthetic glucocorticoids. Chronobiology International. 2020;37(2):281–296. Online 2019. [DOI](https://doi.org/10.1080/07420528.2019.1660357).
@@ -14,11 +15,36 @@ The default B3/IV model is a zero-drug reference with a recorded equilibrated st
 
 Time is measured in hours. Hormone and receptor variables use the source model’s numerical scales.
 
+## Group records and replication
+
+## Population selection and treatment schedule
+
+The population driver, saved peak flags and July 2019 figure files were checked together. The schedule workbook contains two identical blocks of 1,800 rows. Each block covers 100 individuals, three dose strengths (0.1×, 1×, 10×) and six clock hours (0, 4, 8, 12, 16, 20). All 12 saved flag arrays contain 1,800 entries, giving **21,600 treatment checks** across the two sexes, two chronic conditions and three routes.
+
+After 100 days of equilibration, the first dose was given at the selected hour. Each day for 100 days, the IV amount in circulation or the oral amount in the gut was set to the dose strength. Other states continued from the preceding interval. High stress doubled basal CRH synthesis. Doses are model amounts.
+
+Peak detection began at sample 10,000 of the retained CORT trace, which starts ten days before the first dose for IV and at dosing onset for the oral routes. At least 20 peaks were required. From peak 10 through the fifth peak before the end, the mean absolute deviation of consecutive peak intervals from 24 h had to be at most 0.1 h. One failed schedule excluded the individual across all routes. The archived flag counts were verified directly. The original peak detector was absent from the driver folder.
+
+| Group | Failed IV schedules | Failed fast oral | Failed slow oral | Individuals retained out of 100 | Plotted |
+|---|---:|---:|---:|---:|---:|
+| Male, baseline | 3 | 0 | 0 | 97 | 50 |
+| Female, baseline | 10 | 47 | 68 | 54 | 50 |
+| Male, high stress | 3 | 0 | 0 | 97 | 50 |
+| Female, high stress | 19 | 30 | 66 | 50 | 50 |
+
+Each of the four panels in Figure 6 and four in S2 contains the same 100 parameter triples highlighted in S1. Each of the eight panels in S5 and S6 has the same 50 high-stress female triples as S4, but only 32 of the 50 high-stress male triples overlap. The S4 plotting command reuses the baseline selection indices for males. The high-stress response plots use a separate draw. These comparisons were made on the three coordinates together, allowing for point reordering.
+
+### Verification of the recovered model
+
+Receptor translocation uses the bound complex. The nuclear pool is cleared at the full recycling rate and 49% returns to the free pool. Four light stages and the fourth of five dark stages regulate clearance with a factor of 1 + 25 dark4². These settings differ from the printed-equation examples. The first-day concentrations are zero for CRH, ACTH, CORT and both complexes.
+
+The three new Antimony and SBML pairs passed at two dosing times on the example triple. For the population replay, 50 male and 50 female triples in the April and July nominal selections matched exactly as sets. The largest individual baseline RMSE across all three routes was 0.0000867 over 240 samples per individual. Six hundred unit-dose trajectories were simulated for the two administration times and three routes.
+
 ## Paper comparison
 
 [Sections 3.1–3.4 and 4.1–4.2, Eqs. 1–22](https://pmc.ncbi.nlm.nih.gov/articles/PMC7054177/) and [supplementary Table 1 and Figures S1 and S4](https://doi.org/10.6084/m9.figshare.11316869.v1) were checked. The rat model uses corticosterone, increased CRH clearance in light and a dark-effect coefficient of 24. The undefined `R` in Eq. 7 is interpreted as bound receptor in both B3 and B4. Three and four transit stages are used, respectively.
 
-The daily examples dose at hours 4 and 28. Boundary cases give 0.3 at hours 0 and 48 and 1 at hours 7 and 31. These cases test event timing at light changes and at the endpoint. The paper varies dose timing in four-hour steps with 0.1, 1 and 10 times the nominal dose. The supplement illustrates groups of 50 males and 50 females. Membership of the cohorts used for each figure remains unresolved.
+The daily examples dose at hours 4 and 28. Boundary cases give 0.3 at hours 0 and 48 and 1 at hours 7 and 31. These cases test event timing at light changes and at the endpoint. The paper varies dose timing in four-hour steps with 0.1, 1 and 10 times the nominal dose. The supplement illustrates groups of 50 males and 50 females. The figure-specific selections are compared above.
 
 The calculated fast and slow peaks after an isolated unit oral dose were 2.68 and 8.33 hours, compared with 2.8 and 8.4 hours in Section 4.2.
 
@@ -183,8 +209,8 @@ All 18 archived B3/B4 SBML/CVODE/Radau/roundtrip comparisons passed after the in
 
 | Check | Why it remains open and what would resolve it |
 |---|---|
-| Confirm receptor translocation and initial conditions | Equation 7 leaves `R` undefined. B3 and B4 use bound receptor. All six tests of the free-receptor F3 interpretation failed dynamically. The intended symbol, `IC50`, `KM`, and complete starting state need to be confirmed from the original implementation. |
-| Recover the nominal and chronic cohorts | The supplement illustrates 50 animals per sex. The final cohort sizes and the parameter arrays used for each figure remain unresolved. The primary amplitude convention yielded no female-band candidates among 32,768 candidates. Parameter bounds and the amplitude convention are needed for the sex-specific comparisons. |
+| Verify all realisations | The recovered code uses bound receptor and full nuclear exit. The separately preserved B3 and B4 examples follow printed equations. |
+| Match remaining high-stress panels | The male response and S4 selections overlap in 32 of 50 triples. The appropriate membership must be chosen separately for each figure. |
 | Resolve responses that did not repeat daily | Of 882 archived treatments, 39 initially failed the 24-hour repeatability check. Longer runs resolved 21, leaving 18 non-daily responses. The original settling criterion and treatment of these cases in population summaries need to be established. |
 
 Study-specific assumptions and original source records are listed in [metadata.json](metadata.json).

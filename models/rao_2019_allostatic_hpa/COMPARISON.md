@@ -46,7 +46,7 @@ The published means differ from the female means in Rao 2017 Figure 11 by an RMS
 
 ## Figure 3
 
-The plotted boundaries use full intrinsic CORT range. Table S4 nominal rows 8, 6 and 3 are shown above. Nominal row 6, intermediate row 5 and high row 5 are shown below. Only 2 of 12 partial comparisons across full and half range passed. The row assignments and normalization are conditional. The conceptual recovery sketches are omitted.
+The plotted boundaries use full intrinsic CORT range. Archived nominal rows 8, 6 and 3 (Table S4 rows 8, 5 and 2) are shown above. Nominal row 6, intermediate row 5 and high row 5 are shown below. Only 2 of 12 partial comparisons across full and half range passed. The row assignments and normalization are conditional. The conceptual recovery sketches are omitted.
 
 | Paper | Replication |
 |---|---|
