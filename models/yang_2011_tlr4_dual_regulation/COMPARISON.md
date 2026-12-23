@@ -110,6 +110,8 @@ Increasing PI3K loss tenfold raised the second `P` peak from 2.131 to 5.898. The
 
 The fixed parameters on page 155 are grouped by process. Values in each row follow the order of the [Antimony identifiers](model.ant). This makes the five adrenergic substitutions and the cAMP interpretation explicit.
 
+A [separate nominal comparison](REMAINING_CHECKS.md#what-explains-the-five-adrenergic-entries-in-table-1) recovers all five printed adrenergic values using an archived formulation. Changing only that subsystem leaves seven Figure 2 curves within limits. The wider check brings eleven within limits. The table below describes the default exports.
+
 | Process and identifiers | Published | Implemented |
 |---|---|---|
 | Input, `klps1, klps2` | 4.500, 6.790 | 4.500, 6.790 |

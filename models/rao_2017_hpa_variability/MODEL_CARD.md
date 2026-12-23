@@ -200,7 +200,7 @@ Removed states `dark4`, `light4`. Removed reactions `CRH_stress_production`, `GR
 
 **Format checks passed for all 3 pairs.** Antimony was compiled and compared with the paired SBML. The [export report](../../docs/validation_report.json) covers species, reaction participants, modifiers, kinetic laws, initial values, rules and events. No errors or warnings were recorded in these checks.
 
-**All 196 derivative comparisons passed.** The default was checked against [independent balances](../../scripts/check_rao2017.py). Both earlier formulations were checked against their [original rate rules](https://github.com/khang4dang/inflect-hpa-models/tree/dc571b4bda1428f08ae628699222a7a0134e0bdf/models/rao_2017_hpa_variability). The initial state and three seeded states were tested. The [balance report](../../docs/process_comparison.json) scales each absolute difference by one plus the absolute reference value.
+**All 196 derivative comparisons passed.** The default was checked against [independent balances](../../scripts/check_rao2017.py). Both earlier formulations were checked against their [original rate rules](https://github.com/khang4dang/inflect-mechanistic-models/tree/dc571b4bda1428f08ae628699222a7a0134e0bdf/models/rao_2017_hpa_variability). The initial state and three seeded states were tested. The [balance report](../../docs/process_comparison.json) scales each absolute difference by one plus the absolute reference value.
 
 | Scope | Comparisons | Largest scaled difference | Tolerance |
 | --- | --- | --- | --- |
@@ -265,7 +265,7 @@ All six parameter arrays in the later workspace match the archived example works
 
 ### Effect of separating the two CRH reactions
 
-The current SBML was compared with the [previous single-rate version](https://github.com/khang4dang/inflect-hpa-models/blob/071d42858e22e4e27e6dab422be52e10b27bdb15/models/rao_2017_hpa_variability/model.xml) in 24 runs. Each of the six examples was run for 48 hours under four protocols. These included a control, ACTH at hour 36, acute stress at hour 36 and two stress pulses 7.5 minutes apart starting at hour 36. The paired pulses tested event handling. Across 1,537 samples per run, the maximum scaled difference was 9.16 × 10⁻¹³ for the 17 states and 2.63 × 10⁻¹² for total CRH production. The new rates were summed for this comparison.
+The current SBML was compared with the [previous single-rate version](https://github.com/khang4dang/inflect-mechanistic-models/blob/071d42858e22e4e27e6dab422be52e10b27bdb15/models/rao_2017_hpa_variability/model.xml) in 24 runs. Each of the six examples was run for 48 hours under four protocols. These included a control, ACTH at hour 36, acute stress at hour 36 and two stress pulses 7.5 minutes apart starting at hour 36. The paired pulses tested event handling. Across 1,537 samples per run, the maximum scaled difference was 9.16 × 10⁻¹³ for the 17 states and 2.63 × 10⁻¹² for total CRH production. The new rates were summed for this comparison.
 
 ### Population check of the reaction model
 

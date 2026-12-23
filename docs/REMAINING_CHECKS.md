@@ -19,7 +19,7 @@ Three distinctions recur across the studies.
 | Detailed review | What the replication supports | Question most important to the conclusion |
 |---|---|---|
 | [Foteinou 2009 · Indirect response](../models/foteinou_2009_indirect/REMAINING_CHECKS.md) | The group rerun clarifies the baseline, receptor transcript and energy display. The smaller second response is reproduced in Figures 11 and 12. | What sustained the intracellular signal in Figure 10? The reported change in signal loss did not preserve the response in the reconstruction. |
-| [Foteinou 2009 · Corticosteroids](../models/foteinou_2009_corticosteroids/REMAINING_CHECKS.md) | The transient response was recovered more closely than persistent activation. | Does the untreated high-input control remain elevated? It recovered under the tested starting conditions, preventing the proposed treatment effect from being isolated. |
+| [Foteinou 2009 · Corticosteroids](../models/foteinou_2009_corticosteroids/REMAINING_CHECKS.md) | The printed production coefficient gave recovery in the untreated control. The related model coefficient recovered persistent activity and all nine readable Figure 7 curves. | Which production and turnover coefficients were used in 2009? How was the drug concentration converted before binding? |
 | [Yang 2011 · TLR4](../models/yang_2011_tlr4_dual_regulation/REMAINING_CHECKS.md) | The IRAK-driven version shows a smaller second response at 24 hours and a larger peak when IRAK-M is removed. | Which Equation 3 input and peak selection were used? The printed self-input leaves IKK inactive. The alternate pathway misses the strong enhancement at short delays. |
 
 ### Hormone regulation, stress and drug timing

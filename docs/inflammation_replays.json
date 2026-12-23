@@ -29,16 +29,19 @@
       "plots": 12,
       "reports": [
         "results.json",
-        "baseline.json"
+        "baseline.json",
+        "precision.json"
       ],
       "sha256": {
         "models/foteinou_2009_corticosteroids/model.ant": "c33f776a161cf7fbe76b680719b348eabf0c56f7d93ac2835a25b1229753b2b3",
         "models/foteinou_2009_corticosteroids/model.xml": "66e273863de82d02c6e87ab334aaedc2cb90009811361e18f0c9931f8ddc59fe",
         "models/foteinou_2009_corticosteroids/comparison/baseline.py": "c4c9cd5a2b5e7c56fdb72f549d3d807286fcb32334426fdf694095a7249536ab",
+        "models/foteinou_2009_corticosteroids/comparison/precision.py": "bbd9df5e9ac08905afd00e49d659590c0c8ecd5aa008c1cdd2a45190ef4651ab",
         "models/foteinou_2009_corticosteroids/comparison/replay.py": "3b516baf1bec9d0bd3edfb336b6c6930bfa4dd4bd6158da67800543a74508a2e",
         "models/foteinou_2009_corticosteroids/comparison/readings.json": "0b0a46a5edfdc8f8a89f655e28af30b4a709baff26233c3a0121f54ebe2c1e4e",
         "models/foteinou_2009_corticosteroids/comparison/results.json": "53c8e49782e448336260de8f12c6211eb814a9c0fe08d4b049127495f7eb3339",
         "models/foteinou_2009_corticosteroids/comparison/baseline.json": "eb24ae74e3858d61ceef26080c0bb54380d491e75978993451f0cd78c49af089",
+        "models/foteinou_2009_corticosteroids/comparison/precision.json": "5636cf7f539d2f293af104feb8d334e9422f28a1b78e4149a75787fca8480c9b",
         "models/foteinou_2009_corticosteroids/comparison/simulation_fig2.png": "02ad1c78aff62632c46d865fff649427417bbfabca6ce97ddcf4889ea925ab95",
         "models/foteinou_2009_corticosteroids/comparison/simulation_fig3.png": "c7bba9746fde450287e0361cbba6d1fae220ed3199233ecfb617c98f661ce886",
         "models/foteinou_2009_corticosteroids/comparison/simulation_fig4.png": "2c87730b81fc56dee7c9bc93fd11c0a7a13e837ae36b685c48e37560a0ae7e52",
@@ -58,11 +61,13 @@
       "plots": 8,
       "reports": [
         "results.json",
-        "panel_audit.json"
+        "panel_audit.json",
+        "inheritance.json"
       ],
       "sha256": {
         "models/yang_2011_tlr4_dual_regulation/model.ant": "6f5c1a20aad5bace76f25a977d1d2a082559237a44a9cbe9077832df5e67bb45",
         "models/yang_2011_tlr4_dual_regulation/model.xml": "889fab0eb502008ab002904cd010989b691fc0fe591fe5ef555daa094713820f",
+        "models/yang_2011_tlr4_dual_regulation/comparison/inheritance.py": "0de61bf62dfab0ef6181e48c2061725558c536bfbfacbdcbeca81249a6da81df",
         "models/yang_2011_tlr4_dual_regulation/comparison/panels.py": "cd903a2974e4d642d7c5c5bb383200062d5f8acee7592c61091ad448b58b7266",
         "models/yang_2011_tlr4_dual_regulation/comparison/reference.py": "46b5b43609075d8a79f53a3f77798774193ef5a75c02fbf4dd0a447573fc10f9",
         "models/yang_2011_tlr4_dual_regulation/comparison/replay.py": "ca2ac6678c55346a3c658c351daaa3fafa19a52fc6a0e71774fb3365d15d997c",
@@ -70,6 +75,7 @@
         "models/yang_2011_tlr4_dual_regulation/comparison/readings.json": "6d68c26a1d822aa25884215fae9bbda63262471827e1283f20616c095393c34a",
         "models/yang_2011_tlr4_dual_regulation/comparison/results.json": "d0b28ddce15000abd8adf140fa4d22d9ab3e87a597a9a879ba3215db0a77b34c",
         "models/yang_2011_tlr4_dual_regulation/comparison/panel_audit.json": "016079a6b0c5051bd09fbf9479d4143731caabfcdb915cdeb053448c75d1efa7",
+        "models/yang_2011_tlr4_dual_regulation/comparison/inheritance.json": "20ccc6667e9e814d7149082f078a8e33c1c667924168fbdacd12a6873a827123",
         "models/yang_2011_tlr4_dual_regulation/comparison/simulation_fig2.png": "2e0f8d2f3641758c2ed6411abc2f19d4a27f80832544abdcbcd7f65ff86015c5",
         "models/yang_2011_tlr4_dual_regulation/comparison/simulation_fig4.png": "1dced55f91c761caf0e6c2a82413a517ffbfcd741a086ee8afe5a5bdbe9f076f",
         "models/yang_2011_tlr4_dual_regulation/comparison/simulation_fig5.png": "0f660e91e4d9cfbd80af9736e75b47e2f364ac2b1eb14a5c4451a6641bb94ee0",
@@ -81,5 +87,5 @@
       }
     }
   },
-  "script_sha256": "1c183f7d54e18e6e248c46bd3a4b8387e0365239681472bc0ada9e5d1627ed60"
+  "script_sha256": "28fbe513c350b3e4153bf60074fc65432695dd06f6a884ff5bcd7888b96e46e5"
 }

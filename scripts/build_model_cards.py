@@ -285,7 +285,7 @@ def check_text(folder, entries, balances, smoke, reference, tolerance, protocols
              "covers species, reaction participants, modifiers, kinetic laws, initial values, rules and events. "
              "No errors or warnings were recorded in these checks.",
              f"**All {count:,} derivative comparisons passed.** Reaction balances were compared with the "
-             f"[original rate rules](https://github.com/khang4dang/inflect-hpa-models/tree/{reference}/models/{folder.name}) "
+             f"[original rate rules](https://github.com/khang4dang/inflect-mechanistic-models/tree/{reference}/models/{folder.name}) "
              "at the initial state and three seeded test states. The [balance report](../../docs/process_comparison.json) "
              "uses the absolute difference divided by one plus the absolute reference value."]
     archive = folder.name == "rao_2017_hpa_variability"
@@ -293,7 +293,7 @@ def check_text(folder, entries, balances, smoke, reference, tolerance, protocols
         verify_hash(ROOT / default["reference"], default["reference_sha256"])
         parts[-1] = (f"**All {count:,} derivative comparisons passed.** The default was checked against "
                      "[independent balances](../../scripts/check_rao2017.py). Both earlier formulations were "
-                     f"checked against their [original rate rules](https://github.com/khang4dang/inflect-hpa-models/tree/{reference}/models/{folder.name}). "
+                     f"checked against their [original rate rules](https://github.com/khang4dang/inflect-mechanistic-models/tree/{reference}/models/{folder.name}). "
                      "The initial state and three seeded states were tested. The [balance report](../../docs/process_comparison.json) "
                      "scales each absolute difference by one plus the absolute reference value.")
     metrics = [["Default model", default["states"] * 4, default["max_scaled_difference"]]]

@@ -1,0 +1,439 @@
+{
+  "table_1": {
+    "order": [
+      "k0_REPI",
+      "k1_REPI",
+      "k_REPI_EPI",
+      "k2_REPI",
+      "k3_EPIR"
+    ],
+    "printed": [
+      6.594,
+      2.657,
+      0.649,
+      2.213,
+      2.5
+    ]
+  },
+  "adrenergic_only": {
+    "parameters": {
+      "k1_REPI": 2.6566,
+      "k_REPI_EPI": 0.6491,
+      "k2_REPI": 2.2134,
+      "k3_EPIR": 2.5,
+      "k0_REPI": 6.59439906
+    },
+    "max_scaled_error": 1.3683556156503422e-09,
+    "max_format_difference": 0.0,
+    "P_peak": 6.4127629251881055,
+    "P_24h": 0.8496427751365621,
+    "nuclear_peak": 1.7415948200513154,
+    "initial_complex_rate": 0.0,
+    "figure2": {
+      "LPS": {
+        "n": 2,
+        "rmse_over_span": 0.010081227061594351,
+        "max_over_span": 0.013737089441973743,
+        "status": "insufficient"
+      },
+      "LPSR": {
+        "n": 5,
+        "rmse_over_span": 0.00970398278898462,
+        "max_over_span": 0.01740179073293829,
+        "status": "insufficient"
+      },
+      "IKK": {
+        "n": 8,
+        "rmse_over_span": 0.03929848495119696,
+        "max_over_span": 0.06171260784079053,
+        "status": "pass"
+      },
+      "mRNA_R": {
+        "n": 58,
+        "rmse_over_span": 0.08542025250289262,
+        "max_over_span": 0.15192879282675134,
+        "status": "fail"
+      },
+      "R": {
+        "n": 103,
+        "rmse_over_span": 0.14353147265736352,
+        "max_over_span": 0.18169773688931046,
+        "status": "fail"
+      },
+      "NFkBn": {
+        "n": 2,
+        "rmse_over_span": 0.015645235341631265,
+        "max_over_span": 0.015735896509435132,
+        "status": "insufficient"
+      },
+      "mRNA_IkBa": {
+        "n": 11,
+        "rmse_over_span": 0.016038760376806238,
+        "max_over_span": 0.02113427442764404,
+        "status": "pass"
+      },
+      "IkBa": {
+        "n": 47,
+        "rmse_over_span": 0.03428949269454251,
+        "max_over_span": 0.056801752145936746,
+        "status": "pass"
+      },
+      "P": {
+        "n": 28,
+        "rmse_over_span": 0.07198335970780101,
+        "max_over_span": 0.1739356178776845,
+        "status": "fail"
+      },
+      "A": {
+        "n": 58,
+        "rmse_over_span": 0.06497664781561849,
+        "max_over_span": 0.10997479846635283,
+        "status": "fail"
+      },
+      "E": {
+        "n": 88,
+        "rmse_over_span": 0.05680012291126794,
+        "max_over_span": 0.07265407807941915,
+        "status": "fail"
+      },
+      "EPI": {
+        "n": 27,
+        "rmse_over_span": 0.03893323694852046,
+        "max_over_span": 0.074322946951064,
+        "status": "pass"
+      },
+      "cAMP": {
+        "n": 36,
+        "rmse_over_span": 0.06233280699583263,
+        "max_over_span": 0.1402247251718518,
+        "status": "fail"
+      },
+      "F": {
+        "n": 36,
+        "rmse_over_span": 0.041271258484812764,
+        "max_over_span": 0.09549930849895383,
+        "status": "pass"
+      },
+      "FRN": {
+        "n": 63,
+        "rmse_over_span": 0.030629744140575354,
+        "max_over_span": 0.04472156404560664,
+        "status": "pass"
+      },
+      "IRAK": {
+        "n": 1,
+        "rmse_over_span": 0.015082921529192012,
+        "max_over_span": 0.015082921529192012,
+        "status": "insufficient"
+      },
+      "mRNA_IRAKM": {
+        "n": 47,
+        "rmse_over_span": 0.0866865099974451,
+        "max_over_span": 0.25764446031538696,
+        "status": "fail"
+      },
+      "IRAKM": {
+        "n": 110,
+        "rmse_over_span": 0.07516109943174352,
+        "max_over_span": 0.185932080217178,
+        "status": "fail"
+      },
+      "PI3K": {
+        "n": 20,
+        "rmse_over_span": 0.02015464103751152,
+        "max_over_span": 0.049433280847470895,
+        "status": "pass"
+      },
+      "Akt": {
+        "n": 40,
+        "rmse_over_span": 0.09298089710823733,
+        "max_over_span": 0.2645199676664214,
+        "status": "fail"
+      }
+    },
+    "figure2_counts": {
+      "pass": 7,
+      "fail": 9,
+      "insufficient": 4
+    },
+    "calibration": {
+      "mRNA_R": {
+        "n": 6,
+        "rmse_over_span": 0.14274458533649811,
+        "max_over_span": 0.24473489110350277,
+        "status": "fail"
+      },
+      "mRNA_IkBa": {
+        "n": 6,
+        "rmse_over_span": 0.05715918433054898,
+        "max_over_span": 0.11705090933909279,
+        "status": "fail"
+      },
+      "P": {
+        "n": 6,
+        "rmse_over_span": 0.09917526309280492,
+        "max_over_span": 0.18947774714484478,
+        "status": "fail"
+      },
+      "A": {
+        "n": 6,
+        "rmse_over_span": 0.08016752141501524,
+        "max_over_span": 0.14702190332062315,
+        "status": "fail"
+      },
+      "E": {
+        "n": 6,
+        "rmse_over_span": 0.09130743295798165,
+        "max_over_span": 0.15710624813901947,
+        "status": "fail"
+      },
+      "EPI": {
+        "n": 4,
+        "rmse_over_span": 0.13968584030852557,
+        "max_over_span": 0.2419701801659342,
+        "status": "fail"
+      },
+      "F": {
+        "n": 6,
+        "rmse_over_span": 0.12547451659487197,
+        "max_over_span": 0.19560895183752336,
+        "status": "insufficient"
+      },
+      "mRNA_IRAKM": {
+        "n": 6,
+        "rmse_over_span": 0.1760375159137611,
+        "max_over_span": 0.4011052479700028,
+        "status": "fail"
+      }
+    },
+    "calibration_counts": {
+      "pass": 0,
+      "fail": 7,
+      "insufficient": 1
+    }
+  },
+  "shared_terms": {
+    "parameters": {
+      "k1_REPI": 2.6566,
+      "k_REPI_EPI": 0.6491,
+      "k2_REPI": 2.2134,
+      "k3_EPIR": 2.5,
+      "k0_REPI": 6.59439906,
+      "kin_mr": 0.091431,
+      "k_mr_P": 1.7402,
+      "kout_mr": 0.25053922619999996,
+      "knf1": 16.294,
+      "knf2": 1.1861,
+      "kin_mi": 0.46337,
+      "kout_mi": 0.46337,
+      "k_mi_nf": 13.273,
+      "kin_P": 0.033116,
+      "k_P_nf": 29.741,
+      "k_P_E": 9.0505,
+      "kout_P": 0.332832358,
+      "kin_A": 0.46089,
+      "kout_A": 0.8095210227000001,
+      "FRN_scale": 2.2733,
+      "k_E_P": 2.21,
+      "kout_E": 0.25680000000000003,
+      "kin_F": 0.8425,
+      "k_F_P": 0.2562,
+      "kout_F": 1.0583485,
+      "kdeg": 0.112,
+      "ksyn_R": 1.199,
+      "kin_EPI": 5.9209,
+      "k_EPI_P": 0.2305,
+      "kout_EPI": 7.285667449999999,
+      "n_cAMP": 5.5088,
+      "tau_cAMP": 0.0525
+    },
+    "max_scaled_error": 1.346843126035141e-09,
+    "max_format_difference": 0.0,
+    "P_peak": 7.197105030523519,
+    "P_24h": 0.9752351239386509,
+    "nuclear_peak": 2.023846250862691,
+    "initial_complex_rate": 0.0,
+    "figure2": {
+      "LPS": {
+        "n": 2,
+        "rmse_over_span": 0.01008122706266636,
+        "max_over_span": 0.0137370894432855,
+        "status": "insufficient"
+      },
+      "LPSR": {
+        "n": 5,
+        "rmse_over_span": 0.009711509881060336,
+        "max_over_span": 0.01741495714580845,
+        "status": "insufficient"
+      },
+      "IKK": {
+        "n": 8,
+        "rmse_over_span": 0.02251799167149504,
+        "max_over_span": 0.03361512382780927,
+        "status": "pass"
+      },
+      "mRNA_R": {
+        "n": 58,
+        "rmse_over_span": 0.03255730489366635,
+        "max_over_span": 0.0788660305299631,
+        "status": "pass"
+      },
+      "R": {
+        "n": 103,
+        "rmse_over_span": 0.05605471390444265,
+        "max_over_span": 0.06789738278586466,
+        "status": "fail"
+      },
+      "NFkBn": {
+        "n": 2,
+        "rmse_over_span": 0.012314889420037988,
+        "max_over_span": 0.012476680492997105,
+        "status": "insufficient"
+      },
+      "mRNA_IkBa": {
+        "n": 11,
+        "rmse_over_span": 0.012079557649347207,
+        "max_over_span": 0.015920659803639547,
+        "status": "pass"
+      },
+      "IkBa": {
+        "n": 47,
+        "rmse_over_span": 0.029275382119074513,
+        "max_over_span": 0.05062653964118502,
+        "status": "pass"
+      },
+      "P": {
+        "n": 28,
+        "rmse_over_span": 0.035594080053968816,
+        "max_over_span": 0.11033580040493558,
+        "status": "fail"
+      },
+      "A": {
+        "n": 58,
+        "rmse_over_span": 0.03171906701478021,
+        "max_over_span": 0.07275206837590176,
+        "status": "pass"
+      },
+      "E": {
+        "n": 88,
+        "rmse_over_span": 0.018371876835167583,
+        "max_over_span": 0.057138240264607176,
+        "status": "pass"
+      },
+      "EPI": {
+        "n": 27,
+        "rmse_over_span": 0.017775354897906447,
+        "max_over_span": 0.03483491836605024,
+        "status": "pass"
+      },
+      "cAMP": {
+        "n": 36,
+        "rmse_over_span": 0.02772443987251006,
+        "max_over_span": 0.06494498784820942,
+        "status": "pass"
+      },
+      "F": {
+        "n": 36,
+        "rmse_over_span": 0.01545723129942461,
+        "max_over_span": 0.043065109075559604,
+        "status": "pass"
+      },
+      "FRN": {
+        "n": 63,
+        "rmse_over_span": 0.016238889937812723,
+        "max_over_span": 0.046059033461737155,
+        "status": "pass"
+      },
+      "IRAK": {
+        "n": 1,
+        "rmse_over_span": 0.014374935904725127,
+        "max_over_span": 0.014374935904725127,
+        "status": "insufficient"
+      },
+      "mRNA_IRAKM": {
+        "n": 47,
+        "rmse_over_span": 0.0897796623028815,
+        "max_over_span": 0.1938517097540686,
+        "status": "fail"
+      },
+      "IRAKM": {
+        "n": 110,
+        "rmse_over_span": 0.06004570682858341,
+        "max_over_span": 0.143501401981644,
+        "status": "fail"
+      },
+      "PI3K": {
+        "n": 20,
+        "rmse_over_span": 0.02016695890701612,
+        "max_over_span": 0.04944309896848703,
+        "status": "pass"
+      },
+      "Akt": {
+        "n": 40,
+        "rmse_over_span": 0.09297281440799554,
+        "max_over_span": 0.2645298092799444,
+        "status": "fail"
+      }
+    },
+    "figure2_counts": {
+      "pass": 11,
+      "fail": 5,
+      "insufficient": 4
+    },
+    "calibration": {
+      "mRNA_R": {
+        "n": 6,
+        "rmse_over_span": 0.08855852380923761,
+        "max_over_span": 0.15310410727021173,
+        "status": "fail"
+      },
+      "mRNA_IkBa": {
+        "n": 6,
+        "rmse_over_span": 0.05367620978265596,
+        "max_over_span": 0.10972103114882947,
+        "status": "fail"
+      },
+      "P": {
+        "n": 6,
+        "rmse_over_span": 0.05415346312931461,
+        "max_over_span": 0.10170325068038198,
+        "status": "fail"
+      },
+      "A": {
+        "n": 6,
+        "rmse_over_span": 0.05137000338089756,
+        "max_over_span": 0.10500841754844903,
+        "status": "fail"
+      },
+      "E": {
+        "n": 6,
+        "rmse_over_span": 0.05671222308100119,
+        "max_over_span": 0.09322096083359827,
+        "status": "fail"
+      },
+      "EPI": {
+        "n": 4,
+        "rmse_over_span": 0.12268120832395818,
+        "max_over_span": 0.17127329492491217,
+        "status": "fail"
+      },
+      "F": {
+        "n": 6,
+        "rmse_over_span": 0.08914224337365081,
+        "max_over_span": 0.1432621776358065,
+        "status": "insufficient"
+      },
+      "mRNA_IRAKM": {
+        "n": 6,
+        "rmse_over_span": 0.15694147924374455,
+        "max_over_span": 0.3500265046625469,
+        "status": "fail"
+      }
+    },
+    "calibration_counts": {
+      "pass": 0,
+      "fail": 7,
+      "insufficient": 1
+    }
+  }
+}

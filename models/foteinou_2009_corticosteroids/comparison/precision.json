@@ -1,0 +1,2205 @@
+{
+  "sha256": {
+    "model.ant": "c33f776a161cf7fbe76b680719b348eabf0c56f7d93ac2835a25b1229753b2b3",
+    "model.xml": "66e273863de82d02c6e87ab334aaedc2cb90009811361e18f0c9931f8ddc59fe",
+    "readings.json": "0b0a46a5edfdc8f8a89f655e28af30b4a709baff26233c3a0121f54ebe2c1e4e",
+    "replay.py": "3b516baf1bec9d0bd3edfb336b6c6930bfa4dd4bd6158da67800543a74508a2e",
+    "precision.py": "bbd9df5e9ac08905afd00e49d659590c0c8ecd5aa008c1cdd2a45190ef4651ab"
+  },
+  "scope": "Normalized initial values, published 2009 equations and existing schedules only.",
+  "sources": "Foteinou et al. 2009 Table 1 and corresponding entries in a later autonomic model.",
+  "interpretation": "The later coefficient set is a sensitivity test. Its A pathway differs. Stored losses may be overwritten by equations.",
+  "differences": {
+    "K_in_mRNA_R": {
+      "paper": 0.09,
+      "replay": 0.09,
+      "related": 0.091431,
+      "delta": 0.0014310000000000017
+    },
+    "k_P_R": {
+      "paper": 1.74,
+      "replay": 1.74,
+      "related": 1.7402,
+      "delta": 0.00019999999999997797
+    },
+    "K_out_mRNA_R": {
+      "paper": 0.25,
+      "replay": 0.25,
+      "related": 0.32,
+      "delta": 0.07
+    },
+    "k_NFkB1": {
+      "paper": 16.29,
+      "replay": 16.29,
+      "related": 16.294,
+      "delta": 0.004000000000001336
+    },
+    "k_NFkB2": {
+      "paper": 1.18,
+      "replay": 1.18,
+      "related": 1.1861,
+      "delta": 0.006099999999999994
+    },
+    "K_in_IkBa": {
+      "paper": 0.46,
+      "replay": 0.46,
+      "related": 0.46337,
+      "delta": 0.003369999999999984
+    },
+    "k_IkBa1": {
+      "paper": 13.27,
+      "replay": 13.27,
+      "related": 13.273,
+      "delta": 0.0030000000000001137
+    },
+    "K_out_IkBa": {
+      "paper": null,
+      "replay": 0.46,
+      "related": 0.46337,
+      "delta": 0.003369999999999984
+    },
+    "K_in_P": {
+      "paper": 0.03,
+      "replay": 0.03,
+      "related": 0.033116,
+      "delta": 0.0031160000000000007
+    },
+    "k_P1": {
+      "paper": 29.74,
+      "replay": 29.74,
+      "related": 29.741,
+      "delta": 0.0010000000000012221
+    },
+    "k_P2": {
+      "paper": 9.05,
+      "replay": 9.05,
+      "related": 9.0505,
+      "delta": 0.0004999999999988347
+    },
+    "K_out_P": {
+      "paper": 0.33,
+      "replay": 0.33,
+      "related": 0.3255,
+      "delta": -0.004500000000000004
+    },
+    "K_in_A": {
+      "paper": 0.09,
+      "replay": 0.09,
+      "related": 0.093073,
+      "delta": 0.0030730000000000063
+    },
+    "K_out_A": {
+      "paper": 0.59,
+      "replay": 0.59,
+      "related": 0.5636,
+      "delta": -0.02639999999999998
+    },
+    "K_out_E": {
+      "paper": 0.28,
+      "replay": 0.28,
+      "related": 0.2568,
+      "delta": -0.023200000000000054
+    }
+  },
+  "affected_losses": [
+    "K_out_mRNA_R",
+    "K_out_P",
+    "K_out_A",
+    "K_out_E"
+  ],
+  "loss_conventions": "published keeps four Table 1 losses, unit balances them at rest, stored uses the later file entries. Inhibitor transcript loss follows synthesis in every arm.",
+  "P_only": "Change K_in_P only before choosing the loss convention. Under unit losses this also changes K_out_P.",
+  "n_simulations": 44,
+  "tests": {
+    "rounded_published_losses": {
+      "losses": {
+        "K_out_mRNA_R": 0.25,
+        "K_out_P": 0.33,
+        "K_out_A": 0.59,
+        "K_out_E": 0.28
+      },
+      "simulations": {
+        "rest": {
+          "P_peak": 1.0,
+          "P_13_4h": 0.9382928278702553,
+          "P_24h": 0.9388120912757818,
+          "max_scaled_error": 6.451774390835783e-10,
+          "between_formats": 0.0,
+          "max_rest_drift": 0.0747971957366309
+        },
+        "baseline": {
+          "P_peak": 7.17449658178599,
+          "P_13_4h": 1.000808470584005,
+          "P_24h": 0.936692370458925,
+          "max_scaled_error": 1.3643162465014211e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "model",
+            "n": 168,
+            "status": "pass",
+            "last_read_h": 23.14624505928854,
+            "last_read_ordinate": 1.0416666666666667,
+            "last_simulated_ordinate": 0.9353687578200325,
+            "rms_over_axis_span": 0.017340500408491912,
+            "maximum_over_axis_span": 0.0739949134800501
+          }
+        },
+        "high_control": {
+          "P_peak": 8.388070202706666,
+          "P_13_4h": 1.053510207322475,
+          "P_24h": 0.9354320601542034,
+          "max_scaled_error": 2.338543427725181e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "control",
+            "n": 138,
+            "status": "fail",
+            "last_read_h": 13.398058252427184,
+            "last_read_ordinate": 20.567010309278352,
+            "last_simulated_ordinate": 1.0536471537561996,
+            "rms_over_axis_span": 0.6327431687667536,
+            "maximum_over_axis_span": 0.6896506261130065
+          }
+        },
+        "bolus": {
+          "P_peak": 6.972702885696992,
+          "P_13_4h": 0.9909261614786885,
+          "P_24h": 0.9369275812320089,
+          "max_scaled_error": 2.893098371586847e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "treated",
+            "n": 138,
+            "status": "pass",
+            "last_read_h": 13.398058252427184,
+            "last_read_ordinate": 0.9278350515463918,
+            "last_simulated_ordinate": 0.9910077694113327,
+            "rms_over_axis_span": 0.00885590599241296,
+            "maximum_over_axis_span": 0.02705696522333342
+          }
+        }
+      },
+      "figure7_by_curve": [
+        {
+          "state": "NFkBn",
+          "branch": "treated",
+          "n": 0,
+          "status": "insufficient"
+        },
+        {
+          "state": "NFkBn",
+          "branch": "control",
+          "n": 0,
+          "status": "insufficient"
+        },
+        {
+          "state": "mRNA_IkBa",
+          "branch": "treated",
+          "n": 270,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 1.0051546391752577,
+          "last_simulated_ordinate": 1.0021390369412417,
+          "rms_over_axis_span": 0.005316116643052246,
+          "maximum_over_axis_span": 0.022274254508627297
+        },
+        {
+          "state": "mRNA_IkBa",
+          "branch": "control",
+          "n": 270,
+          "status": "fail",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 10.902061855670103,
+          "last_simulated_ordinate": 1.00029574840492,
+          "rms_over_axis_span": 0.6292554714866906,
+          "maximum_over_axis_span": 0.667563437722297
+        },
+        {
+          "state": "P",
+          "branch": "treated",
+          "n": 138,
+          "status": "pass",
+          "last_read_h": 13.398058252427184,
+          "last_read_ordinate": 0.9278350515463918,
+          "last_simulated_ordinate": 0.9910077694113327,
+          "rms_over_axis_span": 0.00885590599241296,
+          "maximum_over_axis_span": 0.02705696522333342
+        },
+        {
+          "state": "P",
+          "branch": "control",
+          "n": 138,
+          "status": "fail",
+          "last_read_h": 13.398058252427184,
+          "last_read_ordinate": 20.567010309278352,
+          "last_simulated_ordinate": 1.0536471537561996,
+          "rms_over_axis_span": 0.6327431687667536,
+          "maximum_over_axis_span": 0.6896506261130065
+        },
+        {
+          "state": "A",
+          "branch": "treated",
+          "n": 274,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 0.9587628865979382,
+          "last_simulated_ordinate": 0.9233928258769826,
+          "rms_over_axis_span": 0.02331382970367739,
+          "maximum_over_axis_span": 0.047706615553137904
+        },
+        {
+          "state": "A",
+          "branch": "control",
+          "n": 274,
+          "status": "fail",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 3.865979381443299,
+          "last_simulated_ordinate": 0.9220559702156976,
+          "rms_over_axis_span": 0.4380813276848119,
+          "maximum_over_axis_span": 0.4958702425947268
+        },
+        {
+          "state": "E",
+          "branch": "treated",
+          "n": 264,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 1.0128865979381443,
+          "last_simulated_ordinate": 1.057968227003107,
+          "rms_over_axis_span": 0.03543842242622619,
+          "maximum_over_axis_span": 0.04474386707104739
+        },
+        {
+          "state": "E",
+          "branch": "control",
+          "n": 264,
+          "status": "fail",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 0.2706185567010309,
+          "last_simulated_ordinate": 1.0598347058244322,
+          "rms_over_axis_span": 0.42401307328481586,
+          "maximum_over_axis_span": 0.5302217422498157
+        },
+        {
+          "state": "DRNnorm",
+          "branch": "treated",
+          "n": 141,
+          "status": "pass",
+          "last_read_h": 11.533980582524272,
+          "last_read_ordinate": 0.04639175257731959,
+          "last_simulated_ordinate": 0.06479096287932451,
+          "rms_over_axis_span": 0.04694675473898444,
+          "maximum_over_axis_span": 0.07073971853869819
+        }
+      ],
+      "figure7_counts": {
+        "pass": 5,
+        "fail": 4,
+        "insufficient": 2
+      }
+    },
+    "rounded_unit_losses": {
+      "losses": {
+        "K_out_mRNA_R": 0.2466,
+        "K_out_P": 0.3015,
+        "K_out_A": 0.5726699999999999,
+        "K_out_E": 0.25680000000000003
+      },
+      "simulations": {
+        "rest": {
+          "P_peak": 1.0,
+          "P_13_4h": 1.0,
+          "P_24h": 1.0,
+          "max_scaled_error": 2.0987047761051508e-16,
+          "between_formats": 0.0,
+          "max_rest_drift": 1.1368683772161603e-13
+        },
+        "baseline": {
+          "P_peak": 7.337033552155441,
+          "P_13_4h": 1.1238397086337113,
+          "P_24h": 0.995447725440023,
+          "max_scaled_error": 1.323642425424437e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "model",
+            "n": 168,
+            "status": "pass",
+            "last_read_h": 23.14624505928854,
+            "last_read_ordinate": 1.0416666666666667,
+            "last_simulated_ordinate": 0.9939296729545709,
+            "rms_over_axis_span": 0.012385660287850068,
+            "maximum_over_axis_span": 0.06584620177127537
+          }
+        },
+        "high_control": {
+          "P_peak": 8.641321765665742,
+          "P_13_4h": 1.2328573038535664,
+          "P_24h": 0.9933451566455868,
+          "max_scaled_error": 2.477795929845157e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "control",
+            "n": 138,
+            "status": "fail",
+            "last_read_h": 13.398058252427184,
+            "last_read_ordinate": 20.567010309278352,
+            "last_simulated_ordinate": 1.2330623442125808,
+            "rms_over_axis_span": 0.616796630787013,
+            "maximum_over_axis_span": 0.6729927478207682
+          }
+        },
+        "bolus": {
+          "P_peak": 7.130028286250216,
+          "P_13_4h": 1.1103610699288178,
+          "P_24h": 0.9957528549794646,
+          "max_scaled_error": 3.0745023074718716e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "treated",
+            "n": 138,
+            "status": "pass",
+            "last_read_h": 13.398058252427184,
+            "last_read_ordinate": 0.9278350515463918,
+            "last_simulated_ordinate": 1.110478131596496,
+            "rms_over_axis_span": 0.006876409927290504,
+            "maximum_over_axis_span": 0.015355749169007539
+          }
+        }
+      },
+      "figure7_by_curve": [
+        {
+          "state": "NFkBn",
+          "branch": "treated",
+          "n": 0,
+          "status": "insufficient"
+        },
+        {
+          "state": "NFkBn",
+          "branch": "control",
+          "n": 0,
+          "status": "insufficient"
+        },
+        {
+          "state": "mRNA_IkBa",
+          "branch": "treated",
+          "n": 270,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 1.0051546391752577,
+          "last_simulated_ordinate": 1.0021414734801806,
+          "rms_over_axis_span": 0.0049609723130548036,
+          "maximum_over_axis_span": 0.020759741117685863
+        },
+        {
+          "state": "mRNA_IkBa",
+          "branch": "control",
+          "n": 270,
+          "status": "fail",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 10.902061855670103,
+          "last_simulated_ordinate": 1.0003586202515136,
+          "rms_over_axis_span": 0.627584967299621,
+          "maximum_over_axis_span": 0.6671475112367639
+        },
+        {
+          "state": "P",
+          "branch": "treated",
+          "n": 138,
+          "status": "pass",
+          "last_read_h": 13.398058252427184,
+          "last_read_ordinate": 0.9278350515463918,
+          "last_simulated_ordinate": 1.110478131596496,
+          "rms_over_axis_span": 0.006876409927290504,
+          "maximum_over_axis_span": 0.015355749169007539
+        },
+        {
+          "state": "P",
+          "branch": "control",
+          "n": 138,
+          "status": "fail",
+          "last_read_h": 13.398058252427184,
+          "last_read_ordinate": 20.567010309278352,
+          "last_simulated_ordinate": 1.2330623442125808,
+          "rms_over_axis_span": 0.616796630787013,
+          "maximum_over_axis_span": 0.6729927478207682
+        },
+        {
+          "state": "A",
+          "branch": "treated",
+          "n": 274,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 0.9587628865979382,
+          "last_simulated_ordinate": 0.9952078444265857,
+          "rms_over_axis_span": 0.01202121547561736,
+          "maximum_over_axis_span": 0.02843210130917971
+        },
+        {
+          "state": "A",
+          "branch": "control",
+          "n": 274,
+          "status": "fail",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 3.865979381443299,
+          "last_simulated_ordinate": 0.9950201110077228,
+          "rms_over_axis_span": 0.4131255808259404,
+          "maximum_over_axis_span": 0.48360416822626023
+        },
+        {
+          "state": "E",
+          "branch": "treated",
+          "n": 264,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 1.0128865979381443,
+          "last_simulated_ordinate": 1.0045437769495607,
+          "rms_over_axis_span": 0.014350246858052128,
+          "maximum_over_axis_span": 0.029527498608783186
+        },
+        {
+          "state": "E",
+          "branch": "control",
+          "n": 264,
+          "status": "fail",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 0.2706185567010309,
+          "last_simulated_ordinate": 1.0069894409523654,
+          "rms_over_axis_span": 0.37535984231232483,
+          "maximum_over_axis_span": 0.4930447229935113
+        },
+        {
+          "state": "DRNnorm",
+          "branch": "treated",
+          "n": 141,
+          "status": "pass",
+          "last_read_h": 11.533980582524272,
+          "last_read_ordinate": 0.04639175257731959,
+          "last_simulated_ordinate": 0.06479096287187802,
+          "rms_over_axis_span": 0.046946754735251006,
+          "maximum_over_axis_span": 0.07073971853802662
+        }
+      ],
+      "figure7_counts": {
+        "pass": 5,
+        "fail": 4,
+        "insufficient": 2
+      }
+    },
+    "P_only_published_losses": {
+      "losses": {
+        "K_out_mRNA_R": 0.25,
+        "K_out_P": 0.33,
+        "K_out_A": 0.59,
+        "K_out_E": 0.28
+      },
+      "simulations": {
+        "rest": {
+          "P_peak": 1.0380679745168067,
+          "P_13_4h": 1.0379275018621974,
+          "P_24h": 1.0376047785728302,
+          "max_scaled_error": 8.095850327406431e-10,
+          "between_formats": 0.0,
+          "max_rest_drift": 0.05138264349234822
+        },
+        "baseline": {
+          "P_peak": 8.009063432909963,
+          "P_13_4h": 1.105124012167628,
+          "P_24h": 1.0351722072422989,
+          "max_scaled_error": 1.3648295109037972e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "model",
+            "n": 168,
+            "status": "pass",
+            "last_read_h": 23.14624505928854,
+            "last_read_ordinate": 1.0416666666666667,
+            "last_simulated_ordinate": 1.033582610256624,
+            "rms_over_axis_span": 0.0056924016266215885,
+            "maximum_over_axis_span": 0.02087658088363832
+          }
+        },
+        "high_control": {
+          "P_peak": 23.786789558897336,
+          "P_13_4h": 21.310364978006206,
+          "P_24h": 21.08798532756792,
+          "max_scaled_error": 6.765387447589688e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "control",
+            "n": 138,
+            "status": "pass",
+            "last_read_h": 13.398058252427184,
+            "last_read_ordinate": 20.567010309278352,
+            "last_simulated_ordinate": 21.31080483836005,
+            "rms_over_axis_span": 0.02691255935167908,
+            "maximum_over_axis_span": 0.03394365051758248
+          }
+        },
+        "bolus": {
+          "P_peak": 7.836293663629619,
+          "P_13_4h": 1.1056919961272667,
+          "P_24h": 1.0351120336021395,
+          "max_scaled_error": 3.075957937242697e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "treated",
+            "n": 138,
+            "status": "pass",
+            "last_read_h": 13.398058252427184,
+            "last_read_ordinate": 0.9278350515463918,
+            "last_simulated_ordinate": 1.1057945781561462,
+            "rms_over_axis_span": 0.007750592568569108,
+            "maximum_over_axis_span": 0.012641132377351526
+          }
+        }
+      },
+      "figure7_by_curve": [
+        {
+          "state": "NFkBn",
+          "branch": "treated",
+          "n": 0,
+          "status": "insufficient"
+        },
+        {
+          "state": "NFkBn",
+          "branch": "control",
+          "n": 0,
+          "status": "insufficient"
+        },
+        {
+          "state": "mRNA_IkBa",
+          "branch": "treated",
+          "n": 270,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 1.0051546391752577,
+          "last_simulated_ordinate": 1.0021710136385917,
+          "rms_over_axis_span": 0.002093491019225501,
+          "maximum_over_axis_span": 0.005898430341346006
+        },
+        {
+          "state": "mRNA_IkBa",
+          "branch": "control",
+          "n": 270,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 10.902061855670103,
+          "last_simulated_ordinate": 10.907025783882617,
+          "rms_over_axis_span": 0.0031220539346383824,
+          "maximum_over_axis_span": 0.01304932310667963
+        },
+        {
+          "state": "P",
+          "branch": "treated",
+          "n": 138,
+          "status": "pass",
+          "last_read_h": 13.398058252427184,
+          "last_read_ordinate": 0.9278350515463918,
+          "last_simulated_ordinate": 1.1057945781561462,
+          "rms_over_axis_span": 0.007750592568569108,
+          "maximum_over_axis_span": 0.012641132377351526
+        },
+        {
+          "state": "P",
+          "branch": "control",
+          "n": 138,
+          "status": "pass",
+          "last_read_h": 13.398058252427184,
+          "last_read_ordinate": 20.567010309278352,
+          "last_simulated_ordinate": 21.31080483836005,
+          "rms_over_axis_span": 0.02691255935167908,
+          "maximum_over_axis_span": 0.03394365051758248
+        },
+        {
+          "state": "A",
+          "branch": "treated",
+          "n": 274,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 0.9587628865979382,
+          "last_simulated_ordinate": 0.9525108601153551,
+          "rms_over_axis_span": 0.010262197882577562,
+          "maximum_over_axis_span": 0.02501398801907972
+        },
+        {
+          "state": "A",
+          "branch": "control",
+          "n": 274,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 3.865979381443299,
+          "last_simulated_ordinate": 3.7355253897227017,
+          "rms_over_axis_span": 0.02544217191155253,
+          "maximum_over_axis_span": 0.0410132726078961
+        },
+        {
+          "state": "E",
+          "branch": "treated",
+          "n": 264,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 1.0128865979381443,
+          "last_simulated_ordinate": 1.0202581136072584,
+          "rms_over_axis_span": 0.007151478981299924,
+          "maximum_over_axis_span": 0.01176394398777992
+        },
+        {
+          "state": "E",
+          "branch": "control",
+          "n": 264,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 0.2706185567010309,
+          "last_simulated_ordinate": 0.2752767917044168,
+          "rms_over_axis_span": 0.002498812921797326,
+          "maximum_over_axis_span": 0.011173912777937084
+        },
+        {
+          "state": "DRNnorm",
+          "branch": "treated",
+          "n": 141,
+          "status": "pass",
+          "last_read_h": 11.533980582524272,
+          "last_read_ordinate": 0.04639175257731959,
+          "last_simulated_ordinate": 0.06479096286425867,
+          "rms_over_axis_span": 0.046946754710359556,
+          "maximum_over_axis_span": 0.07073971852846989
+        }
+      ],
+      "figure7_counts": {
+        "pass": 9,
+        "fail": 0,
+        "insufficient": 2
+      }
+    },
+    "P_only_unit_losses": {
+      "losses": {
+        "K_out_mRNA_R": 0.2466,
+        "K_out_P": 0.3328158,
+        "K_out_A": 0.5726699999999999,
+        "K_out_E": 0.25680000000000003
+      },
+      "simulations": {
+        "rest": {
+          "P_peak": 1.0,
+          "P_13_4h": 1.0,
+          "P_24h": 1.0,
+          "max_scaled_error": 2.0987047761051508e-16,
+          "between_formats": 0.0,
+          "max_rest_drift": 1.1368683772161603e-13
+        },
+        "baseline": {
+          "P_peak": 7.949398100867537,
+          "P_13_4h": 1.06275620271894,
+          "P_24h": 0.9960708457827628,
+          "max_scaled_error": 1.3714696750579807e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "model",
+            "n": 168,
+            "status": "pass",
+            "last_read_h": 23.14624505928854,
+            "last_read_ordinate": 1.0416666666666667,
+            "last_simulated_ordinate": 0.9938564319104317,
+            "rms_over_axis_span": 0.005179145519788612,
+            "maximum_over_axis_span": 0.022036918062883142
+          }
+        },
+        "high_control": {
+          "P_peak": 23.143452957624337,
+          "P_13_4h": 20.53511621785277,
+          "P_24h": 20.235190320044758,
+          "max_scaled_error": 6.4049639326755195e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "control",
+            "n": 138,
+            "status": "pass",
+            "last_read_h": 13.398058252427184,
+            "last_read_ordinate": 20.567010309278352,
+            "last_simulated_ordinate": 20.535615046996508,
+            "rms_over_axis_span": 0.00662437414314502,
+            "maximum_over_axis_span": 0.017245179264822753
+          }
+        },
+        "bolus": {
+          "P_peak": 7.787704841215804,
+          "P_13_4h": 1.0623806303287746,
+          "P_24h": 0.9960491278896785,
+          "max_scaled_error": 2.978537177388493e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "treated",
+            "n": 138,
+            "status": "pass",
+            "last_read_h": 13.398058252427184,
+            "last_read_ordinate": 0.9278350515463918,
+            "last_simulated_ordinate": 1.0624837313400628,
+            "rms_over_axis_span": 0.005857210751471674,
+            "maximum_over_axis_span": 0.010300587698609597
+          }
+        }
+      },
+      "figure7_by_curve": [
+        {
+          "state": "NFkBn",
+          "branch": "treated",
+          "n": 0,
+          "status": "insufficient"
+        },
+        {
+          "state": "NFkBn",
+          "branch": "control",
+          "n": 0,
+          "status": "insufficient"
+        },
+        {
+          "state": "mRNA_IkBa",
+          "branch": "treated",
+          "n": 270,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 1.0051546391752577,
+          "last_simulated_ordinate": 1.0021687868181537,
+          "rms_over_axis_span": 0.002096461969624741,
+          "maximum_over_axis_span": 0.00575731515148521
+        },
+        {
+          "state": "mRNA_IkBa",
+          "branch": "control",
+          "n": 270,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 10.902061855670103,
+          "last_simulated_ordinate": 10.805184081773437,
+          "rms_over_axis_span": 0.006129435932106895,
+          "maximum_over_axis_span": 0.017458219615872014
+        },
+        {
+          "state": "P",
+          "branch": "treated",
+          "n": 138,
+          "status": "pass",
+          "last_read_h": 13.398058252427184,
+          "last_read_ordinate": 0.9278350515463918,
+          "last_simulated_ordinate": 1.0624837313400628,
+          "rms_over_axis_span": 0.005857210751471674,
+          "maximum_over_axis_span": 0.010300587698609597
+        },
+        {
+          "state": "P",
+          "branch": "control",
+          "n": 138,
+          "status": "pass",
+          "last_read_h": 13.398058252427184,
+          "last_read_ordinate": 20.567010309278352,
+          "last_simulated_ordinate": 20.535615046996508,
+          "rms_over_axis_span": 0.00662437414314502,
+          "maximum_over_axis_span": 0.017245179264822753
+        },
+        {
+          "state": "A",
+          "branch": "treated",
+          "n": 274,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 0.9587628865979382,
+          "last_simulated_ordinate": 0.9929720667834084,
+          "rms_over_axis_span": 0.008257097247955446,
+          "maximum_over_axis_span": 0.01629990008729215
+        },
+        {
+          "state": "A",
+          "branch": "control",
+          "n": 274,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 3.865979381443299,
+          "last_simulated_ordinate": 3.8621388281690585,
+          "rms_over_axis_span": 0.008758832437990716,
+          "maximum_over_axis_span": 0.0316139389865223
+        },
+        {
+          "state": "E",
+          "branch": "treated",
+          "n": 264,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 1.0128865979381443,
+          "last_simulated_ordinate": 1.0049309983960262,
+          "rms_over_axis_span": 0.010057916766909269,
+          "maximum_over_axis_span": 0.021882318675929147
+        },
+        {
+          "state": "E",
+          "branch": "control",
+          "n": 264,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 0.2706185567010309,
+          "last_simulated_ordinate": 0.2721442085060803,
+          "rms_over_axis_span": 0.003737728467403291,
+          "maximum_over_axis_span": 0.010377793200366903
+        },
+        {
+          "state": "DRNnorm",
+          "branch": "treated",
+          "n": 141,
+          "status": "pass",
+          "last_read_h": 11.533980582524272,
+          "last_read_ordinate": 0.04639175257731959,
+          "last_simulated_ordinate": 0.06479096286863854,
+          "rms_over_axis_span": 0.0469467547122818,
+          "maximum_over_axis_span": 0.07073971852928093
+        }
+      ],
+      "figure7_counts": {
+        "pass": 9,
+        "fail": 0,
+        "insufficient": 2
+      }
+    },
+    "other_than_P_published_losses": {
+      "losses": {
+        "K_out_mRNA_R": 0.25,
+        "K_out_P": 0.33,
+        "K_out_A": 0.59,
+        "K_out_E": 0.28
+      },
+      "simulations": {
+        "rest": {
+          "P_peak": 1.0,
+          "P_13_4h": 0.9052464993823773,
+          "P_24h": 0.9064150315540824,
+          "max_scaled_error": 8.812991869967898e-10,
+          "between_formats": 0.0,
+          "max_rest_drift": 0.09692115497195697
+        },
+        "baseline": {
+          "P_peak": 7.017433621973322,
+          "P_13_4h": 0.9682882842428859,
+          "P_24h": 0.904327876577298,
+          "max_scaled_error": 1.4703844646424942e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "model",
+            "n": 168,
+            "status": "pass",
+            "last_read_h": 23.14624505928854,
+            "last_read_ordinate": 1.0416666666666667,
+            "last_simulated_ordinate": 0.9030712728063861,
+            "rms_over_axis_span": 0.021456918257799194,
+            "maximum_over_axis_span": 0.08149942728479924
+          }
+        },
+        "high_control": {
+          "P_peak": 8.173682268640386,
+          "P_13_4h": 1.010844906899758,
+          "P_24h": 0.903319034384984,
+          "max_scaled_error": 2.1902211670394035e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "control",
+            "n": 138,
+            "status": "fail",
+            "last_read_h": 13.398058252427184,
+            "last_read_ordinate": 20.567010309278352,
+            "last_simulated_ordinate": 1.0109712007810987,
+            "rms_over_axis_span": 0.6374438028017633,
+            "maximum_over_axis_span": 0.6937924640311519
+          }
+        },
+        "bolus": {
+          "P_peak": 6.837424487445421,
+          "P_13_4h": 0.9583315778410216,
+          "P_24h": 0.9045573748225835,
+          "max_scaled_error": 2.8458917340400407e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "treated",
+            "n": 138,
+            "status": "pass",
+            "last_read_h": 13.398058252427184,
+            "last_read_ordinate": 0.9278350515463918,
+            "last_simulated_ordinate": 0.9584110854545758,
+            "rms_over_axis_span": 0.010726866342190697,
+            "maximum_over_axis_span": 0.031347238166914586
+          }
+        }
+      },
+      "figure7_by_curve": [
+        {
+          "state": "NFkBn",
+          "branch": "treated",
+          "n": 0,
+          "status": "insufficient"
+        },
+        {
+          "state": "NFkBn",
+          "branch": "control",
+          "n": 0,
+          "status": "insufficient"
+        },
+        {
+          "state": "mRNA_IkBa",
+          "branch": "treated",
+          "n": 270,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 1.0051546391752577,
+          "last_simulated_ordinate": 1.0020670751286802,
+          "rms_over_axis_span": 0.005910147706795023,
+          "maximum_over_axis_span": 0.024356641899133724
+        },
+        {
+          "state": "mRNA_IkBa",
+          "branch": "control",
+          "n": 270,
+          "status": "fail",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 10.902061855670103,
+          "last_simulated_ordinate": 1.0002587096403908,
+          "rms_over_axis_span": 0.6301125175465209,
+          "maximum_over_axis_span": 0.6678166734627399
+        },
+        {
+          "state": "P",
+          "branch": "treated",
+          "n": 138,
+          "status": "pass",
+          "last_read_h": 13.398058252427184,
+          "last_read_ordinate": 0.9278350515463918,
+          "last_simulated_ordinate": 0.9584110854545758,
+          "rms_over_axis_span": 0.010726866342190697,
+          "maximum_over_axis_span": 0.031347238166914586
+        },
+        {
+          "state": "P",
+          "branch": "control",
+          "n": 138,
+          "status": "fail",
+          "last_read_h": 13.398058252427184,
+          "last_read_ordinate": 20.567010309278352,
+          "last_simulated_ordinate": 1.0109712007810987,
+          "rms_over_axis_span": 0.6374438028017633,
+          "maximum_over_axis_span": 0.6937924640311519
+        },
+        {
+          "state": "A",
+          "branch": "treated",
+          "n": 274,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 0.9587628865979382,
+          "last_simulated_ordinate": 0.9303873655860079,
+          "rms_over_axis_span": 0.021913415571003857,
+          "maximum_over_axis_span": 0.045457706335042175
+        },
+        {
+          "state": "A",
+          "branch": "control",
+          "n": 274,
+          "status": "fail",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 3.865979381443299,
+          "last_simulated_ordinate": 0.9292222840169225,
+          "rms_over_axis_span": 0.43813214362907704,
+          "maximum_over_axis_span": 0.4946747253679939
+        },
+        {
+          "state": "E",
+          "branch": "treated",
+          "n": 264,
+          "status": "fail",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 1.0128865979381443,
+          "last_simulated_ordinate": 1.091300520874184,
+          "rms_over_axis_span": 0.054134568844239214,
+          "maximum_over_axis_span": 0.06323400847233089
+        },
+        {
+          "state": "E",
+          "branch": "control",
+          "n": 264,
+          "status": "fail",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 0.2706185567010309,
+          "last_simulated_ordinate": 1.0929522514163441,
+          "rms_over_axis_span": 0.44448851623353985,
+          "maximum_over_axis_span": 0.5522515142166892
+        },
+        {
+          "state": "DRNnorm",
+          "branch": "treated",
+          "n": 141,
+          "status": "pass",
+          "last_read_h": 11.533980582524272,
+          "last_read_ordinate": 0.04639175257731959,
+          "last_simulated_ordinate": 0.06479096288192936,
+          "rms_over_axis_span": 0.046946754743814066,
+          "maximum_over_axis_span": 0.07073971854009291
+        }
+      ],
+      "figure7_counts": {
+        "pass": 4,
+        "fail": 5,
+        "insufficient": 2
+      }
+    },
+    "other_than_P_unit_losses": {
+      "losses": {
+        "K_out_mRNA_R": 0.25053922619999996,
+        "K_out_P": 0.301515,
+        "K_out_A": 0.592223499,
+        "K_out_E": 0.25680000000000003
+      },
+      "simulations": {
+        "rest": {
+          "P_peak": 1.0,
+          "P_13_4h": 1.0,
+          "P_24h": 1.0,
+          "max_scaled_error": 2.0987047761051508e-16,
+          "between_formats": 0.0,
+          "max_rest_drift": 1.1368683772161603e-13
+        },
+        "baseline": {
+          "P_peak": 7.297223101601096,
+          "P_13_4h": 1.1257202948440381,
+          "P_24h": 0.9960484054472973,
+          "max_scaled_error": 1.4871273450816718e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "model",
+            "n": 168,
+            "status": "pass",
+            "last_read_h": 23.14624505928854,
+            "last_read_ordinate": 1.0416666666666667,
+            "last_simulated_ordinate": 0.9947961522885862,
+            "rms_over_axis_span": 0.012553434059841597,
+            "maximum_over_axis_span": 0.06700158913166218
+          }
+        },
+        "high_control": {
+          "P_peak": 8.577968491034332,
+          "P_13_4h": 1.2242867012951344,
+          "P_24h": 0.9944605908166552,
+          "max_scaled_error": 2.420325441979244e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "control",
+            "n": 138,
+            "status": "fail",
+            "last_read_h": 13.398058252427184,
+            "last_read_ordinate": 20.567010309278352,
+            "last_simulated_ordinate": 1.2244822292515016,
+            "rms_over_axis_span": 0.6192279214092611,
+            "maximum_over_axis_span": 0.6752893395968114
+          }
+        },
+        "bolus": {
+          "P_peak": 7.092583508365289,
+          "P_13_4h": 1.1122547084539292,
+          "P_24h": 0.9962968251285748,
+          "max_scaled_error": 2.8730355410579837e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "treated",
+            "n": 138,
+            "status": "pass",
+            "last_read_h": 13.398058252427184,
+            "last_read_ordinate": 0.9278350515463918,
+            "last_simulated_ordinate": 1.1123697293721768,
+            "rms_over_axis_span": 0.006926277902074927,
+            "maximum_over_axis_span": 0.01667701228410315
+          }
+        }
+      },
+      "figure7_by_curve": [
+        {
+          "state": "NFkBn",
+          "branch": "treated",
+          "n": 0,
+          "status": "insufficient"
+        },
+        {
+          "state": "NFkBn",
+          "branch": "control",
+          "n": 0,
+          "status": "insufficient"
+        },
+        {
+          "state": "mRNA_IkBa",
+          "branch": "treated",
+          "n": 270,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 1.0051546391752577,
+          "last_simulated_ordinate": 1.0020706322034467,
+          "rms_over_axis_span": 0.005344522438348129,
+          "maximum_over_axis_span": 0.02198065374748535
+        },
+        {
+          "state": "mRNA_IkBa",
+          "branch": "control",
+          "n": 270,
+          "status": "fail",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 10.902061855670103,
+          "last_simulated_ordinate": 1.0003263955586614,
+          "rms_over_axis_span": 0.6282822459638783,
+          "maximum_over_axis_span": 0.667381476280548
+        },
+        {
+          "state": "P",
+          "branch": "treated",
+          "n": 138,
+          "status": "pass",
+          "last_read_h": 13.398058252427184,
+          "last_read_ordinate": 0.9278350515463918,
+          "last_simulated_ordinate": 1.1123697293721768,
+          "rms_over_axis_span": 0.006926277902074927,
+          "maximum_over_axis_span": 0.01667701228410315
+        },
+        {
+          "state": "P",
+          "branch": "control",
+          "n": 138,
+          "status": "fail",
+          "last_read_h": 13.398058252427184,
+          "last_read_ordinate": 20.567010309278352,
+          "last_simulated_ordinate": 1.2244822292515016,
+          "rms_over_axis_span": 0.6192279214092611,
+          "maximum_over_axis_span": 0.6752893395968114
+        },
+        {
+          "state": "A",
+          "branch": "treated",
+          "n": 274,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 0.9587628865979382,
+          "last_simulated_ordinate": 0.9960575084384218,
+          "rms_over_axis_span": 0.012032327065188048,
+          "maximum_over_axis_span": 0.027905265564904132
+        },
+        {
+          "state": "A",
+          "branch": "control",
+          "n": 274,
+          "status": "fail",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 3.865979381443299,
+          "last_simulated_ordinate": 0.9960857960281195,
+          "rms_over_axis_span": 0.4150269116475376,
+          "maximum_over_axis_span": 0.48342439443405927
+        },
+        {
+          "state": "E",
+          "branch": "treated",
+          "n": 264,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 1.0128865979381443,
+          "last_simulated_ordinate": 1.0039278428156972,
+          "rms_over_axis_span": 0.015087084027152071,
+          "maximum_over_axis_span": 0.029867702645941623
+        },
+        {
+          "state": "E",
+          "branch": "control",
+          "n": 264,
+          "status": "fail",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 0.2706185567010309,
+          "last_simulated_ordinate": 1.0057991343189523,
+          "rms_over_axis_span": 0.3760492802679482,
+          "maximum_over_axis_span": 0.4916515003059707
+        },
+        {
+          "state": "DRNnorm",
+          "branch": "treated",
+          "n": 141,
+          "status": "pass",
+          "last_read_h": 11.533980582524272,
+          "last_read_ordinate": 0.04639175257731959,
+          "last_simulated_ordinate": 0.06479096287948274,
+          "rms_over_axis_span": 0.04694675473634461,
+          "maximum_over_axis_span": 0.0707397185378602
+        }
+      ],
+      "figure7_counts": {
+        "pass": 5,
+        "fail": 4,
+        "insufficient": 2
+      }
+    },
+    "shared_except_A_published_losses": {
+      "losses": {
+        "K_out_mRNA_R": 0.25,
+        "K_out_P": 0.33,
+        "K_out_A": 0.59,
+        "K_out_E": 0.28
+      },
+      "simulations": {
+        "rest": {
+          "P_peak": 1.0381204526255272,
+          "P_13_4h": 1.0379801326229496,
+          "P_24h": 1.037656929688671,
+          "max_scaled_error": 6.417013228585976e-10,
+          "between_formats": 0.0,
+          "max_rest_drift": 0.05137316158136196
+        },
+        "baseline": {
+          "P_peak": 7.9760923968875685,
+          "P_13_4h": 1.1044338455230474,
+          "P_24h": 1.0352492013937973,
+          "max_scaled_error": 1.4385322323248221e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "model",
+            "n": 168,
+            "status": "pass",
+            "last_read_h": 23.14624505928854,
+            "last_read_ordinate": 1.0416666666666667,
+            "last_simulated_ordinate": 1.0336677124069145,
+            "rms_over_axis_span": 0.005402806347170076,
+            "maximum_over_axis_span": 0.02130440741376955
+          }
+        },
+        "high_control": {
+          "P_peak": 23.737628828518492,
+          "P_13_4h": 21.307947590791173,
+          "P_24h": 21.07935291116176,
+          "max_scaled_error": 6.582164646250019e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "control",
+            "n": 138,
+            "status": "pass",
+            "last_read_h": 13.398058252427184,
+            "last_read_ordinate": 20.567010309278352,
+            "last_simulated_ordinate": 21.30838823699819,
+            "rms_over_axis_span": 0.02581039180769373,
+            "maximum_over_axis_span": 0.03355751967437866
+          }
+        },
+        "bolus": {
+          "P_peak": 7.803167230508045,
+          "P_13_4h": 1.1043713406079427,
+          "P_24h": 1.035204410166247,
+          "max_scaled_error": 3.1837816131734427e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "treated",
+            "n": 138,
+            "status": "pass",
+            "last_read_h": 13.398058252427184,
+            "last_read_ordinate": 0.9278350515463918,
+            "last_simulated_ordinate": 1.1044726463160377,
+            "rms_over_axis_span": 0.00728728048326864,
+            "maximum_over_axis_span": 0.011920593994033455
+          }
+        }
+      },
+      "figure7_by_curve": [
+        {
+          "state": "NFkBn",
+          "branch": "treated",
+          "n": 0,
+          "status": "insufficient"
+        },
+        {
+          "state": "NFkBn",
+          "branch": "control",
+          "n": 0,
+          "status": "insufficient"
+        },
+        {
+          "state": "mRNA_IkBa",
+          "branch": "treated",
+          "n": 270,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 1.0051546391752577,
+          "last_simulated_ordinate": 1.0020969991558368,
+          "rms_over_axis_span": 0.0020822011567272853,
+          "maximum_over_axis_span": 0.00590286026214663
+        },
+        {
+          "state": "mRNA_IkBa",
+          "branch": "control",
+          "n": 270,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 10.902061855670103,
+          "last_simulated_ordinate": 10.903641082101299,
+          "rms_over_axis_span": 0.0033138574604362116,
+          "maximum_over_axis_span": 0.014514309363557333
+        },
+        {
+          "state": "P",
+          "branch": "treated",
+          "n": 138,
+          "status": "pass",
+          "last_read_h": 13.398058252427184,
+          "last_read_ordinate": 0.9278350515463918,
+          "last_simulated_ordinate": 1.1044726463160377,
+          "rms_over_axis_span": 0.00728728048326864,
+          "maximum_over_axis_span": 0.011920593994033455
+        },
+        {
+          "state": "P",
+          "branch": "control",
+          "n": 138,
+          "status": "pass",
+          "last_read_h": 13.398058252427184,
+          "last_read_ordinate": 20.567010309278352,
+          "last_simulated_ordinate": 21.30838823699819,
+          "rms_over_axis_span": 0.02581039180769373,
+          "maximum_over_axis_span": 0.03355751967437866
+        },
+        {
+          "state": "A",
+          "branch": "treated",
+          "n": 274,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 0.9587628865979382,
+          "last_simulated_ordinate": 0.9525633579615291,
+          "rms_over_axis_span": 0.010772508822395305,
+          "maximum_over_axis_span": 0.025786696148743758
+        },
+        {
+          "state": "A",
+          "branch": "control",
+          "n": 274,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 3.865979381443299,
+          "last_simulated_ordinate": 3.7346730346278587,
+          "rms_over_axis_span": 0.0262230940168185,
+          "maximum_over_axis_span": 0.04333153889890564
+        },
+        {
+          "state": "E",
+          "branch": "treated",
+          "n": 264,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 1.0128865979381443,
+          "last_simulated_ordinate": 1.0201967519239843,
+          "rms_over_axis_span": 0.007642098837944633,
+          "maximum_over_axis_span": 0.01238511013231505
+        },
+        {
+          "state": "E",
+          "branch": "control",
+          "n": 264,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 0.2706185567010309,
+          "last_simulated_ordinate": 0.275325530805872,
+          "rms_over_axis_span": 0.002563303764474383,
+          "maximum_over_axis_span": 0.012126040364777152
+        },
+        {
+          "state": "DRNnorm",
+          "branch": "treated",
+          "n": 141,
+          "status": "pass",
+          "last_read_h": 11.533980582524272,
+          "last_read_ordinate": 0.04639175257731959,
+          "last_simulated_ordinate": 0.06479096286037866,
+          "rms_over_axis_span": 0.04694675471086144,
+          "maximum_over_axis_span": 0.07073971852891467
+        }
+      ],
+      "figure7_counts": {
+        "pass": 9,
+        "fail": 0,
+        "insufficient": 2
+      }
+    },
+    "shared_except_A_unit_losses": {
+      "losses": {
+        "K_out_mRNA_R": 0.25053922619999996,
+        "K_out_P": 0.332832358,
+        "K_out_A": 0.5726699999999999,
+        "K_out_E": 0.25680000000000003
+      },
+      "simulations": {
+        "rest": {
+          "P_peak": 1.0,
+          "P_13_4h": 1.0,
+          "P_24h": 1.0,
+          "max_scaled_error": 2.0987047761051508e-16,
+          "between_formats": 0.0,
+          "max_rest_drift": 1.1368683772161603e-13
+        },
+        "baseline": {
+          "P_peak": 7.916694283796378,
+          "P_13_4h": 1.062007772866757,
+          "P_24h": 0.9961066498532807,
+          "max_scaled_error": 1.4524407178619597e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "model",
+            "n": 168,
+            "status": "pass",
+            "last_read_h": 23.14624505928854,
+            "last_read_ordinate": 1.0416666666666667,
+            "last_simulated_ordinate": 0.993902924540243,
+            "rms_over_axis_span": 0.005142019519086356,
+            "maximum_over_axis_span": 0.022588595595382326
+          }
+        },
+        "high_control": {
+          "P_peak": 23.0904556566202,
+          "P_13_4h": 20.532318504372398,
+          "P_24h": 20.2253149495643,
+          "max_scaled_error": 6.083637601243921e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "control",
+            "n": 138,
+            "status": "pass",
+            "last_read_h": 13.398058252427184,
+            "last_read_ordinate": 20.567010309278352,
+            "last_simulated_ordinate": 20.53281771660711,
+            "rms_over_axis_span": 0.00672676158793361,
+            "maximum_over_axis_span": 0.022103611242652366
+          }
+        },
+        "bolus": {
+          "P_peak": 7.754803225966478,
+          "P_13_4h": 1.061085217874875,
+          "P_24h": 0.996104848813542,
+          "max_scaled_error": 4.828439573241097e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "treated",
+            "n": 138,
+            "status": "pass",
+            "last_read_h": 13.398058252427184,
+            "last_read_ordinate": 0.9278350515463918,
+            "last_simulated_ordinate": 1.0611871134200832,
+            "rms_over_axis_span": 0.005472082709170618,
+            "maximum_over_axis_span": 0.009776728367436057
+          }
+        }
+      },
+      "figure7_by_curve": [
+        {
+          "state": "NFkBn",
+          "branch": "treated",
+          "n": 0,
+          "status": "insufficient"
+        },
+        {
+          "state": "NFkBn",
+          "branch": "control",
+          "n": 0,
+          "status": "insufficient"
+        },
+        {
+          "state": "mRNA_IkBa",
+          "branch": "treated",
+          "n": 270,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 1.0051546391752577,
+          "last_simulated_ordinate": 1.00209507377402,
+          "rms_over_axis_span": 0.002182597242573822,
+          "maximum_over_axis_span": 0.007001013832556915
+        },
+        {
+          "state": "mRNA_IkBa",
+          "branch": "control",
+          "n": 270,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 10.902061855670103,
+          "last_simulated_ordinate": 10.801499819723897,
+          "rms_over_axis_span": 0.006530166185784474,
+          "maximum_over_axis_span": 0.019072622114514763
+        },
+        {
+          "state": "P",
+          "branch": "treated",
+          "n": 138,
+          "status": "pass",
+          "last_read_h": 13.398058252427184,
+          "last_read_ordinate": 0.9278350515463918,
+          "last_simulated_ordinate": 1.0611871134200832,
+          "rms_over_axis_span": 0.005472082709170618,
+          "maximum_over_axis_span": 0.009776728367436057
+        },
+        {
+          "state": "P",
+          "branch": "control",
+          "n": 138,
+          "status": "pass",
+          "last_read_h": 13.398058252427184,
+          "last_read_ordinate": 20.567010309278352,
+          "last_simulated_ordinate": 20.53281771660711,
+          "rms_over_axis_span": 0.00672676158793361,
+          "maximum_over_axis_span": 0.022103611242652366
+        },
+        {
+          "state": "A",
+          "branch": "treated",
+          "n": 274,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 0.9587628865979382,
+          "last_simulated_ordinate": 0.9930193195350435,
+          "rms_over_axis_span": 0.008174518967372282,
+          "maximum_over_axis_span": 0.015779325915103427
+        },
+        {
+          "state": "A",
+          "branch": "control",
+          "n": 274,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 3.865979381443299,
+          "last_simulated_ordinate": 3.8611345329068962,
+          "rms_over_axis_span": 0.009692822077528591,
+          "maximum_over_axis_span": 0.03318615168961149
+        },
+        {
+          "state": "E",
+          "branch": "treated",
+          "n": 264,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 1.0128865979381443,
+          "last_simulated_ordinate": 1.0048737464540614,
+          "rms_over_axis_span": 0.00943377630692794,
+          "maximum_over_axis_span": 0.020726162204434483
+        },
+        {
+          "state": "E",
+          "branch": "control",
+          "n": 264,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 0.2706185567010309,
+          "last_simulated_ordinate": 0.272201379704523,
+          "rms_over_axis_span": 0.0037205846206861816,
+          "maximum_over_axis_span": 0.011345142835028165
+        },
+        {
+          "state": "DRNnorm",
+          "branch": "treated",
+          "n": 141,
+          "status": "pass",
+          "last_read_h": 11.533980582524272,
+          "last_read_ordinate": 0.04639175257731959,
+          "last_simulated_ordinate": 0.06479096279508198,
+          "rms_over_axis_span": 0.04694675469951015,
+          "maximum_over_axis_span": 0.07073971852187488
+        }
+      ],
+      "figure7_counts": {
+        "pass": 9,
+        "fail": 0,
+        "insufficient": 2
+      }
+    },
+    "shared_published_losses": {
+      "losses": {
+        "K_out_mRNA_R": 0.25,
+        "K_out_P": 0.33,
+        "K_out_A": 0.59,
+        "K_out_E": 0.28
+      },
+      "simulations": {
+        "rest": {
+          "P_peak": 1.002002217638278,
+          "P_13_4h": 1.0014019788924038,
+          "P_24h": 1.0018685912130285,
+          "max_scaled_error": 4.988576793824797e-10,
+          "between_formats": 0.0,
+          "max_rest_drift": 0.05237265996750895
+        },
+        "baseline": {
+          "P_peak": 7.826870063486286,
+          "P_13_4h": 1.069172442659935,
+          "P_24h": 0.9994647889857045,
+          "max_scaled_error": 1.4414835180313836e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "model",
+            "n": 168,
+            "status": "pass",
+            "last_read_h": 23.14624505928854,
+            "last_read_ordinate": 1.0416666666666667,
+            "last_simulated_ordinate": 0.9979528568211136,
+            "rms_over_axis_span": 0.0053654783465857375,
+            "maximum_over_axis_span": 0.02807154955691023
+          }
+        },
+        "high_control": {
+          "P_peak": 22.68006875388843,
+          "P_13_4h": 20.589010613225227,
+          "P_24h": 20.318970277975424,
+          "max_scaled_error": 5.56994250706208e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "control",
+            "n": 138,
+            "status": "pass",
+            "last_read_h": 13.398058252427184,
+            "last_read_ordinate": 20.567010309278352,
+            "last_simulated_ordinate": 20.589441601031364,
+            "rms_over_axis_span": 0.01567649125323419,
+            "maximum_over_axis_span": 0.046221924790414405
+          }
+        },
+        "bolus": {
+          "P_peak": 7.670645883344544,
+          "P_13_4h": 1.066774862584879,
+          "P_24h": 0.999487574543119,
+          "max_scaled_error": 2.6034617915681292e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "treated",
+            "n": 138,
+            "status": "pass",
+            "last_read_h": 13.398058252427184,
+            "last_read_ordinate": 0.9278350515463918,
+            "last_simulated_ordinate": 1.066872331679202,
+            "rms_over_axis_span": 0.004944747002696955,
+            "maximum_over_axis_span": 0.009209081244471904
+          }
+        }
+      },
+      "figure7_by_curve": [
+        {
+          "state": "NFkBn",
+          "branch": "treated",
+          "n": 0,
+          "status": "insufficient"
+        },
+        {
+          "state": "NFkBn",
+          "branch": "control",
+          "n": 0,
+          "status": "insufficient"
+        },
+        {
+          "state": "mRNA_IkBa",
+          "branch": "treated",
+          "n": 270,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 1.0051546391752577,
+          "last_simulated_ordinate": 1.0020907398263488,
+          "rms_over_axis_span": 0.0025464924159637552,
+          "maximum_over_axis_span": 0.009523723857041753
+        },
+        {
+          "state": "mRNA_IkBa",
+          "branch": "control",
+          "n": 270,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 10.902061855670103,
+          "last_simulated_ordinate": 10.814694563674506,
+          "rms_over_axis_span": 0.0092541264406297,
+          "maximum_over_axis_span": 0.029077200673802938
+        },
+        {
+          "state": "P",
+          "branch": "treated",
+          "n": 138,
+          "status": "pass",
+          "last_read_h": 13.398058252427184,
+          "last_read_ordinate": 0.9278350515463918,
+          "last_simulated_ordinate": 1.066872331679202,
+          "rms_over_axis_span": 0.004944747002696955,
+          "maximum_over_axis_span": 0.009209081244471904
+        },
+        {
+          "state": "P",
+          "branch": "control",
+          "n": 138,
+          "status": "pass",
+          "last_read_h": 13.398058252427184,
+          "last_read_ordinate": 20.567010309278352,
+          "last_simulated_ordinate": 20.589441601031364,
+          "rms_over_axis_span": 0.01567649125323419,
+          "maximum_over_axis_span": 0.046221924790414405
+        },
+        {
+          "state": "A",
+          "branch": "treated",
+          "n": 274,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 0.9587628865979382,
+          "last_simulated_ordinate": 0.9593892582428611,
+          "rms_over_axis_span": 0.00980304913473366,
+          "maximum_over_axis_span": 0.023454741593060047
+        },
+        {
+          "state": "A",
+          "branch": "control",
+          "n": 274,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 3.865979381443299,
+          "last_simulated_ordinate": 3.7216851647931137,
+          "rms_over_axis_span": 0.031194510145234798,
+          "maximum_over_axis_span": 0.0533091912589304
+        },
+        {
+          "state": "E",
+          "branch": "treated",
+          "n": 264,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 1.0128865979381443,
+          "last_simulated_ordinate": 1.0526210813948917,
+          "rms_over_axis_span": 0.026113903174469648,
+          "maximum_over_axis_span": 0.03333194277781352
+        },
+        {
+          "state": "E",
+          "branch": "control",
+          "n": 264,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 0.2706185567010309,
+          "last_simulated_ordinate": 0.2844210230900738,
+          "rms_over_axis_span": 0.007259058253682861,
+          "maximum_over_axis_span": 0.02256567341290642
+        },
+        {
+          "state": "DRNnorm",
+          "branch": "treated",
+          "n": 141,
+          "status": "pass",
+          "last_read_h": 11.533980582524272,
+          "last_read_ordinate": 0.04639175257731959,
+          "last_simulated_ordinate": 0.06479096284929067,
+          "rms_over_axis_span": 0.0469467547085107,
+          "maximum_over_axis_span": 0.07073971852021001
+        }
+      ],
+      "figure7_counts": {
+        "pass": 9,
+        "fail": 0,
+        "insufficient": 2
+      }
+    },
+    "shared_unit_losses": {
+      "losses": {
+        "K_out_mRNA_R": 0.25053922619999996,
+        "K_out_P": 0.332832358,
+        "K_out_A": 0.592223499,
+        "K_out_E": 0.25680000000000003
+      },
+      "simulations": {
+        "rest": {
+          "P_peak": 1.0,
+          "P_13_4h": 1.0,
+          "P_24h": 1.0,
+          "max_scaled_error": 2.0987047761051508e-16,
+          "between_formats": 0.0,
+          "max_rest_drift": 1.1368683772161603e-13
+        },
+        "baseline": {
+          "P_peak": 7.9036816781876045,
+          "P_13_4h": 1.0656680055001706,
+          "P_24h": 0.99641743528225,
+          "max_scaled_error": 1.4446201992142313e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "model",
+            "n": 168,
+            "status": "pass",
+            "last_read_h": 23.14624505928854,
+            "last_read_ordinate": 1.0416666666666667,
+            "last_simulated_ordinate": 0.9944773990521187,
+            "rms_over_axis_span": 0.005028523705439165,
+            "maximum_over_axis_span": 0.022970991054292098
+          }
+        },
+        "high_control": {
+          "P_peak": 22.834695019343116,
+          "P_13_4h": 20.526655679956068,
+          "P_24h": 20.227754188542665,
+          "max_scaled_error": 5.663892763213837e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "control",
+            "n": 138,
+            "status": "pass",
+            "last_read_h": 13.398058252427184,
+            "last_read_ordinate": 20.567010309278352,
+            "last_simulated_ordinate": 20.527113414592694,
+            "rms_over_axis_span": 0.008542550380888784,
+            "maximum_over_axis_span": 0.02964870874994413
+          }
+        },
+        "bolus": {
+          "P_peak": 7.743810243784133,
+          "P_13_4h": 1.0646069398298625,
+          "P_24h": 0.996414721892011,
+          "max_scaled_error": 4.481251453754137e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "treated",
+            "n": 138,
+            "status": "pass",
+            "last_read_h": 13.398058252427184,
+            "last_read_ordinate": 0.9278350515463918,
+            "last_simulated_ordinate": 1.0647074825649427,
+            "rms_over_axis_span": 0.005296966139903109,
+            "maximum_over_axis_span": 0.00955633405924867
+          }
+        }
+      },
+      "figure7_by_curve": [
+        {
+          "state": "NFkBn",
+          "branch": "treated",
+          "n": 0,
+          "status": "insufficient"
+        },
+        {
+          "state": "NFkBn",
+          "branch": "control",
+          "n": 0,
+          "status": "insufficient"
+        },
+        {
+          "state": "mRNA_IkBa",
+          "branch": "treated",
+          "n": 270,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 1.0051546391752577,
+          "last_simulated_ordinate": 1.0020947007015693,
+          "rms_over_axis_span": 0.002206728905871521,
+          "maximum_over_axis_span": 0.00721388319604927
+        },
+        {
+          "state": "mRNA_IkBa",
+          "branch": "control",
+          "n": 270,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 10.902061855670103,
+          "last_simulated_ordinate": 10.803035119456053,
+          "rms_over_axis_span": 0.007244718563786024,
+          "maximum_over_axis_span": 0.02051582268351455
+        },
+        {
+          "state": "P",
+          "branch": "treated",
+          "n": 138,
+          "status": "pass",
+          "last_read_h": 13.398058252427184,
+          "last_read_ordinate": 0.9278350515463918,
+          "last_simulated_ordinate": 1.0647074825649427,
+          "rms_over_axis_span": 0.005296966139903109,
+          "maximum_over_axis_span": 0.00955633405924867
+        },
+        {
+          "state": "P",
+          "branch": "control",
+          "n": 138,
+          "status": "pass",
+          "last_read_h": 13.398058252427184,
+          "last_read_ordinate": 20.567010309278352,
+          "last_simulated_ordinate": 20.527113414592694,
+          "rms_over_axis_span": 0.008542550380888784,
+          "maximum_over_axis_span": 0.02964870874994413
+        },
+        {
+          "state": "A",
+          "branch": "treated",
+          "n": 274,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 0.9587628865979382,
+          "last_simulated_ordinate": 0.9939163428051537,
+          "rms_over_axis_span": 0.007736506055902696,
+          "maximum_over_axis_span": 0.014345559490635651
+        },
+        {
+          "state": "A",
+          "branch": "control",
+          "n": 274,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 3.865979381443299,
+          "last_simulated_ordinate": 3.8632379209914176,
+          "rms_over_axis_span": 0.010324825743104393,
+          "maximum_over_axis_span": 0.032419683757384
+        },
+        {
+          "state": "E",
+          "branch": "treated",
+          "n": 264,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 1.0128865979381443,
+          "last_simulated_ordinate": 1.0043935344398556,
+          "rms_over_axis_span": 0.009779292255329574,
+          "maximum_over_axis_span": 0.02150556629118931
+        },
+        {
+          "state": "E",
+          "branch": "control",
+          "n": 264,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 0.2706185567010309,
+          "last_simulated_ordinate": 0.2721483518614848,
+          "rms_over_axis_span": 0.003558210070161698,
+          "maximum_over_axis_span": 0.013326197223544526
+        },
+        {
+          "state": "DRNnorm",
+          "branch": "treated",
+          "n": 141,
+          "status": "pass",
+          "last_read_h": 11.533980582524272,
+          "last_read_ordinate": 0.04639175257731959,
+          "last_simulated_ordinate": 0.06479096280966788,
+          "rms_over_axis_span": 0.04694675470211166,
+          "maximum_over_axis_span": 0.0707397185234413
+        }
+      ],
+      "figure7_counts": {
+        "pass": 9,
+        "fail": 0,
+        "insufficient": 2
+      }
+    },
+    "shared_stored_losses": {
+      "losses": {
+        "K_out_mRNA_R": 0.32,
+        "K_out_P": 0.3255,
+        "K_out_A": 0.5636,
+        "K_out_E": 0.2568
+      },
+      "simulations": {
+        "rest": {
+          "P_peak": 1.0026666189030518,
+          "P_13_4h": 0.9700956357657696,
+          "P_24h": 0.9712160666245113,
+          "max_scaled_error": 8.120125189564127e-10,
+          "between_formats": 0.0,
+          "max_rest_drift": 0.23130246532784804
+        },
+        "baseline": {
+          "P_peak": 7.761572195588123,
+          "P_13_4h": 1.046727801830442,
+          "P_24h": 0.9667730112441666,
+          "max_scaled_error": 1.4293354147302197e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "model",
+            "n": 168,
+            "status": "pass",
+            "last_read_h": 23.14624505928854,
+            "last_read_ordinate": 1.0416666666666667,
+            "last_simulated_ordinate": 0.9645960559965516,
+            "rms_over_axis_span": 0.007273453349594342,
+            "maximum_over_axis_span": 0.030920368000854934
+          }
+        },
+        "high_control": {
+          "P_peak": 22.140518331771734,
+          "P_13_4h": 20.004338342207124,
+          "P_24h": 19.61325653605096,
+          "max_scaled_error": 4.580311844374672e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "control",
+            "n": 138,
+            "status": "pass",
+            "last_read_h": 13.398058252427184,
+            "last_read_ordinate": 20.567010309278352,
+            "last_simulated_ordinate": 20.00483705511548,
+            "rms_over_axis_span": 0.029849723223732968,
+            "maximum_over_axis_span": 0.06522415724566541
+          }
+        },
+        "bolus": {
+          "P_peak": 7.621096044977162,
+          "P_13_4h": 1.0434597985716616,
+          "P_24h": 0.9668626699652054,
+          "max_scaled_error": 4.6172751169573706e-09,
+          "between_formats": 0.0,
+          "P_curve": {
+            "state": "P",
+            "branch": "treated",
+            "n": 138,
+            "status": "pass",
+            "last_read_h": 13.398058252427184,
+            "last_read_ordinate": 0.9278350515463918,
+            "last_simulated_ordinate": 1.0435658664180467,
+            "rms_over_axis_span": 0.004708640313896004,
+            "maximum_over_axis_span": 0.009161433945875156
+          }
+        }
+      },
+      "figure7_by_curve": [
+        {
+          "state": "NFkBn",
+          "branch": "treated",
+          "n": 0,
+          "status": "insufficient"
+        },
+        {
+          "state": "NFkBn",
+          "branch": "control",
+          "n": 0,
+          "status": "insufficient"
+        },
+        {
+          "state": "mRNA_IkBa",
+          "branch": "treated",
+          "n": 270,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 1.0051546391752577,
+          "last_simulated_ordinate": 1.0020889973931995,
+          "rms_over_axis_span": 0.002733186679657066,
+          "maximum_over_axis_span": 0.010544062887674075
+        },
+        {
+          "state": "mRNA_IkBa",
+          "branch": "control",
+          "n": 270,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 10.902061855670103,
+          "last_simulated_ordinate": 10.726221879106918,
+          "rms_over_axis_span": 0.013772701458333472,
+          "maximum_over_axis_span": 0.03581110644183002
+        },
+        {
+          "state": "P",
+          "branch": "treated",
+          "n": 138,
+          "status": "pass",
+          "last_read_h": 13.398058252427184,
+          "last_read_ordinate": 0.9278350515463918,
+          "last_simulated_ordinate": 1.0435658664180467,
+          "rms_over_axis_span": 0.004708640313896004,
+          "maximum_over_axis_span": 0.009161433945875156
+        },
+        {
+          "state": "P",
+          "branch": "control",
+          "n": 138,
+          "status": "pass",
+          "last_read_h": 13.398058252427184,
+          "last_read_ordinate": 20.567010309278352,
+          "last_simulated_ordinate": 20.00483705511548,
+          "rms_over_axis_span": 0.029849723223732968,
+          "maximum_over_axis_span": 0.06522415724566541
+        },
+        {
+          "state": "A",
+          "branch": "treated",
+          "n": 274,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 0.9587628865979382,
+          "last_simulated_ordinate": 1.0106823506703344,
+          "rms_over_axis_span": 0.011342423089729393,
+          "maximum_over_axis_span": 0.021252085803466176
+        },
+        {
+          "state": "A",
+          "branch": "control",
+          "n": 274,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 3.865979381443299,
+          "last_simulated_ordinate": 3.893077370436575,
+          "rms_over_axis_span": 0.013965912834686553,
+          "maximum_over_axis_span": 0.03917394778989473
+        },
+        {
+          "state": "E",
+          "branch": "treated",
+          "n": 264,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 1.0128865979381443,
+          "last_simulated_ordinate": 1.0438643225949191,
+          "rms_over_axis_span": 0.016081673763091893,
+          "maximum_over_axis_span": 0.028420854032046847
+        },
+        {
+          "state": "E",
+          "branch": "control",
+          "n": 264,
+          "status": "pass",
+          "last_read_h": 23.59223300970874,
+          "last_read_ordinate": 0.2706185567010309,
+          "last_simulated_ordinate": 0.2828361216228854,
+          "rms_over_axis_span": 0.006238426625639899,
+          "maximum_over_axis_span": 0.0233299167877244
+        },
+        {
+          "state": "DRNnorm",
+          "branch": "treated",
+          "n": 141,
+          "status": "pass",
+          "last_read_h": 11.533980582524272,
+          "last_read_ordinate": 0.04639175257731959,
+          "last_simulated_ordinate": 0.06479096280643133,
+          "rms_over_axis_span": 0.04694675470470468,
+          "maximum_over_axis_span": 0.07073971852493856
+        }
+      ],
+      "figure7_counts": {
+        "pass": 9,
+        "fail": 0,
+        "insufficient": 2
+      }
+    }
+  }
+}

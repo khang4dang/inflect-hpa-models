@@ -223,19 +223,19 @@ def main():
     check_study_files()
     paths = collect()
     catalog = json.loads((ROOT / "catalog.json").read_text())
-    manifest = {"schema_version": "1.0", "snapshot_date": catalog["snapshot_date"], "intended_repository": "khang4dang/inflect-hpa-models", "model_count": len(catalog["models"]), "paired_exports": len([f for f in paths if f.suffix==".ant"]), "scope": "Systemic inflammation, HPA and circadian models in reaction-based Antimony and SBML with protocol variants, figure and table comparisons, simulation summaries, reproducibility checks and reviewed synthetic Li2022 fixtures", "files": [{"path": p.relative_to(ROOT).as_posix(), "bytes": p.stat().st_size, "sha256": sha(p)} for p in paths]}
+    manifest = {"schema_version": "1.0", "snapshot_date": catalog["snapshot_date"], "intended_repository": "khang4dang/inflect-mechanistic-models", "model_count": len(catalog["models"]), "paired_exports": len([f for f in paths if f.suffix==".ant"]), "scope": "Systemic inflammation, HPA and circadian models in reaction-based Antimony and SBML with protocol variants, figure and table comparisons, simulation summaries, reproducibility checks and reviewed synthetic Li2022 fixtures", "files": [{"path": p.relative_to(ROOT).as_posix(), "bytes": p.stat().st_size, "sha256": sha(p)} for p in paths]}
     manifest_path = ROOT / "release_manifest.json"
     manifest_path.write_text(json.dumps(manifest, indent=2) + "\n")
     destination.parent.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(destination, "x", compression=zipfile.ZIP_DEFLATED, compresslevel=6) as archive:
         for p in paths + [manifest_path]:
-            archive.write(p, "inflect-hpa-models/" + p.relative_to(ROOT).as_posix())
+            archive.write(p, "inflect-mechanistic-models/" + p.relative_to(ROOT).as_posix())
     with zipfile.ZipFile(destination) as archive:
         bad = archive.testzip()
         if bad:
             raise ValueError(f"Corrupted archive member: {bad}")
         for record in manifest["files"]:
-            data = archive.read("inflect-hpa-models/" + record["path"])
+            data = archive.read("inflect-mechanistic-models/" + record["path"])
             if hashlib.sha256(data).hexdigest() != record["sha256"]:
                 raise ValueError(f"Archive hash mismatch: {record['path']}")
     receipt = {"archive": str(destination), "bytes": destination.stat().st_size, "sha256": sha(destination), "files": len(paths) + 1, "models": manifest["model_count"], "zip_crc_and_all_file_hashes": "pass"}

@@ -80,6 +80,8 @@ The five sets of filled symbols were read independently from the model lines. Th
 
 **Simultaneous bolus.** The four separable treated inflammatory signals and the normalized nuclear complex agreed. The corresponding untreated inflammatory signals differed. At 13.4 hours the untreated `P` signal was 1.11 times baseline in the simulation and about 20.57 in the published control. The two NF-κB traces could not be reliably separated for scoring.
 
+**Additional check using a related model coefficient.** With `K_in_P = 0.033116` and balanced resting losses, the untreated curve reached 20.536 at the last readable point, compared with 20.567 in the paper. The treated curve returned to 0.996 at 24 h. Nine curves met the criteria and two remained inseparable. The [coefficient comparison](REMAINING_CHECKS.md#what-did-the-later-matlab-files-clarify) is separate from the primary plot and counts below.
+
 **Curve checks** · 5 agreed · 4 differed · 2 insufficient
 
 | Paper | Replication |

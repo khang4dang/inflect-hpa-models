@@ -4,7 +4,7 @@
 
 Foteinou PT, Calvano SE, Lowry SF, Androulakis IP. *In silico simulation of corticosteroids effect on an NFkB-dependent physicochemical model of systemic inflammation.* PLOS ONE 4(3), e4706 (2009). [Article](https://doi.org/10.1371/journal.pone.0004706) · [PMID 19274080](https://pubmed.ncbi.nlm.nih.gov/19274080/) · [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC2651450/)
 
-**The self-limited response was recovered more closely than the persistent response.** Nine of the eleven Figure 2 curves met the comparison criteria with hourly sampling. In the untreated control shared by the corticosteroid experiments, the pro-inflammatory signal returned to 0.997 times its initial value after 24 hours. The paper shows continued elevation. A reduction in the first peak can be studied with this implementation. Whether treatment prevents a persistent response still depends on recovering that control.
+**Figure 7 separates two parameter choices.** With the Table 1 production coefficient, untreated pro-inflammatory activity returned to 0.997 times baseline at 24 hours. A [separate check](REMAINING_CHECKS.md#what-did-the-later-matlab-files-clarify) using a coefficient from a related model recovered sustained untreated activity and a resolving treated response. All nine readable Figure 7 curves met the limits in that check. The paired files preserve the published table values.
 
 ## Model and protocol
 

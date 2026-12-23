@@ -52,6 +52,10 @@ Figure 7 contains model lines and symbols for experimental summaries. Seven of t
 
 The four summary columns in the group archive were compared with the 23 visible symbols in the published figure. Every readable symbol fell within two vertical pixels of the corresponding summary after the reciprocal energy transformation. The last anti-inflammatory value lies below the plotted lower limit, consistent with only five readable symbols in that panel. The separate [summary errors](comparison/aggregate_errors.json) use all six times for each variable.
 
+The same four series were found in the archived autonomic model. The receptor transcript and the pro-inflammatory, anti-inflammatory and energy columns matched at all six times, giving 24 identical values before the reciprocal energy transformation. Both implementations display reciprocal energy. The repeated values establish the relationship between the two data files. They represent one set of observations.
+
+The archived indirect-response driver contains one 24-hour trajectory. The later autonomic model replaces DR* with an explicit NF-κB pathway. Its sustained responses cannot establish which DR* loss coefficient produced Figure 10. A later study also changed receptor replenishment, which can affect how much free receptor remains for a second input. That later value was excluded from the repeated-input comparison.
+
 Only the early pro-inflammatory response met both error limits against those six-time-point summaries. The receptor transcript, anti-inflammatory and energetic responses differed more. Close agreement with the paper's simulated lines therefore supports reconstruction of the model behavior more strongly than agreement with every observation used to build it.
 
 ### What remains for Figures 1–5?

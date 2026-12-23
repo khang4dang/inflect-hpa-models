@@ -15,8 +15,8 @@ from inflammation import ROOT, INDIRECT, STEROID, TLR4
 
 PAPERS = {
     INDIRECT: (range(7, 14), ["results.json"], ["source_lines.json"]),
-    STEROID: (range(2, 14), ["results.json", "baseline.json"], ["readings.json"]),
-    TLR4: ([2, *range(4, 11)], ["results.json", "panel_audit.json"], ["readings.json"]),
+    STEROID: (range(2, 14), ["results.json", "baseline.json", "precision.json"], ["readings.json"]),
+    TLR4: ([2, *range(4, 11)], ["results.json", "panel_audit.json", "inheritance.json"], ["readings.json"]),
 }
 
 
@@ -35,6 +35,9 @@ def check(key, workdir):
     commands = [[comp/"replay.py", flag, out]]
     if key == STEROID:
         commands.append([comp/"baseline.py", "--output", out/"baseline.json"])
+        commands.append([comp/"precision.py", "--output", out/"precision.json"])
+    if key == TLR4:
+        commands.append([comp/"inheritance.py", "--output", out/"inheritance.json"])
     for args in commands:
         subprocess.run([sys.executable, *args], cwd=workdir, env=env, check=True)
     outputs = [*reports, *(f"simulation_fig{n}.png" for n in numbers)]

@@ -178,7 +178,7 @@ Added states `GC_GIT`, `TC1`, `TC2`, `TC3`, `TC4`, `TC5`, `dark4`, `light4`. Add
 
 **Format checks passed for all 18 pairs.** Antimony was compiled and compared with the paired SBML. The [export report](../../docs/validation_report.json) covers species, reaction participants, modifiers, kinetic laws, initial values, rules and events. No errors or warnings were recorded in these checks.
 
-**All 1,320 derivative comparisons passed.** Reaction balances were compared with the [original rate rules](https://github.com/khang4dang/inflect-hpa-models/tree/dc571b4bda1428f08ae628699222a7a0134e0bdf/models/scherholz_2020_sex_chronopharm) at the initial state and three seeded test states. The [balance report](../../docs/process_comparison.json) uses the absolute difference divided by one plus the absolute reference value.
+**All 1,320 derivative comparisons passed.** Reaction balances were compared with the [original rate rules](https://github.com/khang4dang/inflect-mechanistic-models/tree/dc571b4bda1428f08ae628699222a7a0134e0bdf/models/scherholz_2020_sex_chronopharm) at the initial state and three seeded test states. The [balance report](../../docs/process_comparison.json) uses the absolute difference divided by one plus the absolute reference value.
 
 | Scope | Comparisons | Largest scaled difference | Tolerance |
 | --- | --- | --- | --- |

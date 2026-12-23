@@ -50,10 +50,28 @@ In Equation 2, transcript loss multiplies free receptor `R`. The inherited alter
 
 An earlier investigation varied IKK input, transcript loss, hormone equations, normalization and initialization. Of 50 candidate configurations, four lacked a defined positive nuclear normalization reference. Forty-six could be compared. For six selected alternatives, the number of intervention curves within the graphical limits ranged from 2 to 9 of 48. No alternative resolved all discrepancies. The main export fixes the assumptions listed in the [model card](MODEL_CARD.md#inputs-inherited-from-earlier-models).
 
-The Figure 2 energetic signal was checked as raw `E`, relative `E/E(0)` and reciprocal `E(0)/E`. The reciprocal view reduced its root mean square discrepancy from 23.1% to 5.67% of the panel span, still above the 5% criterion. Identifying the actual plotted transformation, the cAMP exponent and time constant, and the nuclear receptor normalization would determine which source curves are comparable.
+The Figure 2 energetic signal was checked as raw `E`, relative `E/E(0)` and reciprocal `E(0)/E`. The reciprocal view reduced the root mean square discrepancy from 23.1% to 5.67% of the panel span with the default parameters. Archived plotting code confirms the reciprocal display in the earlier model.
+
+### What explains the five adrenergic entries in Table 1?
+
+Two related implementations use different reference levels for the occupied adrenergic receptor, `EPIR`. The default follows the earlier published coefficients and applies loss proportional to `1 + EPIR`. Another MATLAB implementation subtracts the rate of binding at rest and applies first-order loss to the departure from rest. In that formulation the resting concentrations of free receptor and epinephrine are one, and the resting complex signal is zero.
+
+The resting binding rate is `2.6566 × (1 + 0.6491) = 4.38099906`. Adding free-receptor loss of 2.2134 gives synthesis of 6.59439906. The resulting vector rounds to **6.594, 2.657, 0.649, 2.213 and 2.500**, exactly the five Table 1 entries. The complex derivative at rest is zero. This explains the apparent inconsistency when the paper’s coefficients are used with the other loss expression. The two sets of coefficients and equations belong together.
+
+The [nominal experiment](comparison/inheritance.py) was repeated with both reaction formats. The same IRAK input to IKK and the same Yang-specific feedback terms were retained. A wider comparison also used the shared inflammatory and hormone coefficients, their documented resting turnover calculations, cAMP exponent 5.5088 and time constant 0.0525 h. The nuclear receptor term was divided by 2.2733 inside anti-inflammatory production. The nuclear trace was divided by its own peak for display.
+
+| Figure 2 comparison | Curves within limits | Curves outside limits | Too few readings |
+|---|---:|---:|---:|
+| Default | 7 | 9 | 4 |
+| Changed adrenergic coefficients and matching complex loss | 7 | 9 | 4 |
+| Additional shared coefficients and normalization | 11 | 5 | 4 |
+
+The [two additional runs](comparison/inheritance.json) agreed with direct integration to within 1.37 × 10⁻⁹ scaled error. The improved curves were receptor transcript, anti-inflammatory activity, energy and cAMP. Free receptor, pro-inflammatory activity, IRAK-M transcript, IRAK-M protein and Akt still differed. The adrenergic correction alone did not increase the number of passing curves. Neither alternative met both criteria for any of the seven complete experimental series. These runs tested the single-input figure. The earlier equations contain no IRAK-M or PI3K branch that could identify the connection used in Equation 3.
 
 ### 6. What is missing for the bootstrap in Figure 3?
 
 The [GSE3284 expression series](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE3284) was examined for TLR4, NFKBIA, IRAK3, IL1B, IL10RB and NDUFC2. In the earlier preprocessing check, twelve candidate probes across two platforms were examined under four transformations. These used an average of within-series ratios, a ratio of pooled means, a geometric mean of within-series ratios and a pooled placebo adjustment. All 48 combinations missed at least one graphical criterion for the corresponding published transcript symbols. The cortisol and epinephrine series require their own source measurements.
+
+A separate check compared archived experimental summaries with the published symbols. Five series met the graphical criteria for all readable times, covering receptor transcript, `P`, `A`, reciprocal energy and epinephrine. Six readable cortisol symbols were consistent with the available summary, with three unresolved. The IκBα transcript series agreed with the 2009 corticosteroid paper but differed from Yang at 9 and 24 hours. No matching IRAK-M measurement vector was identified. Even a matching mean series leaves the replicate variation and bootstrap resampling unit unknown.
 
 The original probe list, normalized four-replicate matrix, fit weights, constraints and bootstrap sampling unit are therefore needed. Table 2 also labels the 5th and 95th percentiles, while the text refers to the 50th and 1,950th ranked estimates from 2,000 fits. These imply approximately the 2.5th and 97.5th percentiles. The IRAK-M transcript loss coefficient also has no reported interval. Its fitted or fixed status would determine whether ten or eleven parameters were varied. The published means alone cannot determine the histogram shapes.

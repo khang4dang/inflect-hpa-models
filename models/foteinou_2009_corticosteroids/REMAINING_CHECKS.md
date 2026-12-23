@@ -2,11 +2,11 @@
 
 [Model card](MODEL_CARD.md) · [Figures and table](COMPARISON.md) · [Study protocols](../../protocols/foteinou_2009_corticosteroids/README.md) · [Numerical results](comparison/results.json)
 
-**The central question is whether corticosteroid signaling can prevent persistent inflammation.** The model must first reproduce the response in the absence of the drug. Both treatment and control returned close to baseline in the high-input simulation. The control in the paper remained elevated. This discrepancy changes what can be concluded even when a treated curve agrees closely with the paper.
+**The untreated response in Figure 7 depends strongly on the production coefficient for the pro-inflammatory signal.** The control recovered with the value printed in Table 1. With a coefficient recorded in a related group model, the untreated response stayed high and the treated response returned close to baseline. Both outcomes were obtained with the 2009 equations. The original Figure 7 parameter file would identify which value was used.
 
 ## Questions that matter most
 
-### 1. Why does the untreated response resolve in the simulation?
+### 1. Why does the untreated response resolve with the printed coefficients?
 
 The [paper](https://doi.org/10.1371/journal.pone.0004706) proposes that a brief endotoxin signal can trigger pro-inflammatory activity that continues after the original stimulus disappears. IKK activates NF-κB, which increases the pro-inflammatory signal `P`. In turn, `P` reinforces IKK. This positive feedback competes with IκBα production, which limits NF-κB activity. The drug is proposed to strengthen this inhibition.
 
@@ -25,7 +25,25 @@ The [later group rerun of the indirect model](../foteinou_2009_indirect/REMAININ
 
 The [three additional runs](comparison/baseline.json) kept the unstimulated response at one throughout the day. In the untreated Figure 7 comparison, `P` peaked at 8.64 and returned to 0.993 at 24 hours. Both model formats agreed with a separate numerical calculation to within 2.48 × 10⁻⁹ scaled error. Restoring an exact unit baseline therefore did not explain the sustained response in the paper.
 
-**The most useful missing records are the original untreated trajectory, the unrounded parameter vector and the implemented feedback expression from Equation 6.** The first quantities to compare are receptor-complex activity, IKK and nuclear NF-κB during the rise and the subsequent fall. The time at which IKK diverges would help distinguish stimulus processing from a difference in feedback.
+### What did the later MATLAB files clarify?
+
+A related implementation of the [autonomic model](https://pmc.ncbi.nlm.nih.gov/articles/PMC2888557/) contains the same receptor, IKK and NF-κB feedback terms. It records a basal production coefficient for `P` of 0.033116. The 2009 table prints 0.030. At three decimal places the later value would be 0.033. It was therefore tested as a distinct candidate value. It was selected from the earlier files without fitting a curve.
+
+A [separate calculation](comparison/precision.py) kept the 2009 anti-inflammatory equation and used the same normalized starting states in every comparison. With balanced losses, resting production and loss are equal. For `P`, this sets `K_out_P = K_in_P × (1 + k_P2)`. A second comparison retained the published losses so that the production coefficient could be changed alone.
+
+| Candidate inputs, normalized starting states | Untreated P at 13.4 h | Untreated P at 24 h | Treated P at 24 h | Figure 7 curves meeting both limits |
+|---|---:|---:|---:|---:|
+| Printed production coefficients, balanced losses | 1.233 | 0.993 | 0.996 | 5 of 9 |
+| Only `K_in_P` changed to 0.033116, published losses | 21.310 | 21.088 | 1.035 | 9 of 9 |
+| Only `K_in_P` changed to 0.033116, losses rebalanced | 20.535 | 20.235 | 0.996 | 9 of 9 |
+| Other shared inputs changed, `K_in_P` held at 0.030, losses rebalanced | 1.224 | 0.994 | 0.996 | 5 of 9 |
+| All tested production inputs changed, losses rebalanced | 20.527 | 20.228 | 0.996 | 9 of 9 |
+
+At the last readable control point, 13.398 h, the paper gives 20.567. Changing only the independent production coefficient and rebalancing the loss gives 20.536 there. Across 138 readable positions on the untreated `P` curve the root mean square difference was 0.66% of the vertical span. The two NF-κB traces could not be separated for scoring. The 24-hour values in the table are simulation outputs.
+
+In this comparison, the change in production allows the positive feedback from `P` to IKK to sustain activity after the original input fades. The simultaneous bolus then separates from the untreated trajectory. This supports the proposed mechanism for Figure 7 under a documented alternative. The original coefficient and turnover calculation remain the key questions. The other treatment schedules still need their own checks.
+
+The [44 runs](comparison/precision.json) cover eleven coefficient and loss combinations across rest, the nominal response and the two Figure 7 branches. Antimony and SBML agreed in every run. The maximum scaled difference from independent integration was 6.77 × 10⁻⁹.
 
 ### 2. Does the failure arise in the stimulus or in the response pathways?
 
@@ -49,6 +67,8 @@ The receptor parameters were drawn from [Jin et al.](https://doi.org/10.1124/jpe
 
 A second calculation used the numerical plasma value directly in the binding term. All five panels then met the criteria across 44 readable points. Nineteen locations remained indistinguishable from the frame or otherwise ambiguous. The second calculation combines incompatible units unless the coefficient has already been converted. The original expression passed to the binding reaction, together with its units, would determine whether a prior conversion was implicit. The primary file retains the consistent units.
 
+A separate group implementation of the Jin receptor subsystem was checked against its parameter spreadsheet. The two exponential components were added and their numerical sum was used directly in binding. The spreadsheet lists ng/mL for those components and L/(nmol·h) for the association constant. This gives a concrete precedent for the second calculation and explains why the units still require clarification. The file models receptor dynamics alone. Confirmation is needed that the same convention was used for the 2009 integrated model.
+
 ### 5. Which drug signal was normalized in the delayed intervention figures?
 
 For [Figures 12 and 13](COMPARISON.md#figure-12), the nuclear complex was scaled by the peak of the lowest reference exposure for every curve in the same schedule. This preserves differences between simulated concentrations. Normalizing every curve to its own peak would force all maxima to one. Only the low reference nuclear signal passed in each figure. Ending exposure at hour six or at hour seven gave the same numbers of passing curves.
@@ -60,6 +80,10 @@ The alternative mechanism in Figure 13 is described as stimulation of the anti-i
 ### Which baseline quantities are inferred?
 
 Table 1 gives the synthesis coefficient for IκBα mRNA and omits its loss coefficient. With no nuclear NF-κB, no drug and a basal transcript of one, equality of production and loss requires a loss rate of 0.46 per hour. Equation 3 also subtracts a constant from protein production. This permits a zero starting protein value even though the transcript is present. An explicit definition of whether the protein represents an amount or a change from baseline would clarify the interpretation of negative values seen in the earlier alternative-loss check.
+
+In the related MATLAB equations, transcript loss was set equal to basal synthesis. A later thesis appendix and transition-model supplement both give 0.46 per hour for the two coefficients. The higher-precision autonomic rates are both 0.46337. This supports the equality used here. Changing this turnover alone did not restore Figure 7.
+
+The five experimental series plotted in Figure 2 were also checked against archived summaries at six times. All 30 markers were within one vertical pixel, including IκBα transcript and reciprocal energy. This verifies the mapping of the measurements to the plot. The simulated lines are assessed separately.
 
 ### What was measured in Figure 2?
 
