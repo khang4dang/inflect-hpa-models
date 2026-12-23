@@ -153,7 +153,7 @@ Daily IV extrema were calculated for 0.1, 1 and 10 times the nominal dose. All s
 
 ## Figure 8
 
-The nominal male nuclear receptor complex mean differed from the reference by 105.63 pixels RMS.
+The earlier nominal male nuclear receptor complex mean differed from the reference by 105.63 pixels RMS. [Equation 7 was checked](REMAINING_CHECKS.md#what-does-r-in-equation-7-represent) against the three dosing functions. All use the bound complex for nuclear entry. The male and female profiles still need to be compared in the selected groups with full nuclear exit and partial recycling.
 
 | Paper | Replication |
 |---|---|

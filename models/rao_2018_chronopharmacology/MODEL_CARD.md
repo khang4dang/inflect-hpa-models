@@ -228,7 +228,7 @@ The [detailed review](REMAINING_CHECKS.md) explains how each discrepancy affects
 |---|---|
 | Recheck treated challenges | The nominal Figure 9 series supports CRH +0.5. The treated responses still depend on IV timing and residual drug handling. |
 | Trace the slow route | The diurnal driver identifies the fast and IV settings. Its slow oral counterpart remains missing. |
-| Reproduce single-dose and treatment-onset responses | Both observation windows tested for the fitted candidate missed Figure 6. The starting state, equilibration duration, dose timing, and interval used to measure the hormone response are needed to repeat that comparison. |
+| Check the Figure 6 clock labels | The first dose at midnight reduced the cortisol range by 19.72%. Repeated dosing increased it by 12.16%. Both agree with the original. The single-dose series appears to run in reverse clock order. The plotting command and the reason for the 14.92-hour restart in the 15:00 series remain open. |
 | Map normalized drug amounts to physical exposure | The unit checks identify a combined dose factor. Conversion to a physical dose requires the compound’s molecular weight, bioavailability, distribution volume, relative receptor potency, and concentration scale. |
 
 Study-specific assumptions and original source records are listed in [metadata.json](metadata.json).

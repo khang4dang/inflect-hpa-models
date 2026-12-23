@@ -43,7 +43,7 @@ The three new Antimony and SBML pairs passed at two dosing times on the example 
 
 ## Paper comparison
 
-[Sections 3.1–3.4 and 4.1–4.2, Eqs. 1–22](https://pmc.ncbi.nlm.nih.gov/articles/PMC7054177/) and [supplementary Table 1 and Figures S1 and S4](https://doi.org/10.6084/m9.figshare.11316869.v1) were checked. The rat model uses corticosterone, increased CRH clearance in light and a dark-effect coefficient of 24. The undefined `R` in Eq. 7 is interpreted as bound receptor in both B3 and B4. Three and four transit stages are used, respectively.
+[Sections 3.1–3.4 and 4.1–4.2, Eqs. 1–22](https://pmc.ncbi.nlm.nih.gov/articles/PMC7054177/) and [supplementary Table 1 and Figures S1 and S4](https://doi.org/10.6084/m9.figshare.11316869.v1) were checked. The rat model uses corticosterone, increased CRH clearance in light and a dark-effect coefficient of 24. Equation 6 and all three archived functions identify `R` in Eq. 7 as `GRbound`. Both B3 and B4 use this transfer. The [receptor check](REMAINING_CHECKS.md#what-does-r-in-equation-7-represent) separates the identity of the binding complex from the rate of nuclear exit. Three and four transit stages are used, respectively.
 
 The daily examples dose at hours 4 and 28. Boundary cases give 0.3 at hours 0 and 48 and 1 at hours 7 and 31. These cases test event timing at light changes and at the endpoint. The paper varies dose timing in four-hour steps with 0.1, 1 and 10 times the nominal dose. The supplement illustrates groups of 50 males and 50 females. The figure-specific selections are compared above.
 
@@ -212,7 +212,7 @@ The [detailed review](REMAINING_CHECKS.md) explains how each discrepancy affects
 
 | Check | Why it remains open and what would resolve it |
 |---|---|
-| Verify all realisations | The recovered code uses bound receptor and full nuclear exit. The separately preserved B3 and B4 examples follow printed equations. |
+| Compare the Figure 8 nuclear complex profiles | The transported receptor is identified. The settled male and female profiles still need to be compared using the archived full nuclear exit rate and the selected groups. |
 | Match remaining high-stress panels | The male response and S4 selections overlap in 32 of 50 triples. The appropriate membership must be chosen separately for each figure. |
 | Resolve responses that did not repeat daily | Of 882 archived treatments, 39 initially failed the 24-hour repeatability check. Longer runs resolved 21, leaving 18 non-daily responses. The original settling criterion and treatment of these cases in population summaries need to be established. |
 

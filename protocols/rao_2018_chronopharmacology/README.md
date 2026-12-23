@@ -19,6 +19,12 @@ In this human model, `CORT` is endogenous cortisol and `GC` is the administered 
 
 For each start, the increase in `CORT_AUC` over the next four hours is measured and the same four-hour increase in the untreated run is subtracted. The manuscript describes a CRH stimulus and the supplement labels it ACTH. The saved nominal series supports CRH, with a root mean square error of 0.0000322 versus 0.141 even after fitting the ACTH dose. The separate IV option sets circulating `GC` to `dose` every 24 hours starting at `dose_time`.
 
+**What happens after one midnight IV injection?** For [Figure 6](../../models/rao_2018_chronopharmacology/COMPARISON.md#figure-6), 2,400 hours of settling and a 24-hour reference day are followed by one unit of circulating drug at hour 2,424. The daily event is disabled for the first 24 hours. The initial drug amount decays as `exp(−0.33 × hours since injection)`. The final sample at hour 2,448 precedes any later dose. A separate untreated run covers the same hours.
+
+The [simulation](diurnal/figure6.py) records the first interior peak and trough on a three-minute grid. Their difference is compared with the average untreated range between hours 480 and 2,400. At midnight that difference is also the maximum minus the minimum over the full 24 hours. For daily dosing, the systemic amount is reset every 24 hours and the late ranges are averaged from hour 4,400 to the end of the trial. Each new injection hour starts from an untreated simulation.
+
+With the repository dependencies installed, run `python figure6.py` from the `diurnal` folder. The [saved results](diurnal/figure6.json) include both midnight traces, the single-dose drug profile and the comparison for each simulated hour. The [optional figure check](diurnal/compare_figure6.py) takes the original MATLAB Figure 6 and Figure 7 files as arguments and returns the [clock comparison](diurnal/clock_check.json). The actual dose hours were retained in the simulation plot.
+
 ### `oral`
 
 **How does a daily dose change the size of the cortisol rhythm?** After 2,400 hours of settling and one untreated day, the first dose is given at hour 2,424 plus the chosen clock hour. The default is midnight. At each daily dose, the gut compartment (`GIT`) is set to 1. Circulating drug carries over. Absorption proceeds at 0.42 per hour and elimination at 0.33 per hour.

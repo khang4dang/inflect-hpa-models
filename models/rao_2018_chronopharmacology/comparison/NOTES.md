@@ -11,7 +11,7 @@ The independent H4A fit used the baseline in Figures 6 and 7 and the Figure 7 IV
 | 3 | Daily IV doses from 60 to 228 h. Only the treated and untreated cortisol curves are shown. |
 | 4 | All six amplitude and phase curves passed the digitized comparison. Raw RMS errors ranged from 0.56 to 1.64 pixels across 20–23 readable points per curve. |
 | 5 | RMS distances of 7.28 and 8.87 pixels for IV and slow oral exceeded the comparison criterion. Some markers overlapped. |
-| 6 | Neither observation window matched the single-dose curve. RMS errors were 146.73 pixels after aligning to the dose and 115.06 pixels over the first calendar day. |
+| 6 | Neither H4A window matched the single-dose curve as labeled. See the [recovered IV analysis](../COMPARISON.md#figure-6) for the separate midnight check and hour assignments. RMS errors were 146.73 pixels after aligning to the dose and 115.06 pixels over the first calendar day. |
 | 7 | Hourly IV responses and selected cortisol profiles are shown. Two treated profiles contributed to fitting. |
 | 8 | IV amplitude and timing checks passed across 11 strength levels. RMS error was 2.06 pixels. |
 | 9 | The fitted CRH pulse was 0.505403 model units. Four-hour cortisol responses were evaluated at 12 challenge hours. The untreated and IV15 profiles passed the image comparison. One IV01 marker was unresolved. |

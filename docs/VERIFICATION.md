@@ -37,9 +37,9 @@ The [original Li 2022 network](../models/li_2022_scn_hpa/comparison/full.json), 
 ## Study findings
 
 - [Rao 2017](../models/rao_2017_hpa_variability/MODEL_CARD.md) includes six examples, the 37,372 population records, 2,366 cases in the separate female response cohorts and 100 untreated individual profiles. The sampling and surface calculations were rerun.
-- [Rao 2018](../protocols/rao_2018_chronopharmacology/README.md) includes the recovered CRH pulse and the untreated day before fast oral dosing. The first oral dose is at hour 2,424 plus the clock hour.
+- [Rao 2018](../protocols/rao_2018_chronopharmacology/README.md) includes the recovered CRH pulse, the untreated day before fast oral dosing and the [24 hours after one midnight injection](../protocols/rao_2018_chronopharmacology/diurnal/figure6.py). The first oral dose is at hour 2,424 plus the clock hour.
 - [Rao 2019](../protocols/rao_2019_allostatic_hpa/README.md) includes periodic CRH clearance. Production and clearance forcing both produced eight consecutive 24 h peak intervals in the tested case.
-- [Scherholz 2020](../protocols/scherholz_2020_sex_chronopharm/README.md) includes the 1,800 individual dosing simulations per format. Both Figure 5 criteria were met at 28 of 36 settings.
+- [Scherholz 2020](../protocols/scherholz_2020_sex_chronopharm/README.md) includes the 1,800 individual dosing simulations per format. Both Figure 5 criteria were met at 28 of 36 settings. The [Equation 7 comparison](../protocols/scherholz_2020_sex_chronopharm/receptor.py) tested free and bound receptors with both nuclear exit rules.
 - [Pierre 2017](../protocols/pierre_2017_hepato_hpa_renal/README.md) includes the three additional seasonal schedules and a separate HSD1 transcription experiment. The population knockout timing remains unresolved.
 - [Li 2021](../protocols/li_2021_scn_hpa/README.md) includes four light schedules verified against independent trajectories.
 - [Li 2022](../protocols/li_2022_scn_hpa/README.md) includes darkness at both network sizes. Connectivity remains fixed.

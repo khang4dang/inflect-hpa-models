@@ -6,6 +6,12 @@
 
 The same example individual receives 100 daily unit doses of a synthetic glucocorticoid. The first is given at hour 2,400 plus `dose_clock`, which defaults to midnight. Each route is simulated independently. The same hormone feedback parameters and light schedule are used throughout. The fourth stage of each delay chain controls the light effect, with a fifth stage retained in the dark chain.
 
+### Which receptor enters the nucleus?
+
+The same transfer is used in all three routes. Binding converts free `GR` to cytoplasmic `GRbound`. The complex enters the nucleus at `0.63 × GRbound` per hour. Nuclear complexes leave at `0.57 × GRboundN` per hour and 49% of the receptors return to the free pool.
+
+The [Equation 7 test](receptor.py) compares both candidates for `R` with each nuclear exit rule, then checks the untreated first day in all three Antimony and SBML pairs. Run `python receptor.py` in this folder to regenerate the [results](receptor.json). The [equation review](../../models/scherholz_2020_sex_chronopharm/REMAINING_CHECKS.md#what-does-r-in-equation-7-represent) explains why only `GRbound` preserves the transfer in Equation 6.
+
 ## Protocols
 
 | Protocol | Antimony | SBML | States | Reactions | Rate rules | Events | Verified hours |

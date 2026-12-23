@@ -1,0 +1,47 @@
+{
+  "first_as_labelled": {
+    "rms_pp": 39.43608609925392,
+    "within_0_01_pp": 2,
+    "midnight_error_pp": 0.0005111854552239947
+  },
+  "first_reversed": {
+    "rms_pp": 0.12347134390755163,
+    "within_0_01_pp": 23,
+    "midnight_error_pp": 0.0005111854552239947
+  },
+  "daily_as_labelled": {
+    "rms_pp": 0.3509176102738647,
+    "within_0_01_pp": 23,
+    "midnight_error_pp": 3.8750278783084013e-05
+  },
+  "figure7_hours": [
+    {
+      "label": 1,
+      "prior_state_hour": 1.0,
+      "restart_hour": 1.0,
+      "first_percent": -11.81133267895822,
+      "distance_from_reverse_label_pp": 0.0010768479531595432
+    },
+    {
+      "label": 22,
+      "prior_state_hour": 22.0,
+      "restart_hour": 22.0,
+      "first_percent": -41.81240454660274,
+      "distance_from_reverse_label_pp": 0.0006866024796963188
+    },
+    {
+      "label": 9,
+      "prior_state_hour": 9.0,
+      "restart_hour": 9.0,
+      "first_percent": 4.853871153240075,
+      "distance_from_reverse_label_pp": 0.0001026948046511933
+    },
+    {
+      "label": 15,
+      "prior_state_hour": 14.9,
+      "restart_hour": 14.92,
+      "first_percent": -18.47044212299015,
+      "distance_from_reverse_label_pp": 0.018699709996386815
+    }
+  ]
+}

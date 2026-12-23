@@ -1,0 +1,26 @@
+{
+  "full_exit_GRbound": {
+    "initial_nuclear_rate": 0.0,
+    "nuclear_at_1h": 0.00023417294408505687,
+    "nuclear_at_24h": 8.275090382032438,
+    "corticosterone_at_24h": 1.9741031166610812
+  },
+  "full_exit_GR": {
+    "initial_nuclear_rate": 340.641,
+    "nuclear_at_1h": 266.9735367318308,
+    "nuclear_at_24h": 29925.07097303446,
+    "corticosterone_at_24h": 1.8331404186508628e-08
+  },
+  "fractional_exit_GRbound": {
+    "initial_nuclear_rate": 0.0,
+    "nuclear_at_1h": 0.0002465596973871286,
+    "nuclear_at_24h": 8.02354142104306,
+    "corticosterone_at_24h": 0.13898445592232703
+  },
+  "fractional_exit_GR": {
+    "initial_nuclear_rate": 340.641,
+    "nuclear_at_1h": 305.6436666163053,
+    "nuclear_at_24h": 266643.43863349507,
+    "corticosterone_at_24h": 1.6539579974690793e-09
+  }
+}

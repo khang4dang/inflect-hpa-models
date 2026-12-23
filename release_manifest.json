@@ -40,18 +40,18 @@
     },
     {
       "path": "docs/PAPER_REVIEW.md",
-      "bytes": 17250,
-      "sha256": "d2111272600ae96fd83cc552c34cc410be683529caea8d8373a9a1b05e99ff8f"
+      "bytes": 17595,
+      "sha256": "6e351b1facf15ce1d2e9ce9f0fad1087222dab09dcd559de6a41348015804c8d"
     },
     {
       "path": "docs/REMAINING_CHECKS.md",
-      "bytes": 8328,
-      "sha256": "4809f8988ab9ec5819e99ccac212b99861d596b11e8992b8aa64ede51824ab6e"
+      "bytes": 8311,
+      "sha256": "0dd1c11a668c9e280cb2726f3fe1927f81a48fb9fda48124f24e417cd8ac640c"
     },
     {
       "path": "docs/VERIFICATION.md",
-      "bytes": 6794,
-      "sha256": "02627eb1a499d933c0fdbe5e1255dc527f133801941ff826deeb9767526a1b22"
+      "bytes": 7047,
+      "sha256": "234c8d00a6c12f783680018661cb9becb218aa1851c83e193c378d1631d4801c"
     },
     {
       "path": "docs/example_check.json",
@@ -1795,23 +1795,23 @@
     },
     {
       "path": "models/rao_2018_chronopharmacology/COMPARISON.md",
-      "bytes": 10986,
-      "sha256": "719291ecace5e7b65da35728ff5c85611e8af8f59c1427e08d90b405bd501cc2"
+      "bytes": 12000,
+      "sha256": "03d6d657ec4f6c512c3963d37419120f729389819bd3907a71ebcc362a799d74"
     },
     {
       "path": "models/rao_2018_chronopharmacology/MODEL_CARD.md",
-      "bytes": 14958,
-      "sha256": "3808ec498fdbb7cf98bf89d9f31c923f5db2af1cbcdec7ed5765012412535ba8"
+      "bytes": 15012,
+      "sha256": "61e8be38bfd66207ac7fe204e2e90e4a28cb2f3bd56776880bf56278bc79cccb"
     },
     {
       "path": "models/rao_2018_chronopharmacology/REMAINING_CHECKS.md",
-      "bytes": 8601,
-      "sha256": "eb6752fc741fbc7e81a98d94dc50ff18efc73e55ab9695c197d8423b4ec11d47"
+      "bytes": 11230,
+      "sha256": "249ff25804c95a38ac7525580078a63bf1fbf5f7918bd3254f48635c9657968b"
     },
     {
       "path": "models/rao_2018_chronopharmacology/comparison/NOTES.md",
-      "bytes": 3166,
-      "sha256": "41ba102c9fe3737d209b8e5ddf3425e769f6befcf730b64114db93b61dc61fcd"
+      "bytes": 3282,
+      "sha256": "cc3916d02793ce5710cd269ed7f07894a028fae93c5fba101d1026db6d680922"
     },
     {
       "path": "models/rao_2018_chronopharmacology/comparison/original_figS1.png",
@@ -1907,6 +1907,11 @@
       "path": "models/rao_2018_chronopharmacology/comparison/simulation_fig6.png",
       "bytes": 15620,
       "sha256": "35d8b99cf4515637f0db965527a7e240598020d0d813a3f49a7974dff7e855a7"
+    },
+    {
+      "path": "models/rao_2018_chronopharmacology/comparison/simulation_fig6b.png",
+      "bytes": 145752,
+      "sha256": "4ce190eb6c352430e65a262acaaa54bcdd92cce7b88dc5322b179bf95578bc37"
     },
     {
       "path": "models/rao_2018_chronopharmacology/comparison/simulation_fig7.png",
@@ -2840,18 +2845,18 @@
     },
     {
       "path": "models/scherholz_2020_sex_chronopharm/COMPARISON.md",
-      "bytes": 15593,
-      "sha256": "ce8f2ea2ee042eb8a97d712f74cf9dc3ad2f9f029cc12d383ab39ed23f06689d"
+      "bytes": 15888,
+      "sha256": "e9342f970644ef93c0c8c9d97a9e12b5442a0609cf3f8cc0f2706e19e3e906ed"
     },
     {
       "path": "models/scherholz_2020_sex_chronopharm/MODEL_CARD.md",
-      "bytes": 14792,
-      "sha256": "f167796029c945936ff08d835c8b8e0465086983e0f910d30bc6bd80145ba9ff"
+      "bytes": 15042,
+      "sha256": "01efdb337c1374ef979f2616710cae84b03ef83d67724f5fdb8fa27d528c0bf8"
     },
     {
       "path": "models/scherholz_2020_sex_chronopharm/REMAINING_CHECKS.md",
-      "bytes": 9143,
-      "sha256": "24621d58c7ebb236385f4c35dfccf0892e8b78c435f9a02123312a77eca6ec97"
+      "bytes": 11544,
+      "sha256": "b5287561b08ae3624c2586e70366e914de337c2cc38fa1fa83398cc64d793ca5"
     },
     {
       "path": "models/scherholz_2020_sex_chronopharm/comparison/NOTES.md",
@@ -3515,13 +3520,33 @@
     },
     {
       "path": "protocols/rao_2018_chronopharmacology/README.md",
-      "bytes": 4126,
-      "sha256": "eb5758e50e7423f9d3cdebb2471bf66e7f16b9b4978d6b83dc52b4da4cc53c47"
+      "bytes": 5570,
+      "sha256": "99449fe265856fbdad83037b7fddaff611a15a2e4d26cee53e2f8b0fe174601c"
     },
     {
       "path": "protocols/rao_2018_chronopharmacology/challenge.py",
       "bytes": 3854,
       "sha256": "d7b38fba80e757bbbf7a58d9445348f62afecd7dee62acc3cc18a98c4f0bec14"
+    },
+    {
+      "path": "protocols/rao_2018_chronopharmacology/diurnal/clock_check.json",
+      "bytes": 1217,
+      "sha256": "f97e71adf358996f875861767e90966bf73febe7e01148d818dab8ebc38f24c5"
+    },
+    {
+      "path": "protocols/rao_2018_chronopharmacology/diurnal/compare_figure6.py",
+      "bytes": 3539,
+      "sha256": "cd92c94a778ea7c185f970b4c18235b3b17c7ee61b3d2ac4e15bf5451bb089d1"
+    },
+    {
+      "path": "protocols/rao_2018_chronopharmacology/diurnal/figure6.json",
+      "bytes": 48640,
+      "sha256": "97b76c2163be67c64e8d5307a08997e63e7b108565741523ab1557c1aa8c9cde"
+    },
+    {
+      "path": "protocols/rao_2018_chronopharmacology/diurnal/figure6.py",
+      "bytes": 6903,
+      "sha256": "9f22e2186102be2534d351b2d943aa1435259a037f97838c0e0b8ef5af23ef16"
     },
     {
       "path": "protocols/rao_2018_chronopharmacology/diurnal/model.ant",
@@ -3585,8 +3610,8 @@
     },
     {
       "path": "protocols/scherholz_2020_sex_chronopharm/README.md",
-      "bytes": 4031,
-      "sha256": "314dec24f26f254a54c6a1e1ad4276f2ce30b3f1af78902ce0481f8f5319ee06"
+      "bytes": 4784,
+      "sha256": "dcaccb054fe471ce9f43b5bbba7835f01708deafa2134778cddf1a154a51cff6"
     },
     {
       "path": "protocols/scherholz_2020_sex_chronopharm/fast/model.ant",
@@ -3632,6 +3657,16 @@
       "path": "protocols/scherholz_2020_sex_chronopharm/population.json",
       "bytes": 43258,
       "sha256": "651b4ec1b0cbb1db3a83c12bb8bea8d86b77e240d4f992f752584bf5c9079216"
+    },
+    {
+      "path": "protocols/scherholz_2020_sex_chronopharm/receptor.json",
+      "bytes": 799,
+      "sha256": "3f3497be73d8378b718411b80feccdd815e4e06d5b9926e1656eb4ff4e0395c9"
+    },
+    {
+      "path": "protocols/scherholz_2020_sex_chronopharm/receptor.py",
+      "bytes": 2578,
+      "sha256": "7f05b233981c7e511b6f95fd8a1451efafed70a28c7d909b27815c56261ca717"
     },
     {
       "path": "protocols/scherholz_2020_sex_chronopharm/replay.py",

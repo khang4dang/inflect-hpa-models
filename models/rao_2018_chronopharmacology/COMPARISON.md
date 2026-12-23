@@ -11,9 +11,9 @@ The diurnal IV and oral functions, parameter workspace, dosing driver and final 
 The [diurnal core in Antimony](../../protocols/rao_2018_chronopharmacology/diurnal/model.ant) and [SBML](../../protocols/rao_2018_chronopharmacology/diurnal/model.xml) implements this configuration with optional daily IV dosing and an independent CRH event. The printed-equation and fitted protocols remain separately identified. Both exports reproduced the 12 nominal Figure 9 responses with a four-hour cortisol area RMSE of 0.0000322. The [challenge test](../../protocols/rao_2018_chronopharmacology/challenge.py) also compares an ACTH pulse. Even after fitting its amplitude, the ACTH RMSE was 0.141.
 
 
-Figures 2–9 and S1–S10 show the earlier H4A fit. Additional simulations use the recovered oral driver in Figures 2 and 4 and the diurnal CRH challenge in Figure 9. [Supplementary source](https://tandf.figshare.com/articles/journal_contribution/6879830).
+The earlier H4A fit is available for Figures 2–9 and S1–S10. Additional simulations use the recovered oral driver in Figures 2 and 4, the diurnal IV protocol in Figure 6 and the diurnal CRH challenge in Figure 9. [Supplementary source](https://tandf.figshare.com/articles/journal_contribution/6879830).
 
-The March dosing records and the driver specify replacement of the systemic IV amount or oral depot at each dose. The baseline is the preceding dose-aligned day. Daily exposure was integrated at 0.05 h intervals on days 1, 14 and 90. The fast oral maximum at 2.68 h rounds to the 2.70 h grid point. The driver indexes one sample past the maximum, giving the reported 2.75 h. Applying the same offset to the five-stage slow route moves 8.35 to 8.40 h. This last step is inferred.
+The March dosing records and the driver specify replacement of the systemic IV amount or oral depot at each dose. For exposure, the baseline is the preceding dose-aligned day. Amplitude is referenced to the average untreated peak-to-trough range. Daily exposure was integrated at 0.05 h intervals on days 1, 14 and 90. The fast oral maximum at 2.68 h rounds to the 2.70 h grid point. The driver indexes one sample past the maximum, giving the reported 2.75 h. Applying the same offset to the five-stage slow route moves 8.35 to 8.40 h. This last step is inferred.
 
 
 The paper panels use original artwork. The simulation panels show results from the replication code. Original artwork retains its source licensing.
@@ -70,11 +70,15 @@ RMS distances of 7.28 and 8.87 pixels for IV and slow oral exceeded the comparis
 
 ## Figure 6
 
-Neither observation window matched the single-dose curve. RMS errors were 146.73 pixels after aligning to the dose and 115.06 pixels over the first calendar day.
+At midnight, the [recovered IV protocol](../../protocols/rao_2018_chronopharmacology/diurnal/figure6.py) reproduced both the reduction in cortisol amplitude over the next 24 hours (−19.72%) and the increase with repeated dosing (+12.16%). The upper panel shows the midnight experiment. Each point below it represents an independent injection schedule.
 
 | Paper | Replication |
 |---|---|
-| ![Original Figure 6](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0f8a/6292202/94a4cf888075/nihms-1514534-f0006.jpg) | ![Replication Figure 6](comparison/simulation_fig6.png) |
+| ![Original Figure 6](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0f8a/6292202/94a4cf888075/nihms-1514534-f0006.jpg) | ![Replication Figure 6](comparison/simulation_fig6b.png) |
+
+The lower panel uses the actual simulated injection hours. For the single injection, 23 of 24 points agreed within 0.01 percentage points when the archived labels were read in reverse around midnight. For repeated dosing, 23 of 24 agreed in ordinary clock order. The [timing review](REMAINING_CHECKS.md#why-does-the-rest-of-the-single-dose-curve-look-different) explains the independent check against Figure 7 and the exception at 15:00.
+
+[Earlier H4A simulation](comparison/simulation_fig6.png) · [Recovered protocol results](../../protocols/rao_2018_chronopharmacology/diurnal/figure6.json) · [Clock comparison](../../protocols/rao_2018_chronopharmacology/diurnal/clock_check.json)
 
 ## Figure 7
 

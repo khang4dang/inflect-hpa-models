@@ -2,7 +2,7 @@
 
 [All ten papers](../../docs/REMAINING_CHECKS.md) · [Model card](MODEL_CARD.md) · [Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/rao_2018_chronopharmacology/README.md)
 
-**The effect of daily dosing time on endogenous cortisol is supported most clearly for fast oral delivery.** In the recovered model, the same daily dose increased cortisol amplitude by 10.67% at midnight, changed it by only +0.19% at 06:00 and reduced it by 46.40% at 13:00. Two further claims in [Rao and colleagues](https://doi.org/10.1080/07420528.2018.1498098) remain open. How well does a single dose predict the long-term response, and how does treatment change the response to a hormone challenge?
+**At midnight, a single injection reduced the daily cortisol range by 19.72%. Repeated daily injections at midnight increased it by 12.16%.** Both results agree with the original Figure 6 values. This reversal supports the conclusion of [Rao and colleagues](https://doi.org/10.1080/07420528.2018.1498098) that the first response can be misleading about long-term treatment. The clock labels for the rest of the single-dose curve and the effects of a hormone challenge during treatment still need to be resolved.
 
 ## Why dosing time can change the body's own cortisol rhythm
 
@@ -14,15 +14,30 @@ Two measurements capture different effects of treatment. **Amplitude** here mean
 
 ## Questions that matter most
 
-### 1. Can the response to a single injection be reproduced?
+### 1. What happens in the 24 hours after a midnight injection?
 
-[Figure 6](COMPARISON.md#figure-6) compares the percentage change in cortisol amplitude after one intravenous (IV) injection with the change after repeated daily injections. The measurement window matters. A calendar day can include hours before a late injection, while the next 24 hours follow the full response across midnight.
+The [recovered study protocol](../../protocols/rao_2018_chronopharmacology/diurnal/figure6.py) was run for 100 days to establish the untreated rhythm. One more untreated day was recorded. At the next midnight, simulation hour 2,424, circulating synthetic glucocorticoid was set to one model unit. Cortisol and the other states were left unchanged. The response was followed through hour 2,448, including the last sample before any second injection. A matched untreated run followed the same light cycle over those 24 hours.
 
-The [fitted model](comparison/NOTES.md) was tested at all 24 injection hours with an untreated control. For an injection at 20:00, the first calendar day includes only four hours after dosing. The dose-aligned window continues to 20:00 the next day. The choice can change which peak and trough enter the calculation.
+[Figure 6](COMPARISON.md#figure-6) measures the size of the daily cortisol swing. The untreated reference is the mean peak-to-trough range from hours 480 to 2,400. The percent change is 100 × (treated range / untreated reference − 1). For the repeated treatment comparison, the ranges were averaged over late cycles. The [numerical results](../../protocols/rao_2018_chronopharmacology/diurnal/figure6.json) were checked against the values stored in the original MATLAB figure.
 
-The reference values were read from the published image. Distances in pixels measure how far the simulated points fall from the plotted markers. A root mean square (RMS) distance gives larger discrepancies more weight. Across 23 readable markers, the RMS distance from the single-dose curve was 146.73 pixels over the next 24 hours and 115.06 pixels over the first calendar day. The comparison limit was 3 pixels. The event checks and three numerical solvers agreed. Refining the untreated rhythm barely changed either error.
+| Midnight IV schedule | Original amplitude change | Replication |
+|---|---:|---:|
+| First 24 hours after one injection | −19.7237% | −19.7232% |
+| Repeated daily injections | +12.1601% | +12.1601% |
 
-**Neither observation window reproduced the single-dose curve.** The timing comparison between single and repeated treatment therefore remains unresolved. The key missing records are the initial hormone and receptor states, settling time, first injection index and exact interval used to find the peak and trough. The same definitions should then be checked for the oral responses in [Figure S2](COMPARISON.md#figure-s2).
+The untreated range was 2.3893. After one injection the peak fell from 2.6965 to 2.2523, and the trough rose from 0.3072 to 0.3343. Together those changes narrowed the range to 1.9181. On the three-minute sampling grid, the peak moved from 07:18 to 06:00. The area under the cortisol curve measures total exposure over the day. It fell from 35.0307 to 30.4011 arbitrary concentration units × hours, a reduction of 13.22%. The difference between the two percentages reflects the shape of the hormone profile.
+
+#### Why does the rest of the single-dose curve look different?
+
+Each point in the full curve represents a separate dosing experiment. One injection at 01:00 was followed to 01:00 the next day, for example. For each trial, the first local peak and trough within the next 24 hours were measured. A value at the edge of the window can be high while cortisol is still rising. Treating that edge as a peak changes the result at several hours. At midnight the two methods agree.
+
+The [clock comparison](../../protocols/rao_2018_chronopharmacology/diurnal/clock_check.json) shows a systematic difference between the two series. Only midnight and noon agreed within 0.01 percentage points when each single-dose result was compared with its own hour label. Comparing a simulated injection at hour `h` with the plotted point at `(24 − h) mod 24` brought 23 of 24 results within that distance. The root mean square error, a measure that gives larger discrepancies more weight, fell from 39.44 to 0.12 percentage points. The repeated-dose series already agreed at 23 of 24 hours in ordinary clock order.
+
+The original [Figure 7](COMPARISON.md#figure-7) provides an independent check. The first 24 hours of the 01:00 trajectory show a reduction of 11.81%, almost exactly the value plotted at 23:00 in Figure 6. The 22:00 trajectory gives −41.81%, plotted at 02:00. The 09:00 trajectory gives +4.85%, plotted at 15:00. This pattern suggests that the single-dose values were assigned to hours in reverse order. Midnight and noon stay fixed under that reversal.
+
+The exception involves the trajectory labeled 15:00. All 99 dosing restarts in Figure 7 occur at hour 14.92 (14:55:12), with the first state taken at hour 14.90. Replaying those times gives −18.4704% for the first day, matching the saved trajectory. The corresponding 09:00 point in Figure 6 is −18.4517%. An injection at exactly 15:00 gives −19.0566%. The [comparison script](../../protocols/rao_2018_chronopharmacology/diurnal/compare_figure6.py) checks the saved times directly.
+
+**What remains to be confirmed?** The original plotting command would show how the first-dose amplitudes were assigned to clock hours in Figure 6. The reason for using 14.92 hours also remains open. The replication plot retains the simulated injection times. These questions affect which hours show the largest changes. The midnight comparison is independent of both issues. The oral series in [Figure S2](COMPARISON.md#figure-s2) needs a separate check.
 
 ### 2. Which daily dosing results can be tied to the original equations?
 

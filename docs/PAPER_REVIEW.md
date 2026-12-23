@@ -67,7 +67,7 @@ The Figure 12 groups best reproduced the [female rhythms and variability in S1 a
 
 [Equations and inputs](../models/rao_2018_chronopharmacology/MODEL_CARD.md#paper-comparison) · [Figures and tables](../models/rao_2018_chronopharmacology/COMPARISON.md) · [Remaining questions and checks](../models/rao_2018_chronopharmacology/REMAINING_CHECKS.md)
 
-All 27 route, equation and dose combinations were tested through 72 hours, with 2,412 additional rate comparisons. The cortisol label was corrected. Isolated oral drug peaks were slightly earlier than those reported in Figure 2. The recovered nominal CRH challenge reproduced all 12 Figure 9 responses with RMSE 0.0000322. The ACTH alternative gave 0.141 after amplitude fitting.
+All 27 route, equation and dose combinations were tested through 72 hours, with 2,412 additional rate comparisons. The cortisol label was corrected. The [midnight IV check](../models/rao_2018_chronopharmacology/COMPARISON.md#figure-6) reproduced a 19.72% fall in amplitude over 24 hours after one injection and a 12.16% rise with daily dosing. Isolated oral drug peaks were slightly earlier than those reported in Figure 2. The recovered nominal CRH challenge reproduced all 12 Figure 9 responses with RMSE 0.0000322. The ACTH alternative gave 0.141 after amplitude fitting.
 
 ## Rao2019
 
@@ -79,7 +79,7 @@ All 44 cases passed 2,736 rate comparisons. Light and periodic cases were simula
 
 [Equations and inputs](../models/scherholz_2020_sex_chronopharm/MODEL_CARD.md#paper-comparison) · [Figures and tables](../models/scherholz_2020_sex_chronopharm/COMPARISON.md) · [Remaining questions and checks](../models/scherholz_2020_sex_chronopharm/REMAINING_CHECKS.md)
 
-All 18 B3/B4 cases were tested through 48 hours, with 1,320 additional rate comparisons. Both use bound receptor in Eq. 7. The later study records identify the receptor as bound receptor. The 100-member replay reproduced both mean shifts at 28 of 36 Figure 5 settings.
+All 18 B3/B4 cases were tested through 48 hours, with 1,320 additional rate comparisons. Equation 6 and all three dosing functions identify the transported species in Eq. 7 as `GRbound`. [Substituting free receptor](../protocols/scherholz_2020_sex_chronopharm/receptor.json) generates nuclear complexes even when both ligands are absent. The 100-member replay reproduced both mean shifts at 28 of 36 Figure 5 settings.
 
 ## Pierre2017
 

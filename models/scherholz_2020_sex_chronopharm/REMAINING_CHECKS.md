@@ -48,11 +48,32 @@ Separately, 39 of 882 treatments in the earlier screen initially failed to repea
 
 ## Other checks
 
+### What does `R` in Equation 7 represent?
+
+**The archived model identifies `R` as `GRbound`, the hormone-bound receptor in the cytoplasm.** In [Section 3.1 and Equations 6 and 7](https://pmc.ncbi.nlm.nih.gov/articles/PMC7054177/#FD6), free receptor (`GR`) first binds corticosterone or the synthetic drug. The resulting complex (`GRbound`) can then enter the nucleus, where it is tracked as `GRboundN`. The symbol `R` is undefined in the printed nuclear equation.
+
+Equation 6 subtracts `kT × GRbound` from the cytoplasmic complex. That same amount must appear in Equation 7 for the transfer to conserve receptor. The archived IV, fast oral and slow oral functions all subtract `kT × FR_h` from the cytoplasmic complex and add it to the nuclear complex. In those functions `FR_h` is the variable corresponding to `GRbound`. All three [study protocols](../../protocols/scherholz_2020_sex_chronopharm/README.md) already use that transfer.
+
+The [equation check](../../protocols/scherholz_2020_sex_chronopharm/receptor.py) kept Equation 6 fixed and substituted each candidate into the inflow of Equation 7. At initialization the free receptor pool is 540.7, while corticosterone, drug and both complexes are zero. Using free receptor would immediately add 0.63 × 540.7 = 340.641 nuclear complex units per hour. Nothing would leave the cytoplasmic complex pool to supply that influx. In the untreated example this produces excessive feedback and almost eliminates corticosterone during the first day.
+
+| Candidate in Equation 7 | Initial nuclear influx per hour | Nuclear complex at 1 hour | Nuclear complex at 24 hours |
+|---|---:|---:|---:|
+| `GRbound` | 0 | 0.000234 | 8.275 |
+| `GR` | 340.641 | 266.974 | 29,925.071 |
+
+These [initialization checks](../../protocols/scherholz_2020_sex_chronopharm/receptor.json) use the archived nuclear exit rate. They illustrate the behavior of the equations before treatment. The values describe the first day from the starting conditions, before the daily rhythm has settled.
+
+### Where does the 49% recycling fraction belong?
+
+A separate difference concerns the loss term in Equation 7. The printed equation multiplies nuclear loss by the recycling fraction, giving an effective loss rate of 0.49 × 0.57 = 0.2793 per hour. The archived functions remove nuclear complexes at 0.57 per hour. Of the receptors leaving the nucleus, 49% return to the free cytoplasmic pool and 51% are lost. This gives the archived nuclear equation
+
+`d(GRboundN)/dt = 0.63 × GRbound − 0.57 × GRboundN`.
+
+Both exit rules were tested with each interpretation of `R`. Free receptor still generated nuclear complexes without prior binding under either rule. The B3 and B4 examples preserve the printed loss term with three and four transit stages, respectively. The population simulations use the full exit rate from the archived code.
+
 ### Does receptor feedback explain the sex difference?
 
-[Figure 8](COMPARISON.md#figure-8) reports that females had more hormone-bound receptor in the nucleus before dosing, even though their own corticosterone levels were higher. If the same nuclear signal suppresses hormone production less strongly in females, this could help explain the smaller effect of treatment. Testing that explanation requires the receptor signal itself.
-
-Equation 7 leaves `R` undefined. The recovered function transports bound receptor, clears the full nuclear pool and recycles 49%. The examples labeled B3 and B4 represent the light delay with three and four stages, respectively. Both slow nuclear exit by multiplying the loss rate by the recycling fraction. The free-receptor interpretation F3 produced nonfinite results in six baseline runs. The earlier male nuclear-complex curve differed from the published image by a root mean square distance of 105.63 pixels. This measures disagreement on the graph, with larger differences given greater weight. Both selected groups need to be compared before attributing the sex difference to this mechanism.
+[Figure 8](COMPARISON.md#figure-8) reports higher nuclear complex levels in untreated females despite higher corticosterone. Weaker suppression by a given nuclear signal could help explain the smaller treatment effect in females. Identifying the transported species resolves the equation, while the size of this difference requires a population comparison. The earlier male nuclear-complex curve differed from the published image by a root mean square distance of 105.63 pixels. The next check is to compare settled nuclear complex profiles in the selected male and female groups using the archived exit and recycling terms.
 
 ### Did the three routes deliver comparable exposure?
 
