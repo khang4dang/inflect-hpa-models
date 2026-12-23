@@ -4,8 +4,11 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-# Main figures, supplemental figures, appendix figures, tables, schematics.
+# Main, supplemental, appendix, tables and figures without a simulation panel.
 PAPERS = {
+    'Foteinou2009Indirect': (13, 0, 0, 2, {'1','2','3','4','5','6'}),
+    'Foteinou2009Corticosteroids': (13, 0, 0, 1, {'1'}),
+    'Yang2011TLR4': (10, 0, 0, 2, {'1','3'}),
     'Rao2017': (13, 3, 0, 3, {'1','2'}),
     'Rao2018': (9, 10, 0, 1, {'1'}),
     'Rao2019': (5, 3, 0, 4, {'1','5'}),
@@ -33,16 +36,16 @@ def check_links(path):
 def main():
     catalog = json.loads((ROOT/'catalog.json').read_text())['models']
     index = ROOT / 'docs/COMPARISONS.md'
-    for f in (index, ROOT/'README.md', ROOT/'docs/PAPER_REVIEW.md', ROOT/'docs/VERIFICATION.md', ROOT/'protocols/README.md', ROOT/'docs/MODULE_INTERFACE.md'):
+    for f in (index, ROOT/'docs/INFLAMMATION.md', ROOT/'docs/REMAINING_CHECKS.md', ROOT/'README.md', ROOT/'docs/PAPER_REVIEW.md', ROOT/'docs/VERIFICATION.md', ROOT/'protocols/README.md', ROOT/'docs/MODULE_INTERFACE.md'):
         check_links(f)
     if set(PAPERS) != {row['name'] for row in catalog}:
         raise ValueError('Catalog and review inventory differ')
-    totals = dict(originals=0, plotted=0, schematics=0, tables=0)
+    totals = dict(originals=0, plotted=0, without_simulation=0, tables=0)
     for row in catalog:
         key = row['name']
         folder = ROOT / row['path']
         page = folder / 'COMPARISON.md'
-        for f in (page, folder/'MODEL_CARD.md', ROOT/'protocols'/row['id']/'README.md', *(folder/'comparison').glob('*.md')):
+        for f in (page, folder/'MODEL_CARD.md', folder/'REMAINING_CHECKS.md', ROOT/'protocols'/row['id']/'README.md', *(folder/'comparison').glob('*.md')):
             check_links(f)
         if f"../{row['path']}/COMPARISON.md" not in index.read_text():
             raise ValueError(f'{key} missing from the index')
@@ -61,7 +64,7 @@ def main():
             raise ValueError(f'{key} table count {len(headers)} should be {tables}')
         totals['originals'] += len(originals)
         totals['plotted'] += len(plotted)
-        totals['schematics'] += len(diagrams)
+        totals['without_simulation'] += len(diagrams)
         totals['tables'] += len(headers)
         print(key, len(originals), 'figures,', len(headers), 'tables')
     print(totals)

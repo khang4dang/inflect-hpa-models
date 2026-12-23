@@ -1,0 +1,874 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created by libAntimony version v3.3.0 with libSBML version 5.21.2. -->
+<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+  <model metaid="foteinou2009_corticosteroids" id="foteinou2009_corticosteroids" timeUnits="hour">
+    <listOfUnitDefinitions>
+      <unitDefinition id="hour">
+        <listOfUnits>
+          <unit kind="second" exponent="1" scale="3" multiplier="3.6"/>
+        </listOfUnits>
+      </unitDefinition>
+    </listOfUnitDefinitions>
+    <listOfCompartments>
+      <compartment id="system" spatialDimensions="3" size="1" constant="true"/>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species id="LPS" compartment="system" initialConcentration="1" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="R" compartment="system" initialConcentration="0.948058399768001" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="LPSR" compartment="system" initialConcentration="0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="mRNA_R" compartment="system" initialConcentration="0.948058399768001" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="IKK" compartment="system" initialConcentration="0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="NFkBn" compartment="system" initialConcentration="0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="mRNA_IkBa" compartment="system" initialConcentration="1" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="IkBa" compartment="system" initialConcentration="0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="P" compartment="system" initialConcentration="0.938790548799491" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="A" compartment="system" initialConcentration="0.927183850373721" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="E" compartment="system" initialConcentration="0.947485722987191" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="Rm" compartment="system" initialConcentration="25.8" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="GR" compartment="system" initialConcentration="540.7" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="DR" compartment="system" initialConcentration="0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+      <species id="DRN" compartment="system" initialConcentration="0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false"/>
+    </listOfSpecies>
+    <listOfParameters>
+      <parameter id="k_lps1" value="4.5" constant="true"/>
+      <parameter id="k_lps2" value="3.395" constant="true"/>
+      <parameter id="k_syn" value="0.02" constant="true"/>
+      <parameter id="k1" value="3" constant="true"/>
+      <parameter id="k2" value="0.04" constant="true"/>
+      <parameter id="k3" value="5" constant="true"/>
+      <parameter id="k4" value="2.24" constant="true"/>
+      <parameter id="K_in_mRNA_R" value="0.09" constant="true"/>
+      <parameter id="K_out_mRNA_R" value="0.25" constant="true"/>
+      <parameter id="k_NFkB1" value="16.29" constant="true"/>
+      <parameter id="k_NFkB2" value="1.18" constant="true"/>
+      <parameter id="K_in_IkBa" value="0.46" constant="true"/>
+      <parameter id="k_IkBa1" value="13.27" constant="true"/>
+      <parameter id="K_out_IkBa" value="0.46" constant="true"/>
+      <parameter id="k_I1" value="1.4" constant="true"/>
+      <parameter id="k_I2" value="0.87" constant="true"/>
+      <parameter id="K_in_P" value="0.03" constant="true"/>
+      <parameter id="K_out_P" value="0.33" constant="true"/>
+      <parameter id="K_in_A" value="0.09" constant="true"/>
+      <parameter id="K_out_A" value="0.59" constant="true"/>
+      <parameter id="K_in_E" value="0.08" constant="true"/>
+      <parameter id="K_out_E" value="0.28" constant="true"/>
+      <parameter id="k_P_R" value="1.74" constant="true"/>
+      <parameter id="k_P1" value="29.74" constant="true"/>
+      <parameter id="k_P2" value="9.05" constant="true"/>
+      <parameter id="k_A1" value="0.01" constant="true"/>
+      <parameter id="k_A_E" value="5.3" constant="true"/>
+      <parameter id="k_E_P" value="2.21" constant="true"/>
+      <parameter id="C1" value="39130" constant="true"/>
+      <parameter id="C2" value="12670" constant="true"/>
+      <parameter id="lambda1" value="7.54" constant="true"/>
+      <parameter id="lambda2" value="1.2" constant="true"/>
+      <parameter id="k_syn_Rm" value="2.9" constant="true"/>
+      <parameter id="IC50_Rm" value="26.2" constant="true"/>
+      <parameter id="k_on" value="0.00329" constant="true"/>
+      <parameter id="k_T" value="0.63" constant="true"/>
+      <parameter id="k_re" value="0.57" constant="true"/>
+      <parameter id="R_f" value="0.49" constant="true"/>
+      <parameter id="k_d_R" value="0.0572" constant="true"/>
+      <parameter id="Rm0" value="25.8" constant="true"/>
+      <parameter id="GR0" value="540.7" constant="true"/>
+      <parameter id="molar_mass" value="374.4706" constant="true"/>
+      <parameter id="bolus" value="0" constant="true"/>
+      <parameter id="clamp" value="0" constant="true"/>
+      <parameter id="D" constant="false"/>
+      <parameter id="mass_diagnostic" value="0" constant="true"/>
+      <parameter id="ligand" constant="false"/>
+      <parameter id="reference_DRN" value="1" constant="true"/>
+      <parameter id="DRNnorm" constant="false"/>
+      <parameter id="induced" value="1" constant="true"/>
+      <parameter id="target_IkBa" value="1" constant="true"/>
+      <parameter id="target_A" value="0" constant="true"/>
+    </listOfParameters>
+    <listOfRules>
+      <assignmentRule variable="D">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <plus/>
+            <apply>
+              <times/>
+              <ci> bolus </ci>
+              <apply>
+                <plus/>
+                <apply>
+                  <times/>
+                  <ci> C1 </ci>
+                  <apply>
+                    <exp/>
+                    <apply>
+                      <times/>
+                      <apply>
+                        <minus/>
+                        <ci> lambda1 </ci>
+                      </apply>
+                      <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/time"> time </csymbol>
+                    </apply>
+                  </apply>
+                </apply>
+                <apply>
+                  <times/>
+                  <ci> C2 </ci>
+                  <apply>
+                    <exp/>
+                    <apply>
+                      <times/>
+                      <apply>
+                        <minus/>
+                        <ci> lambda2 </ci>
+                      </apply>
+                      <csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/time"> time </csymbol>
+                    </apply>
+                  </apply>
+                </apply>
+              </apply>
+            </apply>
+            <ci> clamp </ci>
+          </apply>
+        </math>
+      </assignmentRule>
+      <assignmentRule variable="ligand">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <times/>
+            <ci> D </ci>
+            <apply>
+              <plus/>
+              <apply>
+                <divide/>
+                <apply>
+                  <times/>
+                  <apply>
+                    <minus/>
+                    <cn type="integer"> 1 </cn>
+                    <ci> mass_diagnostic </ci>
+                  </apply>
+                  <cn type="integer"> 1000 </cn>
+                </apply>
+                <ci> molar_mass </ci>
+              </apply>
+              <ci> mass_diagnostic </ci>
+            </apply>
+          </apply>
+        </math>
+      </assignmentRule>
+      <assignmentRule variable="DRNnorm">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <divide/>
+            <ci> DRN </ci>
+            <ci> reference_DRN </ci>
+          </apply>
+        </math>
+      </assignmentRule>
+    </listOfRules>
+    <listOfReactions>
+      <reaction id="LPS_growth" reversible="false">
+        <listOfProducts>
+          <speciesReference species="LPS" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k_lps1 </ci>
+              <ci> LPS </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="LPS_saturation" reversible="false">
+        <listOfReactants>
+          <speciesReference species="LPS" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k_lps1 </ci>
+              <apply>
+                <power/>
+                <ci> LPS </ci>
+                <cn type="integer"> 2 </cn>
+              </apply>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="LPS_clearance" reversible="false">
+        <listOfReactants>
+          <speciesReference species="LPS" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k_lps2 </ci>
+              <ci> LPS </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="R_transcription" reversible="false">
+        <listOfProducts>
+          <speciesReference species="mRNA_R" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference species="P"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> K_in_mRNA_R </ci>
+              <apply>
+                <plus/>
+                <cn type="integer"> 1 </cn>
+                <apply>
+                  <times/>
+                  <ci> k_P_R </ci>
+                  <ci> P </ci>
+                </apply>
+              </apply>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="R_transcript_decay" reversible="false">
+        <listOfReactants>
+          <speciesReference species="mRNA_R" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> K_out_mRNA_R </ci>
+              <ci> mRNA_R </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="R_translation" reversible="false">
+        <listOfProducts>
+          <speciesReference species="R" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference species="mRNA_R"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k_syn </ci>
+              <ci> mRNA_R </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="R_degradation" reversible="false">
+        <listOfReactants>
+          <speciesReference species="R" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k_syn </ci>
+              <ci> R </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="R_binding" reversible="false">
+        <listOfReactants>
+          <speciesReference species="R" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="LPSR" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference species="LPS"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k1 </ci>
+              <ci> LPS </ci>
+              <ci> R </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="R_dissociation" reversible="false">
+        <listOfReactants>
+          <speciesReference species="LPSR" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="R" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k2 </ci>
+              <ci> LPSR </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="R_complex_loss" reversible="false">
+        <listOfReactants>
+          <speciesReference species="LPSR" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k3 </ci>
+              <ci> LPSR </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="IKK_activation" reversible="false">
+        <listOfProducts>
+          <speciesReference species="IKK" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference species="LPSR"/>
+          <modifierSpeciesReference species="IkBa"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <divide/>
+              <apply>
+                <times/>
+                <ci> k3 </ci>
+                <ci> LPSR </ci>
+              </apply>
+              <apply>
+                <plus/>
+                <cn type="integer"> 1 </cn>
+                <ci> IkBa </ci>
+              </apply>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="IKK_feedback" reversible="false">
+        <listOfProducts>
+          <speciesReference species="IKK" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference species="P"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <divide/>
+              <apply>
+                <times/>
+                <ci> P </ci>
+                <apply>
+                  <power/>
+                  <ci> IKK </ci>
+                  <cn type="integer"> 2 </cn>
+                </apply>
+              </apply>
+              <apply>
+                <plus/>
+                <cn type="integer"> 1 </cn>
+                <apply>
+                  <power/>
+                  <ci> IKK </ci>
+                  <cn type="integer"> 2 </cn>
+                </apply>
+              </apply>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="IKK_inactivation" reversible="false">
+        <listOfReactants>
+          <speciesReference species="IKK" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k4 </ci>
+              <ci> IKK </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="NFkB_nuclear_entry" reversible="false">
+        <listOfProducts>
+          <speciesReference species="NFkBn" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference species="IKK"/>
+          <modifierSpeciesReference species="IkBa"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <divide/>
+              <apply>
+                <times/>
+                <ci> k_NFkB1 </ci>
+                <ci> IKK </ci>
+                <apply>
+                  <minus/>
+                  <cn type="integer"> 1 </cn>
+                  <ci> NFkBn </ci>
+                </apply>
+              </apply>
+              <apply>
+                <plus/>
+                <cn type="integer"> 1 </cn>
+                <ci> IkBa </ci>
+              </apply>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="NFkB_nuclear_exit" reversible="false">
+        <listOfReactants>
+          <speciesReference species="NFkBn" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfModifiers>
+          <modifierSpeciesReference species="IkBa"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k_NFkB2 </ci>
+              <ci> NFkBn </ci>
+              <ci> IkBa </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="IkBa_transcription" reversible="false">
+        <listOfProducts>
+          <speciesReference species="mRNA_IkBa" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference species="NFkBn"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> K_in_IkBa </ci>
+              <apply>
+                <plus/>
+                <cn type="integer"> 1 </cn>
+                <apply>
+                  <times/>
+                  <ci> induced </ci>
+                  <ci> k_IkBa1 </ci>
+                  <ci> NFkBn </ci>
+                </apply>
+              </apply>
+              <apply>
+                <plus/>
+                <cn type="integer"> 1 </cn>
+                <apply>
+                  <times/>
+                  <ci> target_IkBa </ci>
+                  <ci> DRNnorm </ci>
+                </apply>
+              </apply>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="IkBa_transcript_decay" reversible="false">
+        <listOfReactants>
+          <speciesReference species="mRNA_IkBa" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> K_out_IkBa </ci>
+              <ci> mRNA_IkBa </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="IkBa_translation" reversible="false">
+        <listOfProducts>
+          <speciesReference species="IkBa" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference species="mRNA_IkBa"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k_I1 </ci>
+              <ci> mRNA_IkBa </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="IkBa_basal_offset" reversible="false">
+        <listOfReactants>
+          <speciesReference species="IkBa" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <ci> k_I1 </ci>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="IkBa_degradation" reversible="false">
+        <listOfReactants>
+          <speciesReference species="IkBa" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfModifiers>
+          <modifierSpeciesReference species="IKK"/>
+          <modifierSpeciesReference species="NFkBn"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k_I2 </ci>
+              <apply>
+                <plus/>
+                <cn type="integer"> 1 </cn>
+                <ci> IKK </ci>
+              </apply>
+              <apply>
+                <minus/>
+                <cn type="integer"> 1 </cn>
+                <ci> NFkBn </ci>
+              </apply>
+              <ci> IkBa </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="P_production" reversible="false">
+        <listOfProducts>
+          <speciesReference species="P" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference species="NFkBn"/>
+          <modifierSpeciesReference species="E"/>
+          <modifierSpeciesReference species="A"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <divide/>
+              <apply>
+                <times/>
+                <ci> K_in_P </ci>
+                <apply>
+                  <plus/>
+                  <cn type="integer"> 1 </cn>
+                  <apply>
+                    <times/>
+                    <ci> k_P1 </ci>
+                    <ci> NFkBn </ci>
+                  </apply>
+                </apply>
+                <apply>
+                  <plus/>
+                  <cn type="integer"> 1 </cn>
+                  <apply>
+                    <times/>
+                    <ci> k_P2 </ci>
+                    <ci> E </ci>
+                  </apply>
+                </apply>
+              </apply>
+              <ci> A </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="P_decay" reversible="false">
+        <listOfReactants>
+          <speciesReference species="P" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> K_out_P </ci>
+              <ci> P </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="A_production" reversible="false">
+        <listOfProducts>
+          <speciesReference species="A" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference species="P"/>
+          <modifierSpeciesReference species="E"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> K_in_A </ci>
+              <apply>
+                <plus/>
+                <cn type="integer"> 1 </cn>
+                <apply>
+                  <times/>
+                  <ci> k_A1 </ci>
+                  <ci> P </ci>
+                </apply>
+              </apply>
+              <apply>
+                <plus/>
+                <cn type="integer"> 1 </cn>
+                <apply>
+                  <times/>
+                  <ci> k_A_E </ci>
+                  <ci> E </ci>
+                </apply>
+              </apply>
+              <apply>
+                <plus/>
+                <cn type="integer"> 1 </cn>
+                <apply>
+                  <times/>
+                  <ci> target_A </ci>
+                  <ci> DRNnorm </ci>
+                </apply>
+              </apply>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="A_decay" reversible="false">
+        <listOfReactants>
+          <speciesReference species="A" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> K_out_A </ci>
+              <ci> A </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="E_production" reversible="false">
+        <listOfProducts>
+          <speciesReference species="E" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference species="P"/>
+          <modifierSpeciesReference species="A"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <divide/>
+              <apply>
+                <times/>
+                <ci> K_in_E </ci>
+                <apply>
+                  <plus/>
+                  <cn type="integer"> 1 </cn>
+                  <apply>
+                    <times/>
+                    <ci> k_E_P </ci>
+                    <ci> P </ci>
+                  </apply>
+                </apply>
+              </apply>
+              <ci> A </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="E_decay" reversible="false">
+        <listOfReactants>
+          <speciesReference species="E" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> K_out_E </ci>
+              <ci> E </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="GR_transcription" reversible="false">
+        <listOfProducts>
+          <speciesReference species="Rm" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference species="DRN"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <divide/>
+              <apply>
+                <times/>
+                <ci> k_syn_Rm </ci>
+                <ci> IC50_Rm </ci>
+              </apply>
+              <apply>
+                <plus/>
+                <ci> IC50_Rm </ci>
+                <ci> DRN </ci>
+              </apply>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="GR_transcript_decay" reversible="false">
+        <listOfReactants>
+          <speciesReference species="Rm" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <apply>
+                <divide/>
+                <ci> k_syn_Rm </ci>
+                <ci> Rm0 </ci>
+              </apply>
+              <ci> Rm </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="GR_translation" reversible="false">
+        <listOfProducts>
+          <speciesReference species="GR" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference species="Rm"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <apply>
+                <divide/>
+                <apply>
+                  <times/>
+                  <ci> k_d_R </ci>
+                  <ci> GR0 </ci>
+                </apply>
+                <ci> Rm0 </ci>
+              </apply>
+              <ci> Rm </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="GR_degradation" reversible="false">
+        <listOfReactants>
+          <speciesReference species="GR" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k_d_R </ci>
+              <ci> GR </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="GR_binding" reversible="false">
+        <listOfReactants>
+          <speciesReference species="GR" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="DR" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k_on </ci>
+              <ci> ligand </ci>
+              <ci> GR </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="GR_nuclear_entry" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DR" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="DRN" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k_T </ci>
+              <ci> DR </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="GR_recycling" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DRN" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="GR" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> R_f </ci>
+              <ci> k_re </ci>
+              <ci> DRN </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="GR_nuclear_loss" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DRN" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <apply>
+                <minus/>
+                <cn type="integer"> 1 </cn>
+                <ci> R_f </ci>
+              </apply>
+              <ci> k_re </ci>
+              <ci> DRN </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>

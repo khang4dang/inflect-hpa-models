@@ -10,6 +10,7 @@ import antimony
 import numpy as np
 import roadrunner
 
+from inflammation import CONTRASTS
 from convert_processes import REFERENCE, ROOT, RAO17, reference_path
 
 # Exercise protocol transitions that are absent from the baseline runs.
@@ -69,7 +70,7 @@ def check(path, hours, reference, parameters=None, verify=None, signals=()):
         result["additional_signals"] = list(signals)
     if parameters:
         result["overrides"] = parameters
-    if reference:
+    if reference and path not in CONTRASTS:
         if path == RAO17:
             import check_rao2017 as ref
             baseline = Path(ref.__file__)
@@ -99,7 +100,7 @@ def main():
     results = [check(path, hours, args.reference) for path, hours in cases]
     passed = sum(item["status"] == "pass" for item in results)
     report = {"check": "all_state_trajectory_comparison",
-              "scope": "CVODE at 15-minute intervals for seven default models and five event protocols",
+              "scope": "CVODE at 15-minute intervals for defaults up to 32 states and selected event protocols",
               "status": "pass" if passed == len(results) else "fail",
               "passed": passed, "total": len(results), "models": results}
     if args.reference:

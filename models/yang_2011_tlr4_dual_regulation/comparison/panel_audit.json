@@ -1,0 +1,472 @@
+{
+  "figure2": {
+    "LPS": {
+      "n": 2,
+      "rmse_over_span": 0.010081227062497833,
+      "max_over_span": 0.013737089443078387,
+      "status": "insufficient"
+    },
+    "LPSR": {
+      "n": 5,
+      "rmse_over_span": 0.009703981051340415,
+      "max_over_span": 0.017401785209505364,
+      "status": "insufficient"
+    },
+    "IKK": {
+      "n": 8,
+      "rmse_over_span": 0.03935465902322715,
+      "max_over_span": 0.06181029229967539,
+      "status": "pass"
+    },
+    "mRNA_R": {
+      "n": 58,
+      "rmse_over_span": 0.0855176077797223,
+      "max_over_span": 0.15227505199363955,
+      "status": "fail"
+    },
+    "R": {
+      "n": 103,
+      "rmse_over_span": 0.14378519788369623,
+      "max_over_span": 0.18194630212245788,
+      "status": "fail"
+    },
+    "NFkBn": {
+      "n": 2,
+      "rmse_over_span": 0.015659610610823476,
+      "max_over_span": 0.015751487609834483,
+      "status": "insufficient"
+    },
+    "mRNA_IkBa": {
+      "n": 11,
+      "rmse_over_span": 0.016046301390527363,
+      "max_over_span": 0.02115854236784287,
+      "status": "pass"
+    },
+    "IkBa": {
+      "n": 47,
+      "rmse_over_span": 0.03429920457730908,
+      "max_over_span": 0.05681462980880525,
+      "status": "pass"
+    },
+    "P": {
+      "n": 28,
+      "rmse_over_span": 0.07211691837391324,
+      "max_over_span": 0.17419091492352085,
+      "status": "fail"
+    },
+    "A": {
+      "n": 58,
+      "rmse_over_span": 0.06523198422355568,
+      "max_over_span": 0.11084153567233634,
+      "status": "fail"
+    },
+    "E": {
+      "n": 88,
+      "rmse_over_span": 0.056688477874767815,
+      "max_over_span": 0.07244501468536801,
+      "status": "fail"
+    },
+    "EPI": {
+      "n": 27,
+      "rmse_over_span": 0.038948002823981115,
+      "max_over_span": 0.07448916393841043,
+      "status": "pass"
+    },
+    "cAMP": {
+      "n": 36,
+      "rmse_over_span": 0.0637979590388139,
+      "max_over_span": 0.14332870891021457,
+      "status": "fail"
+    },
+    "F": {
+      "n": 36,
+      "rmse_over_span": 0.04131046237445132,
+      "max_over_span": 0.09575431763059039,
+      "status": "pass"
+    },
+    "FRN": {
+      "n": 63,
+      "rmse_over_span": 0.0305728509502446,
+      "max_over_span": 0.04467322583662215,
+      "status": "pass"
+    },
+    "IRAK": {
+      "n": 1,
+      "rmse_over_span": 0.015083485035294088,
+      "max_over_span": 0.015083485035294088,
+      "status": "insufficient"
+    },
+    "mRNA_IRAKM": {
+      "n": 47,
+      "rmse_over_span": 0.08669394870478099,
+      "max_over_span": 0.2580491251847776,
+      "status": "fail"
+    },
+    "IRAKM": {
+      "n": 110,
+      "rmse_over_span": 0.07533015463100706,
+      "max_over_span": 0.1862204584367005,
+      "status": "fail"
+    },
+    "PI3K": {
+      "n": 20,
+      "rmse_over_span": 0.02015462128219653,
+      "max_over_span": 0.0494332784242299,
+      "status": "pass"
+    },
+    "Akt": {
+      "n": 40,
+      "rmse_over_span": 0.09298092870196126,
+      "max_over_span": 0.26451996584635606,
+      "status": "fail"
+    }
+  },
+  "calibration": {
+    "mRNA_R": {
+      "n": 6,
+      "rmse_over_span": 0.14299599715425357,
+      "max_over_span": 0.24513043806523674,
+      "status": "fail",
+      "expected": 6
+    },
+    "mRNA_IkBa": {
+      "n": 6,
+      "rmse_over_span": 0.057167368787254744,
+      "max_over_span": 0.11706851595246215,
+      "status": "fail",
+      "expected": 6
+    },
+    "P": {
+      "n": 6,
+      "rmse_over_span": 0.09943722059522485,
+      "max_over_span": 0.19007896572497854,
+      "status": "fail",
+      "expected": 6
+    },
+    "A": {
+      "n": 6,
+      "rmse_over_span": 0.08071786829726789,
+      "max_over_span": 0.14798564579204176,
+      "status": "fail",
+      "expected": 6
+    },
+    "E": {
+      "n": 6,
+      "rmse_over_span": 0.09130625332958933,
+      "max_over_span": 0.15709428278094223,
+      "status": "fail",
+      "expected": 6
+    },
+    "EPI": {
+      "n": 4,
+      "rmse_over_span": 0.1398811244351174,
+      "max_over_span": 0.2424720707145993,
+      "status": "fail",
+      "expected": 4
+    },
+    "F": {
+      "n": 6,
+      "rmse_over_span": 0.1256976465920092,
+      "max_over_span": 0.19590601357145865,
+      "status": "insufficient",
+      "expected": 9
+    },
+    "mRNA_IRAKM": {
+      "n": 6,
+      "rmse_over_span": 0.17616388702519253,
+      "max_over_span": 0.4013925364961237,
+      "status": "fail",
+      "expected": 6
+    }
+  },
+  "interventions": {
+    "F4_top_P_solid": {
+      "n": 255,
+      "rmse_over_span": 0.20310325344330815,
+      "max_over_span": 0.7343726410926208,
+      "status": "fail"
+    },
+    "F4_top_P_dashed": {
+      "n": 81,
+      "rmse_over_span": 0.19060076094718226,
+      "max_over_span": 1.0090931837588428,
+      "status": "fail"
+    },
+    "F4_ratio_main_ratio": {
+      "n": 453,
+      "rmse_over_span": 0.01064975726925121,
+      "max_over_span": 0.02403328489920962,
+      "status": "pass"
+    },
+    "F4_ratio_inset_ratio": {
+      "n": 160,
+      "rmse_over_span": 0.3254555345688143,
+      "max_over_span": 0.6173361942224285,
+      "status": "fail"
+    },
+    "F5_LPS_solid": {
+      "n": 83,
+      "rmse_over_span": 0.007414359574995812,
+      "max_over_span": 0.022999282168338464,
+      "status": "pass"
+    },
+    "F5_LPS_dashed": {
+      "n": 13,
+      "rmse_over_span": 0.010915505687485614,
+      "max_over_span": 0.022688034702037358,
+      "status": "pass"
+    },
+    "F5_NFkBn_solid": {
+      "n": 147,
+      "rmse_over_span": 0.7276201747117523,
+      "max_over_span": 0.8573703371123498,
+      "status": "fail"
+    },
+    "F5_NFkBn_dashed": {
+      "n": 4,
+      "rmse_over_span": 0.01759658621890398,
+      "max_over_span": 0.024538720360090197,
+      "status": "insufficient"
+    },
+    "F5_P_solid": {
+      "n": 155,
+      "rmse_over_span": 0.4841384495681015,
+      "max_over_span": 0.7102268989925072,
+      "status": "fail"
+    },
+    "F5_P_dashed": {
+      "n": 86,
+      "rmse_over_span": 0.043068808403122785,
+      "max_over_span": 0.0778631105083616,
+      "status": "pass"
+    },
+    "F5_A_solid": {
+      "n": 93,
+      "rmse_over_span": 0.5229001052273679,
+      "max_over_span": 0.7626199948027359,
+      "status": "fail"
+    },
+    "F5_A_dashed": {
+      "n": 63,
+      "rmse_over_span": 0.027959041583768635,
+      "max_over_span": 0.045479924993883224,
+      "status": "pass"
+    },
+    "F6_IRAK_solid": {
+      "n": 6,
+      "rmse_over_span": 0.025434575410166763,
+      "max_over_span": 0.04404155379167127,
+      "status": "insufficient"
+    },
+    "F6_IRAK_dashed": {
+      "n": 2,
+      "rmse_over_span": 0.033246001528781946,
+      "max_over_span": 0.03967263756372152,
+      "status": "insufficient"
+    },
+    "F6_NFkBn_solid": {
+      "n": 6,
+      "rmse_over_span": 0.02607264622966416,
+      "max_over_span": 0.0431142352067444,
+      "status": "insufficient"
+    },
+    "F6_NFkBn_dashed": {
+      "n": 3,
+      "rmse_over_span": 0.04071837355143154,
+      "max_over_span": 0.053027985994519446,
+      "status": "insufficient"
+    },
+    "F6_IRAKM_solid": {
+      "n": 156,
+      "rmse_over_span": 0.04398220045168243,
+      "max_over_span": 0.10654263836796951,
+      "status": "fail"
+    },
+    "F6_IRAKM_dashed": {
+      "n": 63,
+      "rmse_over_span": 0.05804221485488431,
+      "max_over_span": 0.12651411604238155,
+      "status": "fail"
+    },
+    "F6_P_solid": {
+      "n": 73,
+      "rmse_over_span": 0.06531359114192868,
+      "max_over_span": 0.17331292258010056,
+      "status": "fail"
+    },
+    "F6_P_dashed": {
+      "n": 33,
+      "rmse_over_span": 0.13615163488075838,
+      "max_over_span": 0.2815386202804152,
+      "status": "fail"
+    },
+    "F7_IRAK_solid": {
+      "n": 5,
+      "rmse_over_span": 0.03785738467941703,
+      "max_over_span": 0.06363639346514814,
+      "status": "insufficient"
+    },
+    "F7_IRAK_dashed": {
+      "n": 2,
+      "rmse_over_span": 0.04481398086404052,
+      "max_over_span": 0.052373093195053406,
+      "status": "insufficient"
+    },
+    "F7_NFkBn_solid": {
+      "n": 5,
+      "rmse_over_span": 0.01756590812209736,
+      "max_over_span": 0.033056658516978255,
+      "status": "insufficient"
+    },
+    "F7_NFkBn_dashed": {
+      "n": 26,
+      "rmse_over_span": 0.568250192142039,
+      "max_over_span": 0.6830764944945712,
+      "status": "fail"
+    },
+    "F7_IRAKM_solid": {
+      "n": 91,
+      "rmse_over_span": 0.04193273357627651,
+      "max_over_span": 0.10826251560494199,
+      "status": "fail"
+    },
+    "F7_IRAKM_dashed": {
+      "n": 39,
+      "rmse_over_span": 0.2362826397772361,
+      "max_over_span": 0.2800255028157243,
+      "status": "fail"
+    },
+    "F7_P_solid": {
+      "n": 80,
+      "rmse_over_span": 0.030185819145014357,
+      "max_over_span": 0.0761681564173358,
+      "status": "pass"
+    },
+    "F7_P_dashed": {
+      "n": 57,
+      "rmse_over_span": 0.5902061662756153,
+      "max_over_span": 0.814442378560543,
+      "status": "fail"
+    },
+    "F8_dose1_P_solid": {
+      "n": 35,
+      "rmse_over_span": 0.09290238782394515,
+      "max_over_span": 0.18883437441227424,
+      "status": "fail"
+    },
+    "F8_dose1_P_dashed": {
+      "n": 35,
+      "rmse_over_span": 0.07265106237610335,
+      "max_over_span": 0.3428654998485996,
+      "status": "fail"
+    },
+    "F8_dose4_P_solid": {
+      "n": 62,
+      "rmse_over_span": 0.5535974598164367,
+      "max_over_span": 0.7877146713708567,
+      "status": "fail"
+    },
+    "F8_dose4_P_dashed": {
+      "n": 27,
+      "rmse_over_span": 0.021710074419675155,
+      "max_over_span": 0.03546069415113704,
+      "status": "pass"
+    },
+    "F9_KO_mRNA_IRAKM_solid": {
+      "n": 0,
+      "rmse_over_span": null,
+      "max_over_span": null,
+      "status": "insufficient"
+    },
+    "F9_KO_mRNA_IRAKM_dashed": {
+      "n": 113,
+      "rmse_over_span": 0.16900133935437336,
+      "max_over_span": 0.4556325574547442,
+      "status": "fail"
+    },
+    "F9_KO_P_solid": {
+      "n": 129,
+      "rmse_over_span": 0.5004827295880434,
+      "max_over_span": 0.7262054577841022,
+      "status": "fail"
+    },
+    "F9_KO_P_dashed": {
+      "n": 64,
+      "rmse_over_span": 0.0906399489090892,
+      "max_over_span": 0.5593552778523613,
+      "status": "fail"
+    },
+    "F9_inhibitor_Akt_solid": {
+      "n": 34,
+      "rmse_over_span": 0.08262179246007673,
+      "max_over_span": 0.23251050670924775,
+      "status": "fail"
+    },
+    "F9_inhibitor_Akt_dashed": {
+      "n": 34,
+      "rmse_over_span": 0.1966249411667282,
+      "max_over_span": 0.4109322877793528,
+      "status": "fail"
+    },
+    "F9_inhibitor_P_solid": {
+      "n": 133,
+      "rmse_over_span": 0.5145192694075117,
+      "max_over_span": 0.7703667563142385,
+      "status": "fail"
+    },
+    "F9_inhibitor_P_dashed": {
+      "n": 65,
+      "rmse_over_span": 0.05605174056883508,
+      "max_over_span": 0.1030897105614724,
+      "status": "fail"
+    },
+    "F10_IRAK_solid": {
+      "n": 0,
+      "rmse_over_span": null,
+      "max_over_span": null,
+      "status": "insufficient"
+    },
+    "F10_IRAK_dashed": {
+      "n": 0,
+      "rmse_over_span": null,
+      "max_over_span": null,
+      "status": "insufficient"
+    },
+    "F10_NFkBn_solid": {
+      "n": 1,
+      "rmse_over_span": 0.027638034777033308,
+      "max_over_span": 0.027638034777033308,
+      "status": "insufficient"
+    },
+    "F10_NFkBn_dashed": {
+      "n": 1,
+      "rmse_over_span": 0.02348921162959168,
+      "max_over_span": 0.02348921162959168,
+      "status": "insufficient"
+    },
+    "F10_IRAKM_solid": {
+      "n": 19,
+      "rmse_over_span": 0.020894316426849677,
+      "max_over_span": 0.03199249587765502,
+      "status": "pass"
+    },
+    "F10_IRAKM_dashed": {
+      "n": 35,
+      "rmse_over_span": 0.0589121701699007,
+      "max_over_span": 0.1289827464434262,
+      "status": "fail"
+    },
+    "F10_P_solid": {
+      "n": 33,
+      "rmse_over_span": 0.1103389419363433,
+      "max_over_span": 0.29725524803310555,
+      "status": "fail"
+    },
+    "F10_P_dashed": {
+      "n": 33,
+      "rmse_over_span": 0.06353309347750699,
+      "max_over_span": 0.17230545482928472,
+      "status": "fail"
+    }
+  }
+}

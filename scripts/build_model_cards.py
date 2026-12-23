@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Refresh the SBML inventories and verification tables in the ten model cards."""
+"""Refresh the SBML inventories and verification tables in the model cards."""
 from collections import defaultdict
 from hashlib import sha256
 import json
 from pathlib import Path
 import re
 import xml.etree.ElementTree as ET
+
+from inflammation import CONTRASTS
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
@@ -348,6 +350,28 @@ def check_text(folder, entries, balances, smoke, reference, tolerance, protocols
     return parts
 
 
+def write_inflammation_inventory(entry):
+    folder = ROOT / entry["path"]
+    card = folder / "MODEL_CARD.md"
+    text = card.read_text()
+    if BEGIN not in text:
+        text = text.rstrip() + "\n\n" + BEGIN + END + "\n"
+    first, rest = text.split(BEGIN)
+    _, last = rest.split(END)
+    data = inventory_text(folder, entry, inventory(folder))
+    report = read(DOCS / "inflammation_checks.json")
+    case = next(row for row in report["cases"] if row["path"] == entry["path"])
+    for name, digest in case["sha256"].items():
+        verify_hash(folder / name, digest)
+    data.append("### Numerical agreement between implementations")
+    data.append(f"All {case['states']} states were compared at {case['samples']} times over 24 hours. "
+                f"The largest scaled difference between Antimony and SBML was {case['max_scaled_format_error']:.3g}. "
+                f"Against separately coded balances integrated with DOP853, the maximum was "
+                f"{case['max_scaled_reference_error']:.3g}. [Numerical checks](../../docs/inflammation_checks.json) "
+                "· [Comparison with the paper](COMPARISON.md)")
+    card.write_text(first + BEGIN + "\n\n" + "\n\n".join(data) + "\n\n" + END + last)
+
+
 def main():
     exports = read(DOCS / "validation_report.json")
     balances = read(DOCS / "process_comparison.json")
@@ -357,6 +381,9 @@ def main():
         raise ValueError("Resolve failed verification checks before refreshing the cards")
     for entry in read(ROOT / "catalog.json")["models"]:
         folder = ROOT / entry["path"]
+        if entry["id"] in CONTRASTS:
+            write_inflammation_inventory(entry)
+            continue
         files = [r for r in balances["models"] if r["path"].startswith(entry["path"] + "/")]
         checks = [r for r in exports["modules"] if r["module"].split("/")[0] == entry["id"]]
         runs = [r for r in smoke["models"] if r["model_id"].split("/")[0] == entry["id"]]

@@ -8,6 +8,7 @@ from pathlib import Path
 import random
 import xml.etree.ElementTree as ET
 
+from inflammation import CONTRASTS
 from convert_processes import ROOT, REFERENCE, EARLIER_RAO17, RAO17
 
 TOLERANCE = 1e-11
@@ -206,7 +207,8 @@ def main():
     args = parser.parse_args()
     reference = args.reference.resolve()
     before = sorted(p.relative_to(reference) for p in (reference / "models").rglob("*.xml"))
-    after = sorted(p.relative_to(ROOT) for p in (ROOT / "models").rglob("*.xml"))
+    after = sorted(p.relative_to(ROOT) for p in (ROOT / "models").rglob("*.xml")
+                   if p.relative_to(ROOT / "models").parts[0] not in CONTRASTS)
     current = Path("models") / RAO17 / "model.xml"
     earlier = Path("models") / EARLIER_RAO17 / "model.xml"
     if sorted([earlier, *before]) != after or current not in before:

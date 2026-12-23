@@ -8,6 +8,8 @@ import re
 
 import antimony
 
+from inflammation import CONTRASTS
+
 ROOT = Path(__file__).resolve().parents[1]
 REFERENCE = "dc571b4bda1428f08ae628699222a7a0134e0bdf"
 RAO17 = "rao_2017_hpa_variability"
@@ -179,4 +181,7 @@ if __name__ == "__main__":
     parser.add_argument("--module", action="append")
     args = parser.parse_args()
     for model_id in args.module or [p.name for p in sorted((ROOT / "models").iterdir()) if p.is_dir()]:
-        convert(args.reference, model_id)
+        if model_id in CONTRASTS:
+            print(model_id, "is maintained in reaction Antimony. See scripts/inflammation.py.")
+        else:
+            convert(args.reference, model_id)

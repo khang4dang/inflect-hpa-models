@@ -1,0 +1,14 @@
+{
+  "citation": "Foteinou PT, Calvano SE, Lowry SF, Androulakis IP. In silico simulation of corticosteroids effect on an NFkB-dependent physicochemical model of systemic inflammation. PLoS ONE. 2009;4(3):e4706.",
+  "source": "https://doi.org/10.1371/journal.pone.0004706",
+  "canonical_scope": "Figure 2 without corticosteroid. The paired protocol changes only clearance, as in Figure 3. The figure scripts implement the drug schedules.",
+  "representation": "Reaction-based Antimony and SBML Level 3 Version 2",
+  "equations": "MODEL_CARD.md",
+  "verification": "../../docs/inflammation_checks.json",
+  "comparison": "comparison/results.json",
+  "assumptions": "REMAINING_CHECKS.md",
+  "sha256": {
+    "model.ant": "c33f776a161cf7fbe76b680719b348eabf0c56f7d93ac2835a25b1229753b2b3",
+    "model.xml": "66e273863de82d02c6e87ab334aaedc2cb90009811361e18f0c9931f8ddc59fe"
+  }
+}

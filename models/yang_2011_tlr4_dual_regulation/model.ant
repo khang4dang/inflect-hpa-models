@@ -1,0 +1,146 @@
+// Yang, Calvano, Lowry and Androulakis, Math Biosci 232 (2011), 151-163.
+// IRAK-driven reconstruction. Time in hours. Inputs and response signals use model units.
+// State offsets and parameter inheritance are recorded in MODEL_CARD.md.
+model yang_2011_tlr4_dual_regulation()
+  unit hour = 3600 second;
+  unit time_unit = hour;
+  compartment system = 1;
+  species LPS in system, R in system, LPSR in system, mRNA_R in system;
+  species IKK in system, NFkBn in system, mRNA_IkBa in system, IkBa in system;
+  species P in system, A in system, E in system, F in system;
+  species Rm in system, RF in system, FR in system, FR_N in system;
+  species EPI in system, REPI in system, EPIR in system, cAMP in system;
+  species IRAK in system, mRNA_IRAKM in system, IRAKM in system, PI3K in system, Akt in system;
+
+  // Time zero, immediately after the first model input
+  LPS = 1;
+  R = 1;
+  LPSR = 0;
+  mRNA_R = 1;
+  IKK = 0;
+  NFkBn = 0;
+  mRNA_IkBa = 1;
+  IkBa = 0;
+  P = 1;
+  A = 1;
+  E = 1;
+  F = 1;
+  Rm = 25.8;
+  RF = 540.7;
+  FR = 0;
+  FR_N = 0;
+  EPI = 1;
+  REPI = 1;
+  EPIR = 0;
+  cAMP = 1;
+  IRAK = 0;
+  mRNA_IRAKM = 1;
+  IRAKM = 0;
+  PI3K = 0;
+  Akt = 0;
+
+  // Yang Tables 1 and 2
+  klps1 = 4.5; klps2 = 6.79; ksyn = 0.02;
+  k1 = 3; k2 = 0.04; k3 = 5; k4 = 2.24;
+  kin_mr = 0.09; kout_mr = 0.25; k_mr_P = 1.74;
+  knf1 = 16.29; knf2 = 1.18;
+  kin_mi = 0.46; kout_mi = 0.4634; k_mi_nf = 13.27;
+  ki1 = 1.4; ki2 = 0.87;
+  kin_P = 0.03; kout_P = 0.33; k_P_nf = 29.75; k_P_E = 9.05;
+  kin_A = 0.461; kout_A = 0.809; k_A_E = 0.534;
+  k_A_cAMP = 0.145; k_A_FRN = 0.401;
+  kin_E = 0.08; kout_E = 0.28;
+  kin_F = 0.842; k_F_P = 0.256; kout_F = 1.058;
+  kin_EPI = 5.921; kout_EPI = 7.286;
+  k_IkBa_Akt = 0.4030; kout_IRAK = 3.1568;
+  kin_mM = 0.9010; kout_mM = 0.7089; k_mM_P = 0.2709; k_mM_Akt = 27.9706;
+  kin_M = 1.1571; kout_M = 0.0499;
+  kin_PI3K = 16.8220; kout_PI3K = 0.6506; tau_Akt = 0.6475;
+
+  // Candidate inherited values from Foteinou 2010 and Jin 2003
+  k_E_P = 2.216; k_EPI_P = 0.231;
+  ksyn_Rm = 2.9; IC50_Rm = 26.2; kon = 0.00329;
+  kT = 0.63; kre = 0.57; rf = 0.49; kdgr_R = 0.0572;
+  kdeg = 0.1124031007751938;
+  ksyn_R = 1.1987612403100776;
+  k0_REPI = 11.011; k1_REPI = 3.005; k_REPI_EPI = 0.845;
+  k2_REPI = 5.465; k3_EPIR = 5.546;
+  n_cAMP = 5.509; tau_cAMP = 0.053;
+
+  // Only the transcriptional input to A is divided by the nominal peak.
+  FRN_scale = 1.7400938771705472;
+  drive_IRAK = 1;
+  drive_IKK = 0;
+  drive_LPSR = 0;
+  transcript_enabled = 1;
+  protein_enabled = 1;
+  PI3K_loss_factor = 1;
+  challenge_hour = 1e9;
+  second_input = 0;
+  repeat_input: at (time >= challenge_hour): LPS = LPS + second_input;
+
+  // Equations 1 and 2. LPS regulates receptor binding without a ligand sink.
+  LPS_growth: => LPS; klps1*LPS;
+  LPS_saturation: LPS =>; klps1*LPS^2;
+  LPS_clearance: LPS =>; klps2*LPS;
+  receptor_translation: => R; ksyn*mRNA_R;
+  receptor_loss: R =>; ksyn*R;
+  receptor_binding: R => LPSR; k1*LPS*R;
+  receptor_dissociation: LPSR => R; k2*LPSR;
+  complex_turnover: LPSR =>; k3*LPSR;
+  receptor_transcription: => mRNA_R; kin_mr*(1+k_mr_P*P);
+  receptor_transcript_loss: mRNA_R =>; kout_mr*mRNA_R;
+
+  // Equations 3 and 9. Only one upstream signal is enabled at a time.
+  IKK_activation: => IKK; k3*(drive_IRAK*IRAK+drive_IKK*IKK+drive_LPSR*LPSR)/(1+IkBa);
+  IKK_amplification: => IKK; P*IKK^2/(1+IKK^2);
+  IKK_inactivation: IKK =>; k4*IKK;
+  NFkB_entry: => NFkBn; knf1*IKK*(1-NFkBn)/(1+IkBa);
+  NFkB_exit: NFkBn =>; knf2*NFkBn*IkBa;
+  IkBa_transcription: => mRNA_IkBa; kin_mi*(1+k_mi_nf*NFkBn);
+  IkBa_transcript_loss: mRNA_IkBa =>; kout_mi*mRNA_IkBa;
+  IkBa_translation: => IkBa; ki1*mRNA_IkBa*(1+k_IkBa_Akt*Akt);
+  IkBa_turnover: IkBa =>; ki2*(1+IKK)*(1-NFkBn)*IkBa;
+  IkBa_reference_offset: IkBa =>; ki1;
+
+  // Equation 4. Transcriptional signatures
+  inflammatory_induction: => P; kin_P*(1+k_P_nf*NFkBn)*(1+k_P_E*E)/A;
+  inflammatory_decay: P =>; kout_P*P;
+  anti_inflammatory_induction: => A; kin_A*(1+k_A_cAMP*cAMP)*(1+k_A_E*E)*(1+k_A_FRN*FR_N/FRN_scale);
+  anti_inflammatory_decay: A =>; kout_A*A;
+  energetic_induction: => E; kin_E*(1+k_E_P*P)/A;
+  energetic_decay: E =>; kout_E*E;
+
+  // Equation 5. Signed departures from the predecessor's reference state
+  cortisol_release: => F; kin_F*(1+k_F_P*P);
+  cortisol_clearance: F =>; kout_F*F;
+  GR_transcription: => Rm; ksyn_Rm*(1-FR_N/(IC50_Rm+FR_N));
+  GR_transcript_loss: Rm =>; kdeg*Rm;
+  GR_translation: => RF; ksyn_R*Rm;
+  GR_turnover: RF =>; kdgr_R*RF;
+  GR_binding: RF => FR; kon*(F-1)*RF;
+  nuclear_transport: FR => FR_N; kT*FR;
+  GR_recycling: FR_N => RF; rf*kre*FR_N;
+  unrecycled_loss: FR_N =>; (1-rf)*kre*FR_N;
+  epinephrine_release: => EPI; kin_EPI*(1+k_EPI_P*P);
+  epinephrine_clearance: EPI =>; kout_EPI*EPI;
+  adrenergic_synthesis: => REPI; k0_REPI;
+  adrenergic_turnover: REPI =>; k2_REPI*REPI;
+  adrenergic_binding: REPI => EPIR; k1_REPI*(1+k_REPI_EPI*EPI)*REPI;
+  adrenergic_complex_loss: EPIR =>; k3_EPIR*(1+EPIR);
+  cAMP_production: => cAMP; (1+EPIR)^n_cAMP/tau_cAMP;
+  cAMP_turnover: cAMP =>; cAMP/tau_cAMP;
+
+  // Equations 6 to 8 and 10 to 11
+  IRAK_activation: => IRAK; k3*LPSR/(1+IRAKM);
+  IRAK_inactivation: IRAK =>; kout_IRAK*IRAK;
+  IRAKM_transcription: => mRNA_IRAKM; transcript_enabled*kin_mM*(1+k_mM_Akt*Akt)/(1+k_mM_P*P);
+  IRAKM_transcript_loss: mRNA_IRAKM =>; transcript_enabled*kout_mM*mRNA_IRAKM;
+  IRAKM_translation: => IRAKM; protein_enabled*kin_M*mRNA_IRAKM;
+  IRAKM_degradation: IRAKM =>; protein_enabled*kout_M*IRAKM;
+  IRAKM_reference_offset: IRAKM =>; protein_enabled*kin_M;
+  PI3K_activation: => PI3K; kin_PI3K*LPSR;
+  PI3K_inactivation: PI3K =>; PI3K_loss_factor*kout_PI3K*PI3K;
+  Akt_activation: => Akt; PI3K/tau_Akt;
+  Akt_inactivation: Akt =>; Akt/tau_Akt;
+end

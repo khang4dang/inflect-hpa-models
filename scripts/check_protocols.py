@@ -6,6 +6,7 @@ from pathlib import Path
 
 import numpy as np
 
+from inflammation import CONTRASTS
 from smoke_models import ROOT, REFERENCE, check
 
 # Windows are in hours. The acute stress exports use time relative to onset.
@@ -47,6 +48,8 @@ def run(reference):
     counts = {r["path"]: r["states"] for r in
               json.loads((ROOT / "docs/process_comparison.json").read_text())["models"]}
     for model in json.loads((ROOT / "catalog.json").read_text())["models"]:
+        if model["id"] in CONTRASTS:
+            continue  # Verified by check_inflammation.py
         name = model["name"]
         for file in sorted((ROOT / model["path"]).rglob("model.xml")):
             path = file.parent.relative_to(ROOT / "models").as_posix()

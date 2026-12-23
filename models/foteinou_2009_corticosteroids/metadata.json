@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "id": "foteinou_2009_corticosteroids",
+  "short_name": "Foteinou2009Corticosteroids",
+  "collection": "inflammation",
+  "title": "In silico simulation of corticosteroids effect on an NFkB-dependent physicochemical model of systemic inflammation",
+  "publication_year": 2009,
+  "citation": "Foteinou PT, Calvano SE, Lowry SF, Androulakis IP. In silico simulation of corticosteroids effect on an NFkB-dependent physicochemical model of systemic inflammation. PLoS ONE. 2009;4(3):e4706.",
+  "doi": "10.1371/journal.pone.0004706",
+  "pmid": "19274080",
+  "pmcid": "PMC2651450",
+  "publication_url": "https://doi.org/10.1371/journal.pone.0004706",
+  "snapshot_date": "2026-12-22",
+  "scientific_evidence_review_date": "2026-12-22",
+  "model_identity": "NF-κB signaling, indirect inflammatory responses and corticosteroid receptor dynamics.",
+  "implementation_scope": "Figure 2 without corticosteroid. The paired protocol changes only clearance, as in Figure 3. The figure scripts implement the drug schedules.",
+  "canonical_files": {
+    "antimony": "model.ant",
+    "sbml": "model.xml",
+    "interface": "interface.json",
+    "module": "module.json"
+  },
+  "formats": [
+    "Antimony",
+    "SBML"
+  ],
+  "scientific_status": "The default reproduces four of five tested calibration signatures. A sustained untreated response was absent in the high-input comparison, leaving the steroid protection claim unresolved.",
+  "complete_paper_replication": false,
+  "independent_biological_validation": false,
+  "clinical_validation": false,
+  "direct_clinical_outcome_output": false,
+  "packaging_validation": "Format, rate and trajectory checks in docs/validation_report.json and docs/inflammation_checks.json.",
+  "units": {
+    "time": "hour",
+    "physical_mapping": "Normalized inflammatory signals and receptor variables on the source scales. See the model card for the drug input conversion.",
+    "sbml_declared_time_units": "hour"
+  },
+  "initial_conditions": "The nominal challenge follows the reconstructed equilibrium in the absence of stimulus. Drug and drug-bound complex are initially zero.",
+  "inputs": [
+    "Initial normalized LPS signal",
+    "half_clearance"
+  ],
+  "outputs": [
+    "LPS",
+    "R",
+    "LPSR",
+    "mRNA_R",
+    "IKK",
+    "NFkBn",
+    "mRNA_IkBa",
+    "IkBa",
+    "P",
+    "A",
+    "E",
+    "Rm",
+    "GR",
+    "DR",
+    "DRN"
+  ],
+  "output_meanings": {
+    "LPS": "Normalized input signal",
+    "R": "Free surface receptor",
+    "LPSR": "Signal–receptor complex",
+    "mRNA_R": "Receptor transcript",
+    "IKK": "IκB kinase activity",
+    "NFkBn": "Nuclear NF-κB",
+    "mRNA_IkBa": "IκBα transcript",
+    "IkBa": "IκBα response",
+    "P": "Pro-inflammatory response index",
+    "A": "Anti-inflammatory response index",
+    "E": "Energetic response state",
+    "Rm": "Glucocorticoid receptor transcript",
+    "GR": "Free glucocorticoid receptor",
+    "DR": "Cytoplasmic drug–receptor complex",
+    "DRN": "Nuclear drug–receptor complex"
+  },
+  "limitations": [
+    "The transcript loss coefficient and conversion of the drug input affect the comparison."
+  ],
+  "license": "Apache-2.0 for original repository implementations. Source articles and their figures retain their own terms.",
+  "provenance": "provenance.json",
+  "canonical_protocol": "Figure 2 without corticosteroid. The paired protocol changes only clearance, as in Figure 3. The figure scripts implement the drug schedules.",
+  "representation": "Named reactions",
+  "paper_review": "COMPARISON.md"
+}

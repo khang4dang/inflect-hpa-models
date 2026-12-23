@@ -1,12 +1,10 @@
 {
   "schema_version": "1.0",
-  "snapshot_date": "2026-12-21",
+  "snapshot_date": "2026-12-22",
   "intended_repository": "khang4dang/inflect-hpa-models",
-  "intended_initial_visibility": "public",
-  "remote_publication_status": "not_recorded_by_local_packaging",
-  "model_count": 10,
-  "paired_exports": 152,
-  "scope": "Ten canonical reaction-based Antimony/SBML modules with protocol variants, figure and table comparisons, simulation summaries, reproducibility checks and reviewed synthetic Li2022 fixtures",
+  "model_count": 13,
+  "paired_exports": 158,
+  "scope": "Systemic inflammation, HPA and circadian models in reaction-based Antimony and SBML with protocol variants, figure and table comparisons, simulation summaries, reproducibility checks and reviewed synthetic Li2022 fixtures",
   "files": [
     {
       "path": ".gitignore",
@@ -20,38 +18,43 @@
     },
     {
       "path": "README.md",
-      "bytes": 13422,
-      "sha256": "12ba160390393977223d6d15dabab017d99c207065f4c731d642093e57f9b699"
+      "bytes": 15694,
+      "sha256": "64ae10072ce33c3be38144c92be30ac9541f58f867a9f7cf75327def84408b06"
     },
     {
       "path": "catalog.json",
-      "bytes": 6422,
-      "sha256": "34ee8c6370a5402164e67c8efc550033f4cbe2a35945f42c0af10f545ae39dc4"
+      "bytes": 8649,
+      "sha256": "d2b299e7c64d486c5c4c394f63c7b4a2c70754aabb9a3e76dae43784238e1a9c"
     },
     {
       "path": "docs/COMPARISONS.md",
-      "bytes": 5568,
-      "sha256": "1979d14d2313871e68a1cb15969fa30a764037aaa45cd010b6bcad4363938f71"
+      "bytes": 6796,
+      "sha256": "39264d780774d70dc116e45e4cb36f717b6aa9065c5bc5509918e99416ae93b5"
+    },
+    {
+      "path": "docs/INFLAMMATION.md",
+      "bytes": 6037,
+      "sha256": "831113374a0f8e4062255b530749c040f7df793704f65abf92ed19a0b9ea63e0"
     },
     {
       "path": "docs/MODULE_INTERFACE.md",
-      "bytes": 5036,
-      "sha256": "256fd38eda49b1787e6404d898ea2c3f33722efcad3ed4ae9210aff2889053b4"
+      "bytes": 5385,
+      "sha256": "f656054b5442d71b7ae47a62c227081458e9389bbc5e482b9b7caca727d9289b"
     },
     {
       "path": "docs/PAPER_REVIEW.md",
-      "bytes": 17595,
-      "sha256": "6e351b1facf15ce1d2e9ce9f0fad1087222dab09dcd559de6a41348015804c8d"
+      "bytes": 19675,
+      "sha256": "301eb0b1eb103fb9d81f37c1eb6e5a3f90bbb101bd33549d5fea88998616c295"
     },
     {
       "path": "docs/REMAINING_CHECKS.md",
-      "bytes": 8311,
-      "sha256": "0dd1c11a668c9e280cb2726f3fe1927f81a48fb9fda48124f24e417cd8ac640c"
+      "bytes": 9549,
+      "sha256": "4512b299b66707ae90e447b3fd313fbdd057cd5e156d84f6ef6049459efb37bf"
     },
     {
       "path": "docs/VERIFICATION.md",
-      "bytes": 7047,
-      "sha256": "234c8d00a6c12f783680018661cb9becb218aa1851c83e193c378d1631d4801c"
+      "bytes": 8494,
+      "sha256": "1fc7b998bed61c8de5bd0f304a290d0c552663a57e6daefab985b161a8c80b6e"
     },
     {
       "path": "docs/example_check.json",
@@ -64,9 +67,19 @@
       "sha256": "7156556cdfcb7eb7b93e18cefcf78049c42de5f2e11f438468bf1abead061381"
     },
     {
+      "path": "docs/inflammation_checks.json",
+      "bytes": 4004,
+      "sha256": "57b1ecd34fd708e410c1203025ac383caf8aaff9cfa78024c49c527ced824c12"
+    },
+    {
+      "path": "docs/inflammation_replays.json",
+      "bytes": 7637,
+      "sha256": "2f4a0949535c13054cf7472e22057e90b82d7d6ab339ef3e979c004b773ba8b0"
+    },
+    {
       "path": "docs/model_status.json",
-      "bytes": 10808,
-      "sha256": "ffa48ff44515ed278bf108bc9638e75b7b970728945b1fb94c794c668543f799"
+      "bytes": 13877,
+      "sha256": "5ef38369bb9f7cc3c4a83931627c20c86cc8644751fe4be7ddc32b0a85a744fe"
     },
     {
       "path": "docs/network_balances.json",
@@ -115,8 +128,8 @@
     },
     {
       "path": "docs/smoke_report.json",
-      "bytes": 7553,
-      "sha256": "a953a8c1b44dade442085ec070421b14eee265d00fe373eb5529005e2fc69459"
+      "bytes": 8838,
+      "sha256": "9dbd0ad31a698a5ad83db1a4570508de30558f872c44533bcc3b23515ffa6ca3"
     },
     {
       "path": "docs/software_checks.json",
@@ -125,13 +138,248 @@
     },
     {
       "path": "docs/study_protocols.json",
-      "bytes": 21103,
-      "sha256": "bb8be639c75e7838840cd65594b3f019373c2509c5297c479509f8c8e1a7b6cb"
+      "bytes": 23464,
+      "sha256": "e179fac23f4be17a3ad79b05165b2fe3778db81dc25b3c67e95536285995d059"
     },
     {
       "path": "docs/validation_report.json",
-      "bytes": 78440,
-      "sha256": "71c6b97142b2f011d0083b4f3340078daf4b7a9b5cc31c83b22deb9f0cbefc6f"
+      "bytes": 81085,
+      "sha256": "2d9fc3131051a0c00e7dab381add27b4596e24b30280367fa86b5b431cdcd8a0"
+    },
+    {
+      "path": "models/foteinou_2009_corticosteroids/COMPARISON.md",
+      "bytes": 13111,
+      "sha256": "76ded929213b401b4ae2be9ac6e64d15b3d7fcdbb60df7d85409c492cc83aa02"
+    },
+    {
+      "path": "models/foteinou_2009_corticosteroids/MODEL_CARD.md",
+      "bytes": 9466,
+      "sha256": "19813ae737d531c5d1f05aa6e5aa6bb30d249a6a21b5475d31dabf32c981fc6e"
+    },
+    {
+      "path": "models/foteinou_2009_corticosteroids/REMAINING_CHECKS.md",
+      "bytes": 10659,
+      "sha256": "2899cad1ea5be6e5cc9d95427f57fda076c8000f750f1c033de9b14f7ec6d0e1"
+    },
+    {
+      "path": "models/foteinou_2009_corticosteroids/comparison/baseline.json",
+      "bytes": 576,
+      "sha256": "eb24ae74e3858d61ceef26080c0bb54380d491e75978993451f0cd78c49af089"
+    },
+    {
+      "path": "models/foteinou_2009_corticosteroids/comparison/baseline.py",
+      "bytes": 2694,
+      "sha256": "c4c9cd5a2b5e7c56fdb72f549d3d807286fcb32334426fdf694095a7249536ab"
+    },
+    {
+      "path": "models/foteinou_2009_corticosteroids/comparison/readings.json",
+      "bytes": 202197,
+      "sha256": "0b0a46a5edfdc8f8a89f655e28af30b4a709baff26233c3a0121f54ebe2c1e4e"
+    },
+    {
+      "path": "models/foteinou_2009_corticosteroids/comparison/replay.py",
+      "bytes": 17771,
+      "sha256": "3b516baf1bec9d0bd3edfb336b6c6930bfa4dd4bd6158da67800543a74508a2e"
+    },
+    {
+      "path": "models/foteinou_2009_corticosteroids/comparison/results.json",
+      "bytes": 144822,
+      "sha256": "53c8e49782e448336260de8f12c6211eb814a9c0fe08d4b049127495f7eb3339"
+    },
+    {
+      "path": "models/foteinou_2009_corticosteroids/comparison/simulation_fig10.png",
+      "bytes": 94325,
+      "sha256": "b5d682937a6250620ad3338a6a033b13f073959f572a33865b7233ffdc1e234b"
+    },
+    {
+      "path": "models/foteinou_2009_corticosteroids/comparison/simulation_fig11.png",
+      "bytes": 93863,
+      "sha256": "09fcfd8cd4fb82f40e37d70fbfa7ce622d1d0b9feede526421108ce4df93e190"
+    },
+    {
+      "path": "models/foteinou_2009_corticosteroids/comparison/simulation_fig12.png",
+      "bytes": 97281,
+      "sha256": "d3aab4fe3d4de7ef2d2743f09c763f7c3b7bf1c046bc29512d37bcf301faa29b"
+    },
+    {
+      "path": "models/foteinou_2009_corticosteroids/comparison/simulation_fig13.png",
+      "bytes": 106659,
+      "sha256": "6884e93f98f56fbed6aedde933d52eba910e6a94d9f06c5f820cfeb15c06f746"
+    },
+    {
+      "path": "models/foteinou_2009_corticosteroids/comparison/simulation_fig2.png",
+      "bytes": 147310,
+      "sha256": "02ad1c78aff62632c46d865fff649427417bbfabca6ce97ddcf4889ea925ab95"
+    },
+    {
+      "path": "models/foteinou_2009_corticosteroids/comparison/simulation_fig3.png",
+      "bytes": 69336,
+      "sha256": "c7bba9746fde450287e0361cbba6d1fae220ed3199233ecfb617c98f661ce886"
+    },
+    {
+      "path": "models/foteinou_2009_corticosteroids/comparison/simulation_fig4.png",
+      "bytes": 67927,
+      "sha256": "2c87730b81fc56dee7c9bc93fd11c0a7a13e837ae36b685c48e37560a0ae7e52"
+    },
+    {
+      "path": "models/foteinou_2009_corticosteroids/comparison/simulation_fig5.png",
+      "bytes": 76339,
+      "sha256": "4b95a1e9f5e4a3c62d5cdef0df34e8e4279addca620b5e28e18ae4caed12cd92"
+    },
+    {
+      "path": "models/foteinou_2009_corticosteroids/comparison/simulation_fig6.png",
+      "bytes": 87016,
+      "sha256": "644fb9ee709ff5692bed02d3b7c405d5775285f0a0bf1ae78384a0d424439556"
+    },
+    {
+      "path": "models/foteinou_2009_corticosteroids/comparison/simulation_fig7.png",
+      "bytes": 94189,
+      "sha256": "fe4e9a117f68385d8b83c37ce480b7ee6f1e0b4a3371a2767f92ef671a4b8ee9"
+    },
+    {
+      "path": "models/foteinou_2009_corticosteroids/comparison/simulation_fig8.png",
+      "bytes": 92675,
+      "sha256": "745270a54c700a01fc584d1e2555d1f01c443600f4f0e03510a1ddf5f96f93cc"
+    },
+    {
+      "path": "models/foteinou_2009_corticosteroids/comparison/simulation_fig9.png",
+      "bytes": 94475,
+      "sha256": "6bc3fd82e1f00e5523b0a949839062dbb65ecdc7a2acf4fa16958c492c21307e"
+    },
+    {
+      "path": "models/foteinou_2009_corticosteroids/interface.json",
+      "bytes": 16111,
+      "sha256": "a4697f71a3e4583423b45ff72790348ee8e82f63882bd99daefb6f1bc89c07fd"
+    },
+    {
+      "path": "models/foteinou_2009_corticosteroids/metadata.json",
+      "bytes": 3539,
+      "sha256": "771930b6ead9333698eae45067e065409966d09a2c90aa4b968b900abec0a83e"
+    },
+    {
+      "path": "models/foteinou_2009_corticosteroids/model.ant",
+      "bytes": 3743,
+      "sha256": "c33f776a161cf7fbe76b680719b348eabf0c56f7d93ac2835a25b1229753b2b3"
+    },
+    {
+      "path": "models/foteinou_2009_corticosteroids/model.xml",
+      "bytes": 31145,
+      "sha256": "66e273863de82d02c6e87ab334aaedc2cb90009811361e18f0c9931f8ddc59fe"
+    },
+    {
+      "path": "models/foteinou_2009_corticosteroids/module.json",
+      "bytes": 4007,
+      "sha256": "1554cca4b2782497777aa87bb9ad3674310e246d22cab2367e94761e4e89e5bd"
+    },
+    {
+      "path": "models/foteinou_2009_corticosteroids/provenance.json",
+      "bytes": 874,
+      "sha256": "1b3fbc4747024762f07336ed50dd77d53fdb067dc89389708161b3a41e054ac8"
+    },
+    {
+      "path": "models/foteinou_2009_indirect/COMPARISON.md",
+      "bytes": 12131,
+      "sha256": "98bf9a3bb32018e82d995d0ec3e7d9de1406a57f4b53dbe0927c5bab496ca9ea"
+    },
+    {
+      "path": "models/foteinou_2009_indirect/MODEL_CARD.md",
+      "bytes": 8186,
+      "sha256": "6a48e302822841c55403c7c39d119c030135eaab835779c7e2dfc8b3d20977c1"
+    },
+    {
+      "path": "models/foteinou_2009_indirect/REMAINING_CHECKS.md",
+      "bytes": 9278,
+      "sha256": "eecdecfa86e69f15db24b34dcea0033b9c2dac5188bd8d56bf3c51cac44b36a2"
+    },
+    {
+      "path": "models/foteinou_2009_indirect/comparison/aggregate_errors.json",
+      "bytes": 382,
+      "sha256": "2b9dd5fcf2930f5a190d6c64195f5caa046186d33c102b095d006bd56278e943"
+    },
+    {
+      "path": "models/foteinou_2009_indirect/comparison/panels.py",
+      "bytes": 4102,
+      "sha256": "5906034fa80c3357fdf894e8b246ba93ca004e3a50eb3780946798a1e03c9fb2"
+    },
+    {
+      "path": "models/foteinou_2009_indirect/comparison/replay.py",
+      "bytes": 10058,
+      "sha256": "eac7f755040deb1be2eb02f90bfd48ae0c3ecaf0540ad85dca90e55aa4af66b1"
+    },
+    {
+      "path": "models/foteinou_2009_indirect/comparison/results.json",
+      "bytes": 32577,
+      "sha256": "2fa81610d862d4b31514f7908b9715b986303cfc5d91fd98639acecfa1c27d85"
+    },
+    {
+      "path": "models/foteinou_2009_indirect/comparison/simulation_fig10.png",
+      "bytes": 146337,
+      "sha256": "443f5dcd2258d4f3521a85a988e78eda6dc37f07825697009ccb5581621d5ead"
+    },
+    {
+      "path": "models/foteinou_2009_indirect/comparison/simulation_fig11.png",
+      "bytes": 114798,
+      "sha256": "f54606f45e952733ed9b4fb2306986dd8d421bd655216e8743b8d82180b50ac4"
+    },
+    {
+      "path": "models/foteinou_2009_indirect/comparison/simulation_fig12.png",
+      "bytes": 90005,
+      "sha256": "dc4326b56eb8b0080546c73fa5b7aa3bff659beae215d4626c58ee390947f334"
+    },
+    {
+      "path": "models/foteinou_2009_indirect/comparison/simulation_fig13.png",
+      "bytes": 88949,
+      "sha256": "18de17bdc0798bb18a167e3310733cf12c732038e8f466c2c9dced84ba96c6dd"
+    },
+    {
+      "path": "models/foteinou_2009_indirect/comparison/simulation_fig7.png",
+      "bytes": 169294,
+      "sha256": "10ef656fac8088bdf18e8f2781f7ee265a4d706cd1133983d3bcf20f0a5fbe31"
+    },
+    {
+      "path": "models/foteinou_2009_indirect/comparison/simulation_fig8.png",
+      "bytes": 99781,
+      "sha256": "cb08dfd3731a4d86dca8f76e1054f24af99343dfe8fb75af62200c70b0b6349b"
+    },
+    {
+      "path": "models/foteinou_2009_indirect/comparison/simulation_fig9.png",
+      "bytes": 127187,
+      "sha256": "a9a678a9cfaae26ea53ddfc93a29da5144cc5a6b445dde6e7116b4ca35c4e3c1"
+    },
+    {
+      "path": "models/foteinou_2009_indirect/comparison/source_lines.json",
+      "bytes": 78400,
+      "sha256": "754a997f66b97f06d67f830d30c36e85acbc798bff5f7270a3be2badaf962287"
+    },
+    {
+      "path": "models/foteinou_2009_indirect/interface.json",
+      "bytes": 9115,
+      "sha256": "de862b2e5b58f91545049a5150c76968050ecfb5cdc2a5d56ff059038db4d4cb"
+    },
+    {
+      "path": "models/foteinou_2009_indirect/metadata.json",
+      "bytes": 3065,
+      "sha256": "dd62e20368e478315e6a16d09881634dcfaf0ad5c006e9fc38932728b22fa9ff"
+    },
+    {
+      "path": "models/foteinou_2009_indirect/model.ant",
+      "bytes": 3419,
+      "sha256": "231ebf4b39224ae59e8e71ab0ecee64483e92ac41bb042390ab68e14c4aaed27"
+    },
+    {
+      "path": "models/foteinou_2009_indirect/model.xml",
+      "bytes": 18491,
+      "sha256": "67882bd3843425975dbb85ce1dd3a6785362489dbb6b25f3308a4b8f953804a2"
+    },
+    {
+      "path": "models/foteinou_2009_indirect/module.json",
+      "bytes": 3093,
+      "sha256": "bf57370c68e6cd4fad8a374d3236e924384ba44b0f55ef67e52d303db1d6ce5b"
+    },
+    {
+      "path": "models/foteinou_2009_indirect/provenance.json",
+      "bytes": 986,
+      "sha256": "a2bdebced36247ac52b5e806bcb05c0a32697f99104a7c8afb716331103ed94e"
     },
     {
       "path": "models/li_2021_scn_hpa/COMPARISON.md",
@@ -145,8 +393,8 @@
     },
     {
       "path": "models/li_2021_scn_hpa/REMAINING_CHECKS.md",
-      "bytes": 9024,
-      "sha256": "5b4512014d5014da3a8cbecb8040129b96d28a51b3ce3741366b3f11614ebe7f"
+      "bytes": 9020,
+      "sha256": "1141778ae78996e883566764dc462814e82d7ff69ce6e7f20753c472fd4bc89b"
     },
     {
       "path": "models/li_2021_scn_hpa/comparison/NOTES.md",
@@ -305,8 +553,8 @@
     },
     {
       "path": "models/li_2022_scn_hpa/REMAINING_CHECKS.md",
-      "bytes": 8672,
-      "sha256": "81ab9f8bba66ae80b142d5fe290df70284a40ea39358c2367377d9cdc107506a"
+      "bytes": 8668,
+      "sha256": "274c4eafc17320dc45ec8d85d9d5721987dc490b612f2014bd52fc11c72d13e0"
     },
     {
       "path": "models/li_2022_scn_hpa/comparison/NOTES.md",
@@ -475,8 +723,8 @@
     },
     {
       "path": "models/li_2023_scn_hpa_periphery/REMAINING_CHECKS.md",
-      "bytes": 9661,
-      "sha256": "e93929f71eb3d6c1ac6da59bf94e9ca165e0fc768da93d710d545866f596f10e"
+      "bytes": 9657,
+      "sha256": "c7da6eee773226e8348784279ab8d72c0baf47f5a4ed613075e936e133f78299"
     },
     {
       "path": "models/li_2023_scn_hpa_periphery/comparison/NOTES.md",
@@ -785,8 +1033,8 @@
     },
     {
       "path": "models/li_2024_gcn2_hpa/REMAINING_CHECKS.md",
-      "bytes": 13272,
-      "sha256": "87cea658f1f02e77f63185e6b8d534bc232c97b3f3a97d1d59a8fdac759bb225"
+      "bytes": 13268,
+      "sha256": "f26a91044d685cf450cd5f7facbd0d816ce98cbc9932dc5130b8cc8757ef952e"
     },
     {
       "path": "models/li_2024_gcn2_hpa/comparison/NOTES.md",
@@ -1160,8 +1408,8 @@
     },
     {
       "path": "models/lu_2024_temperature_circadian/REMAINING_CHECKS.md",
-      "bytes": 12022,
-      "sha256": "605ec051ed088030b4a55f57ab5c729f48f55b30a017c2b207fe9c677981cb4c"
+      "bytes": 12018,
+      "sha256": "20799f6103ae752ef736e820907ceda51f604c18d0d43a34f15026445c8612fb"
     },
     {
       "path": "models/lu_2024_temperature_circadian/comparison/NOTES.md",
@@ -1345,8 +1593,8 @@
     },
     {
       "path": "models/pierre_2017_hepato_hpa_renal/REMAINING_CHECKS.md",
-      "bytes": 11245,
-      "sha256": "a966e5e5b559bb18ec26fef9086189e58e8b0b613894f5b208c839fee40c9f8a"
+      "bytes": 11241,
+      "sha256": "88ae74a75bf7d42cd98bb169e41ca24fec96fa8c671acf011339a58b2b80e26d"
     },
     {
       "path": "models/pierre_2017_hepato_hpa_renal/comparison/NOTES.md",
@@ -1635,8 +1883,8 @@
     },
     {
       "path": "models/rao_2017_hpa_variability/REMAINING_CHECKS.md",
-      "bytes": 11848,
-      "sha256": "939579abbc61caa3be20fbea61e380c48f43ad37e550aa30e85503f63e6b95ab"
+      "bytes": 11844,
+      "sha256": "ea459457d6b5e3f32511c273029e6ae01c064218f0d4cdd13d2a07ac23c134c0"
     },
     {
       "path": "models/rao_2017_hpa_variability/comparison/original_figS1.png",
@@ -1805,8 +2053,8 @@
     },
     {
       "path": "models/rao_2018_chronopharmacology/REMAINING_CHECKS.md",
-      "bytes": 11230,
-      "sha256": "249ff25804c95a38ac7525580078a63bf1fbf5f7918bd3254f48635c9657968b"
+      "bytes": 11226,
+      "sha256": "2366d9fcc9f075c38486e0e49decf2276cb727d602b1d7e9e92be30da2fed51a"
     },
     {
       "path": "models/rao_2018_chronopharmacology/comparison/NOTES.md",
@@ -2285,8 +2533,8 @@
     },
     {
       "path": "models/rao_2019_allostatic_hpa/REMAINING_CHECKS.md",
-      "bytes": 9760,
-      "sha256": "20207da29d11af535d1a2c801ab0458a62ed3882bb0089d067dc2993a9596b9c"
+      "bytes": 9756,
+      "sha256": "2c0b07e8cd2e91e3b40ba455e2a338c1cd7b611d539037f0c88b5857b281b054"
     },
     {
       "path": "models/rao_2019_allostatic_hpa/comparison/NOTES.md",
@@ -2855,8 +3103,8 @@
     },
     {
       "path": "models/scherholz_2020_sex_chronopharm/REMAINING_CHECKS.md",
-      "bytes": 11544,
-      "sha256": "b5287561b08ae3624c2586e70366e914de337c2cc38fa1fa83398cc64d793ca5"
+      "bytes": 11540,
+      "sha256": "633d2419acab52a974684ac6c55cb66eaaf4f023d09782ba63c7c8992c74294e"
     },
     {
       "path": "models/scherholz_2020_sex_chronopharm/comparison/NOTES.md",
@@ -3199,9 +3447,159 @@
       "sha256": "3e351bab866f0ce5374e2a8645a586019723f75178322ad64296a4a55bddb36b"
     },
     {
+      "path": "models/yang_2011_tlr4_dual_regulation/COMPARISON.md",
+      "bytes": 11441,
+      "sha256": "f59cc972b5562797956b3e6e4ab0aa59ef7f1b580e7820f08696e60b1c6199b6"
+    },
+    {
+      "path": "models/yang_2011_tlr4_dual_regulation/MODEL_CARD.md",
+      "bytes": 12525,
+      "sha256": "f9de4415fca4741cf913d92fa80b00688fb05ab746bd3a7998296cc69ef8bc14"
+    },
+    {
+      "path": "models/yang_2011_tlr4_dual_regulation/REMAINING_CHECKS.md",
+      "bytes": 9474,
+      "sha256": "a52e52c82569e2938387f3cf12be145b06423e74fa99bea24b6ebb7daa055e72"
+    },
+    {
+      "path": "models/yang_2011_tlr4_dual_regulation/comparison/panel_audit.json",
+      "bytes": 12024,
+      "sha256": "016079a6b0c5051bd09fbf9479d4143731caabfcdb915cdeb053448c75d1efa7"
+    },
+    {
+      "path": "models/yang_2011_tlr4_dual_regulation/comparison/panels.py",
+      "bytes": 5600,
+      "sha256": "cd903a2974e4d642d7c5c5bb383200062d5f8acee7592c61091ad448b58b7266"
+    },
+    {
+      "path": "models/yang_2011_tlr4_dual_regulation/comparison/readings.json",
+      "bytes": 153874,
+      "sha256": "6d68c26a1d822aa25884215fae9bbda63262471827e1283f20616c095393c34a"
+    },
+    {
+      "path": "models/yang_2011_tlr4_dual_regulation/comparison/reference.py",
+      "bytes": 2748,
+      "sha256": "46b5b43609075d8a79f53a3f77798774193ef5a75c02fbf4dd0a447573fc10f9"
+    },
+    {
+      "path": "models/yang_2011_tlr4_dual_regulation/comparison/replay.py",
+      "bytes": 7612,
+      "sha256": "ca2ac6678c55346a3c658c351daaa3fafa19a52fc6a0e71774fb3365d15d997c"
+    },
+    {
+      "path": "models/yang_2011_tlr4_dual_regulation/comparison/results.json",
+      "bytes": 40611,
+      "sha256": "d0b28ddce15000abd8adf140fa4d22d9ab3e87a597a9a879ba3215db0a77b34c"
+    },
+    {
+      "path": "models/yang_2011_tlr4_dual_regulation/comparison/score.py",
+      "bytes": 3367,
+      "sha256": "4de576f6735689651fbe50738e562ab7955cd298b37c80c332beaea361dbd4d7"
+    },
+    {
+      "path": "models/yang_2011_tlr4_dual_regulation/comparison/simulation_fig10.png",
+      "bytes": 78406,
+      "sha256": "445aaa3ee7a6b811738393975c4965f6767c2a555069ee601eb1f2fc2e63c93a"
+    },
+    {
+      "path": "models/yang_2011_tlr4_dual_regulation/comparison/simulation_fig2.png",
+      "bytes": 219572,
+      "sha256": "2e0f8d2f3641758c2ed6411abc2f19d4a27f80832544abdcbcd7f65ff86015c5"
+    },
+    {
+      "path": "models/yang_2011_tlr4_dual_regulation/comparison/simulation_fig4.png",
+      "bytes": 65281,
+      "sha256": "1dced55f91c761caf0e6c2a82413a517ffbfcd741a086ee8afe5a5bdbe9f076f"
+    },
+    {
+      "path": "models/yang_2011_tlr4_dual_regulation/comparison/simulation_fig5.png",
+      "bytes": 68643,
+      "sha256": "0f660e91e4d9cfbd80af9736e75b47e2f364ac2b1eb14a5c4451a6641bb94ee0"
+    },
+    {
+      "path": "models/yang_2011_tlr4_dual_regulation/comparison/simulation_fig6.png",
+      "bytes": 80738,
+      "sha256": "35b0ad7303f02115e0473065082a54bab7bea7b74eb65ccc4c563eca5cbd13c9"
+    },
+    {
+      "path": "models/yang_2011_tlr4_dual_regulation/comparison/simulation_fig7.png",
+      "bytes": 75687,
+      "sha256": "9cdc4c45481615f3b7564c840573f737282183fe30eff1c20f9ed64821fd372e"
+    },
+    {
+      "path": "models/yang_2011_tlr4_dual_regulation/comparison/simulation_fig8.png",
+      "bytes": 45369,
+      "sha256": "1a721c4c295ebe7e86acaab43619595199a25fb4473082d9cfb5837b8da7c202"
+    },
+    {
+      "path": "models/yang_2011_tlr4_dual_regulation/comparison/simulation_fig9.png",
+      "bytes": 75326,
+      "sha256": "a2c4c046ec368a06f2fcfc97f02f9c1d936f6db0f13deb04a0abd9bb45503a3c"
+    },
+    {
+      "path": "models/yang_2011_tlr4_dual_regulation/interface.json",
+      "bytes": 23382,
+      "sha256": "4e44bee0c71873ce65ee7ae48c205ef6c6e0f5f944222c2014f8bfba0bd4358b"
+    },
+    {
+      "path": "models/yang_2011_tlr4_dual_regulation/metadata.json",
+      "bytes": 3877,
+      "sha256": "eb0a95dafcc55dd738cf702edd33a5462b96e46c300e04c7640b334ea7ae8467"
+    },
+    {
+      "path": "models/yang_2011_tlr4_dual_regulation/model.ant",
+      "bytes": 5700,
+      "sha256": "6f5c1a20aad5bace76f25a977d1d2a082559237a44a9cbe9077832df5e67bb45"
+    },
+    {
+      "path": "models/yang_2011_tlr4_dual_regulation/model.xml",
+      "bytes": 45828,
+      "sha256": "889fab0eb502008ab002904cd010989b691fc0fe591fe5ef555daa094713820f"
+    },
+    {
+      "path": "models/yang_2011_tlr4_dual_regulation/module.json",
+      "bytes": 5012,
+      "sha256": "328007886b3019a378f84d99838fb3df3c22b9a5ea2bd0b90371aed89bbdd210"
+    },
+    {
+      "path": "models/yang_2011_tlr4_dual_regulation/provenance.json",
+      "bytes": 843,
+      "sha256": "d7ee40d3e219414192ce835fdc22725bb623360b66324336653bb27347dd67a7"
+    },
+    {
       "path": "protocols/README.md",
-      "bytes": 7614,
-      "sha256": "d36ec6e7627c854531ed65bb395554d5704cf2c996971fd9cc2f786c0f0423d9"
+      "bytes": 8633,
+      "sha256": "1fb8c4df95a43704745a7551c52949a3b0bc8cb67823a6b8ddb95688280603cd"
+    },
+    {
+      "path": "protocols/foteinou_2009_corticosteroids/README.md",
+      "bytes": 3250,
+      "sha256": "f825263a1ef0f8b43641639719263e8f78d9f37f1ede561c88105790a60acdc6"
+    },
+    {
+      "path": "protocols/foteinou_2009_corticosteroids/half_clearance/model.ant",
+      "bytes": 3694,
+      "sha256": "e39e98e68ec4cff0f6dab0f353e3b0e746afe327a565a47bdbbf53fae348938b"
+    },
+    {
+      "path": "protocols/foteinou_2009_corticosteroids/half_clearance/model.xml",
+      "bytes": 31146,
+      "sha256": "3fcba4ef14cf698a249c46715e049b05e4f815700e52b5cd2afdc0646fe816d9"
+    },
+    {
+      "path": "protocols/foteinou_2009_indirect/README.md",
+      "bytes": 3196,
+      "sha256": "818482613c7f40f720817d8945c2657204561de477f1121de3841ec6b3b25939"
+    },
+    {
+      "path": "protocols/foteinou_2009_indirect/half_clearance/model.ant",
+      "bytes": 3103,
+      "sha256": "3824ccb64c08e86573b9e05861486d742bea4c469cfdc403c2af1f3a6a26dc33"
+    },
+    {
+      "path": "protocols/foteinou_2009_indirect/half_clearance/model.xml",
+      "bytes": 18492,
+      "sha256": "8caa1c686c981c3b30bae0229696f286a98644f0726856634c495782e1963755"
     },
     {
       "path": "protocols/li_2021_scn_hpa/README.md",
@@ -3684,6 +4082,21 @@
       "sha256": "87f350ddd518b62688b9d42b875ddc91b9622f8c3c11ccd82b31335515f0312b"
     },
     {
+      "path": "protocols/yang_2011_tlr4_dual_regulation/README.md",
+      "bytes": 3273,
+      "sha256": "0cb2be895d241928178c485e6afc4fef3260b463570f5ea244fc87de35a0966e"
+    },
+    {
+      "path": "protocols/yang_2011_tlr4_dual_regulation/printed_ikk/model.ant",
+      "bytes": 5557,
+      "sha256": "0f18cbaf12edc03c69cf7eb7627bfce39a39afe40fe81f7064a18c2be8c2f9e7"
+    },
+    {
+      "path": "protocols/yang_2011_tlr4_dual_regulation/printed_ikk/model.xml",
+      "bytes": 45828,
+      "sha256": "0a8daeb6a2f35d3072270792d779b838775ebb935c1bb5b39a3a1a8bb001b947"
+    },
+    {
       "path": "reference/li2022/README.md",
       "bytes": 3597,
       "sha256": "cb287c2d2b3a498814aa8e391f00991431cced49bc2c15b1ad0452cb9ff40bf3"
@@ -3730,18 +4143,18 @@
     },
     {
       "path": "scripts/build_interfaces.py",
-      "bytes": 7209,
-      "sha256": "0acdac9d8d82f0f861f4e88d583fede1f7db0d1355a63f195e53d6679d96bb02"
+      "bytes": 7738,
+      "sha256": "607e3a61e55df6ac33cf31f3ba2fccd3908c977db5b8c6765231d6982829cc6f"
     },
     {
       "path": "scripts/build_model_cards.py",
-      "bytes": 22489,
-      "sha256": "7d7294d919bfab3c5a20bb44335e42be7ae0f9c55789fddb699400508cd6629a"
+      "bytes": 23856,
+      "sha256": "a83c51227a6f3b7fe57e9da3faba8ca84248216b2d8745b5dd0b2402ae1bbd47"
     },
     {
       "path": "scripts/build_release.py",
-      "bytes": 13536,
-      "sha256": "6dbc5a4237dcc0557e715b47a2ae8e4a24c050967c08e109fa5d91f16f9849af"
+      "bytes": 15361,
+      "sha256": "b211017419ce43128059ac6cd24506b51e393ea3c50fb520a5bc8c092dc40da1"
     },
     {
       "path": "scripts/check_clock_balances.py",
@@ -3750,8 +4163,18 @@
     },
     {
       "path": "scripts/check_comparisons.py",
-      "bytes": 3280,
-      "sha256": "db9dc2a619229e8978f006d6ce0a391be03113789cfd5171e9a27ed2ce9e12ea"
+      "bytes": 3564,
+      "sha256": "099f8090c7a3d40dbed9b3ef09c05caebfb3fd21ac8d7e700d10236a0ad3aa80"
+    },
+    {
+      "path": "scripts/check_inflammation.py",
+      "bytes": 6678,
+      "sha256": "5a0cebcbffdc68df6b09d2311d9cb2104839433e24abc7c852b39dddfd30bfa8"
+    },
+    {
+      "path": "scripts/check_inflammation_replays.py",
+      "bytes": 2393,
+      "sha256": "1c183f7d54e18e6e248c46bd3a4b8387e0365239681472bc0ada9e5d1627ed60"
     },
     {
       "path": "scripts/check_network_balances.py",
@@ -3760,8 +4183,8 @@
     },
     {
       "path": "scripts/check_protocols.py",
-      "bytes": 4870,
-      "sha256": "e0286ba950ccbe2ee03307e22163d34947bcb764f3cd1128eef1b93938111210"
+      "bytes": 5000,
+      "sha256": "699094c3a338e6ae754926459146c2ae59a8a49d33a40bb0f2d3abd2f803ad70"
     },
     {
       "path": "scripts/check_rao2017.py",
@@ -3800,8 +4223,8 @@
     },
     {
       "path": "scripts/check_study_protocols.py",
-      "bytes": 6541,
-      "sha256": "0410b18052bd41aceb247db2198d513985e7ca36b7ef3071933a28230abdcdff"
+      "bytes": 7029,
+      "sha256": "80c31961400ee98af664ddbd1db79a386aabd38d36e5b1c11535b21bf8447960"
     },
     {
       "path": "scripts/clock_processes.py",
@@ -3810,13 +4233,13 @@
     },
     {
       "path": "scripts/compare_processes.py",
-      "bytes": 10497,
-      "sha256": "4d0a31f228a1d2c1288521a2c369cb95db82e758df9e4e6e04527b49a2d0e899"
+      "bytes": 10611,
+      "sha256": "65364a2195c553cb55d594a28389fcb7bba503b685e351255d3aacf8518e3b7a"
     },
     {
       "path": "scripts/convert_processes.py",
-      "bytes": 7644,
-      "sha256": "78d69700bb01c76e866e4b0a7170c07121f549e48dd27cfdf6d4f95ffe1bed78"
+      "bytes": 7828,
+      "sha256": "38521548602884b0a8dd7a6a49831dc9d6d22a177b3070b4d075d696034453b7"
     },
     {
       "path": "scripts/export_li2022.py",
@@ -3834,6 +4257,11 @@
       "sha256": "423e72894583f9146930013d2c376837bfc04f253a9c0419a7442bc0f308d505"
     },
     {
+      "path": "scripts/inflammation.py",
+      "bytes": 2281,
+      "sha256": "17b1ab30d22e8aab88d8a9504640c5165b9e3a93adc8631adc2547dbb3d65bbd"
+    },
+    {
       "path": "scripts/network_processes.py",
       "bytes": 7925,
       "sha256": "aacbf81b9aeb8a3c30f9823d5f03c26db481426f9b12b72b0fb5254b8e754022"
@@ -3845,13 +4273,18 @@
     },
     {
       "path": "scripts/smoke_models.py",
-      "bytes": 5391,
-      "sha256": "35304d4c6b7b21253265332dfad040e37babc8cab1730666b99ea013fe5412b2"
+      "bytes": 5460,
+      "sha256": "faecf1ea22662680c4b27a024455ffde64d3b365b330ccfe41cf1c229cba0e3e"
     },
     {
       "path": "scripts/validate_modules.py",
       "bytes": 16351,
       "sha256": "8c503e52e597fbbcb809bd4e601fd56c95cd33e6a14bc4f0e0dd0e5734aa90a2"
+    },
+    {
+      "path": "tests/test_inflammation.py",
+      "bytes": 2422,
+      "sha256": "023a83582fc79f7355a58ad6eaf5ab849372a13bbb75d05a3c1f98c79af98a32"
     },
     {
       "path": "tests/test_li2022_export.py",

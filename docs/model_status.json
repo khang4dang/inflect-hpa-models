@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "snapshot_date": "2026-12-21",
-  "scientific_evidence_review_date": "2026-12-21",
-  "model_count": 10,
+  "snapshot_date": "2026-12-22",
+  "scientific_evidence_review_date": "2026-12-22",
+  "model_count": 13,
   "licensing_status": "Apache-2.0",
   "clinical_validation": false,
-  "note": "Ten modules in reaction-based Antimony and SBML. Biological processes are represented by named reactions. Some modules retain rate or assignment rules for mathematical signals. Protocol switches and dosing are encoded as events.",
+  "note": "Ten HPA and circadian models and three systemic inflammation models. Named reactions represent biological processes. Mathematical signals, event schedules and state conventions are documented for each study.",
   "models": [
     {
       "id": "rao_2017_hpa_variability",
@@ -20,7 +20,8 @@
       "scientific_status": "Both formats reproduced 100 archived untreated CORT trajectories in the later dosing study. The original 2017 sampling and population fits, Figure 10 area calculation and challenge analysis remain open.",
       "complete_paper_replication": false,
       "clinical_validation": false,
-      "packaging_validation": "Paired formats, kinetic laws, event timing, source balances, daily features and four-hour responses are checked. See MODEL_CARD.md."
+      "packaging_validation": "Paired formats, kinetic laws, event timing, source balances, daily features and four-hour responses are checked. See MODEL_CARD.md.",
+      "collection": "hpa"
     },
     {
       "id": "rao_2018_chronopharmacology",
@@ -35,7 +36,8 @@
       "scientific_status": "The recovered diurnal CRH challenge reproduced all 12 nominal Figure 9 responses with RMSE 0.0000322. The H4A fitted panels and the printed-equation variants are evaluated separately.",
       "complete_paper_replication": false,
       "clinical_validation": false,
-      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json."
+      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json.",
+      "collection": "hpa"
     },
     {
       "id": "rao_2019_allostatic_hpa",
@@ -50,7 +52,8 @@
       "scientific_status": "All 11,605 parameter triples matched the female Rao 2017 surfaces. The Figure 2c acute-response membership, stability measures and some figure values remain unresolved.",
       "complete_paper_replication": false,
       "clinical_validation": false,
-      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json."
+      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json.",
+      "collection": "hpa"
     },
     {
       "id": "scherholz_2020_sex_chronopharm",
@@ -65,7 +68,8 @@
       "scientific_status": "The 100 baseline parameter sets were identified and 1,800 dosing trajectories were evaluated. Both mean shifts matched at 28 of 36 Figure 5 settings. The high-stress selections differ across figures.",
       "complete_paper_replication": false,
       "clinical_validation": false,
-      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json."
+      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json.",
+      "collection": "hpa"
     },
     {
       "id": "pierre_2017_hepato_hpa_renal",
@@ -80,7 +84,8 @@
       "scientific_status": "All 24 seasonal checks gave the same peripheral cortisol samples between formats. The spring phase mismatch and incomplete sensitivity comparisons remain open.",
       "complete_paper_replication": false,
       "clinical_validation": false,
-      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json."
+      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json.",
+      "collection": "hpa"
     },
     {
       "id": "li_2021_scn_hpa",
@@ -95,7 +100,8 @@
       "scientific_status": "All 23 balances agree with the nominal MATLAB equations. Table 1, the printed equations and the author implementation differ in several coefficients, the transcription denominator and nuclear receptor turnover. Figure-specific observation rules and population recovery remain unresolved.",
       "complete_paper_replication": false,
       "clinical_validation": false,
-      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json."
+      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json.",
+      "collection": "hpa"
     },
     {
       "id": "li_2022_scn_hpa",
@@ -110,7 +116,8 @@
       "scientific_status": "All 6,407 states passed a fixed-network trajectory comparison with scheduled light changes. All 36 table values met tolerance under the inferred window and phase conventions. Rewiring is a separate experiment.",
       "complete_paper_replication": false,
       "clinical_validation": false,
-      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json. Full-network derivative fixtures and a 71-state trajectory comparison are recorded in validation.json."
+      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json. Full-network derivative fixtures and a 71-state trajectory comparison are recorded in validation.json.",
+      "collection": "hpa"
     },
     {
       "id": "li_2023_scn_hpa_periphery",
@@ -125,7 +132,8 @@
       "scientific_status": "The expanded precursor passed a 61-hour trajectory comparison. All 175 published schedules were simulated and recovery was confirmed in 158. Published feedback and HPA kinetics differ from the precursor.",
       "complete_paper_replication": false,
       "clinical_validation": false,
-      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json."
+      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json.",
+      "collection": "hpa"
     },
     {
       "id": "lu_2024_temperature_circadian",
@@ -140,7 +148,8 @@
       "scientific_status": "The nominal cell was verified in both formats for 6,000 hours. The population analysis recovered all 72 selected virtual individuals and all 16 Table 2 coefficients within tolerance.",
       "complete_paper_replication": false,
       "clinical_validation": false,
-      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json."
+      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json.",
+      "collection": "hpa"
     },
     {
       "id": "li_2024_gcn2_hpa",
@@ -155,7 +164,56 @@
       "scientific_status": "Both 5,507-state formulations passed full intervention checks. The original 500-neuron population and stress scaling remain unresolved. Both formulations missed the Figure 9 timing criterion.",
       "complete_paper_replication": false,
       "clinical_validation": false,
-      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json."
+      "packaging_validation": "Reaction definitions, events and original balances are compared in docs/validation_report.json and docs/process_comparison.json.",
+      "collection": "hpa"
+    },
+    {
+      "id": "foteinou_2009_indirect",
+      "short_name": "Foteinou2009Indirect",
+      "doi": "10.1016/j.mbs.2008.09.003",
+      "model_identity": "Indirect response model with a delayed intracellular signal and coupled pro-inflammatory, anti-inflammatory and energetic responses.",
+      "implementation_scope": "Figure 7 using the unit steady state and reciprocal display of the energetic response supported by a later group implementation.",
+      "formats": [
+        "Antimony",
+        "SBML"
+      ],
+      "scientific_status": "The repeated-input comparisons recover response attenuation and amplification in separate schedules. The persistent-response regimes differ from Figures 9 and 10.",
+      "complete_paper_replication": false,
+      "clinical_validation": false,
+      "packaging_validation": "Format, rate and trajectory checks in docs/validation_report.json and docs/inflammation_checks.json.",
+      "collection": "inflammation"
+    },
+    {
+      "id": "foteinou_2009_corticosteroids",
+      "short_name": "Foteinou2009Corticosteroids",
+      "doi": "10.1371/journal.pone.0004706",
+      "model_identity": "NF-κB signaling, indirect inflammatory responses and corticosteroid receptor dynamics.",
+      "implementation_scope": "Figure 2 without corticosteroid. The paired protocol changes only clearance, as in Figure 3. The figure scripts implement the drug schedules.",
+      "formats": [
+        "Antimony",
+        "SBML"
+      ],
+      "scientific_status": "The default reproduces four of five tested calibration signatures. A sustained untreated response was absent in the high-input comparison, leaving the steroid protection claim unresolved.",
+      "complete_paper_replication": false,
+      "clinical_validation": false,
+      "packaging_validation": "Format, rate and trajectory checks in docs/validation_report.json and docs/inflammation_checks.json.",
+      "collection": "inflammation"
+    },
+    {
+      "id": "yang_2011_tlr4_dual_regulation",
+      "short_name": "Yang2011TLR4",
+      "doi": "10.1016/j.mbs.2011.05.005",
+      "model_identity": "Dual regulation of TLR4 with IRAK-M, PI3K/Akt and neuroendocrine feedback.",
+      "implementation_scope": "IRAK drives IKK in the default. The printed IKK self-input in Equation 3 is available as a separate protocol.",
+      "formats": [
+        "Antimony",
+        "SBML"
+      ],
+      "scientific_status": "The reconstructed signaling pathway shows attenuation after a delayed repeat. Short-delay potentiation and parts of the quantitative response remain unresolved.",
+      "complete_paper_replication": false,
+      "clinical_validation": false,
+      "packaging_validation": "Format, rate and trajectory checks in docs/validation_report.json and docs/inflammation_checks.json.",
+      "collection": "inflammation"
     }
   ],
   "models_with_both_formats": 10

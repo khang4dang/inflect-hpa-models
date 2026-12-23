@@ -1,6 +1,6 @@
 # Li 2023 · Remaining questions and checks
 
-[All ten papers](../../docs/REMAINING_CHECKS.md) · [Model card](MODEL_CARD.md) · [Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/li_2023_scn_hpa_periphery/README.md)
+[All papers](../../docs/REMAINING_CHECKS.md) · [Model card](MODEL_CARD.md) · [Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/li_2023_scn_hpa_periphery/README.md)
 
 **The simulations support tighter alignment of peripheral clocks under stronger glucocorticoid rhythms. The timing of recovery after a shift is less certain.** The [paper](https://doi.org/10.1177/07487304231188541) relates faster recovery to shorter days before an advance and after a delay. Both associations appeared in the simulations. An advance moves the light cycle earlier, as in eastward travel. A delay moves it later, as in westward travel. For the specific six-hour shifts in Figure 6, the order of recovery was reversed. The implementation was expanded from [related author code](https://github.com/IPAndroulakis/SCN_HPA_photoperiod/blob/be22e68b9d5dd1272824f4ad1733937a013e483a/Probability_dependent_prob_Rsyn.m#L251-L302). The final study implementation was unavailable at review.
 

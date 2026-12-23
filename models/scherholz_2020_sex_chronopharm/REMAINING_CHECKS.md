@@ -1,6 +1,6 @@
 # Scherholz 2020 · Remaining questions and checks
 
-[All ten papers](../../docs/REMAINING_CHECKS.md) · [Model card](MODEL_CARD.md) · [Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/scherholz_2020_sex_chronopharm/README.md)
+[All papers](../../docs/REMAINING_CHECKS.md) · [Model card](MODEL_CARD.md) · [Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/scherholz_2020_sex_chronopharm/README.md)
 
 **At the study’s reference dose, the largest average reduction in corticosterone amplitude was smaller in simulated females for all three routes.** This supports the direction of the sex difference reported by [Scherholz and colleagues](https://doi.org/10.1080/07420528.2019.1660357) for the selected rat populations. The proposed explanation involving receptor feedback and the response to high doses under chronic stress require separate checks.
 

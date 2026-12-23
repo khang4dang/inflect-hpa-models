@@ -1,9 +1,9 @@
 {
   "check": "all_state_trajectory_comparison",
-  "scope": "CVODE at 15-minute intervals for seven default models and five event protocols",
+  "scope": "CVODE at 15-minute intervals for defaults up to 32 states and selected event protocols",
   "status": "pass",
-  "passed": 12,
-  "total": 12,
+  "passed": 15,
+  "total": 15,
   "models": [
     {
       "model_id": "rao_2017_hpa_variability",
@@ -184,6 +184,45 @@
       },
       "max_scaled_rate_rule_difference": 3.3426501581250484e-13,
       "rate_rule_sha256": "374395c70e8bac666e919f4cc74b08bc2fe9e543db4d4eaf9c414eb1e9333938",
+      "status": "pass"
+    },
+    {
+      "model_id": "foteinou_2009_indirect",
+      "states": 8,
+      "horizon_hours": 24,
+      "samples": 97,
+      "max_scaled_format_difference": 0.0,
+      "tolerance": 1e-07,
+      "sha256": {
+        "model.ant": "231ebf4b39224ae59e8e71ab0ecee64483e92ac41bb042390ab68e14c4aaed27",
+        "model.xml": "67882bd3843425975dbb85ce1dd3a6785362489dbb6b25f3308a4b8f953804a2"
+      },
+      "status": "pass"
+    },
+    {
+      "model_id": "foteinou_2009_corticosteroids",
+      "states": 15,
+      "horizon_hours": 24,
+      "samples": 97,
+      "max_scaled_format_difference": 0.0,
+      "tolerance": 1e-07,
+      "sha256": {
+        "model.ant": "c33f776a161cf7fbe76b680719b348eabf0c56f7d93ac2835a25b1229753b2b3",
+        "model.xml": "66e273863de82d02c6e87ab334aaedc2cb90009811361e18f0c9931f8ddc59fe"
+      },
+      "status": "pass"
+    },
+    {
+      "model_id": "yang_2011_tlr4_dual_regulation",
+      "states": 25,
+      "horizon_hours": 24,
+      "samples": 97,
+      "max_scaled_format_difference": 0.0,
+      "tolerance": 1e-07,
+      "sha256": {
+        "model.ant": "6f5c1a20aad5bace76f25a977d1d2a082559237a44a9cbe9077832df5e67bb45",
+        "model.xml": "889fab0eb502008ab002904cd010989b691fc0fe591fe5ef555daa094713820f"
+      },
       "status": "pass"
     }
   ],

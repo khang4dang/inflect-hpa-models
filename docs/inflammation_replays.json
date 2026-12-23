@@ -1,0 +1,85 @@
+{
+  "status": "pass",
+  "comparison": "byte equality of regenerated plots and numerical reports",
+  "studies": {
+    "foteinou_2009_indirect": {
+      "status": "pass",
+      "plots": 7,
+      "reports": [
+        "results.json"
+      ],
+      "sha256": {
+        "models/foteinou_2009_indirect/model.ant": "231ebf4b39224ae59e8e71ab0ecee64483e92ac41bb042390ab68e14c4aaed27",
+        "models/foteinou_2009_indirect/model.xml": "67882bd3843425975dbb85ce1dd3a6785362489dbb6b25f3308a4b8f953804a2",
+        "models/foteinou_2009_indirect/comparison/panels.py": "5906034fa80c3357fdf894e8b246ba93ca004e3a50eb3780946798a1e03c9fb2",
+        "models/foteinou_2009_indirect/comparison/replay.py": "eac7f755040deb1be2eb02f90bfd48ae0c3ecaf0540ad85dca90e55aa4af66b1",
+        "models/foteinou_2009_indirect/comparison/source_lines.json": "754a997f66b97f06d67f830d30c36e85acbc798bff5f7270a3be2badaf962287",
+        "models/foteinou_2009_indirect/comparison/results.json": "2fa81610d862d4b31514f7908b9715b986303cfc5d91fd98639acecfa1c27d85",
+        "models/foteinou_2009_indirect/comparison/simulation_fig7.png": "10ef656fac8088bdf18e8f2781f7ee265a4d706cd1133983d3bcf20f0a5fbe31",
+        "models/foteinou_2009_indirect/comparison/simulation_fig8.png": "cb08dfd3731a4d86dca8f76e1054f24af99343dfe8fb75af62200c70b0b6349b",
+        "models/foteinou_2009_indirect/comparison/simulation_fig9.png": "a9a678a9cfaae26ea53ddfc93a29da5144cc5a6b445dde6e7116b4ca35c4e3c1",
+        "models/foteinou_2009_indirect/comparison/simulation_fig10.png": "443f5dcd2258d4f3521a85a988e78eda6dc37f07825697009ccb5581621d5ead",
+        "models/foteinou_2009_indirect/comparison/simulation_fig11.png": "f54606f45e952733ed9b4fb2306986dd8d421bd655216e8743b8d82180b50ac4",
+        "models/foteinou_2009_indirect/comparison/simulation_fig12.png": "dc4326b56eb8b0080546c73fa5b7aa3bff659beae215d4626c58ee390947f334",
+        "models/foteinou_2009_indirect/comparison/simulation_fig13.png": "18de17bdc0798bb18a167e3310733cf12c732038e8f466c2c9dced84ba96c6dd"
+      }
+    },
+    "foteinou_2009_corticosteroids": {
+      "status": "pass",
+      "plots": 12,
+      "reports": [
+        "results.json",
+        "baseline.json"
+      ],
+      "sha256": {
+        "models/foteinou_2009_corticosteroids/model.ant": "c33f776a161cf7fbe76b680719b348eabf0c56f7d93ac2835a25b1229753b2b3",
+        "models/foteinou_2009_corticosteroids/model.xml": "66e273863de82d02c6e87ab334aaedc2cb90009811361e18f0c9931f8ddc59fe",
+        "models/foteinou_2009_corticosteroids/comparison/baseline.py": "c4c9cd5a2b5e7c56fdb72f549d3d807286fcb32334426fdf694095a7249536ab",
+        "models/foteinou_2009_corticosteroids/comparison/replay.py": "3b516baf1bec9d0bd3edfb336b6c6930bfa4dd4bd6158da67800543a74508a2e",
+        "models/foteinou_2009_corticosteroids/comparison/readings.json": "0b0a46a5edfdc8f8a89f655e28af30b4a709baff26233c3a0121f54ebe2c1e4e",
+        "models/foteinou_2009_corticosteroids/comparison/results.json": "53c8e49782e448336260de8f12c6211eb814a9c0fe08d4b049127495f7eb3339",
+        "models/foteinou_2009_corticosteroids/comparison/baseline.json": "eb24ae74e3858d61ceef26080c0bb54380d491e75978993451f0cd78c49af089",
+        "models/foteinou_2009_corticosteroids/comparison/simulation_fig2.png": "02ad1c78aff62632c46d865fff649427417bbfabca6ce97ddcf4889ea925ab95",
+        "models/foteinou_2009_corticosteroids/comparison/simulation_fig3.png": "c7bba9746fde450287e0361cbba6d1fae220ed3199233ecfb617c98f661ce886",
+        "models/foteinou_2009_corticosteroids/comparison/simulation_fig4.png": "2c87730b81fc56dee7c9bc93fd11c0a7a13e837ae36b685c48e37560a0ae7e52",
+        "models/foteinou_2009_corticosteroids/comparison/simulation_fig5.png": "4b95a1e9f5e4a3c62d5cdef0df34e8e4279addca620b5e28e18ae4caed12cd92",
+        "models/foteinou_2009_corticosteroids/comparison/simulation_fig6.png": "644fb9ee709ff5692bed02d3b7c405d5775285f0a0bf1ae78384a0d424439556",
+        "models/foteinou_2009_corticosteroids/comparison/simulation_fig7.png": "fe4e9a117f68385d8b83c37ce480b7ee6f1e0b4a3371a2767f92ef671a4b8ee9",
+        "models/foteinou_2009_corticosteroids/comparison/simulation_fig8.png": "745270a54c700a01fc584d1e2555d1f01c443600f4f0e03510a1ddf5f96f93cc",
+        "models/foteinou_2009_corticosteroids/comparison/simulation_fig9.png": "6bc3fd82e1f00e5523b0a949839062dbb65ecdc7a2acf4fa16958c492c21307e",
+        "models/foteinou_2009_corticosteroids/comparison/simulation_fig10.png": "b5d682937a6250620ad3338a6a033b13f073959f572a33865b7233ffdc1e234b",
+        "models/foteinou_2009_corticosteroids/comparison/simulation_fig11.png": "09fcfd8cd4fb82f40e37d70fbfa7ce622d1d0b9feede526421108ce4df93e190",
+        "models/foteinou_2009_corticosteroids/comparison/simulation_fig12.png": "d3aab4fe3d4de7ef2d2743f09c763f7c3b7bf1c046bc29512d37bcf301faa29b",
+        "models/foteinou_2009_corticosteroids/comparison/simulation_fig13.png": "6884e93f98f56fbed6aedde933d52eba910e6a94d9f06c5f820cfeb15c06f746"
+      }
+    },
+    "yang_2011_tlr4_dual_regulation": {
+      "status": "pass",
+      "plots": 8,
+      "reports": [
+        "results.json",
+        "panel_audit.json"
+      ],
+      "sha256": {
+        "models/yang_2011_tlr4_dual_regulation/model.ant": "6f5c1a20aad5bace76f25a977d1d2a082559237a44a9cbe9077832df5e67bb45",
+        "models/yang_2011_tlr4_dual_regulation/model.xml": "889fab0eb502008ab002904cd010989b691fc0fe591fe5ef555daa094713820f",
+        "models/yang_2011_tlr4_dual_regulation/comparison/panels.py": "cd903a2974e4d642d7c5c5bb383200062d5f8acee7592c61091ad448b58b7266",
+        "models/yang_2011_tlr4_dual_regulation/comparison/reference.py": "46b5b43609075d8a79f53a3f77798774193ef5a75c02fbf4dd0a447573fc10f9",
+        "models/yang_2011_tlr4_dual_regulation/comparison/replay.py": "ca2ac6678c55346a3c658c351daaa3fafa19a52fc6a0e71774fb3365d15d997c",
+        "models/yang_2011_tlr4_dual_regulation/comparison/score.py": "4de576f6735689651fbe50738e562ab7955cd298b37c80c332beaea361dbd4d7",
+        "models/yang_2011_tlr4_dual_regulation/comparison/readings.json": "6d68c26a1d822aa25884215fae9bbda63262471827e1283f20616c095393c34a",
+        "models/yang_2011_tlr4_dual_regulation/comparison/results.json": "d0b28ddce15000abd8adf140fa4d22d9ab3e87a597a9a879ba3215db0a77b34c",
+        "models/yang_2011_tlr4_dual_regulation/comparison/panel_audit.json": "016079a6b0c5051bd09fbf9479d4143731caabfcdb915cdeb053448c75d1efa7",
+        "models/yang_2011_tlr4_dual_regulation/comparison/simulation_fig2.png": "2e0f8d2f3641758c2ed6411abc2f19d4a27f80832544abdcbcd7f65ff86015c5",
+        "models/yang_2011_tlr4_dual_regulation/comparison/simulation_fig4.png": "1dced55f91c761caf0e6c2a82413a517ffbfcd741a086ee8afe5a5bdbe9f076f",
+        "models/yang_2011_tlr4_dual_regulation/comparison/simulation_fig5.png": "0f660e91e4d9cfbd80af9736e75b47e2f364ac2b1eb14a5c4451a6641bb94ee0",
+        "models/yang_2011_tlr4_dual_regulation/comparison/simulation_fig6.png": "35b0ad7303f02115e0473065082a54bab7bea7b74eb65ccc4c563eca5cbd13c9",
+        "models/yang_2011_tlr4_dual_regulation/comparison/simulation_fig7.png": "9cdc4c45481615f3b7564c840573f737282183fe30eff1c20f9ed64821fd372e",
+        "models/yang_2011_tlr4_dual_regulation/comparison/simulation_fig8.png": "1a721c4c295ebe7e86acaab43619595199a25fb4473082d9cfb5837b8da7c202",
+        "models/yang_2011_tlr4_dual_regulation/comparison/simulation_fig9.png": "a2c4c046ec368a06f2fcfc97f02f9c1d936f6db0f13deb04a0abd9bb45503a3c",
+        "models/yang_2011_tlr4_dual_regulation/comparison/simulation_fig10.png": "445aaa3ee7a6b811738393975c4965f6767c2a555069ee601eb1f2fc2e63c93a"
+      }
+    }
+  },
+  "script_sha256": "1c183f7d54e18e6e248c46bd3a4b8387e0365239681472bc0ada9e5d1627ed60"
+}

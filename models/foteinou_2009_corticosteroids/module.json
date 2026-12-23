@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0",
+  "model_id": "foteinou_2009_corticosteroids",
+  "name": "Foteinou2009Corticosteroids",
+  "files": {
+    "antimony": "model.ant",
+    "sbml": "model.xml",
+    "interface": "interface.json",
+    "model_card": "MODEL_CARD.md",
+    "metadata": "metadata.json",
+    "comparison": "COMPARISON.md",
+    "study_protocols": "../../protocols/foteinou_2009_corticosteroids/README.md",
+    "verification": "../../docs/inflammation_checks.json",
+    "replication": "comparison/replay.py"
+  },
+  "sha256": {
+    "model.ant": "c33f776a161cf7fbe76b680719b348eabf0c56f7d93ac2835a25b1229753b2b3",
+    "model.xml": "66e273863de82d02c6e87ab334aaedc2cb90009811361e18f0c9931f8ddc59fe"
+  },
+  "sbml": {
+    "level": 3,
+    "version": 2,
+    "model_id": "foteinou2009_corticosteroids"
+  },
+  "state_count": 15,
+  "time_unit": "hour",
+  "outputs": [
+    {
+      "id": "LPS",
+      "units": "not_declared",
+      "interpretation": "Normalized input signal"
+    },
+    {
+      "id": "R",
+      "units": "not_declared",
+      "interpretation": "Free surface receptor"
+    },
+    {
+      "id": "LPSR",
+      "units": "not_declared",
+      "interpretation": "Signal–receptor complex"
+    },
+    {
+      "id": "mRNA_R",
+      "units": "not_declared",
+      "interpretation": "Receptor transcript"
+    },
+    {
+      "id": "IKK",
+      "units": "not_declared",
+      "interpretation": "IκB kinase activity"
+    },
+    {
+      "id": "NFkBn",
+      "units": "not_declared",
+      "interpretation": "Nuclear NF-κB"
+    },
+    {
+      "id": "mRNA_IkBa",
+      "units": "not_declared",
+      "interpretation": "IκBα transcript"
+    },
+    {
+      "id": "IkBa",
+      "units": "not_declared",
+      "interpretation": "IκBα response"
+    },
+    {
+      "id": "P",
+      "units": "not_declared",
+      "interpretation": "Pro-inflammatory response index"
+    },
+    {
+      "id": "A",
+      "units": "not_declared",
+      "interpretation": "Anti-inflammatory response index"
+    },
+    {
+      "id": "E",
+      "units": "not_declared",
+      "interpretation": "Energetic response state"
+    },
+    {
+      "id": "Rm",
+      "units": "not_declared",
+      "interpretation": "Glucocorticoid receptor transcript"
+    },
+    {
+      "id": "GR",
+      "units": "not_declared",
+      "interpretation": "Free glucocorticoid receptor"
+    },
+    {
+      "id": "DR",
+      "units": "not_declared",
+      "interpretation": "Cytoplasmic drug–receptor complex"
+    },
+    {
+      "id": "DRN",
+      "units": "not_declared",
+      "interpretation": "Nuclear drug–receptor complex"
+    }
+  ],
+  "initialization": "Use the shipped initial values at time 0. They are protocol-specific.",
+  "schedule": {
+    "type": "recurring_or_static",
+    "max_supported_time_hours": null,
+    "note": "The runner checks requested duration against finite event schedules. Simulation test durations are recorded in the verification reports."
+  },
+  "scope": "Figure 2 without corticosteroid. The paired protocol changes only clearance, as in Figure 3. The figure scripts implement the drug schedules.",
+  "units_note": "Normalized inflammatory signals and receptor variables on the source scales. See the model card for the drug input conversion.",
+  "status": {
+    "full_paper_replication": false,
+    "clinical_validation": false,
+    "scientific_status": "The default reproduces four of five tested calibration signatures. A sustained untreated response was absent in the high-input comparison, leaving the steroid protection claim unresolved.",
+    "packaging_validation": "See ../../docs/validation_report.json and model-specific validation.json where present."
+  },
+  "composition": {
+    "independent_module": true,
+    "automatic_physiological_coupling_supported": false,
+    "namespace": "foteinou_2009_corticosteroids",
+    "note": "Use each study's own reference state and normalization."
+  },
+  "study_protocols": [
+    "half_clearance"
+  ],
+  "reaction_count": 34,
+  "reaction_species_count": 15,
+  "rate_rule_count": 0
+}

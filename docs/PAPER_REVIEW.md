@@ -1,12 +1,28 @@
-# Comparison with the ten papers
+# Comparison with the 13 papers
 
-**21 December 2026** · [Figures and tables](COMPARISONS.md) · [Model index](../README.md#models) · [Reproduce the checks](#reproduce-the-checks) · [Remaining questions and checks](REMAINING_CHECKS.md)
+**22 December 2026** · [Figures and tables](COMPARISONS.md) · [Model index](../README.md#models) · [Reproduce the checks](#reproduce-the-checks) · [Remaining questions and checks](REMAINING_CHECKS.md)
 
-The printed equations, available supplements and author implementations were compared with the ten HPA-related modules. Each model card identifies the source used for the exported rates, protocol differences and outstanding figure comparisons. Source file checksums are recorded under `paper_review` in each module’s metadata.
+The printed equations, available supplements and author implementations were compared with the three systemic inflammation and ten HPA and circadian modules. Each model card identifies the source used for the exported rates, protocol differences and outstanding figure comparisons. Source file checksums are recorded under `paper_review` in each module’s metadata.
 
 **The 125 original SBML files passed 46,275 instantaneous rate comparisons** against separate calculations using the interpretations identified below. These files comprise 10 defaults, 114 variants and the small Li2022 example. A successful check means that the stated interpretation was implemented correctly at the tested states. Several papers and author implementations specify different equations.
 
-The [study protocols](../protocols/README.md) add 27 paired exports across all ten studies. Their [verification report](VERIFICATION.md) records the separate full-network and direct simulator checks.
+The [study protocols](../protocols/README.md) add 30 paired exports across the 13 studies. Their [verification report](VERIFICATION.md) records the separate full-network and direct simulator checks.
+
+## Systemic inflammation
+
+Each study has a [paired comparison protocol](../protocols/README.md#systemic-inflammation). The [equation checks](inflammation_checks.json) cover the six reference and comparison models. The normalized inputs and initial conditions are described in the [inflammation guide](INFLAMMATION.md).
+
+### Foteinou 2009 · Indirect response
+
+The [later group simulation](../models/foteinou_2009_indirect/MODEL_CARD.md) uses 0.2114 for both basal receptor transcription and transcript loss. The coefficient 13.467 amplifies transcription in response to the activated intracellular signal. Recalculating the three response turnover coefficients preserves the unit resting state. The energy state is integrated as `E` and plotted as `1/E`. [Figures and tables](../models/foteinou_2009_indirect/COMPARISON.md) · [Open questions](../models/foteinou_2009_indirect/REMAINING_CHECKS.md)
+
+### Foteinou 2009 · Corticosteroids
+
+The [PLOS model](../models/foteinou_2009_corticosteroids/MODEL_CARD.md) represents IKK, NF-κB, IκBα and corticosteroid receptor trafficking separately. The missing transcript turnover coefficient is set to 0.46 per hour to maintain a unit resting transcript. Tests of the untreated response, starting state and drug conversion are separated so the drug effect can be evaluated against the correct control. [Figures and table](../models/foteinou_2009_corticosteroids/COMPARISON.md) · [Open questions](../models/foteinou_2009_corticosteroids/REMAINING_CHECKS.md)
+
+### Yang 2011 · TLR4
+
+The [default model](../models/yang_2011_tlr4_dual_regulation/MODEL_CARD.md) supplies IRAK to the activation term of IKK. A separate export retains the self-input printed in Equation 3. The comparisons also test input directly from the receptor complex. This route bypasses IRAK-M inhibition and changes the interpretation of the simulated removal of IRAK-M. [Figures and tables](../models/yang_2011_tlr4_dual_regulation/COMPARISON.md) · [Open questions](../models/yang_2011_tlr4_dual_regulation/REMAINING_CHECKS.md)
 
 ## Which files to use
 

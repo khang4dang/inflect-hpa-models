@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0",
+  "model_id": "yang_2011_tlr4_dual_regulation",
+  "name": "Yang2011TLR4",
+  "files": {
+    "antimony": "model.ant",
+    "sbml": "model.xml",
+    "interface": "interface.json",
+    "model_card": "MODEL_CARD.md",
+    "metadata": "metadata.json",
+    "comparison": "COMPARISON.md",
+    "study_protocols": "../../protocols/yang_2011_tlr4_dual_regulation/README.md",
+    "verification": "../../docs/inflammation_checks.json",
+    "replication": "comparison/replay.py"
+  },
+  "sha256": {
+    "model.ant": "6f5c1a20aad5bace76f25a977d1d2a082559237a44a9cbe9077832df5e67bb45",
+    "model.xml": "889fab0eb502008ab002904cd010989b691fc0fe591fe5ef555daa094713820f"
+  },
+  "sbml": {
+    "level": 3,
+    "version": 2,
+    "model_id": "yang_2011_tlr4_dual_regulation"
+  },
+  "state_count": 25,
+  "time_unit": "hour",
+  "outputs": [
+    {
+      "id": "LPS",
+      "units": "not_declared",
+      "interpretation": "Normalized input signal"
+    },
+    {
+      "id": "R",
+      "units": "not_declared",
+      "interpretation": "Free surface receptor"
+    },
+    {
+      "id": "LPSR",
+      "units": "not_declared",
+      "interpretation": "Signal–receptor complex"
+    },
+    {
+      "id": "mRNA_R",
+      "units": "not_declared",
+      "interpretation": "Receptor transcript"
+    },
+    {
+      "id": "IKK",
+      "units": "not_declared",
+      "interpretation": "IκB kinase activity"
+    },
+    {
+      "id": "NFkBn",
+      "units": "not_declared",
+      "interpretation": "Nuclear NF-κB"
+    },
+    {
+      "id": "mRNA_IkBa",
+      "units": "not_declared",
+      "interpretation": "IκBα transcript"
+    },
+    {
+      "id": "IkBa",
+      "units": "not_declared",
+      "interpretation": "IκBα response"
+    },
+    {
+      "id": "P",
+      "units": "not_declared",
+      "interpretation": "Pro-inflammatory response index"
+    },
+    {
+      "id": "A",
+      "units": "not_declared",
+      "interpretation": "Anti-inflammatory response index"
+    },
+    {
+      "id": "E",
+      "units": "not_declared",
+      "interpretation": "Energetic response state"
+    },
+    {
+      "id": "F",
+      "units": "not_declared",
+      "interpretation": "Cortisol signal"
+    },
+    {
+      "id": "Rm",
+      "units": "not_declared",
+      "interpretation": "Glucocorticoid receptor transcript"
+    },
+    {
+      "id": "RF",
+      "units": "not_declared",
+      "interpretation": "Free glucocorticoid receptor"
+    },
+    {
+      "id": "FR",
+      "units": "not_declared",
+      "interpretation": "Cytoplasmic cortisol–receptor signal"
+    },
+    {
+      "id": "FR_N",
+      "units": "not_declared",
+      "interpretation": "Nuclear cortisol–receptor signal"
+    },
+    {
+      "id": "EPI",
+      "units": "not_declared",
+      "interpretation": "Epinephrine signal"
+    },
+    {
+      "id": "REPI",
+      "units": "not_declared",
+      "interpretation": "Available adrenergic receptor"
+    },
+    {
+      "id": "EPIR",
+      "units": "not_declared",
+      "interpretation": "Adrenergic complex response"
+    },
+    {
+      "id": "cAMP",
+      "units": "not_declared",
+      "interpretation": "Cyclic AMP signal"
+    },
+    {
+      "id": "IRAK",
+      "units": "not_declared",
+      "interpretation": "IRAK activity"
+    },
+    {
+      "id": "mRNA_IRAKM",
+      "units": "not_declared",
+      "interpretation": "IRAK-M transcript"
+    },
+    {
+      "id": "IRAKM",
+      "units": "not_declared",
+      "interpretation": "IRAK-M response"
+    },
+    {
+      "id": "PI3K",
+      "units": "not_declared",
+      "interpretation": "PI3K activity"
+    },
+    {
+      "id": "Akt",
+      "units": "not_declared",
+      "interpretation": "Akt activity"
+    }
+  ],
+  "initialization": "Use the shipped initial values at time 0. They are protocol-specific.",
+  "schedule": {
+    "type": "recurring_or_static",
+    "max_supported_time_hours": null,
+    "note": "The runner checks requested duration against finite event schedules. Simulation test durations are recorded in the verification reports."
+  },
+  "scope": "IRAK drives IKK in the default. The printed IKK self-input in Equation 3 is available as a separate protocol.",
+  "units_note": "Model-specific response indices and endocrine variables, including signed deviations from a reference state.",
+  "status": {
+    "full_paper_replication": false,
+    "clinical_validation": false,
+    "scientific_status": "The reconstructed signaling pathway shows attenuation after a delayed repeat. Short-delay potentiation and parts of the quantitative response remain unresolved.",
+    "packaging_validation": "See ../../docs/validation_report.json and model-specific validation.json where present."
+  },
+  "composition": {
+    "independent_module": true,
+    "automatic_physiological_coupling_supported": false,
+    "namespace": "yang_2011_tlr4_dual_regulation",
+    "note": "Use each study's own reference state and normalization."
+  },
+  "study_protocols": [
+    "printed_ikk"
+  ],
+  "reaction_count": 55,
+  "reaction_species_count": 25,
+  "rate_rule_count": 0
+}

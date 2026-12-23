@@ -1,0 +1,410 @@
+{
+  "schema_version": "1.0",
+  "model_id": "foteinou_2009_indirect",
+  "sbml_model_id": "foteinou_2009_indirect",
+  "time": {
+    "source_unit": "hour",
+    "sbml_declared_unit": "hour"
+  },
+  "states": [
+    {
+      "id": "LPS",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "LPS",
+        "compartment": "host",
+        "initialConcentration": "1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": true
+    },
+    {
+      "id": "mRNA_R",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "mRNA_R",
+        "compartment": "host",
+        "initialConcentration": "1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "R",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "R",
+        "compartment": "host",
+        "initialConcentration": "1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "LPSR",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "LPSR",
+        "compartment": "host",
+        "initialConcentration": "0",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "DRstar",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "DRstar",
+        "compartment": "host",
+        "initialConcentration": "0",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "P",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "P",
+        "compartment": "host",
+        "initialConcentration": "1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "A",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "A",
+        "compartment": "host",
+        "initialConcentration": "1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "E",
+      "sbml_type": "species",
+      "attributes": {
+        "id": "E",
+        "compartment": "host",
+        "initialConcentration": "1",
+        "hasOnlySubstanceUnits": "false",
+        "boundaryCondition": "false",
+        "constant": "false"
+      },
+      "event_managed": false
+    }
+  ],
+  "assignment_variables": [
+    {
+      "id": "K_out_P",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "K_out_P",
+        "units": "per_hour",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "K_out_A",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "K_out_A",
+        "units": "per_hour",
+        "constant": "false"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "K_out_E",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "K_out_E",
+        "units": "per_hour",
+        "constant": "false"
+      },
+      "event_managed": false
+    }
+  ],
+  "parameters": [
+    {
+      "id": "k_lps_1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k_lps_1",
+        "value": "4.5",
+        "units": "per_hour",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k_lps_2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k_lps_2",
+        "value": "6.79",
+        "units": "per_hour",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k_syn",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k_syn",
+        "value": "0.02",
+        "units": "per_hour",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k1",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k1",
+        "value": "3",
+        "units": "per_hour",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k2",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k2",
+        "value": "0.04",
+        "units": "per_hour",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k3",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k3",
+        "value": "2",
+        "units": "per_hour",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "k4",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "k4",
+        "value": "0.33",
+        "units": "per_hour",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "kc",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "kc",
+        "value": "3",
+        "units": "per_hour",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "K_out_mRNA_R",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "K_out_mRNA_R",
+        "value": "0.2114",
+        "units": "per_hour",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "K_mRNA_DRstar",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "K_mRNA_DRstar",
+        "value": "13.467",
+        "units": "dimensionless",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "K_in_P",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "K_in_P",
+        "value": "0.0927",
+        "units": "per_hour",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "K_in_A",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "K_in_A",
+        "value": "0.2557",
+        "units": "per_hour",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "K_in_E",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "K_in_E",
+        "value": "0.0503",
+        "units": "per_hour",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "K_P_DRstar",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "K_P_DRstar",
+        "value": "15.717",
+        "units": "dimensionless",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "K_P_E",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "K_P_E",
+        "value": "25.191",
+        "units": "dimensionless",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "K_A_P",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "K_A_P",
+        "value": "0.0222",
+        "units": "dimensionless",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "K_A_E",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "K_A_E",
+        "value": "2.2906",
+        "units": "dimensionless",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "K_E_P",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "K_E_P",
+        "value": "3.6441",
+        "units": "dimensionless",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "one",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "one",
+        "value": "1",
+        "units": "dimensionless",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "repeat_at",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "repeat_at",
+        "value": "1000000000",
+        "units": "hour",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "repeat_input",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "repeat_input",
+        "value": "0",
+        "units": "dimensionless",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "retain_LPS",
+      "sbml_type": "parameter",
+      "attributes": {
+        "id": "retain_LPS",
+        "value": "1",
+        "units": "dimensionless",
+        "constant": "true"
+      },
+      "event_managed": false
+    },
+    {
+      "id": "host",
+      "sbml_type": "compartment",
+      "attributes": {
+        "id": "host",
+        "spatialDimensions": "3",
+        "size": "1",
+        "units": "dimensionless",
+        "constant": "true"
+      },
+      "event_managed": false
+    }
+  ],
+  "event_targets": [
+    "LPS"
+  ],
+  "event_count": 1,
+  "units_note": "SBML attributes and initial values are preserved for the exported protocol, using the source model’s numerical scales.",
+  "reaction_count": 19,
+  "rate_rule_targets": []
+}

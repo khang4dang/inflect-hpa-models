@@ -1,6 +1,6 @@
 # Li 2021 · Remaining questions and checks
 
-[All ten papers](../../docs/REMAINING_CHECKS.md) · [Model card](MODEL_CARD.md) · [Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/li_2021_scn_hpa/README.md)
+[All papers](../../docs/REMAINING_CHECKS.md) · [Model card](MODEL_CARD.md) · [Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/li_2021_scn_hpa/README.md)
 
 **The simulated population supports a trade-off between rapid adjustment to a permanent light shift and greater disruption during a temporary reversal.** In [Li and Androulakis (2021)](https://doi.org/10.1038/s41598-021-97019-7), individuals with similar daily corticosterone (CORT) rhythms can respond differently to a new schedule. Replaying the released analysis recovered all 9,616 values for four outcomes across 2,404 parameter sets. The largest uncertainty is how recovery and the direction of adjustment were measured for each individual.
 

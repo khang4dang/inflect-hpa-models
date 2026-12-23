@@ -1,0 +1,118 @@
+{
+  "status": "pass",
+  "cases": [
+    {
+      "path": "models/foteinou_2009_indirect",
+      "states": 8,
+      "sha256": {
+        "model.ant": "231ebf4b39224ae59e8e71ab0ecee64483e92ac41bb042390ab68e14c4aaed27",
+        "model.xml": "67882bd3843425975dbb85ce1dd3a6785362489dbb6b25f3308a4b8f953804a2"
+      },
+      "samples": 481,
+      "probes": 4,
+      "max_scaled_rate_error": 1.4687325177503048e-16,
+      "max_scaled_format_error": 0.0,
+      "max_scaled_reference_error": 9.71791678738395e-09,
+      "peak_P": 7.921958155329748,
+      "peak_P_hour": 2.15,
+      "P_at_24h": 1.0033362832126453,
+      "status": "pass"
+    },
+    {
+      "path": "protocols/foteinou_2009_indirect/half_clearance",
+      "states": 8,
+      "sha256": {
+        "model.ant": "3824ccb64c08e86573b9e05861486d742bea4c469cfdc403c2af1f3a6a26dc33",
+        "model.xml": "8caa1c686c981c3b30bae0229696f286a98644f0726856634c495782e1963755"
+      },
+      "samples": 481,
+      "probes": 4,
+      "max_scaled_rate_error": 1.4687325177503048e-16,
+      "max_scaled_format_error": 0.0,
+      "max_scaled_reference_error": 7.928132725240976e-09,
+      "peak_P": 75.71293222444196,
+      "peak_P_hour": 24.0,
+      "P_at_24h": 75.71293222444196,
+      "status": "pass"
+    },
+    {
+      "path": "models/foteinou_2009_corticosteroids",
+      "states": 15,
+      "sha256": {
+        "model.ant": "c33f776a161cf7fbe76b680719b348eabf0c56f7d93ac2835a25b1229753b2b3",
+        "model.xml": "66e273863de82d02c6e87ab334aaedc2cb90009811361e18f0c9931f8ddc59fe"
+      },
+      "samples": 481,
+      "probes": 4,
+      "max_scaled_rate_error": 4.440892098500626e-16,
+      "max_scaled_format_error": 0.0,
+      "max_scaled_reference_error": 1.4915268576158866e-09,
+      "peak_P": 7.323908555389183,
+      "peak_P_hour": 1.75,
+      "P_at_24h": 0.9366175613043222,
+      "status": "pass"
+    },
+    {
+      "path": "protocols/foteinou_2009_corticosteroids/half_clearance",
+      "states": 15,
+      "sha256": {
+        "model.ant": "e39e98e68ec4cff0f6dab0f353e3b0e746afe327a565a47bdbbf53fae348938b",
+        "model.xml": "3fcba4ef14cf698a249c46715e049b05e4f815700e52b5cd2afdc0646fe816d9"
+      },
+      "samples": 481,
+      "probes": 4,
+      "max_scaled_rate_error": 4.440892098500626e-16,
+      "max_scaled_format_error": 0.0,
+      "max_scaled_reference_error": 1.6207644384051193e-09,
+      "peak_P": 8.366778776895687,
+      "peak_P_hour": 1.9000000000000001,
+      "P_at_24h": 2.2742007120070618,
+      "status": "pass"
+    },
+    {
+      "path": "models/yang_2011_tlr4_dual_regulation",
+      "states": 25,
+      "sha256": {
+        "model.ant": "6f5c1a20aad5bace76f25a977d1d2a082559237a44a9cbe9077832df5e67bb45",
+        "model.xml": "889fab0eb502008ab002904cd010989b691fc0fe591fe5ef555daa094713820f"
+      },
+      "samples": 481,
+      "probes": 4,
+      "max_scaled_rate_error": 6.394884621840902e-14,
+      "max_scaled_format_error": 0.0,
+      "max_scaled_reference_error": 1.3328758569344306e-07,
+      "peak_P": 6.4074035458335565,
+      "peak_P_hour": 1.75,
+      "P_at_24h": 0.8496618543366917,
+      "status": "pass"
+    },
+    {
+      "path": "protocols/yang_2011_tlr4_dual_regulation/printed_ikk",
+      "states": 25,
+      "sha256": {
+        "model.ant": "0f18cbaf12edc03c69cf7eb7627bfce39a39afe40fe81f7064a18c2be8c2f9e7",
+        "model.xml": "0a8daeb6a2f35d3072270792d779b838775ebb935c1bb5b39a3a1a8bb001b947"
+      },
+      "samples": 481,
+      "probes": 4,
+      "max_scaled_rate_error": 6.394884621840902e-14,
+      "max_scaled_format_error": 0.0,
+      "max_scaled_reference_error": 2.6457827979114376e-07,
+      "peak_P": 1.0,
+      "peak_P_hour": 0.0,
+      "P_at_24h": 0.8754067960078853,
+      "status": "pass"
+    }
+  ],
+  "hours": 24,
+  "rate_tolerance": 1e-10,
+  "format_tolerance": 1e-07,
+  "reference_tolerance": 1e-06,
+  "solvers": [
+    "RoadRunner CVODE",
+    "SciPy DOP853"
+  ],
+  "rtol": 1e-10,
+  "atol": 1e-12,
+  "script_sha256": "5a0cebcbffdc68df6b09d2311d9cb2104839433e24abc7c852b39dddfd30bfa8"
+}

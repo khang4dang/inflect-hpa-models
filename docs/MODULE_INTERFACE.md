@@ -1,6 +1,6 @@
 # Module interface, schema 1.0
 
-The same folder structure and metadata fields are used across all ten modules. Each model retains its equations, parameter names, and biological variables.
+The same folder structure and metadata fields are used across all 13 modules. Each model retains its equations, parameter names, and biological variables.
 
 | Entry | Contents |
 |---|---|
@@ -11,7 +11,9 @@ The same folder structure and metadata fields are used across all ten modules. E
 | `model.xml` | Matching SBML equations, initialization, and events |
 | `MODEL_CARD.md`, `metadata.json` | Model description, source references, assumptions, and verification records |
 
-The `study_protocols` list in each module and in the root catalog identifies the [available experiments](../protocols/README.md). Both formats are stored in `protocols/<model_id>/<protocol>/`. Use `--protocol <protocol>` with the runner to select that experiment. Its own events replace the default intervention schedule. Counts in the module interface describe the default. The protocol tables give the corresponding experimental counts.
+The `collection` field in `catalog.json` groups the three systemic inflammation models under `inflammation` and the ten HPA and circadian models under `hpa`. Model IDs and folder paths remain independent of those labels. Each study has a separate parameter set and interpretation of its outputs.
+
+The `study_protocols` list in each module and in the root catalog identifies the [available experiments](../protocols/README.md). Both formats are stored in `protocols/<model_id>/<protocol>/`. Use `--protocol <protocol>` with the runner to select that experiment. The named files supply all protocol parameters and events, including studies where only a coefficient changes. Counts in the module interface describe the default. The protocol tables give the corresponding experimental counts.
 
 Each `module.json.outputs[]` entry contains an SBML `id`, its native unit attribute or `not_declared`, and an interpretation note. Output IDs are checked against the SBML model. The original identifiers and initial values are retained in `interface.json`. The `states` list includes species governed by reactions and the states listed in `rate_rule_targets`. Each species is placed in a fixed compartment of size one so that the numerical concentration change equals the sum of its signed reaction rates.
 

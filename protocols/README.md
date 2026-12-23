@@ -1,14 +1,24 @@
 # Study protocols
 
-[All ten models](../README.md#models) · [Figures and tables](../docs/COMPARISONS.md) · [Verification](../docs/VERIFICATION.md) · [Remaining questions and checks](../docs/REMAINING_CHECKS.md)
+[All models](../README.md#models) · [Figures and tables](../docs/COMPARISONS.md) · [Verification](../docs/VERIFICATION.md) · [Remaining questions and checks](../docs/REMAINING_CHECKS.md)
 
-A model describes how the system works. A **protocol** sets the conditions for a particular simulation. The 27 protocols below cover ten papers by Yannis Androulakis and collaborators. Each is available in reaction-based Antimony and SBML Level 3 Version 2.
+A model describes how the system works. A **protocol** sets the conditions for a particular simulation. The 30 protocols below cover 13 papers by Yannis Androulakis and collaborators. Each is available in reaction-based Antimony and SBML Level 3 Version 2.
 
 The choice of protocol follows the biological question. For example, in Rao 2017 an ACTH injection acts directly on the adrenal gland, while a stress pulse first stimulates CRH production. The same individual can be used for both simulations, with the same untreated day as a reference. [The worked example](rao_2017_hpa_variability/README.md#worked-example-for-one-individual) shows the resulting four-hour responses and how to calculate them.
 
 ## Choose a protocol
 
 Select a study for the paired model files or a protocol name for the experiment, control and outcome. The names are also the values accepted by `--protocol`.
+
+### Systemic inflammation
+
+| Study | Protocols | What is compared |
+|---|---|---|
+| [Foteinou 2009 · Indirect response](foteinou_2009_indirect/README.md) | [`half_clearance`](foteinou_2009_indirect/README.md#half_clearance) | Figure 9 compares the reference input with slower clearance in the indirect response model. |
+| [Foteinou 2009 · Corticosteroids](foteinou_2009_corticosteroids/README.md) | [`half_clearance`](foteinou_2009_corticosteroids/README.md#half_clearance) | Figure 3 tests the same change in the NF-κB model without drug. Drug experiments are in the paper replay. |
+| [Yang 2011 · TLR4](yang_2011_tlr4_dual_regulation/README.md) | [`printed_ikk`](yang_2011_tlr4_dual_regulation/README.md#printed_ikk) | IKK self-input as printed in Equation 3 is compared with input from IRAK. |
+
+### HPA and circadian regulation
 
 | Study | Protocols | What is compared |
 |---|---|---|
@@ -27,13 +37,14 @@ Select a study for the paired model files or a protocol name for the experiment,
 
 - **Timing.** Hours are counted from the beginning of each simulation. At hour 4,812, for example, 200 days and 12 hours have elapsed. The clock time is noon. The first 24 hours of many files cover only the settling period.
 - **Control.** The comparison should preserve the same individual or network, starting state and background conditions unless one of them is being tested. Each study page identifies the reference. A named protocol can use a different set of equations or inputs from the default file.
-- **Network size.** A `small_` file allows individual cells and scheduled events to be inspected in a reduced network. Full and reduced versions of the same intervention are counted separately in the 27 protocols. Some protocols, such as `small_restoration`, have only a reduced implementation here.
+- **Network size.** A `small_` file allows individual cells and scheduled events to be inspected in a reduced network. Full and reduced versions of the same intervention are counted separately in the 30 protocols. Some protocols, such as `small_restoration`, have only a reduced implementation here.
 - **Verified hours.** This column gives the duration checked for the exported files. The figure and table analyses may run longer, repeat an intervention at multiple clock times or combine many individuals. Those analyses are linked at the top of each study page.
 
 ### What the outputs mean
 
 | Term | Interpretation |
 |---|---|
+| LPS, P, A and E | The input signal and the pro-inflammatory, anti-inflammatory and energetic states. The [inflammation guide](../docs/INFLAMMATION.md) explains study-specific scaling. |
 | CRH → ACTH → adrenal hormone | Hypothalamic corticotropin-releasing hormone stimulates pituitary adrenocorticotropic hormone, which stimulates adrenal hormone production. |
 | `CORT` and `GC` | `CORT` is the endogenous hormone, for example corticosterone in Rao 2017 and cortisol in Rao 2018. In the drug studies, `GC` tracks the administered glucocorticoid. |
 | Excess area under the curve (ΔAUC) | Exposure over a stated time window in the challenged run minus exposure over the same window in its control. |

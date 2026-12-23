@@ -1,0 +1,1226 @@
+{
+  "n_trials": 19,
+  "maxima": {
+    "formats": 0.0,
+    "dop853": 5.597704871673383e-09,
+    "rk45": 5.4030522006393615e-09,
+    "exact_lps": 4.73214578633474e-10
+  },
+  "checks": {
+    "zero": {
+      "trial": {
+        "initial": 0,
+        "clearance": 6.79,
+        "signal_loss": 0.33,
+        "at": 1000000000.0,
+        "second": 0,
+        "retain": 1
+      },
+      "max_error": {
+        "formats": 0.0,
+        "dop853": 0.0,
+        "rk45": 0.0,
+        "exact_lps": 0.0
+      },
+      "state_24h": {
+        "LPS": 0.0,
+        "mRNA_R": 1.0,
+        "R": 1.0,
+        "LPSR": 0.0,
+        "DRstar": 0.0,
+        "P": 1.0,
+        "A": 1.0,
+        "E": 1.0
+      },
+      "LPSR_max_3_min": 0.0,
+      "LPSR_max_hourly": 0.0,
+      "LPSR_max_3_min_at_h": 0.0,
+      "peak_P_after_last_input": 1.0,
+      "time_of_peak_P_h": 0.0
+    },
+    "dose1": {
+      "trial": {
+        "initial": 1,
+        "clearance": 6.79,
+        "signal_loss": 0.33,
+        "at": 1000000000.0,
+        "second": 0,
+        "retain": 1
+      },
+      "max_error": {
+        "formats": 0.0,
+        "dop853": 1.044764110316266e-10,
+        "rk45": 1.0758854585148867e-10,
+        "exact_lps": 1.0019884921774747e-10
+      },
+      "state_24h": {
+        "LPS": 4.56642567357013e-25,
+        "mRNA_R": 1.0835250187542005,
+        "R": 0.9773753287114264,
+        "LPSR": 1.585633828444459e-21,
+        "DRstar": 0.00023921740662579208,
+        "P": 1.0033362829471184,
+        "A": 1.004125746252359,
+        "E": 1.0034084555632943
+      },
+      "LPSR_max_3_min": 0.2495972516932571,
+      "LPSR_max_hourly": 0.11352980106955662,
+      "LPSR_max_3_min_at_h": 0.3,
+      "peak_P_after_last_input": 7.921958153310272,
+      "time_of_peak_P_h": 2.15
+    },
+    "dose2": {
+      "trial": {
+        "initial": 2,
+        "clearance": 6.79,
+        "signal_loss": 0.33,
+        "at": 1000000000.0,
+        "second": 0,
+        "retain": 1
+      },
+      "max_error": {
+        "formats": 0.0,
+        "dop853": 1.4197656676930897e-10,
+        "rk45": 1.6101124585440003e-10,
+        "exact_lps": 2.0842116921215847e-10
+      },
+      "state_24h": {
+        "LPS": 5.491387179742562e-25,
+        "mRNA_R": 1.1183105140397387,
+        "R": 1.0082117396122041,
+        "LPSR": 1.711113960109496e-21,
+        "DRstar": 0.00034329860907250306,
+        "P": 1.0046928697641073,
+        "A": 1.0060962314213309,
+        "E": 1.004982389732023
+      },
+      "LPSR_max_3_min": 0.34774304138105727,
+      "LPSR_max_hourly": 0.13236737552617686,
+      "LPSR_max_3_min_at_h": 0.25,
+      "peak_P_after_last_input": 10.67549558853435,
+      "time_of_peak_P_h": 2.1
+    },
+    "dose3": {
+      "trial": {
+        "initial": 3,
+        "clearance": 6.79,
+        "signal_loss": 0.33,
+        "at": 1000000000.0,
+        "second": 0,
+        "retain": 1
+      },
+      "max_error": {
+        "formats": 0.0,
+        "dop853": 2.6012172373494446e-10,
+        "rk45": 2.599683733187859e-10,
+        "exact_lps": 3.5308800327982226e-10
+      },
+      "state_24h": {
+        "LPS": 5.889176400182989e-25,
+        "mRNA_R": 1.1645849050687105,
+        "R": 1.0973296627627123,
+        "LPSR": 1.7652676171930677e-21,
+        "DRstar": 0.0005000859749967102,
+        "P": 1.0067140787701738,
+        "A": 1.0092149959562595,
+        "E": 1.0074778602508605
+      },
+      "LPSR_max_3_min": 0.40793487820407065,
+      "LPSR_max_hourly": 0.13880905577758196,
+      "LPSR_max_3_min_at_h": 0.2,
+      "peak_P_after_last_input": 12.701189766565392,
+      "time_of_peak_P_h": 2.15
+    },
+    "dose4": {
+      "trial": {
+        "initial": 4,
+        "clearance": 6.79,
+        "signal_loss": 0.33,
+        "at": 1000000000.0,
+        "second": 0,
+        "retain": 1
+      },
+      "max_error": {
+        "formats": 0.0,
+        "dop853": 5.376159681090485e-09,
+        "rk45": 5.1828091173041704e-09,
+        "exact_lps": 4.655775764916825e-10
+      },
+      "state_24h": {
+        "LPS": 6.156907397739401e-25,
+        "mRNA_R": 119.66009032175414,
+        "R": 29.104743001413624,
+        "LPSR": 4.7406655360961935e-21,
+        "DRstar": 9.081842864695316,
+        "P": 72.54219732900098,
+        "A": 10.47269244810549,
+        "E": 5.4558514757631515
+      },
+      "LPSR_max_3_min": 0.4486450125916504,
+      "LPSR_max_hourly": 0.14162065946202237,
+      "LPSR_max_3_min_at_h": 0.2,
+      "peak_P_after_last_input": 72.54219732900098,
+      "time_of_peak_P_h": 24.0
+    },
+    "half_lps_clearance": {
+      "trial": {
+        "initial": 1,
+        "clearance": 3.395,
+        "signal_loss": 0.33,
+        "at": 1000000000.0,
+        "second": 0,
+        "retain": 1
+      },
+      "max_error": {
+        "formats": 0.0,
+        "dop853": 5.474243175924779e-10,
+        "rk45": 4.6398682839295786e-10,
+        "exact_lps": 8.642042637063696e-11
+      },
+      "state_24h": {
+        "LPS": 0.2455555555561184,
+        "mRNA_R": 127.55104263427923,
+        "R": 3.3923344591251774,
+        "LPSR": 1.2186687357116868,
+        "DRstar": 9.728936352141636,
+        "P": 75.71293223484625,
+        "A": 10.831390638615405,
+        "E": 5.502047107497962
+      },
+      "LPSR_max_3_min": 1.2186687357116868,
+      "LPSR_max_hourly": 1.2186687357116868,
+      "LPSR_max_3_min_at_h": 24.0,
+      "peak_P_after_last_input": 75.71293223484625,
+      "time_of_peak_P_h": 24.0
+    },
+    "half_signal_loss": {
+      "trial": {
+        "initial": 1,
+        "clearance": 6.79,
+        "signal_loss": 0.165,
+        "at": 1000000000.0,
+        "second": 0,
+        "retain": 1
+      },
+      "max_error": {
+        "formats": 0.0,
+        "dop853": 1.0712949881072014e-10,
+        "rk45": 1.0870476872051598e-10,
+        "exact_lps": 1.0026907082405501e-10
+      },
+      "state_24h": {
+        "LPS": 4.580002810438089e-25,
+        "mRNA_R": 1.5273472155564671,
+        "R": 1.342018208132936,
+        "LPSR": 1.678491189284513e-21,
+        "DRstar": 0.013224381696771516,
+        "P": 1.2341418027536533,
+        "A": 1.1289312612807916,
+        "E": 1.1440674082087996
+      },
+      "LPSR_max_3_min": 0.24959728047761023,
+      "LPSR_max_hourly": 0.11353262486113395,
+      "LPSR_max_3_min_at_h": 0.3,
+      "peak_P_after_last_input": 9.790887216925734,
+      "time_of_peak_P_h": 2.45
+    },
+    "rapid": {
+      "trial": {
+        "initial": 0.5,
+        "clearance": 6.79,
+        "signal_loss": 0.33,
+        "at": 4,
+        "second": 1,
+        "retain": 1
+      },
+      "max_error": {
+        "formats": 0.0,
+        "dop853": 8.713423417170777e-11,
+        "rk45": 9.29637640665091e-11,
+        "exact_lps": 1.0577161368985344e-10
+      },
+      "state_24h": {
+        "LPS": 4.340658295390535e-21,
+        "mRNA_R": 1.1387252162785844,
+        "R": 0.8597069284369986,
+        "LPSR": 4.5131459568961735e-18,
+        "DRstar": 0.000554846729693095,
+        "P": 1.0073416547820206,
+        "A": 1.0104666956192105,
+        "E": 1.008440957560046
+      },
+      "LPSR_max_3_min": 0.18178910692862593,
+      "LPSR_max_hourly": 0.08648980642916825,
+      "LPSR_max_3_min_at_h": 4.3,
+      "peak_P_after_last_input": 4.856219783608067,
+      "time_of_peak_P_h": 5.6
+    },
+    "rapid_reset": {
+      "trial": {
+        "initial": 0.5,
+        "clearance": 6.79,
+        "signal_loss": 0.33,
+        "at": 4,
+        "second": 1,
+        "retain": 0
+      },
+      "max_error": {
+        "formats": 0.0,
+        "dop853": 8.713423417170777e-11,
+        "rk45": 9.29637640665091e-11,
+        "exact_lps": 1.0551093332367145e-10
+      },
+      "state_24h": {
+        "LPS": 4.340619404651243e-21,
+        "mRNA_R": 1.1387243442422557,
+        "R": 0.8597082213320963,
+        "LPSR": 4.5131261133208866e-18,
+        "DRstar": 0.0005548426437745787,
+        "P": 1.007341602041444,
+        "A": 1.0104666120982015,
+        "E": 1.0084408903544155
+      },
+      "LPSR_max_3_min": 0.1817865339124467,
+      "LPSR_max_hourly": 0.08648980642916825,
+      "LPSR_max_3_min_at_h": 4.3,
+      "peak_P_after_last_input": 4.856190885304175,
+      "time_of_peak_P_h": 5.6
+    },
+    "rapid_control": {
+      "trial": {
+        "initial": 0,
+        "clearance": 6.79,
+        "signal_loss": 0.33,
+        "at": 4,
+        "second": 1,
+        "retain": 1
+      },
+      "max_error": {
+        "formats": 0.0,
+        "dop853": 1.0196519538776485e-10,
+        "rk45": 1.0444908436190187e-10,
+        "exact_lps": 9.435324743733986e-11
+      },
+      "state_24h": {
+        "LPS": 4.339374125985498e-21,
+        "mRNA_R": 1.186441250282356,
+        "R": 0.9648531929294509,
+        "LPSR": 5.513149407688174e-18,
+        "DRstar": 0.0008954915501347785,
+        "P": 1.0116844136832643,
+        "A": 1.0174988503134121,
+        "E": 1.0140664005750768
+      },
+      "LPSR_max_3_min": 0.24959725169081431,
+      "LPSR_max_hourly": 0.11352980106978473,
+      "LPSR_max_3_min_at_h": 4.3,
+      "peak_P_after_last_input": 7.921958153263358,
+      "time_of_peak_P_h": 6.15
+    },
+    "rapid_control_reset": {
+      "trial": {
+        "initial": 0,
+        "clearance": 6.79,
+        "signal_loss": 0.33,
+        "at": 4,
+        "second": 1,
+        "retain": 0
+      },
+      "max_error": {
+        "formats": 0.0,
+        "dop853": 1.0196519538776485e-10,
+        "rk45": 1.0444908436190187e-10,
+        "exact_lps": 9.435324743733986e-11
+      },
+      "state_24h": {
+        "LPS": 4.339374125985498e-21,
+        "mRNA_R": 1.186441250282356,
+        "R": 0.9648531929294509,
+        "LPSR": 5.513149407688174e-18,
+        "DRstar": 0.0008954915501347785,
+        "P": 1.0116844136832643,
+        "A": 1.0174988503134121,
+        "E": 1.0140664005750768
+      },
+      "LPSR_max_3_min": 0.24959725169081431,
+      "LPSR_max_hourly": 0.11352980106978473,
+      "LPSR_max_3_min_at_h": 4.3,
+      "peak_P_after_last_input": 7.921958153263358,
+      "time_of_peak_P_h": 6.15
+    },
+    "protective": {
+      "trial": {
+        "initial": 1,
+        "clearance": 6.79,
+        "signal_loss": 0.33,
+        "at": 4,
+        "second": 4,
+        "retain": 1
+      },
+      "max_error": {
+        "formats": 0.0,
+        "dop853": 2.309859417528176e-10,
+        "rk45": 2.246784087658561e-10,
+        "exact_lps": 4.237310502475111e-10
+      },
+      "state_24h": {
+        "LPS": 5.809901909229201e-21,
+        "mRNA_R": 1.1722810861555013,
+        "R": 0.8044492418003242,
+        "LPSR": 4.5372356196325894e-18,
+        "DRstar": 0.0006620533893105725,
+        "P": 1.0087594177784664,
+        "A": 1.0126651188985953,
+        "E": 1.010237693213954
+      },
+      "LPSR_max_3_min": 0.2769793411322547,
+      "LPSR_max_hourly": 0.11352980106955662,
+      "LPSR_max_3_min_at_h": 4.2,
+      "peak_P_after_last_input": 5.787710912413283,
+      "time_of_peak_P_h": 5.35
+    },
+    "protective_reset": {
+      "trial": {
+        "initial": 1,
+        "clearance": 6.79,
+        "signal_loss": 0.33,
+        "at": 4,
+        "second": 4,
+        "retain": 0
+      },
+      "max_error": {
+        "formats": 0.0,
+        "dop853": 2.3098917596404257e-10,
+        "rk45": 2.2486130872114926e-10,
+        "exact_lps": 4.2396797184096613e-10
+      },
+      "state_24h": {
+        "LPS": 5.809896101567731e-21,
+        "mRNA_R": 1.1722809427672125,
+        "R": 0.8044494992833456,
+        "LPSR": 4.5372366153879764e-18,
+        "DRstar": 0.0006620527385851796,
+        "P": 1.0087594093103138,
+        "A": 1.0126651053683564,
+        "E": 1.0102376822405843
+      },
+      "LPSR_max_3_min": 0.2769786023186064,
+      "LPSR_max_hourly": 0.11352980106955662,
+      "LPSR_max_3_min_at_h": 4.2,
+      "peak_P_after_last_input": 5.787705874480074,
+      "time_of_peak_P_h": 5.35
+    },
+    "protective_control": {
+      "trial": {
+        "initial": 0,
+        "clearance": 6.79,
+        "signal_loss": 0.33,
+        "at": 4,
+        "second": 4,
+        "retain": 1
+      },
+      "max_error": {
+        "formats": 0.0,
+        "dop853": 5.597704871673383e-09,
+        "rk45": 5.4030522006393615e-09,
+        "exact_lps": 4.73214578633474e-10
+      },
+      "state_24h": {
+        "LPS": 5.828510692175001e-21,
+        "mRNA_R": 114.95746418093985,
+        "R": 21.730452872544586,
+        "LPSR": 1.5453206954260207e-17,
+        "DRstar": 9.057375647957167,
+        "P": 72.43806822684115,
+        "A": 10.457707037726527,
+        "E": 5.4558857062658666
+      },
+      "LPSR_max_3_min": 0.44864501259167583,
+      "LPSR_max_hourly": 0.14162065946203395,
+      "LPSR_max_3_min_at_h": 4.2,
+      "peak_P_after_last_input": 72.43806822684115,
+      "time_of_peak_P_h": 24.0
+    },
+    "protective_control_reset": {
+      "trial": {
+        "initial": 0,
+        "clearance": 6.79,
+        "signal_loss": 0.33,
+        "at": 4,
+        "second": 4,
+        "retain": 0
+      },
+      "max_error": {
+        "formats": 0.0,
+        "dop853": 5.597704871673383e-09,
+        "rk45": 5.4030522006393615e-09,
+        "exact_lps": 4.73214578633474e-10
+      },
+      "state_24h": {
+        "LPS": 5.828510692175001e-21,
+        "mRNA_R": 114.95746418093985,
+        "R": 21.730452872544586,
+        "LPSR": 1.5453206954260207e-17,
+        "DRstar": 9.057375647957167,
+        "P": 72.43806822684115,
+        "A": 10.457707037726527,
+        "E": 5.4558857062658666
+      },
+      "LPSR_max_3_min": 0.44864501259167583,
+      "LPSR_max_hourly": 0.14162065946203395,
+      "LPSR_max_3_min_at_h": 4.2,
+      "peak_P_after_last_input": 72.43806822684115,
+      "time_of_peak_P_h": 24.0
+    },
+    "potentiation": {
+      "trial": {
+        "initial": 1,
+        "clearance": 6.79,
+        "signal_loss": 0.33,
+        "at": 0.5,
+        "second": 2,
+        "retain": 1
+      },
+      "max_error": {
+        "formats": 0.0,
+        "dop853": 8.855793480948182e-10,
+        "rk45": 7.840271069537323e-10,
+        "exact_lps": 3.9693948128416423e-10
+      },
+      "state_24h": {
+        "LPS": 1.77810177872345e-24,
+        "mRNA_R": 119.9395163833995,
+        "R": 29.699284994923996,
+        "LPSR": 1.3409453406282063e-20,
+        "DRstar": 9.082911418365796,
+        "P": 72.5467447553047,
+        "A": 10.473345326810993,
+        "E": 5.455849697872933
+      },
+      "LPSR_max_3_min": 0.35858799792819385,
+      "LPSR_max_hourly": 0.24467633888488038,
+      "LPSR_max_3_min_at_h": 0.65,
+      "peak_P_after_last_input": 72.5467447553047,
+      "time_of_peak_P_h": 24.0
+    },
+    "potentiation_reset": {
+      "trial": {
+        "initial": 1,
+        "clearance": 6.79,
+        "signal_loss": 0.33,
+        "at": 0.5,
+        "second": 2,
+        "retain": 0
+      },
+      "max_error": {
+        "formats": 0.0,
+        "dop853": 5.684356207647478e-10,
+        "rk45": 5.797887160354962e-10,
+        "exact_lps": 4.298259526080983e-10
+      },
+      "state_24h": {
+        "LPS": 1.74946084969252e-24,
+        "mRNA_R": 119.81913574714824,
+        "R": 29.419153344097705,
+        "LPSR": 1.286077649358449e-20,
+        "DRstar": 9.082462382171526,
+        "P": 72.54483352875705,
+        "A": 10.473071017953282,
+        "E": 5.455850451746969
+      },
+      "LPSR_max_3_min": 0.3521351301952062,
+      "LPSR_max_hourly": 0.24185025628371046,
+      "LPSR_max_3_min_at_h": 0.65,
+      "peak_P_after_last_input": 72.54483352875705,
+      "time_of_peak_P_h": 24.0
+    },
+    "potentiation_control": {
+      "trial": {
+        "initial": 0,
+        "clearance": 6.79,
+        "signal_loss": 0.33,
+        "at": 0.5,
+        "second": 2,
+        "retain": 1
+      },
+      "max_error": {
+        "formats": 0.0,
+        "dop853": 1.3772160223828837e-10,
+        "rk45": 1.6351531298554657e-10,
+        "exact_lps": 2.0829660218879553e-10
+      },
+      "state_24h": {
+        "LPS": 1.7255807508564415e-24,
+        "mRNA_R": 1.1309411801702898,
+        "R": 1.0070429087185062,
+        "LPSR": 4.742726234105342e-21,
+        "DRstar": 0.00040488401710577794,
+        "P": 1.0054829552950688,
+        "A": 1.0072900665480684,
+        "E": 1.005930116066768
+      },
+      "LPSR_max_3_min": 0.3477430413816016,
+      "LPSR_max_hourly": 0.2804782920317155,
+      "LPSR_max_3_min_at_h": 0.75,
+      "peak_P_after_last_input": 10.675495588482907,
+      "time_of_peak_P_h": 2.6
+    },
+    "potentiation_control_reset": {
+      "trial": {
+        "initial": 0,
+        "clearance": 6.79,
+        "signal_loss": 0.33,
+        "at": 0.5,
+        "second": 2,
+        "retain": 0
+      },
+      "max_error": {
+        "formats": 0.0,
+        "dop853": 1.3772160223828837e-10,
+        "rk45": 1.6351531298554657e-10,
+        "exact_lps": 2.0829660218879553e-10
+      },
+      "state_24h": {
+        "LPS": 1.7255807508564415e-24,
+        "mRNA_R": 1.1309411801702898,
+        "R": 1.0070429087185062,
+        "LPSR": 4.742726234105342e-21,
+        "DRstar": 0.00040488401710577794,
+        "P": 1.0054829552950688,
+        "A": 1.0072900665480684,
+        "E": 1.005930116066768
+      },
+      "LPSR_max_3_min": 0.3477430413816016,
+      "LPSR_max_hourly": 0.2804782920317155,
+      "LPSR_max_3_min_at_h": 0.75,
+      "peak_P_after_last_input": 10.675495588482907,
+      "time_of_peak_P_h": 2.6
+    }
+  },
+  "lines": {
+    "7": {
+      "counts": {
+        "pass": 7,
+        "insufficient": 1
+      },
+      "traces": {
+        "dose1/LPS": {
+          "n": 23,
+          "rmse": 0.01011868675917521,
+          "max_abs": 0.011904762,
+          "axis_span": 1.0,
+          "status": "pass"
+        },
+        "dose1/R": {
+          "n": 19,
+          "rmse": 0.005088498452781317,
+          "max_abs": 0.0090044012727164,
+          "axis_span": 1.0,
+          "status": "pass"
+        },
+        "dose1/mRNA_R": {
+          "n": 19,
+          "rmse": 0.03468042273412259,
+          "max_abs": 0.1224766765466434,
+          "axis_span": 4.0,
+          "status": "pass"
+        },
+        "dose1/LPSR": {
+          "n": 2,
+          "rmse": 0.008811264795829417,
+          "max_abs": 0.01238071812492203,
+          "axis_span": 0.12,
+          "status": "insufficient"
+        },
+        "dose1/DRstar": {
+          "n": 10,
+          "rmse": 0.0029095132426620457,
+          "max_abs": 0.004274423128191748,
+          "axis_span": 0.4,
+          "status": "pass"
+        },
+        "dose1/P": {
+          "n": 9,
+          "rmse": 0.14981255227146512,
+          "max_abs": 0.41888432474942583,
+          "axis_span": 7.0,
+          "status": "pass"
+        },
+        "dose1/A": {
+          "n": 15,
+          "rmse": 0.019381217343643044,
+          "max_abs": 0.06067392210496769,
+          "axis_span": 1.5,
+          "status": "pass"
+        },
+        "dose1/E": {
+          "n": 13,
+          "rmse": 0.012825114281557692,
+          "max_abs": 0.030826854029411987,
+          "axis_span": 1.0,
+          "status": "pass"
+        }
+      }
+    },
+    "8": {
+      "counts": {
+        "pass": 12,
+        "insufficient": 4
+      },
+      "traces": {
+        "dose1/DRstar": {
+          "n": 14,
+          "rmse": 0.002996187192583248,
+          "max_abs": 0.00504904810001644,
+          "axis_span": 1.0,
+          "status": "pass"
+        },
+        "dose2/DRstar": {
+          "n": 14,
+          "rmse": 0.0042755043481244774,
+          "max_abs": 0.009565611136683083,
+          "axis_span": 1.0,
+          "status": "pass"
+        },
+        "dose3/DRstar": {
+          "n": 14,
+          "rmse": 0.010146311714482223,
+          "max_abs": 0.01727481853469126,
+          "axis_span": 1.0,
+          "status": "pass"
+        },
+        "dose4/DRstar": {
+          "n": 14,
+          "rmse": 0.23663552233912716,
+          "max_abs": 0.4272223047633519,
+          "axis_span": 10.0,
+          "status": "pass"
+        },
+        "dose1/P": {
+          "n": 6,
+          "rmse": 0.20271545657867274,
+          "max_abs": 0.4911438221256965,
+          "axis_span": 16.0,
+          "status": "insufficient"
+        },
+        "dose2/P": {
+          "n": 6,
+          "rmse": 0.2643708116059041,
+          "max_abs": 0.6429913302702648,
+          "axis_span": 16.0,
+          "status": "insufficient"
+        },
+        "dose3/P": {
+          "n": 6,
+          "rmse": 0.36493632926257347,
+          "max_abs": 0.7972936429450552,
+          "axis_span": 16.0,
+          "status": "insufficient"
+        },
+        "dose4/P": {
+          "n": 6,
+          "rmse": 1.3356380118434044,
+          "max_abs": 2.2434815255098517,
+          "axis_span": 80.0,
+          "status": "insufficient"
+        },
+        "dose1/A": {
+          "n": 9,
+          "rmse": 0.017066389881392748,
+          "max_abs": 0.032412744631580725,
+          "axis_span": 2.0,
+          "status": "pass"
+        },
+        "dose2/A": {
+          "n": 9,
+          "rmse": 0.020940246088253966,
+          "max_abs": 0.040437959456006034,
+          "axis_span": 2.0,
+          "status": "pass"
+        },
+        "dose3/A": {
+          "n": 9,
+          "rmse": 0.033243295975438014,
+          "max_abs": 0.06073182323836335,
+          "axis_span": 2.0,
+          "status": "pass"
+        },
+        "dose4/A": {
+          "n": 9,
+          "rmse": 0.12158871460711887,
+          "max_abs": 0.3024559576230743,
+          "axis_span": 20.0,
+          "status": "pass"
+        },
+        "dose1/E": {
+          "n": 28,
+          "rmse": 0.0030250471538831565,
+          "max_abs": 0.005824350943484047,
+          "axis_span": 1.0,
+          "status": "pass"
+        },
+        "dose2/E": {
+          "n": 28,
+          "rmse": 0.0017849926939555766,
+          "max_abs": 0.00393706380075004,
+          "axis_span": 1.0,
+          "status": "pass"
+        },
+        "dose3/E": {
+          "n": 28,
+          "rmse": 0.004946655058957224,
+          "max_abs": 0.008049993874645112,
+          "axis_span": 1.0,
+          "status": "pass"
+        },
+        "dose4/E": {
+          "n": 28,
+          "rmse": 0.011475108902254075,
+          "max_abs": 0.027473447086614144,
+          "axis_span": 1.0,
+          "status": "pass"
+        }
+      }
+    },
+    "9": {
+      "counts": {
+        "fail": 3,
+        "pass": 5
+      },
+      "traces": {
+        "half_lps_clearance/LPS": {
+          "n": 93,
+          "rmse": 0.0912852145565663,
+          "max_abs": 0.09362573144362432,
+          "axis_span": 1.0,
+          "status": "fail"
+        },
+        "half_lps_clearance/mRNA_R": {
+          "n": 94,
+          "rmse": 3.290018810593784,
+          "max_abs": 5.5881684510132885,
+          "axis_span": 150.0,
+          "status": "pass"
+        },
+        "half_lps_clearance/R": {
+          "n": 95,
+          "rmse": 0.5299358258958675,
+          "max_abs": 0.8663720674748014,
+          "axis_span": 3.0,
+          "status": "fail"
+        },
+        "half_lps_clearance/LPSR": {
+          "n": 95,
+          "rmse": 0.05683127522892913,
+          "max_abs": 0.09053945514425626,
+          "axis_span": 1.5,
+          "status": "pass"
+        },
+        "half_lps_clearance/DRstar": {
+          "n": 87,
+          "rmse": 0.2929016838569236,
+          "max_abs": 0.8352763327140966,
+          "axis_span": 10.0,
+          "status": "pass"
+        },
+        "half_lps_clearance/P": {
+          "n": 95,
+          "rmse": 2.7148113103680265,
+          "max_abs": 10.943051156375482,
+          "axis_span": 80.0,
+          "status": "fail"
+        },
+        "half_lps_clearance/A": {
+          "n": 92,
+          "rmse": 0.35685250730993073,
+          "max_abs": 0.9858267000339147,
+          "axis_span": 14.0,
+          "status": "pass"
+        },
+        "half_lps_clearance/E": {
+          "n": 95,
+          "rmse": 0.019531010703931703,
+          "max_abs": 0.06513666289493125,
+          "axis_span": 1.0,
+          "status": "pass"
+        }
+      }
+    },
+    "10": {
+      "counts": {
+        "insufficient": 1,
+        "fail": 6,
+        "pass": 1
+      },
+      "traces": {
+        "half_signal_loss/LPS": {
+          "n": 3,
+          "rmse": 0.0028629245353735933,
+          "max_abs": 0.0037391243269499427,
+          "axis_span": 1.0,
+          "status": "insufficient"
+        },
+        "half_signal_loss/mRNA_R": {
+          "n": 75,
+          "rmse": 174.67566123632952,
+          "max_abs": 289.6295184662504,
+          "axis_span": 300.0,
+          "status": "fail"
+        },
+        "half_signal_loss/R": {
+          "n": 65,
+          "rmse": 23.469575746941537,
+          "max_abs": 48.18573108175079,
+          "axis_span": 60.0,
+          "status": "fail"
+        },
+        "half_signal_loss/LPSR": {
+          "n": 9,
+          "rmse": 0.008994003431800726,
+          "max_abs": 0.014000875325215406,
+          "axis_span": 0.2,
+          "status": "pass"
+        },
+        "half_signal_loss/DRstar": {
+          "n": 80,
+          "rmse": 17.42330408896062,
+          "max_abs": 25.521900904319303,
+          "axis_span": 30.0,
+          "status": "fail"
+        },
+        "half_signal_loss/P": {
+          "n": 94,
+          "rmse": 94.09822593898556,
+          "max_abs": 133.5767702672259,
+          "axis_span": 150.0,
+          "status": "fail"
+        },
+        "half_signal_loss/A": {
+          "n": 95,
+          "rmse": 11.03167779164219,
+          "max_abs": 16.350811431017064,
+          "axis_span": 20.0,
+          "status": "fail"
+        },
+        "half_signal_loss/E": {
+          "n": 95,
+          "rmse": 0.42581353509202213,
+          "max_abs": 0.695949484275365,
+          "axis_span": 1.0,
+          "status": "fail"
+        }
+      }
+    },
+    "11": {
+      "counts": {
+        "pass": 8
+      },
+      "traces": {
+        "rapid/DRstar": {
+          "n": 40,
+          "rmse": 0.005151738539111535,
+          "max_abs": 0.019253220384480213,
+          "axis_span": 0.4,
+          "status": "pass"
+        },
+        "rapid_control/DRstar": {
+          "n": 28,
+          "rmse": 0.0016613680571200605,
+          "max_abs": 0.005551199172592225,
+          "axis_span": 0.4,
+          "status": "pass"
+        },
+        "rapid/P": {
+          "n": 34,
+          "rmse": 0.14701405986196608,
+          "max_abs": 0.5213675254574843,
+          "axis_span": 9.0,
+          "status": "pass"
+        },
+        "rapid_control/P": {
+          "n": 22,
+          "rmse": 0.12104925427087017,
+          "max_abs": 0.34705120473663964,
+          "axis_span": 9.0,
+          "status": "pass"
+        },
+        "rapid/A": {
+          "n": 57,
+          "rmse": 0.012845636689744496,
+          "max_abs": 0.03735097435572743,
+          "axis_span": 1.5,
+          "status": "pass"
+        },
+        "rapid_control/A": {
+          "n": 43,
+          "rmse": 0.007763579944600379,
+          "max_abs": 0.0233371215926228,
+          "axis_span": 1.5,
+          "status": "pass"
+        },
+        "rapid/E": {
+          "n": 66,
+          "rmse": 0.009734888790195318,
+          "max_abs": 0.04117086300957873,
+          "axis_span": 1.0,
+          "status": "pass"
+        },
+        "rapid_control/E": {
+          "n": 51,
+          "rmse": 0.0034602561225858613,
+          "max_abs": 0.009625614884037903,
+          "axis_span": 1.0,
+          "status": "pass"
+        }
+      }
+    },
+    "12": {
+      "counts": {
+        "pass": 8
+      },
+      "traces": {
+        "protective/DRstar": {
+          "n": 55,
+          "rmse": 0.008501100544191415,
+          "max_abs": 0.03389716436448453,
+          "axis_span": 0.4,
+          "status": "pass"
+        },
+        "protective_control/DRstar": {
+          "n": 45,
+          "rmse": 0.20751623099507485,
+          "max_abs": 0.5111735094491889,
+          "axis_span": 10.0,
+          "status": "pass"
+        },
+        "protective/P": {
+          "n": 43,
+          "rmse": 0.13797557892929946,
+          "max_abs": 0.5723970796352296,
+          "axis_span": 9.0,
+          "status": "pass"
+        },
+        "protective_control/P": {
+          "n": 34,
+          "rmse": 0.5371338144812635,
+          "max_abs": 1.4260431661068278,
+          "axis_span": 99.0,
+          "status": "pass"
+        },
+        "protective/A": {
+          "n": 71,
+          "rmse": 0.015877987021721263,
+          "max_abs": 0.060104792424872766,
+          "axis_span": 1.5,
+          "status": "pass"
+        },
+        "protective_control/A": {
+          "n": 60,
+          "rmse": 0.14400832140379236,
+          "max_abs": 0.5892261524692421,
+          "axis_span": 14.0,
+          "status": "pass"
+        },
+        "protective/E": {
+          "n": 69,
+          "rmse": 0.010288410062077553,
+          "max_abs": 0.054613796215773225,
+          "axis_span": 1.0,
+          "status": "pass"
+        },
+        "protective_control/E": {
+          "n": 57,
+          "rmse": 0.006446718105445558,
+          "max_abs": 0.022144722264902467,
+          "axis_span": 1.0,
+          "status": "pass"
+        }
+      }
+    },
+    "13": {
+      "counts": {
+        "pass": 7,
+        "fail": 1
+      },
+      "traces": {
+        "potentiation/DRstar": {
+          "n": 40,
+          "rmse": 0.06234446094768354,
+          "max_abs": 0.1976738652808765,
+          "axis_span": 10.0,
+          "status": "pass"
+        },
+        "potentiation_control/DRstar": {
+          "n": 39,
+          "rmse": 0.008844243109272282,
+          "max_abs": 0.052018785212705365,
+          "axis_span": 0.5,
+          "status": "fail"
+        },
+        "potentiation/P": {
+          "n": 40,
+          "rmse": 0.26565290824964244,
+          "max_abs": 0.9265877514595364,
+          "axis_span": 79.0,
+          "status": "pass"
+        },
+        "potentiation_control/P": {
+          "n": 39,
+          "rmse": 0.22539031814122917,
+          "max_abs": 1.006547047143199,
+          "axis_span": 15.0,
+          "status": "pass"
+        },
+        "potentiation/A": {
+          "n": 62,
+          "rmse": 0.09666468063970518,
+          "max_abs": 0.27041063658798414,
+          "axis_span": 14.0,
+          "status": "pass"
+        },
+        "potentiation_control/A": {
+          "n": 62,
+          "rmse": 0.01625196652758131,
+          "max_abs": 0.06379930314917814,
+          "axis_span": 1.5,
+          "status": "pass"
+        },
+        "potentiation/E": {
+          "n": 81,
+          "rmse": 0.004210278072863424,
+          "max_abs": 0.019567412647266358,
+          "axis_span": 1.0,
+          "status": "pass"
+        },
+        "potentiation_control/E": {
+          "n": 79,
+          "rmse": 0.00806666090001527,
+          "max_abs": 0.04557208054079587,
+          "axis_span": 1.0,
+          "status": "pass"
+        }
+      }
+    }
+  },
+  "alternative_counts": {
+    "dense": {
+      "7": {
+        "pass": 7,
+        "insufficient": 1
+      },
+      "8": {
+        "pass": 12,
+        "insufficient": 4
+      },
+      "9": {
+        "fail": 5,
+        "pass": 3
+      },
+      "10": {
+        "insufficient": 1,
+        "fail": 7
+      },
+      "11": {
+        "pass": 8
+      },
+      "12": {
+        "pass": 8
+      },
+      "13": {
+        "pass": 8
+      }
+    },
+    "direct_energy": {
+      "7": {
+        "pass": 6,
+        "insufficient": 1,
+        "fail": 1
+      },
+      "8": {
+        "pass": 8,
+        "insufficient": 4,
+        "fail": 4
+      },
+      "9": {
+        "fail": 4,
+        "pass": 4
+      },
+      "10": {
+        "insufficient": 1,
+        "fail": 6,
+        "pass": 1
+      },
+      "11": {
+        "pass": 6,
+        "fail": 2
+      },
+      "12": {
+        "pass": 6,
+        "fail": 2
+      },
+      "13": {
+        "pass": 5,
+        "fail": 3
+      }
+    },
+    "reset": {
+      "7": {
+        "pass": 7,
+        "insufficient": 1
+      },
+      "8": {
+        "pass": 12,
+        "insufficient": 4
+      },
+      "9": {
+        "fail": 3,
+        "pass": 5
+      },
+      "10": {
+        "insufficient": 1,
+        "fail": 6,
+        "pass": 1
+      },
+      "11": {
+        "pass": 8
+      },
+      "12": {
+        "pass": 8
+      },
+      "13": {
+        "pass": 7,
+        "fail": 1
+      }
+    }
+  },
+  "table_interpretations": {
+    "literal_basal": {
+      "state_24h": {
+        "LPS": 4.5618498078283955e-25,
+        "mRNA_R": 7880.753480962915,
+        "R": 2743.031783497142,
+        "LPSR": 7.8362014800795415e-19,
+        "DRstar": 9.093811149108063,
+        "P": 72.59313908264379,
+        "A": 10.480003074845994,
+        "E": 5.45583289210368
+      },
+      "peak_P": 216.24543348818426,
+      "peak_DRstar": 14.167723127858226
+    },
+    "cancel_inhibition": {
+      "state_24h": {
+        "LPS": 4.5618498078707665e-25,
+        "mRNA_R": 1.0901510141791455,
+        "R": 0.996320228882908,
+        "LPSR": 1.593739684803581e-21,
+        "DRstar": 0.0002611622315569236,
+        "P": 1.003622684563189,
+        "A": 1.0045345696231003,
+        "E": 1.003734329232765
+      },
+      "peak_P": 8.241664002453618,
+      "peak_DRstar": 0.3466532443008162
+    }
+  }
+}

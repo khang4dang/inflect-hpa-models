@@ -1,0 +1,14 @@
+{
+  "citation": "Yang Q, Calvano SE, Lowry SF, Androulakis IP. A dual negative regulation model of Toll-like receptor 4 signaling for endotoxin preconditioning in human endotoxemia. Math Biosci. 2011;232:151–163.",
+  "source": "https://doi.org/10.1016/j.mbs.2011.05.005",
+  "canonical_scope": "IRAK drives IKK in the default. The printed IKK self-input in Equation 3 is available as a separate protocol.",
+  "representation": "Reaction-based Antimony and SBML Level 3 Version 2",
+  "equations": "MODEL_CARD.md",
+  "verification": "../../docs/inflammation_checks.json",
+  "comparison": "comparison/results.json",
+  "assumptions": "REMAINING_CHECKS.md",
+  "sha256": {
+    "model.ant": "6f5c1a20aad5bace76f25a977d1d2a082559237a44a9cbe9077832df5e67bb45",
+    "model.xml": "889fab0eb502008ab002904cd010989b691fc0fe591fe5ef555daa094713820f"
+  }
+}

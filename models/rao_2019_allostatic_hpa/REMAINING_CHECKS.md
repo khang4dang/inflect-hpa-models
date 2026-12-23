@@ -1,6 +1,6 @@
 # Rao 2019 · Remaining questions and checks
 
-[All ten papers](../../docs/REMAINING_CHECKS.md) · [Model card](MODEL_CARD.md) · [Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/rao_2019_allostatic_hpa/README.md)
+[All papers](../../docs/REMAINING_CHECKS.md) · [Model card](MODEL_CARD.md) · [Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/rao_2019_allostatic_hpa/README.md)
 
 **Similar daily corticosterone rhythms were obtained from many combinations of feedback and adrenal sensitivity. The simulated noon response to an acute stressor increased across chronic stress groups.** The stronger prediction in [Rao and Androulakis](https://doi.org/10.1038/s41598-019-47605-7) concerns the same individual. Greater stress responsiveness is predicted to accompany greater sensitivity to disturbances in the light cycle and faster adjustment to a new schedule. The published recovery patterns have yet to be reproduced.
 

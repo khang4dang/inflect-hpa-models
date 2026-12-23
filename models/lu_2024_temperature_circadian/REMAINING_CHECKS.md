@@ -1,6 +1,6 @@
 # Lu 2024 · Remaining questions and checks
 
-[All ten papers](../../docs/REMAINING_CHECKS.md) · [Model card](MODEL_CARD.md) · [Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/lu_2024_temperature_circadian/README.md)
+[All papers](../../docs/REMAINING_CHECKS.md) · [Model card](MODEL_CARD.md) · [Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/lu_2024_temperature_circadian/README.md)
 
 **The simulations support the central finding that a daily temperature rhythm can align peripheral cell clocks.** They also support the [paper’s](https://doi.org/10.3389/fsysb.2024.1256398) prediction that the same temperature change can improve alignment on one weekly schedule and reduce it on another. The main questions concern which individuals benefit, how long alignment takes, and how closely the model predicts experimental gene timing.
 

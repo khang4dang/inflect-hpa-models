@@ -1,6 +1,6 @@
 # Pierre 2017 · Remaining questions and checks
 
-[All ten papers](../../docs/REMAINING_CHECKS.md) · [Model card](MODEL_CARD.md) · [Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/pierre_2017_hepato_hpa_renal/README.md)
+[All papers](../../docs/REMAINING_CHECKS.md) · [Model card](MODEL_CARD.md) · [Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/pierre_2017_hepato_hpa_renal/README.md)
 
 **Larger winter oscillations were recovered. The claim that one subgroup maintains nearly normal cortisol after loss of a metabolic enzyme was not reproduced.** The distinction matters for the [paper’s proposed link between seasonal rhythms, enzyme activity and susceptibility to inflammation](https://doi.org/10.1177/0748730417729929). A model can reproduce the order of the seasons and still predict a different response when a specific pathway is disrupted.
 

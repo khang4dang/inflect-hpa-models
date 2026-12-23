@@ -18,7 +18,7 @@ from validate_modules import validate_module
 ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT/'protocols'
 LARGE = {'darkness':6407, 'hill9':13411, 'baseline':5507}
-HOURS = {'noon_acth':4824,'noon_stress':4824,'diurnal':2028,'oral':2472,
+HOURS = {'half_clearance':24,'printed_ikk':24,'noon_acth':4824,'noon_stress':4824,'diurnal':2028,'oral':2472,
          'periodic_clearance':2400,'small_restoration':1704,'small_darkness':49,
          'small_hill9':61,'small_baseline':48,'dd_stress':48,'day200':7200}
 DEFAULT = {'scherholz_2020':4800,'lu_2024':6000,'li_2021':2880,'pierre_2017':72}
@@ -30,7 +30,16 @@ SIGNALS = {'small_restoration':['kv'], 'small_darkness':['light'],
 def schedule_test(group, name, y, x):
     t = y['time']
     # Check strictly inside intervals so endpoint conventions cannot change the result.
-    if name in SEASON:
+    if name == 'half_clearance':
+        k = 'k_lps_2' if group.endswith('indirect') else 'k_lps2'
+        assert x[k] == 3.395
+        expected = 1.105 / (4.5 - 3.395*np.exp(-1.105*t))
+        np.testing.assert_allclose(y['LPS'], expected, atol=1e-7, rtol=0)
+    elif name == 'printed_ikk':
+        assert x['drive_IKK'] == 1 and x['drive_IRAK'] == 0
+        assert np.max(y['IRAK']) > 0
+        np.testing.assert_allclose(y['IKK'], 0, atol=1e-12)
+    elif name in SEASON:
         dawn,dusk,n = SEASON[name]
         ix=(t%1==.5)
         hour=t[ix]%24

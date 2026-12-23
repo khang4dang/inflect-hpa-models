@@ -1,4 +1,4 @@
-# Remaining questions and checks across the ten papers
+# Remaining questions and checks across the 13 papers
 
 [Model collection](../README.md) · [Original figures and replications](COMPARISONS.md) · [Equations and sources](PAPER_REVIEW.md) · [Study protocols](../protocols/README.md) · [Numerical verification](VERIFICATION.md)
 
@@ -13,6 +13,14 @@ Three distinctions recur across the studies.
 - **A change to one equation can reverse a prediction.** In Li 2024, increasing hormonal feedback to the brain clock strengthens the simulated clock rhythm under both equations tested. Under active-phase stress, the hormone rhythm grows with the printed equation and shrinks with the alternative at the same tested setting.
 
 ## Paper-by-paper findings
+
+### Systemic inflammation
+
+| Detailed review | What the replication supports | Question most important to the conclusion |
+|---|---|---|
+| [Foteinou 2009 · Indirect response](../models/foteinou_2009_indirect/REMAINING_CHECKS.md) | The group rerun clarifies the baseline, receptor transcript and energy display. The smaller second response is reproduced in Figures 11 and 12. | What sustained the intracellular signal in Figure 10? The reported change in signal loss did not preserve the response in the reconstruction. |
+| [Foteinou 2009 · Corticosteroids](../models/foteinou_2009_corticosteroids/REMAINING_CHECKS.md) | The transient response was recovered more closely than persistent activation. | Does the untreated high-input control remain elevated? It recovered under the tested starting conditions, preventing the proposed treatment effect from being isolated. |
+| [Yang 2011 · TLR4](../models/yang_2011_tlr4_dual_regulation/REMAINING_CHECKS.md) | The IRAK-driven version shows a smaller second response at 24 hours and a larger peak when IRAK-M is removed. | Which Equation 3 input and peak selection were used? The printed self-input leaves IKK inactive. The alternate pathway misses the strong enhancement at short delays. |
 
 ### Hormone regulation, stress and drug timing
 

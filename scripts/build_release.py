@@ -7,6 +7,8 @@ from pathlib import Path
 import re
 import zipfile
 
+from inflammation import CONTRASTS
+
 ROOT = Path(__file__).resolve().parents[1]
 EXCLUDED_PARTS = {".git", ".venv", "venv", "__pycache__", ".pytest_cache", "outputs", "output", "results_local", "build", "dist", "local_inputs", "source_pdfs_private", "logs"}
 ALLOWED_EXTENSIONS = {".ant", ".xml", ".json", ".md", ".py", ".txt"}
@@ -92,8 +94,10 @@ def check_modules():
     if not (ROOT / "LICENSE").is_file():
         raise ValueError("Missing repository LICENSE")
     catalog = json.loads((ROOT / "catalog.json").read_text())
-    if len(catalog["models"]) != 10:
-        raise ValueError("Expected all ten canonical modules")
+    ids = [model["id"] for model in catalog["models"]]
+    if (len(ids) != len(set(ids)) or not set(CONTRASTS).issubset(ids) or
+            set(ids) != {p.parent.name for p in (ROOT/"models").glob("*/model.ant")}):
+        raise ValueError("The model catalog and exported modules differ")
     for model in catalog["models"]:
         folder = ROOT / model["path"]
         module = json.loads((folder / "module.json").read_text())
@@ -117,7 +121,31 @@ def check_modules():
             if sha(folder / name) != record["sha256"][key]:
                 raise ValueError(f"Stale export validation: {record['module']}/{name}")
     balances = json.loads((ROOT / "docs/process_comparison.json").read_text())
-    if {ROOT / entry["path"] for entry in balances["models"]} != set((ROOT / "models").rglob("*.xml")):
+    replays = json.loads((ROOT/"docs/inflammation_replays.json").read_text())
+    if (replays["status"] != "pass" or set(replays["studies"]) != set(CONTRASTS)
+            or replays["script_sha256"] != sha(ROOT/"scripts/check_inflammation_replays.py")):
+        raise ValueError("Refresh the inflammation figure comparisons")
+    for key, record in replays["studies"].items():
+        if record["status"] != "pass" or not record["plots"]:
+            raise ValueError(f"Unverified figures for {key}")
+        for name, expected_hash in record["sha256"].items():
+            if sha(ROOT / name) != expected_hash:
+                raise ValueError(f"Stale replication files for {name}")
+    current = json.loads((ROOT/"docs/inflammation_checks.json").read_text())
+    expected = {f"models/{key}" for key in CONTRASTS}
+    expected.update(f"protocols/{key}/{name}" for key, (name, _) in CONTRASTS.items())
+    if (current["status"] != "pass" or {r["path"] for r in current["cases"]} != expected or
+            current["script_sha256"] != sha(ROOT/"scripts/check_inflammation.py")):
+        raise ValueError("Incomplete or outdated inflammation checks")
+    for row in current["cases"]:
+        if row["status"] != "pass" or set(row["sha256"]) != {"model.ant","model.xml"}:
+            raise ValueError("Invalid inflammation check")
+        for name, digest in row["sha256"].items():
+            if sha(ROOT / row["path"] / name) != digest:
+                raise ValueError(f"Stale inflammation check for {row['path']}")
+    covered = {ROOT / entry["path"] for entry in balances["models"]}
+    covered.update(ROOT/"models"/key/"model.xml" for key in CONTRASTS)
+    if covered != set((ROOT / "models").rglob("*.xml")):
         raise ValueError("Process comparison coverage does not match the packaged exports")
     for result in balances["models"]:
         if not result["reactions"] or sha(ROOT / result["path"]) != result["sha256"]:
@@ -194,7 +222,8 @@ def main():
     check_modules()
     check_study_files()
     paths = collect()
-    manifest = {"schema_version": "1.0", "snapshot_date": json.loads((ROOT / "catalog.json").read_text())["snapshot_date"], "intended_repository": "khang4dang/inflect-hpa-models", "intended_initial_visibility": "public", "remote_publication_status": "not_recorded_by_local_packaging", "model_count": 10, "paired_exports": len([f for f in paths if f.suffix==".ant"]), "scope": "Ten canonical reaction-based Antimony/SBML modules with protocol variants, figure and table comparisons, simulation summaries, reproducibility checks and reviewed synthetic Li2022 fixtures", "files": [{"path": p.relative_to(ROOT).as_posix(), "bytes": p.stat().st_size, "sha256": sha(p)} for p in paths]}
+    catalog = json.loads((ROOT / "catalog.json").read_text())
+    manifest = {"schema_version": "1.0", "snapshot_date": catalog["snapshot_date"], "intended_repository": "khang4dang/inflect-hpa-models", "model_count": len(catalog["models"]), "paired_exports": len([f for f in paths if f.suffix==".ant"]), "scope": "Systemic inflammation, HPA and circadian models in reaction-based Antimony and SBML with protocol variants, figure and table comparisons, simulation summaries, reproducibility checks and reviewed synthetic Li2022 fixtures", "files": [{"path": p.relative_to(ROOT).as_posix(), "bytes": p.stat().st_size, "sha256": sha(p)} for p in paths]}
     manifest_path = ROOT / "release_manifest.json"
     manifest_path.write_text(json.dumps(manifest, indent=2) + "\n")
     destination.parent.mkdir(parents=True, exist_ok=True)
@@ -209,7 +238,7 @@ def main():
             data = archive.read("inflect-hpa-models/" + record["path"])
             if hashlib.sha256(data).hexdigest() != record["sha256"]:
                 raise ValueError(f"Archive hash mismatch: {record['path']}")
-    receipt = {"archive": str(destination), "bytes": destination.stat().st_size, "sha256": sha(destination), "files": len(paths) + 1, "models": 10, "zip_crc_and_all_file_hashes": "pass"}
+    receipt = {"archive": str(destination), "bytes": destination.stat().st_size, "sha256": sha(destination), "files": len(paths) + 1, "models": manifest["model_count"], "zip_crc_and_all_file_hashes": "pass"}
     print(json.dumps(receipt, indent=2))
 
 

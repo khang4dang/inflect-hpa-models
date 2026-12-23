@@ -1,6 +1,6 @@
 # Rao 2017 · Remaining questions and checks
 
-[All ten papers](../../docs/REMAINING_CHECKS.md) · [Model card](MODEL_CARD.md) · [Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/rao_2017_hpa_variability/README.md)
+[All papers](../../docs/REMAINING_CHECKS.md) · [Model card](MODEL_CARD.md) · [Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/rao_2017_hpa_variability/README.md)
 
 **The main pattern is reproducible. The prediction about which individuals are most sensitive depends on how the population is constructed.** In the [rat HPA study by Rao and Androulakis](https://pmc.ncbi.nlm.nih.gov/articles/PMC5695828/), several combinations of feedback and adrenal sensitivity can produce a similar daily corticosterone rhythm. When sustained stimulation is increased, a smaller surface of combinations maintains the target rhythm. The mean response to a new stressor also rises. Both trends were recovered. One important difference emerged when adrenal sensitivity was compared with the stress response **within** each female group.
 

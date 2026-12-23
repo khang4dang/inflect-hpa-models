@@ -1,18 +1,18 @@
-# Verification of the HPA model collection
+# Verification of the mechanistic models
 
-**21 December 2026** · [Study protocols](../protocols/README.md) · [Figure and table comparisons](COMPARISONS.md) · [Equation review](PAPER_REVIEW.md) · [Remaining questions and checks](REMAINING_CHECKS.md)
+**22 December 2026** · [Study protocols](../protocols/README.md) · [Figure and table comparisons](COMPARISONS.md) · [Equation review](PAPER_REVIEW.md) · [Remaining questions and checks](REMAINING_CHECKS.md)
 
 ## Files checked
 
-The collection contains 152 Antimony/SBML pairs. All 10 default modules were retained so the earlier results can be rerun. The archived protocols, published equations and sensitivity tests are identified separately. The 27 study protocols include eight pairs previously stored under `docs/`. Each is counted once.
+The collection contains 158 Antimony/SBML pairs. The 13 defaults and 114 earlier variants are checked together. One small-network example and 30 study protocols have separate reports.
 
 | Export group | Pairs | Checks |
 |---|---:|---|
-| [Defaults and earlier variants](validation_report.json) | 124 | Antimony compilation, SBML internal consistency, comparison of participants, modifiers, initial conditions, kinetic laws, rules and events |
+| [Defaults and earlier variants](validation_report.json) | 127 | Antimony compilation, SBML internal consistency, comparison of participants, modifiers, initial conditions, kinetic laws, rules and events |
 | [Li 2022 example](example_check.json) | 1 | Paired export checks and [numerical fixtures](../models/li_2022_scn_hpa/validation.json) |
-| [Study protocols](study_protocols.json) | 27 | Paired export checks, 24 direct trajectory comparisons and three full-network comparisons |
+| [Study protocols](study_protocols.json) | 30 | Paired export checks, 27 direct trajectory comparisons and three full-network comparisons |
 
-All 152 pairs contain named reactions. Two of the 27 study protocols use one rate rule for integrated cortisol exposure. Three use two rate rules for the Lu temperature signals. All other study protocols use zero rate rules. The model-specific files preserve the numerical scales used by the source studies. The export check covers the internal consistency of SBML. A separate dimensional check on the weekly Lu models reports 25 unit warnings per file for numerical literals.
+All 158 pairs contain named reactions. Two of the 30 study protocols use one rate rule for integrated cortisol exposure. Three use two rate rules for the Lu temperature signals. All other study protocols use zero rate rules. The model-specific files preserve the numerical scales used by the source studies. The export check covers the internal consistency of SBML. A separate dimensional check on the weekly Lu models reports 25 unit warnings per file for numerical literals.
 
 ## Numerical results
 
@@ -20,10 +20,11 @@ The scaled error is the absolute difference divided by one plus the absolute ref
 
 | Test | Coverage | Result |
 |---|---|---|
+| [Systemic inflammation](inflammation_checks.json) | 6 pairs, 4 rate checks per state and 481 sampled times over 24 hours | Both formats gave identical trajectories. The largest scaled difference against DOP853 was 2.65 × 10⁻⁷. |
 | [Independent equation checks](PAPER_REVIEW.md#numerical-evidence) | 46,275 rate comparisons across the original 125 files | Passed |
 | [Original balances](process_comparison.json) | 135,212 comparisons | Maximum scaled difference 1.52 × 10⁻¹⁵ |
 | [Extended trajectories](protocol_checks.json) | 126 scenarios across 120 exports | Both formats agreed exactly. Maximum scaled difference against reference 2.44 × 10⁻⁸ |
-| [New study trajectories](study_protocols.json) | 24 protocols in RoadRunner | All sampled states agreed exactly between formats. The corresponding command-line runs also gave identical CSV output. |
+| [New study trajectories](study_protocols.json) | 27 protocols in RoadRunner | All sampled states agreed exactly between formats. The corresponding command-line runs also gave identical CSV output. |
 | [Li 2022 darkness](../protocols/li_2022_scn_hpa/checks.json) | 6,407 states over 49 h | Maximum scaled difference 7.92 × 10⁻¹⁵ or less |
 | [Li 2023 exponent 9](../protocols/li_2023_scn_hpa_periphery/checks.json) | 13,411 states over 61 h | Maximum scaled difference 6.68 × 10⁻¹³ or less |
 | [Li 2024 nominal feedback](../protocols/li_2024_gcn2_hpa/checks.json) | 5,507 states over 48 h | Maximum scaled difference 1.01 × 10⁻⁹ or less |
@@ -35,6 +36,14 @@ For the full networks, the exported SBML kinetic laws and stoichiometry were int
 The [original Li 2022 network](../models/li_2022_scn_hpa/comparison/full.json), [Li 2023 precursor](../models/li_2023_scn_hpa_periphery/comparison/full.json) and [both Li 2024 intervention networks](../models/li_2024_gcn2_hpa/comparison/full.json) were also rerun. Their numerical reports were unchanged.
 
 ## Study findings
+
+### Systemic inflammation
+
+[Independent balances](../scripts/check_inflammation.py) were evaluated at the initial state and three seeded test states in each format. The nominal and comparison models therefore cover 384 state derivatives per format. The largest scaled rate error was 6.40 × 10⁻¹⁴ or less. The trajectory limit was 10⁻⁶ against DOP853 and 10⁻⁷ between formats. The autonomous input was also compared with its analytical solution.
+
+The paper simulations covered [19 indirect-response cases](../models/foteinou_2009_indirect/comparison/results.json), [28 corticosteroid cases](../models/foteinou_2009_corticosteroids/comparison/results.json) and [59 distinct Yang runs](../models/yang_2011_tlr4_dual_regulation/comparison/results.json). A [separate three-case test](../models/foteinou_2009_corticosteroids/comparison/baseline.json) examined whether a unit resting state could explain the corticosteroid study’s untreated control. The [plot checks](inflammation_replays.json) compare all 27 regenerated plots and five numerical reports with the packaged files byte for byte. [Figure comparisons](COMPARISONS.md#systemic-inflammation) evaluate whether the simulations recover the published results.
+
+### HPA and circadian regulation
 
 - [Rao 2017](../models/rao_2017_hpa_variability/MODEL_CARD.md) includes six examples, the 37,372 population records, 2,366 cases in the separate female response cohorts and 100 untreated individual profiles. The sampling and surface calculations were rerun.
 - [Rao 2018](../protocols/rao_2018_chronopharmacology/README.md) includes the recovered CRH pulse, the untreated day before fast oral dosing and the [24 hours after one midnight injection](../protocols/rao_2018_chronopharmacology/diurnal/figure6.py). The first oral dose is at hour 2,424 plus the clock hour.
@@ -52,6 +61,8 @@ The [original Li 2022 network](../models/li_2022_scn_hpa/comparison/full.json), 
 Run the [default verification commands](../README.md#verification) and the [study-specific source checks](PAPER_REVIEW.md#reproduce-the-checks). From the repository root, the following commands verify the study protocols and figure inventory. The network scripts use NumPy and SciPy. Full Antimony compilation and SBML comparison can take several minutes.
 
 ```sh
+python scripts/check_inflammation.py
+python scripts/check_inflammation_replays.py
 python scripts/check_study_protocols.py
 python scripts/check_comparisons.py
 python protocols/li_2022_scn_hpa/check.py

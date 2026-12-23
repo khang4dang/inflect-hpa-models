@@ -1,9 +1,10 @@
 {
   "schema_version": "1.0",
-  "snapshot_date": "2026-12-21",
+  "snapshot_date": "2026-12-22",
   "models": [
     {
       "id": "rao_2017_hpa_variability",
+      "collection": "hpa",
       "name": "Rao2017",
       "path": "models/rao_2017_hpa_variability",
       "module": "models/rao_2017_hpa_variability/module.json",
@@ -23,6 +24,7 @@
     },
     {
       "id": "rao_2018_chronopharmacology",
+      "collection": "hpa",
       "name": "Rao2018",
       "path": "models/rao_2018_chronopharmacology",
       "module": "models/rao_2018_chronopharmacology/module.json",
@@ -42,6 +44,7 @@
     },
     {
       "id": "rao_2019_allostatic_hpa",
+      "collection": "hpa",
       "name": "Rao2019",
       "path": "models/rao_2019_allostatic_hpa",
       "module": "models/rao_2019_allostatic_hpa/module.json",
@@ -60,6 +63,7 @@
     },
     {
       "id": "scherholz_2020_sex_chronopharm",
+      "collection": "hpa",
       "name": "Scherholz2020",
       "path": "models/scherholz_2020_sex_chronopharm",
       "module": "models/scherholz_2020_sex_chronopharm/module.json",
@@ -80,6 +84,7 @@
     },
     {
       "id": "pierre_2017_hepato_hpa_renal",
+      "collection": "hpa",
       "name": "Pierre2017",
       "path": "models/pierre_2017_hepato_hpa_renal",
       "module": "models/pierre_2017_hepato_hpa_renal/module.json",
@@ -101,6 +106,7 @@
     },
     {
       "id": "li_2021_scn_hpa",
+      "collection": "hpa",
       "name": "Li2021",
       "path": "models/li_2021_scn_hpa",
       "module": "models/li_2021_scn_hpa/module.json",
@@ -122,6 +128,7 @@
     },
     {
       "id": "li_2022_scn_hpa",
+      "collection": "hpa",
       "name": "Li2022",
       "path": "models/li_2022_scn_hpa",
       "module": "models/li_2022_scn_hpa/module.json",
@@ -141,6 +148,7 @@
     },
     {
       "id": "li_2023_scn_hpa_periphery",
+      "collection": "hpa",
       "name": "Li2023",
       "path": "models/li_2023_scn_hpa_periphery",
       "module": "models/li_2023_scn_hpa_periphery/module.json",
@@ -161,6 +169,7 @@
     },
     {
       "id": "lu_2024_temperature_circadian",
+      "collection": "hpa",
       "name": "Lu2024",
       "path": "models/lu_2024_temperature_circadian",
       "module": "models/lu_2024_temperature_circadian/module.json",
@@ -181,6 +190,7 @@
     },
     {
       "id": "li_2024_gcn2_hpa",
+      "collection": "hpa",
       "name": "Li2024",
       "path": "models/li_2024_gcn2_hpa",
       "module": "models/li_2024_gcn2_hpa/module.json",
@@ -198,6 +208,63 @@
         "small_baseline"
       ],
       "comparison": "models/li_2024_gcn2_hpa/COMPARISON.md"
+    },
+    {
+      "id": "foteinou_2009_indirect",
+      "collection": "inflammation",
+      "name": "Foteinou2009Indirect",
+      "path": "models/foteinou_2009_indirect",
+      "module": "models/foteinou_2009_indirect/module.json",
+      "states": 8,
+      "reactions": 19,
+      "rate_rules": 0,
+      "formats": [
+        "Antimony",
+        "SBML"
+      ],
+      "scope": "Figure 7 using the unit steady state and reciprocal display of the energetic response supported by a later group implementation.",
+      "study_protocols": [
+        "half_clearance"
+      ],
+      "comparison": "models/foteinou_2009_indirect/COMPARISON.md"
+    },
+    {
+      "id": "foteinou_2009_corticosteroids",
+      "collection": "inflammation",
+      "name": "Foteinou2009Corticosteroids",
+      "path": "models/foteinou_2009_corticosteroids",
+      "module": "models/foteinou_2009_corticosteroids/module.json",
+      "states": 15,
+      "reactions": 34,
+      "rate_rules": 0,
+      "formats": [
+        "Antimony",
+        "SBML"
+      ],
+      "scope": "Figure 2 without corticosteroid. The paired protocol changes only clearance, as in Figure 3. The figure scripts implement the drug schedules.",
+      "study_protocols": [
+        "half_clearance"
+      ],
+      "comparison": "models/foteinou_2009_corticosteroids/COMPARISON.md"
+    },
+    {
+      "id": "yang_2011_tlr4_dual_regulation",
+      "collection": "inflammation",
+      "name": "Yang2011TLR4",
+      "path": "models/yang_2011_tlr4_dual_regulation",
+      "module": "models/yang_2011_tlr4_dual_regulation/module.json",
+      "states": 25,
+      "reactions": 55,
+      "rate_rules": 0,
+      "formats": [
+        "Antimony",
+        "SBML"
+      ],
+      "scope": "IRAK drives IKK in the default. The printed IKK self-input in Equation 3 is available as a separate protocol.",
+      "study_protocols": [
+        "printed_ikk"
+      ],
+      "comparison": "models/yang_2011_tlr4_dual_regulation/COMPARISON.md"
     }
   ]
 }

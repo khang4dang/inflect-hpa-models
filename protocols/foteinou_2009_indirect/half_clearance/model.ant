@@ -1,0 +1,79 @@
+// foteinou_2009_indirect study contrast: half_clearance. See ../README.md. Time in hours.
+model foteinou_2009_indirect()
+  unit hour = 3600 second;
+  unit time_unit = hour;
+  unit per_hour = 1 / 3600 second;
+  unit substance = dimensionless;
+  unit extent = dimensionless;
+  unit volume = dimensionless;
+  compartment host = 1;
+  host has dimensionless;
+  species LPS in host, mRNA_R in host, R in host, LPSR in host;
+  species DRstar in host, P in host, A in host, E in host;
+
+  LPS = 1;
+  mRNA_R = 1;
+  R = 1;
+  LPSR = 0;
+  DRstar = 0;
+  P = 1;
+  A = 1;
+  E = 1;
+
+  k_lps_1 = 4.5;
+  k_lps_2 = 3.395;
+  k_syn = 0.02;      k1 = 3;          k2 = 0.04;
+  k3 = 2;            k4 = 0.33;       kc = 3;
+  K_out_mRNA_R = 0.2114; K_mRNA_DRstar = 13.467;
+  K_in_P = 0.0927; K_in_A = 0.2557; K_in_E = 0.0503;
+  K_P_DRstar = 15.717; K_P_E = 25.191;
+  K_A_P = 0.0222; K_A_E = 2.2906; K_E_P = 3.6441;
+  const one = 1; one has dimensionless;
+
+  // Constraints maintain unit transcript and response baselines without LPS.
+  K_out_P := K_in_P*(one+K_P_E);
+  K_out_A := K_in_A*(one+K_A_P)*(one+K_A_E);
+  K_out_E := K_in_E*(one+K_E_P);
+  k_lps_1 has per_hour; k_lps_2 has per_hour;
+  k_syn has per_hour; k1 has per_hour; k2 has per_hour;
+  k3 has per_hour; k4 has per_hour; kc has per_hour;
+  K_out_mRNA_R has per_hour;
+  K_in_P has per_hour; K_out_P has per_hour;
+  K_in_A has per_hour; K_out_A has per_hour;
+  K_in_E has per_hour; K_out_E has per_hour;
+  K_mRNA_DRstar has dimensionless; K_P_DRstar has dimensionless;
+  K_P_E has dimensionless; K_A_P has dimensionless;
+  K_A_E has dimensionless; K_E_P has dimensionless;
+
+  // (a) The logistic contribution is separated into nonnegative fluxes.
+  LPS_linear_input: => LPS; k_lps_1*LPS;
+  LPS_density_loss: LPS => ; k_lps_1*LPS^2;
+  LPS_clearance: LPS => ; k_lps_2*LPS;
+
+  // (b)–(d) Binding affects free receptor but leaves the LPS balance unchanged.
+  receptor_translation: => R; k_syn*mRNA_R;
+  receptor_loss: R => ; k_syn*R;
+  receptor_binding: R => LPSR; k1*LPS*R;
+  receptor_dissociation: LPSR => R; k2*LPSR;
+  receptor_transcription: => mRNA_R; K_out_mRNA_R*(one+K_mRNA_DRstar*DRstar);
+  receptor_transcript_loss: mRNA_R => ; K_out_mRNA_R*mRNA_R;
+  complex_turnover: LPSR => ; k3*LPSR;
+
+  // (e) A modulates signal production but does not change complex loss.
+  signal_activation: => DRstar; k3*LPSR/A;
+  signal_feedback: => DRstar; kc*DRstar^5/(one+DRstar^5);
+  signal_decay: DRstar => ; k4*DRstar;
+
+  // (f)–(m) Transcriptional responses. E is retained on the dynamic state scale.
+  pro_response: => P; K_in_P*(one+K_P_DRstar*DRstar)*(one+K_P_E*E)/A;
+  pro_turnover: P => ; K_out_P*P;
+  anti_response: => A; K_in_A*(one+K_A_P*P)*(one+K_A_E*E);
+  anti_turnover: A => ; K_out_A*A;
+  energy_response: => E; K_in_E*(one+K_E_P*P)/A;
+  energy_turnover: E => ; K_out_E*E;
+
+  // Optional second model input for Figures 11–13. Disabled in Figure 7.
+  repeat_at = 1e9; repeat_input = 0; retain_LPS = 1;
+  repeat_at has hour; repeat_input has dimensionless; retain_LPS has dimensionless;
+  second_input: at(time >= repeat_at): LPS=retain_LPS*LPS+repeat_input;
+end

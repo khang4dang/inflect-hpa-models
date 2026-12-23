@@ -1,6 +1,6 @@
 # Li 2022 · Remaining questions and checks
 
-[All ten papers](../../docs/REMAINING_CHECKS.md) · [Model card](MODEL_CARD.md) · [Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/li_2022_scn_hpa/README.md)
+[All papers](../../docs/REMAINING_CHECKS.md) · [Model card](MODEL_CARD.md) · [Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/li_2022_scn_hpa/README.md)
 
 **The seasonal simulations support stronger synchronization and larger corticosterone (CORT) rhythms under shorter days.** In the [replication data](comparison/simulated.json), increasing daylight from 8 to 16 h reduced shell synchrony from 0.849 to 0.444 and CORT amplitude from 0.214 to 0.102 in model units. Two mechanistic claims in [Li and Androulakis (2022)](https://doi.org/10.3389/fendo.2022.960351) remain sensitive to the implementation. These concern how competing signals regulate the shell and whether changing connections during a run improves synchrony.
 

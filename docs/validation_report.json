@@ -1,10 +1,10 @@
 {
   "check": "antimony_sbml_export_consistency",
-  "checked_at_utc": "2026-12-21T05:43:34.341009+00:00",
+  "checked_at_utc": "2026-12-23T04:21:00.709281+00:00",
   "status": "pass",
-  "passed": 124,
-  "total": 124,
-  "canonical_modules": 10,
+  "passed": 127,
+  "total": 127,
+  "canonical_modules": 13,
   "variants_checked": 114,
   "versions": {
     "antimony": "3.3.0",
@@ -24,6 +24,77 @@
     "absolute": 1e-14
   },
   "modules": [
+    {
+      "module": "foteinou_2009_corticosteroids",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "c33f776a161cf7fbe76b680719b348eabf0c56f7d93ac2835a25b1229753b2b3",
+        "sbml": "66e273863de82d02c6e87ab334aaedc2cb90009811361e18f0c9931f8ddc59fe"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "foteinou2009_corticosteroids",
+      "counts": {
+        "species": 15,
+        "parameters": 52,
+        "rules": 3,
+        "events": 0,
+        "reactions": 34
+      },
+      "metadata_outputs_checked": [
+        "LPS",
+        "R",
+        "LPSR",
+        "mRNA_R",
+        "IKK",
+        "NFkBn",
+        "mRNA_IkBa",
+        "IkBa",
+        "P",
+        "A",
+        "E",
+        "Rm",
+        "GR",
+        "DR",
+        "DRN"
+      ]
+    },
+    {
+      "module": "foteinou_2009_indirect",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "231ebf4b39224ae59e8e71ab0ecee64483e92ac41bb042390ab68e14c4aaed27",
+        "sbml": "67882bd3843425975dbb85ce1dd3a6785362489dbb6b25f3308a4b8f953804a2"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "foteinou_2009_indirect",
+      "counts": {
+        "species": 8,
+        "parameters": 25,
+        "rules": 3,
+        "events": 1,
+        "reactions": 19
+      },
+      "metadata_outputs_checked": [
+        "LPS",
+        "mRNA_R",
+        "R",
+        "LPSR",
+        "DRstar",
+        "P",
+        "A",
+        "E"
+      ]
+    },
     {
       "module": "li_2021_scn_hpa",
       "status": "pass",
@@ -2818,6 +2889,55 @@
         "events": 2,
         "reactions": 23
       }
+    },
+    {
+      "module": "yang_2011_tlr4_dual_regulation",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "6f5c1a20aad5bace76f25a977d1d2a082559237a44a9cbe9077832df5e67bb45",
+        "sbml": "889fab0eb502008ab002904cd010989b691fc0fe591fe5ef555daa094713820f"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "yang_2011_tlr4_dual_regulation",
+      "counts": {
+        "species": 25,
+        "parameters": 71,
+        "rules": 0,
+        "events": 1,
+        "reactions": 55
+      },
+      "metadata_outputs_checked": [
+        "LPS",
+        "R",
+        "LPSR",
+        "mRNA_R",
+        "IKK",
+        "NFkBn",
+        "mRNA_IkBa",
+        "IkBa",
+        "P",
+        "A",
+        "E",
+        "F",
+        "Rm",
+        "RF",
+        "FR",
+        "FR_N",
+        "EPI",
+        "REPI",
+        "EPIR",
+        "cAMP",
+        "IRAK",
+        "mRNA_IRAKM",
+        "IRAKM",
+        "PI3K",
+        "Akt"
+      ]
     }
   ]
 }

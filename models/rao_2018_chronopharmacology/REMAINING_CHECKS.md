@@ -1,6 +1,6 @@
 # Rao 2018 · Remaining questions and checks
 
-[All ten papers](../../docs/REMAINING_CHECKS.md) · [Model card](MODEL_CARD.md) · [Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/rao_2018_chronopharmacology/README.md)
+[All papers](../../docs/REMAINING_CHECKS.md) · [Model card](MODEL_CARD.md) · [Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/rao_2018_chronopharmacology/README.md)
 
 **At midnight, a single injection reduced the daily cortisol range by 19.72%. Repeated daily injections at midnight increased it by 12.16%.** Both results agree with the original Figure 6 values. This reversal supports the conclusion of [Rao and colleagues](https://doi.org/10.1080/07420528.2018.1498098) that the first response can be misleading about long-term treatment. The clock labels for the rest of the single-dose curve and the effects of a hormone challenge during treatment still need to be resolved.
 

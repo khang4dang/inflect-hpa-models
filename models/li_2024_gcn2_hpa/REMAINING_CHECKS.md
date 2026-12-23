@@ -1,6 +1,6 @@
 # Li 2024 · Remaining questions and checks
 
-[All ten papers](../../docs/REMAINING_CHECKS.md) · [Model card](MODEL_CARD.md) · [Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/li_2024_gcn2_hpa/README.md)
+[All papers](../../docs/REMAINING_CHECKS.md) · [Model card](MODEL_CARD.md) · [Figures and tables](COMPARISON.md) · [Study protocols](../../protocols/li_2024_gcn2_hpa/README.md)
 
 **The direction of the hormonal response remains the most important question.** The [paper](https://doi.org/10.1152/physiolgenomics.00030.2024) predicts that stronger hormonal feedback to the brain during active-phase stress makes the daily brain clock rhythm larger and the circulating hormone rhythm smaller. The first prediction held across two versions of the clock equation. In the paired active-phase test below, the second prediction reversed when the equation was implemented as printed in the supplement.
 

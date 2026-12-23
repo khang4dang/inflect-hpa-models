@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "id": "foteinou_2009_indirect",
+  "short_name": "Foteinou2009Indirect",
+  "collection": "inflammation",
+  "title": "Modeling endotoxin-induced systemic inflammation using an indirect response approach",
+  "publication_year": 2009,
+  "citation": "Foteinou PT, Calvano SE, Lowry SF, Androulakis IP. Modeling endotoxin-induced systemic inflammation using an indirect response approach. Math Biosci. 2009;217:27–42.",
+  "doi": "10.1016/j.mbs.2008.09.003",
+  "pmid": "18840451",
+  "pmcid": "PMC3045970",
+  "publication_url": "https://doi.org/10.1016/j.mbs.2008.09.003",
+  "snapshot_date": "2026-12-22",
+  "scientific_evidence_review_date": "2026-12-22",
+  "model_identity": "Indirect response model with a delayed intracellular signal and coupled pro-inflammatory, anti-inflammatory and energetic responses.",
+  "implementation_scope": "Figure 7 using the unit steady state and reciprocal display of the energetic response supported by a later group implementation.",
+  "canonical_files": {
+    "antimony": "model.ant",
+    "sbml": "model.xml",
+    "interface": "interface.json",
+    "module": "module.json"
+  },
+  "formats": [
+    "Antimony",
+    "SBML"
+  ],
+  "scientific_status": "The repeated-input comparisons recover response attenuation and amplification in separate schedules. The persistent-response regimes differ from Figures 9 and 10.",
+  "complete_paper_replication": false,
+  "independent_biological_validation": false,
+  "clinical_validation": false,
+  "direct_clinical_outcome_output": false,
+  "packaging_validation": "Format, rate and trajectory checks in docs/validation_report.json and docs/inflammation_checks.json.",
+  "units": {
+    "time": "hour",
+    "physical_mapping": "Normalized signals. E is integrated directly. The later group comparison plots 1/E.",
+    "sbml_declared_time_units": "hour"
+  },
+  "initial_conditions": "All three response indices, receptor and transcript start at one. The receptor complex and intracellular signal start at zero.",
+  "inputs": [
+    "Initial normalized LPS signal",
+    "half_clearance"
+  ],
+  "outputs": [
+    "LPS",
+    "mRNA_R",
+    "R",
+    "LPSR",
+    "DRstar",
+    "P",
+    "A",
+    "E"
+  ],
+  "output_meanings": {
+    "LPS": "Normalized input signal",
+    "mRNA_R": "Receptor transcript",
+    "R": "Free surface receptor",
+    "LPSR": "Signal–receptor complex",
+    "DRstar": "Activated intracellular signal",
+    "P": "Pro-inflammatory response index",
+    "A": "Anti-inflammatory response index",
+    "E": "Energetic response state"
+  },
+  "limitations": [
+    "Table 2, its parameter labels and their use in a later group rerun differ. See REMAINING_CHECKS.md."
+  ],
+  "license": "Apache-2.0 for original repository implementations. Source articles and their figures retain their own terms.",
+  "provenance": "provenance.json",
+  "canonical_protocol": "Figure 7 using the unit steady state and reciprocal display of the energetic response supported by a later group implementation.",
+  "representation": "Named reactions",
+  "paper_review": "COMPARISON.md"
+}

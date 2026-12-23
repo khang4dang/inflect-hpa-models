@@ -1,10 +1,15 @@
-# INFLECT HPA models
+# INFLECT mechanistic models
 
-Ten HPA-related models from papers by Yannis Androulakis and collaborators are provided as individual modules in Antimony and SBML Level 3 Version 2. Each module pairs a reaction network with its initial conditions, event schedules, and source references.
+Thirteen papers by Ioannis P. (Yannis) Androulakis and collaborators are represented in reaction-based Antimony and SBML Level 3 Version 2. Each model can be run separately. The model cards link the equations, inputs and controls to the paper's figures and tables.
 
-**[Guide to all 27 study protocols](protocols/README.md) · [Original figures and replication results](docs/COMPARISONS.md) · [Verification report](docs/VERIFICATION.md)**
+| Collection | Papers | Where to start |
+|---|---:|---|
+| [Systemic inflammation](#systemic-inflammation) | 3 | [Compare the indirect response, NF-κB and TLR4 models](docs/INFLAMMATION.md) |
+| [HPA and circadian regulation](#hpa-and-circadian-regulation) | 10 | [Explore endocrine rhythms, stress, drug timing and biological clocks](#hpa-and-circadian-regulation) |
 
-**[Remaining questions and checks for each paper](docs/REMAINING_CHECKS.md)** explains which conclusions are supported, where the results differ and what information would resolve the most important discrepancies. The [equation review](docs/PAPER_REVIEW.md) traces model inputs to the articles, supplements and author implementations.
+[Run a model](#run-a-model) · [30 study protocols](protocols/README.md) · [Original figures and replication results](docs/COMPARISONS.md) · [Verification](docs/VERIFICATION.md)
+
+The [remaining questions](docs/REMAINING_CHECKS.md) explain which conclusions were recovered and where the simulations differ. The [equation review](docs/PAPER_REVIEW.md) traces the models to articles, supplements and available study implementations.
 
 ## How the processes are represented
 
@@ -23,6 +28,16 @@ The simulator combines the reaction rates using their stoichiometry. In Rao2017,
 
 Select a count to open the corresponding list. The verification section in each model card records completed checks, remaining comparisons and the evidence needed to resolve them. For large networks, the cell index links to the full identifier lists.
 
+### Systemic inflammation
+
+| Model | States | Reactions | Rate rules | Default model and protocol | Study protocols |
+|---|---:|---:|---:|---|---:|
+| [Foteinou 2009 · Indirect response](models/foteinou_2009_indirect/MODEL_CARD.md) | [8](models/foteinou_2009_indirect/MODEL_CARD.md#states) | [19](models/foteinou_2009_indirect/MODEL_CARD.md#reactions) | [0](models/foteinou_2009_indirect/MODEL_CARD.md#rate-rules) | Indirect signaling with a unit resting state | [1 pair](protocols/foteinou_2009_indirect/README.md) |
+| [Foteinou 2009 · Corticosteroids](models/foteinou_2009_corticosteroids/MODEL_CARD.md) | [15](models/foteinou_2009_corticosteroids/MODEL_CARD.md#states) | [34](models/foteinou_2009_corticosteroids/MODEL_CARD.md#reactions) | [0](models/foteinou_2009_corticosteroids/MODEL_CARD.md#rate-rules) | NF-κB feedback and corticosteroid receptors | [1 pair](protocols/foteinou_2009_corticosteroids/README.md) |
+| [Yang 2011 · TLR4 signaling](models/yang_2011_tlr4_dual_regulation/MODEL_CARD.md) | [25](models/yang_2011_tlr4_dual_regulation/MODEL_CARD.md#states) | [55](models/yang_2011_tlr4_dual_regulation/MODEL_CARD.md#reactions) | [0](models/yang_2011_tlr4_dual_regulation/MODEL_CARD.md#rate-rules) | IRAK input to IKK with two inhibitory pathways | [1 pair](protocols/yang_2011_tlr4_dual_regulation/README.md) |
+
+### HPA and circadian regulation
+
 | Model | States | Reactions | Rate rules | Default model and protocol | Study protocols |
 |---|---:|---:|---:|---|---:|
 | [Rao2017](models/rao_2017_hpa_variability/MODEL_CARD.md) | [17](models/rao_2017_hpa_variability/MODEL_CARD.md#states) | [28](models/rao_2017_hpa_variability/MODEL_CARD.md#reactions) | [0](models/rao_2017_hpa_variability/MODEL_CARD.md#rate-rules) | Four-stage light and dark transit, partial receptor recycling and optional ACTH and stress pulses | [2 pairs](protocols/rao_2017_hpa_variability/README.md) |
@@ -36,7 +51,7 @@ Select a count to open the corresponding list. The verification section in each 
 | [Lu2024](models/lu_2024_temperature_circadian/MODEL_CARD.md) | [11](models/lu_2024_temperature_circadian/MODEL_CARD.md#states) | [21](models/lu_2024_temperature_circadian/MODEL_CARD.md#reactions) | [2](models/lu_2024_temperature_circadian/MODEL_CARD.md#rate-rules) | Single-cell temperature, heat-shock, and circadian dynamics | [3 pairs](protocols/lu_2024_temperature_circadian/README.md) |
 | [Li2024](models/li_2024_gcn2_hpa/MODEL_CARD.md) | [5,507](models/li_2024_gcn2_hpa/MODEL_CARD.md#states) | [13,013](models/li_2024_gcn2_hpa/MODEL_CARD.md#reactions) | [0](models/li_2024_gcn2_hpa/MODEL_CARD.md#rate-rules) | 500-cell GCN2/HPA intervention test with a powered denominator. [Supplementary Eq. 12 variant](models/li_2024_gcn2_hpa/MODEL_CARD.md#paper-comparison) | [3 pairs](protocols/li_2024_gcn2_hpa/README.md) |
 
-The collection contains **152 matched Antimony and SBML pairs** across ten defaults, 114 earlier variants, the Li 2022 small-network example and 27 study protocols. The table counts describe the defaults. Each study protocol lists its own counts, inputs and verification window.
+The collection contains **158 matched Antimony and SBML pairs** across 13 defaults, 114 earlier variants, the Li 2022 small-network example and 30 study protocols. The table counts describe the defaults. Each study protocol lists its own counts, inputs and verification window.
 
 ## Files
 
@@ -91,7 +106,7 @@ The [module interface](docs/MODULE_INTERFACE.md) describes state identifiers, un
 
 ## Verification
 
-[Independent rate checks](docs/PAPER_REVIEW.md#numerical-evidence) cover all ten models. The [extended simulations](docs/protocol_checks.json) cover 126 scenarios across 120 default and variant exports. The [verification report](docs/VERIFICATION.md) includes the full-size network trajectories, event checks, and results for all 27 study protocols.
+[Independent rate checks](docs/PAPER_REVIEW.md#numerical-evidence) cover the ten HPA and circadian studies. The [inflammation checks](docs/inflammation_checks.json) cover all 48 states in the three additional models under both reference and comparison conditions. The [extended simulations](docs/protocol_checks.json) cover 126 scenarios across 120 default and variant exports. The [verification report](docs/VERIFICATION.md) includes the full-size network trajectories, event checks, and results for all 27 study protocols.
 
 The [export checks](docs/validation_report.json) compare reaction participants, modifiers, kinetic laws, initial values, rules, and events in both formats. The [balance checks](docs/process_comparison.json) use [independent equations](scripts/check_rao2017.py) for the updated Rao2017 default. The earlier Rao2017 variants and other exports are compared with the [original rate-rule implementation](https://github.com/khang4dang/inflect-hpa-models/tree/dc571b4bda1428f08ae628699222a7a0134e0bdf). The [trajectory checks](docs/smoke_report.json) compare all states of the seven smaller default models over 24 hours and five additional protocols over 48 to 72 hours.
 
@@ -101,7 +116,14 @@ The [Rao2017 checks](docs/rao2017_checks.json) compare both formats with an inde
 
 The [Li2022 reference](reference/li2022/README.md) includes six full-network derivative fixtures and a 49-hour small-network comparison between RoadRunner and SciPy.
 
-To repeat the checks from a Git checkout, the original revision can be opened in a separate directory.
+To repeat the inflammation checks from the repository root, run
+
+```sh
+python scripts/check_inflammation.py
+python scripts/check_inflammation_replays.py
+```
+
+The [inflammation guide](docs/INFLAMMATION.md) gives the commands for reproducing the paper figures. For checks against the earlier HPA models, the original revision can be opened in a separate directory.
 
 ```bash
 git worktree add --detach ../hpa-reference dc571b4bda1428f08ae628699222a7a0134e0bdf
@@ -116,6 +138,8 @@ git worktree add --detach ../hpa-reference dc571b4bda1428f08ae628699222a7a0134e0
 ```
 
 ## Regeneration
+
+The three inflammation defaults are maintained directly in Antimony. Run `python scripts/inflammation.py` to regenerate their named study protocols from those files.
 
 The Rao2017 default is maintained directly in Antimony. Its SBML and the reaction files for earlier formulations can be regenerated with `.venv/bin/python scripts/convert_processes.py --reference ../hpa-reference`. The mappings for hormone and drug processes, clock models, and neuronal networks are defined in [hpa_processes.py](scripts/hpa_processes.py), [clock_processes.py](scripts/clock_processes.py), and [network_processes.py](scripts/network_processes.py). The Li2022 network can also be generated from the included inputs with `scripts/export_li2022.py`. After regeneration, `scripts/build_interfaces.py` updates the catalog and module descriptions.
 

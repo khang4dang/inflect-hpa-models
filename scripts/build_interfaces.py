@@ -5,7 +5,10 @@ import json
 from pathlib import Path
 import xml.etree.ElementTree as ET
 
+from inflammation import OUTPUTS as INFLAMMATION
+
 ROOT = Path(__file__).resolve().parents[1]
+
 OUTPUTS = {
     "rao_2017_hpa_variability": ["CRH", "ACTH", "CORT", "DRN"],
     "rao_2018_chronopharmacology": ["CRH", "ACTH", "CORT", "GR_bound_N", "GC"],
@@ -17,6 +20,7 @@ OUTPUTS = {
     "li_2023_scn_hpa_periphery": ["hpa_CRH", "hpa_ACTH", "hpa_CORT", "hpa_FGRN", "periphery_F"],
     "lu_2024_temperature_circadian": ["mPerCry", "mBmal1", "actHSF1", "indHSP", "TS2"],
     "li_2024_gcn2_hpa": ["CRH", "ACTH", "CORT", "DRN"],
+    **INFLAMMATION,
 }
 FINITE_SCHEDULES = {"rao_2018_chronopharmacology": 72, "rao_2019_allostatic_hpa": 120, "li_2024_gcn2_hpa": 48}
 
@@ -69,8 +73,14 @@ def build_one(folder):
     module["study_protocols"] = schedules
     module.update(reaction_count=len(reactions), reaction_species_count=len(reaction_states),
                   rate_rule_count=len(rates))
+    if model_id in INFLAMMATION:
+        module["files"]["verification"] = "../../docs/inflammation_checks.json"
+        module["files"]["replication"] = "comparison/replay.py"
+        module["composition"]["note"] = "Use each study's own reference state and normalization."
+        for output in outputs:
+            output["interpretation"] = metadata["output_meanings"][output["id"]]
     write_json(folder / "module.json", module)
-    return {"id": model_id, "name": module["name"], "path": "models/" + model_id, "module": "models/" + model_id + "/module.json", "states": len(states), "reactions": len(reactions), "rate_rules": len(rates), "formats": ["Antimony", "SBML"], "scope": module["scope"], "study_protocols": schedules, "comparison": f"models/{model_id}/COMPARISON.md"}
+    return {"id": model_id, "collection": "inflammation" if model_id in INFLAMMATION else "hpa", "name": module["name"], "path": "models/" + model_id, "module": "models/" + model_id + "/module.json", "states": len(states), "reactions": len(reactions), "rate_rules": len(rates), "formats": ["Antimony", "SBML"], "scope": module["scope"], "study_protocols": schedules, "comparison": f"models/{model_id}/COMPARISON.md"}
 
 
 if __name__ == "__main__":
@@ -78,8 +88,7 @@ if __name__ == "__main__":
     for model_id in OUTPUTS:
         folder = ROOT / "models" / model_id
         if not (folder / "model.xml").is_file():
-            print("Pending export:", model_id)
-            continue
+            raise FileNotFoundError(f"Missing export for {model_id}")
         modules.append(build_one(folder))
     write_json(ROOT / "catalog.json", {"schema_version": "1.0", "snapshot_date": json.loads((ROOT/"docs/model_status.json").read_text())["snapshot_date"], "models": modules})
     print(f"Built interfaces for {len(modules)} modules")

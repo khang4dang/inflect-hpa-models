@@ -1,0 +1,15 @@
+{
+  "citation": "Foteinou PT, Calvano SE, Lowry SF, Androulakis IP. Modeling endotoxin-induced systemic inflammation using an indirect response approach. Math Biosci. 2009;217:27–42.",
+  "source": "https://doi.org/10.1016/j.mbs.2008.09.003",
+  "canonical_scope": "Figure 7 using the unit steady state and reciprocal display of the energetic response supported by a later group implementation.",
+  "representation": "Reaction-based Antimony and SBML Level 3 Version 2",
+  "equations": "MODEL_CARD.md",
+  "verification": "../../docs/inflammation_checks.json",
+  "comparison": "comparison/results.json",
+  "assumptions": "REMAINING_CHECKS.md",
+  "sha256": {
+    "model.ant": "231ebf4b39224ae59e8e71ab0ecee64483e92ac41bb042390ab68e14c4aaed27",
+    "model.xml": "67882bd3843425975dbb85ce1dd3a6785362489dbb6b25f3308a4b8f953804a2"
+  },
+  "additional_evidence": "A later group rerun supplied the unit baseline, steady-state constraints, transcript induction and reciprocal energy display."
+}

@@ -1,8 +1,68 @@
 {
   "status": "pass",
-  "pairs": 27,
+  "pairs": 30,
   "trajectory_tolerance": 1e-07,
   "protocols": [
+    {
+      "module": "foteinou_2009_corticosteroids/half_clearance",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "e39e98e68ec4cff0f6dab0f353e3b0e746afe327a565a47bdbbf53fae348938b",
+        "sbml": "3fcba4ef14cf698a249c46715e049b05e4f815700e52b5cd2afdc0646fe816d9"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "foteinou2009_corticosteroids",
+      "counts": {
+        "species": 15,
+        "parameters": 52,
+        "rules": 3,
+        "events": 0,
+        "reactions": 34
+      },
+      "rate_rules": [],
+      "states": 15,
+      "trajectory": {
+        "hours": 24,
+        "samples": 97,
+        "max_scaled_difference": 0.0,
+        "overrides": {}
+      }
+    },
+    {
+      "module": "foteinou_2009_indirect/half_clearance",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "3824ccb64c08e86573b9e05861486d742bea4c469cfdc403c2af1f3a6a26dc33",
+        "sbml": "8caa1c686c981c3b30bae0229696f286a98644f0726856634c495782e1963755"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "foteinou_2009_indirect",
+      "counts": {
+        "species": 8,
+        "parameters": 25,
+        "rules": 3,
+        "events": 1,
+        "reactions": 19
+      },
+      "rate_rules": [],
+      "states": 8,
+      "trajectory": {
+        "hours": 24,
+        "samples": 97,
+        "max_scaled_difference": 0.0,
+        "overrides": {}
+      }
+    },
     {
       "module": "li_2021_scn_hpa/advance",
       "status": "pass",
@@ -809,6 +869,36 @@
       "trajectory": {
         "hours": 4800,
         "samples": 19201,
+        "max_scaled_difference": 0.0,
+        "overrides": {}
+      }
+    },
+    {
+      "module": "yang_2011_tlr4_dual_regulation/printed_ikk",
+      "status": "pass",
+      "issues": [],
+      "warnings": [],
+      "sha256": {
+        "antimony": "0f18cbaf12edc03c69cf7eb7627bfce39a39afe40fe81f7064a18c2be8c2f9e7",
+        "sbml": "0a8daeb6a2f35d3072270792d779b838775ebb935c1bb5b39a3a1a8bb001b947"
+      },
+      "sbml_diagnostics": {
+        "antimony": [],
+        "sbml": []
+      },
+      "model_id": "yang_2011_tlr4_dual_regulation",
+      "counts": {
+        "species": 25,
+        "parameters": 71,
+        "rules": 0,
+        "events": 1,
+        "reactions": 55
+      },
+      "rate_rules": [],
+      "states": 25,
+      "trajectory": {
+        "hours": 24,
+        "samples": 97,
         "max_scaled_difference": 0.0,
         "overrides": {}
       }
